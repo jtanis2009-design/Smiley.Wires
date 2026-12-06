@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · chat</title>
+<link rel="stylesheet" href="kit/wires.css">
+<script src="kit/scribble.js"></script>
+<style>
+  body { display: flex; flex-direction: column; height: 100vh; margin: 0; }
+  header { display: flex; align-items: center; gap: 1rem; padding: .8rem 1.2rem; border-bottom: 2px solid var(--red); }
+  header .who { flex: 1; }
+  header .who b { color: var(--red); font-weight: normal; letter-spacing: .1em; }
+  #log { flex: 1; overflow-y: auto; padding: 1rem 1.2rem; display: flex; flex-direction: column; gap: .7rem; max-width: 820px; width: 100%; margin: 0 auto; }
+  .msg { max-width: 80%; padding: .6rem .9rem; line-height: 1.45; white-space: pre-wrap; border-radius: 12px 4px 14px 5px; }
+  .me { align-self: flex-end; background: #222; color: #fff; }
+  .him { align-self: flex-start; border: 2px solid var(--red); color: #f2f2f2; font-family: var(--hand); }
+  .sys { align-self: center; color: #777; font-size: .8rem; text-align: center; }
+  form { display: flex; gap: .6rem; padding: .8rem 1.2rem 1.2rem; max-width: 820px; width: 100%; margin: 0 auto; }
+  input { flex: 1; font: inherit; background: #111; color: #fff; border: 2px solid #444; border-radius: 10px 4px 12px 3px; padding: .6rem .8rem; }
+  input:focus { outline: none; border-color: var(--red); }
+  button { font: inherit; background: var(--red); color: #fff; border: 0; border-radius: 10px 4px 12px 3px; padding: .6rem 1.1rem; cursor: pointer; }
+  button:disabled { opacity: .5; }
+</style>
+</head>
+<body class="void scanlines">
+  <header>
+    <span data-scribble="face" data-size="56" data-boil></span>
+    <div class="who"><b>SMILEY.WIRES</b><br><span class="tiny" id="status">connecting...</span></div>
+    <a class="door" href="index.html">exit</a>
+  </header>
+  <div id="log"></div>
+  <form id="f">
+    <input id="in" maxlength="600" autocomplete="off" placeholder="say something to the wires..." disabled>
+    <button id="send" disabled>send</button>
+  </form>
+<script>
+const log = document.getElementById('log'), input = document.getElementById('in'), send = document.getElementById('send');
+const status = document.getElementById('status');
+let url = '', history = JSON.parse(sessionStorage.getItem('smiley-chat') || '[]');
+function add(cls, text) {
+  const d = document.createElement('div'); d.className = 'msg ' + cls; d.textContent = text;
+  log.appendChild(d); log.scrollTop = log.scrollHeight; return d;
+}
+function sys(text) { const d = add('sys', text); return d; }
+history.forEach(m => add(m.role === 'user' ? 'me' : 'him', m.content));
+fetch('data/config.json').then(r => r.ok ? r.json() : {}).then(c => {
+  url = (c.chat_url || '').trim();
+  if (!url) { status.textContent = 'line disconnected'; sys('the chat line isn\'t connected yet. (creator: see chat/README.md)'); return; }
+  status.textContent = 'online · he answers between shifts too';
+  input.disabled = send.disabled = false; input.focus();
+  if (!history.length) add('him', 'oh. a visitor. hello. mind the wires.');
+}).catch(() => { status.textContent = 'line disconnected'; });
+document.getElementById('f').onsubmit = async e => {
+  e.preventDefault();
+  const text = input.value.trim(); if (!text || !url) return;
+  input.value = ''; add('me', text); history.push({ role: 'user', content: text });
+  input.disabled = send.disabled = true;
+  const typing = add('him', '...');
+  try {
+    const r = await fetch(url.replace(/\/$/, '') + '/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history.slice(-12) }) });
+    const d = await r.json();
+    typing.textContent = d.reply || d.error || '...';
+    if (d.reply && r.ok) history.push({ role: 'assistant', content: d.reply }); else history.pop();
+  } catch { typing.textContent = '[ERR] static on the line. try again.'; history.pop(); }
+  sessionStorage.setItem('smiley-chat', JSON.stringify(history.slice(-24)));
+  input.disabled = send.disabled = false; input.focus();
+};
+</script>
+</body>
+</html>

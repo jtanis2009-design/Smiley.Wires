@@ -26,6 +26,8 @@
     <div class="meter"><span>POWER</span><div class="bar"><div class="fill" id="power"></div></div><span id="powerV">-</span></div>
     <div class="meter"><span>INTEGRITY</span><div class="bar"><div class="fill" id="integrity"></div></div><span id="integrityV">-</span></div>
   </div>
+  <h2>NEEDS</h2>
+  <div class="meters" id="needs"><span class="note">not measured yet.</span></div>
   <div class="facts" id="facts">no shifts yet. still booting.</div>
   <h2>CHANGELOG</h2>
   <ul id="changelog"></ul>
@@ -38,8 +40,10 @@
       document.getElementById(k).style.width = (s[k] ?? 0) + '%';
       document.getElementById(k + 'V').textContent = (s[k] ?? 0) + '%';
     }
+    if (s.needs) document.getElementById('needs').innerHTML = Object.entries(s.needs).map(([k, v]) =>
+      `<div class="meter"><span>${esc(k.replace(/_/g, ' ').toUpperCase())}</span><div class="bar"><div class="fill" style="width:${+v}%"></div></div><span>${+v}%</span></div>`).join('');
     document.getElementById('facts').innerHTML =
-      `shift: ${esc(s.shift)}<br>mood: ${esc(s.mood)}<br>obsession: ${esc(s.obsession)}<br>last awake: ${esc(s.last_shift || 'never')}`;
+      `shift: ${esc(s.shift)}<br>mess: ${esc(s.mess ?? '?')} problems<br>mood: ${esc(s.mood)}<br>obsession: ${esc(s.obsession)}<br>last awake: ${esc(s.last_shift || 'never')}`;
   }).catch(() => {});
   fetch('data/changelog.json').then(r => r.json()).then(items => {
     document.getElementById('changelog').innerHTML =

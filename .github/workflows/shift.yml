@@ -33,17 +33,27 @@ jobs:
               r = subprocess.run(["git", "clone", "--depth", "1", "--quiet", url, f"places/{key}"])
               print(key, "ok" if r.returncode == 0 else "FAILED (he'll skip it this shift)")
           EOF
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Look at his own rooms (screenshots)
+        continue-on-error: true
+        run: |
+          npm install --no-save --no-package-lock --silent playwright@1.49.1
+          npx playwright install --with-deps chromium > /dev/null
+          node brain/look.js
       - name: Run one shift
         env:
           SMILEY_API_KEY: ${{ secrets.SMILEY_API_KEY }}
           SMILEY_API_BASE: ${{ vars.SMILEY_API_BASE }}
           SMILEY_MODEL: ${{ vars.SMILEY_MODEL }}
+          SMILEY_CHAT_URL: ${{ vars.SMILEY_CHAT_URL }}
         run: python brain/shift.py
       - name: Save what he did
         run: |
           git config user.name "Smiley.Wires"
           git config user.email "smiley-wires@users.noreply.github.com"
-          rm -rf places
+          rm -rf places vision node_modules
           git add -A
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           SHIFT=$(python -c "import json;print(json.load(open('memory/state.json'))['shift'])")

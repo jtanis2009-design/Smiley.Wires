@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · ideas</title>
+<link rel="stylesheet" href="kit/wires.css">
+<script src="kit/scribble.js"></script>
+<style>
+  body { padding: 1.5rem; max-width: 1000px; margin: 0 auto; }
+  h1 { color: var(--red); font-weight: normal; letter-spacing: .1em; margin: .5rem 0; }
+  .tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0; }
+  .tabs button { font: inherit; background: none; color: #ddd; border: 2px solid #444; border-radius: 10px 4px 12px 3px; padding: .35rem .8rem; cursor: pointer; }
+  .tabs button.on { border-color: var(--red); background: var(--red); color: #fff; }
+  .tabs.sub button { font-size: .85rem; padding: .25rem .6rem; }
+  .tabs .n { opacity: .7; font-size: .8em; margin-left: .3em; }
+  .card { border-left: 3px solid var(--red); background: #0d0d0d; padding: .8rem 1rem; margin: .8rem 0; }
+  .card h3 { margin: 0 0 .3rem; font-family: var(--hand); font-weight: normal; color: #fff; }
+  .card .meta { font-size: .75rem; color: #888; margin-bottom: .5rem; }
+  .card .body { white-space: pre-wrap; color: #ccc; line-height: 1.5; }
+  .badge { display: inline-block; padding: 0 .4rem; border: 1px solid; border-radius: 4px; font-size: .7rem; margin-right: .4rem; }
+  .accepted { color: #5c5; } .rejected { color: #888; } .inbox { color: var(--red); }
+  .card a { color: #aaa; font-size: .8rem; }
+  .empty { color: #666; padding: 2rem 0; }
+  .help { color: #777; font-size: .8rem; }
+</style>
+</head>
+<body class="void scanlines">
+  <a class="door" href="index.html">&larr; back to the wires</a>
+  <h1><span data-scribble="percent" data-size="34"></span> SIGNALS / IDEAS</h1>
+  <p class="help">Every idea Smiley sends his creator, sorted by project and type. Written by his brain; he can't edit this page.</p>
+  <div class="tabs" id="projects"></div>
+  <div class="tabs sub" id="cats"></div>
+  <div class="tabs sub" id="status"></div>
+  <div id="list"></div>
+  <p class="help" id="howto"></p>
+<script>
+const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D, P = null, C = 'all', S = 'inbox';
+function btn(parent, label, n, on, fn) {
+  const b = document.createElement('button');
+  b.innerHTML = esc(label) + (n != null ? `<span class="n">${n}</span>` : '');
+  if (on) b.className = 'on';
+  b.onclick = fn; parent.appendChild(b);
+}
+function render() {
+  const ideas = D.ideas;
+  const byStatus = i => S === 'all' || i.status === S;
+  const pEl = document.getElementById('projects'); pEl.innerHTML = '';
+  for (const [k, label] of Object.entries(D.projects)) {
+    const n = ideas.filter(i => i.project === k && byStatus(i)).length;
+    if (!n && k !== P) continue;
+    if (P === null) P = k;
+    btn(pEl, label, n, k === P, () => { P = k; C = 'all'; render(); });
+  }
+  const inProject = ideas.filter(i => i.project === P && byStatus(i));
+  const cEl = document.getElementById('cats'); cEl.innerHTML = '';
+  btn(cEl, 'All', inProject.length, C === 'all', () => { C = 'all'; render(); });
+  for (const [k, label] of Object.entries(D.categories)) {
+    const n = inProject.filter(i => i.category === k).length;
+    if (n) btn(cEl, label, n, C === k, () => { C = k; render(); });
+  }
+  const sEl = document.getElementById('status'); sEl.innerHTML = '';
+  for (const [k, label] of [['inbox', 'Waiting'], ['accepted', 'Accepted'], ['rejected', 'Rejected'], ['all', 'Everything']])
+    btn(sEl, label, ideas.filter(i => k === 'all' || i.status === k).length, S === k, () => { S = k; P = null; C = 'all'; render(); });
+  const list = inProject.filter(i => C === 'all' || i.category === C);
+  document.getElementById('list').innerHTML = list.map(i => `
+    <div class="card">
+      <h3>${esc(i.title)}</h3>
+      <div class="meta"><span class="badge ${i.status}">${esc(i.status)}</span>${esc(D.categories[i.category] || i.category)} · shift ${esc(i.shift)}</div>
+      <div class="body">${esc(i.body)}</div>
+      <a href="https://github.com/${D.repo}/blob/main/${encodeURI(i.path)}" target="_blank" rel="noopener">open on GitHub</a>
+    </div>`).join('') || '<p class="empty">nothing here yet. he\'s thinking.</p>';
+}
+fetch('data/ideas.json').then(r => r.json()).then(d => {
+  D = d; render();
+  document.getElementById('howto').innerHTML = `Creator: to accept or reject an idea, move its file on GitHub from <code>ideas/inbox/…</code> into <code>ideas/accepted/</code> or <code>ideas/rejected/</code>.`;
+}).catch(() => { document.getElementById('list').innerHTML = '<p class="empty">no signals yet.</p>'; });
+</script>
+</body>
+</html>

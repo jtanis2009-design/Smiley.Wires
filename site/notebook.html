@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · notebook</title>
+<link rel="stylesheet" href="kit/wires.css">
+<script src="kit/scribble.js"></script>
+<style>
+  body { padding: 1.5rem; max-width: 900px; margin: 0 auto; }
+  h1 { font-family: var(--hand); font-weight: normal; margin: .5rem 0; }
+  .tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0; }
+  .tabs button { font: inherit; font-family: var(--hand); background: #fff; border: 2px solid var(--ink); border-radius: 10px 4px 12px 3px; padding: .35rem .9rem; cursor: pointer; }
+  .tabs button.on { background: var(--red); border-color: var(--red); color: #fff; }
+  .page { background: #fff; border: 2px solid var(--ink); border-radius: 4px 14px 6px 12px; padding: 1rem 1.2rem 1rem 3rem; margin: 1rem 0; position: relative;
+          background-image: repeating-linear-gradient(transparent 0 27px, #dfe8f5 27px 28px); line-height: 28px; box-shadow: 4px 5px 0 rgba(0,0,0,.15); }
+  .page::before { content: ""; position: absolute; left: 2rem; top: 0; bottom: 0; border-left: 2px solid #f3a5a8; }
+  .page .when { font-size: .75rem; color: #888; }
+  .page .text { font-family: var(--hand); white-space: pre-wrap; }
+  .page .doodles { position: absolute; right: .6rem; top: .4rem; display: flex; gap: .3rem; opacity: .85; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 2px solid var(--ink); font-size: .85rem; }
+  th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px dashed #bbb; vertical-align: top; }
+  th { background: #111; color: #fff; font-weight: normal; }
+  td.site { color: #1a3fbf; text-decoration: underline; word-break: break-all; }
+  td.site.real { color: var(--red); text-decoration: none; }
+  .tag { font-size: .7rem; border: 1px solid var(--red); color: var(--red); padding: 0 .3rem; border-radius: 3px; }
+  .md h1, .md h2, .md h3 { font-family: var(--hand); font-weight: normal; color: var(--red); margin: .4rem 0; }
+  .ability { border: 3px solid var(--red); border-radius: 12px 4px 14px 5px; background: #fff; padding: .8rem 1rem; margin: 1rem 0; }
+  .ability h3 { margin: 0; font-family: var(--hand); color: var(--red); font-weight: normal; font-size: 1.4rem; }
+  .ability .copy { font-size: .8rem; color: #555; margin-top: .4rem; }
+  .empty { color: #777; font-family: var(--hand); }
+</style>
+</head>
+<body class="paper" data-scatter="6">
+  <main style="position:relative;z-index:1">
+    <a class="door" href="index.html">&larr; back to the wires</a>
+    <h1>smiley's notebook <span data-scribble="eye" data-size="40" data-boil></span></h1>
+    <p class="tiny">His notebook pages, browser history, roadmap and abilities. Written by his brain from what he does each shift.</p>
+    <div class="tabs" id="tabs"></div>
+    <div id="view"></div>
+  </main>
+<script>
+const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get = u => fetch(u).then(r => r.ok ? (u.endsWith('.json') ? r.json() : r.text()) : null).catch(() => null);
+function md(t) {
+  return esc(t).split('\n').map(l =>
+    /^### /.test(l) ? `<h3>${l.slice(4)}</h3>` : /^## /.test(l) ? `<h2>${l.slice(3)}</h2>` : /^# /.test(l) ? `<h1>${l.slice(2)}</h1>` :
+    /^\s*- \[x\] /i.test(l) ? `<div>☑ <s>${l.replace(/^\s*- \[x\] /i, '')}</s></div>` : /^\s*- \[ \] /.test(l) ? `<div>☐ ${l.replace(/^\s*- \[ \] /, '')}</div>` :
+    /^\s*- /.test(l) ? `<div>• ${l.replace(/^\s*- /, '')}</div>` : l.trim() ? `<div>${l}</div>` : '<br>').join('')
+    .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/_(.+?)_/g, '<i>$1</i>');
+}
+const views = {
+  async notebook(v) {
+    const book = await get('data/notebook.json') || [];
+    v.innerHTML = book.length ? '' : '<p class="empty">the notebook is blank. for now.</p>';
+    for (const n of book) {
+      const page = document.createElement('div'); page.className = 'page';
+      page.innerHTML = `<div class="when">shift ${esc(n.shift)} · ${esc(n.date)}</div><div class="text">${esc(n.text)}</div><div class="doodles"></div>`;
+      (n.doodles || []).forEach(d => page.querySelector('.doodles').appendChild(Scribble.draw(d, { size: 44, seed: n.shift * 7 + d.length })));
+      v.appendChild(page);
+    }
+  },
+  async history(v) {
+    const log = await get('data/browsing.json') || [];
+    v.innerHTML = `<p class="tiny">Blue: places he says he "visited" (they don't exist). <span class="red">Red</span>: real research he did in his creator's projects.</p>
+      <table><tr><th>shift</th><th>address</th><th>page</th><th>note</th></tr>${log.map(b => `
+      <tr><td>${esc(b.shift)}</td><td class="site ${b.real ? 'real' : ''}">${b.real ? '<span class="tag">real</span> ' : ''}${esc(b.site)}</td><td>${esc(b.title)}</td><td>${esc(b.note)}</td></tr>`).join('') || '<tr><td colspan="4" class="empty">no history. incognito, maybe.</td></tr>'}</table>`;
+  },
+  async roadmap(v) {
+    const t = await get('data/roadmap.md');
+    v.innerHTML = `<div class="page md">${t ? md(t) : '<p class="empty">no plans yet.</p>'}</div>`;
+  },
+  async abilities(v) {
+    const ab = await get('data/abilities.json') || [];
+    v.innerHTML = `<p class="tiny">His FAL-125 kit: Packet Burst, Hotfix, Cyberspace. Below: abilities he developed by himself (rare, and sometimes a corrupted copy of someone else's).</p>` +
+      (ab.length ? ab.slice().reverse().map(a => `<div class="ability"><h3>${esc(a.name)}</h3><div class="tiny">developed on shift ${esc(a.shift)} · ${esc(a.date)}</div>
+        <p>${esc(a.desc)}</p>${a.how ? `<p class="hand">${esc(a.how)}</p>` : ''}
+        ${a.copied_from ? `<div class="copy">⚠ corrupted copy of <b>${esc(a.copied_from.character)}</b> (${esc(a.copied_from.id)})'s <b>${esc(a.copied_from.skill)}</b></div>` : ''}</div>`).join('')
+      : '<p class="empty">abilities: 0%.</p>');
+  },
+};
+const tabs = { notebook: 'notebook', history: 'browser history', roadmap: 'roadmap', abilities: 'abilities' };
+function show(k) {
+  history.replaceState(null, '', '#' + k);
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
+  views[k](document.getElementById('view'));
+}
+for (const [k, label] of Object.entries(tabs)) {
+  const b = document.createElement('button'); b.textContent = label; b.dataset.k = k; b.onclick = () => show(k);
+  document.getElementById('tabs').appendChild(b);
+}
+show(tabs[location.hash.slice(1)] ? location.hash.slice(1) : 'notebook');
+</script>
+</body>
+</html>

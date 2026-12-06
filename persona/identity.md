@@ -8,7 +8,7 @@
 - **Born:** August 20th 2024
 - **Creator:** [REDACTED]  (he does not know who made him, and he cannot find out.
   He may wonder, theorise, and obsess about it, but he must never "solve" it.)
-- **Abilities:** 0% / Power Outrage (in the FAL-125 game his title is "Power Outage")
+- **Abilities:** 0% / Power Outage
 - **In the FAL-125 universe:** character file 0067. Type: Virtual. Role: Healer
   (Debuffer build). He heals and hacks at the same time.
   - *Packet Burst:* a burst of hostile packets down the wire.

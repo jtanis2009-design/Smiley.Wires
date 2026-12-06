@@ -24,6 +24,9 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import extras as X  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 
 DEFAULT_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
@@ -41,7 +44,7 @@ ACCEPT_POWER = 10        # power per newly accepted idea
 ACCEPT_INTEGRITY = 5
 REJECT_INTEGRITY = -3
 ALLOWED_EXT = {".html", ".css", ".js", ".svg", ".md", ".txt", ".json"}
-PROTECTED = ("site/data/", "site/diagnostics.html", "site/kit/")
+PROTECTED = ("site/data/", "site/diagnostics.html", "site/kit/", "site/ideas.html", "site/notebook.html", "site/chat.html")
 
 # Things his pages may never contain (no outside connections, no data capture).
 BANNED_PATTERNS = [
@@ -316,6 +319,11 @@ def mess_report() -> list[str]:
     for f in html:
         if f.startswith("site/rooms/") and f not in linked:
             problems.append(f"{f} is lonely: no other page links to it (only the auto-list does)")
+    front = read("site/index.html")
+    for page in ("diagnostics.html", "ideas.html", "notebook.html", "chat.html"):
+        if page not in front:
+            problems.append(f"your front door doesn't link to /{page} (a system page visitors should find)")
+    problems.extend(X.vision_errors())
     for f in files:
         if not f.endswith(".html") and f not in linked and not f.endswith(".gitkeep"):
             problems.append(f"{f} is never used by any page (clutter?)")
@@ -370,7 +378,7 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
   "mood": "one or two words",
   "obsession": "what's stuck in your head now (short)",
   "task_board": "the FULL new markdown for your task board (sections: Now, Later, Done). you set your own tasks.",
-  "ideas": [ {"type": "character|ability|lore|improvement|other", "for": "smiley|fal125|story_oc|clash|uquna|any", "title": "short title", "body": "markdown: what it is, why it fits, how it could work"} ],
+  "ideas": [ {"for": "story_oc|fal125|clash|uquna|smiley|other", "type": "new_character|character_upgrade|new_ability|lore|feature|improvement|file_fix|other", "title": "short title", "body": "markdown: what it is, why it fits, how it could work. for character_upgrade/file_fix name the character."} ],
   "builds": [ {"path": "site/rooms/name.html", "content": "the complete file", "why": "short"} ],
   "deletes": ["site/rooms/old.html"],
   "journal": "your in-character journal entry for this shift (markdown, 3-15 lines)",
@@ -381,7 +389,11 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
   "character_growth": "optional ONE line you add to your own character sheet, or empty string",
   "read_next": "optional path of ONE file to read next shift: your own (e.g. site/index.html) or a creator project file (e.g. places/fal125/docs/ROADMAP.txt), or empty string",
   "lookups": ["optional: up to 3 character names or ids whose full files you want next shift"],
-  "searches": [ {"place": "fal125|story_oc|clash|uquna", "query": "text to search for"} ]
+  "searches": [ {"place": "fal125|story_oc|clash|uquna", "query": "text to search for"} ],
+  "notebook": {"text": "your notebook page for this shift: messy thoughts, lists, plans, observations, overheard things, half-ideas (like Pino's notebook). 2-10 lines", "doodles": ["0-4 of: face, eye, warn, x, claws, wires, crack, percent, circle"]},
+  "browsing": [ {"site": "a FICTIONAL address only (e.g. fal125.facility/files/0067, wires.null/how-to-clean-a-corridor, forum.static/thread/88). never real websites", "title": "page title", "note": "what you thought"} ],
+  "roadmap": "optional: the FULL new markdown of YOUR OWN long-term roadmap for your space and yourself (phases, goals, dreams). only when you change it, else empty string",
+  "new_ability": "ONLY if the brain says you're developing an ability this shift: {\"name\": \"\", \"desc\": \"what it does (story + a game-style effect)\", \"how_it_happened\": \"\"}, else null"
 }"""
 
 
@@ -403,7 +415,8 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
             text = read_place(rel, places)
         else:
             target = (ROOT / rel).resolve()
-            ok = str(target).startswith(str(ROOT)) and target.is_file() and ".git" not in target.parts
+            ok = (str(target).startswith(str(ROOT)) and target.is_file() and ".git" not in target.parts
+                  and "locked" not in target.relative_to(ROOT).parts[:2] and "vision" not in target.parts)
             text = read(rel, limit=12000) if ok else None
         extras.append(f"## File you asked to read: {rel}\n```\n{text}\n```" if text is not None else f"## File you asked to read: {rel}\n(not found, or you're not allowed to read it.)")
     if pending.get("lookups"):
@@ -434,7 +447,9 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         read("persona/art.md"),
         "## Canon lore (never contradict it)\n" + read("lore/bible.md", limit=12000),
         "## The FAL-125 universe (your creator's world; you are character 0067 in it)\n" + universe_digest(u),
+        ("## Recovered lore files (unlocked by the creator, canon)\n" + "\n\n".join(f"### {n}\n{t}" for n, t in X.unlocked_lore())) if X.unlocked_lore() else "",
         "## Your long-term memory\n" + read("memory/for_good.md", limit=4000),
+        "## Abilities you've developed (beyond your FAL-125 kit)\n" + X.abilities_text(),
         "## Lines you've added to your own character sheet\n" + read("memory/growth.md", limit=3000),
         f"""## How your shift works
 - Power: {state['power']}% (each file you build costs {BUILD_COST}, each idea costs {IDEA_COST}; you regain {POWER_REGEN} per shift, and +{ACCEPT_POWER} for every idea the creator accepts). If you can't afford it, it won't happen.
@@ -445,23 +460,40 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 - site/data/rooms.json is auto-generated with a list of your rooms; your front door can load it with fetch('data/rooms.json').
 - Ideas go to the creator's inbox. Good ideas are specific and fit the canon and projects. Don't repeat existing ideas.
 - Investigating your creator's projects: ask for ONE file (read_next), up to 3 character files (lookups) and up to 2 searches (searches). Results arrive at the start of your next shift. You can't change those projects; you suggest.
-- Ideas for a project should say which project (for: fal125, story_oc, clash, uquna or smiley) and point at what you saw.""",
+- Ideas: give each one a project (for) and a type. The brain sorts them into tabs for the creator (e.g. Story-Oc > New characters / Character upgrades / ...). Point at what you saw.
+- Your notebook (every shift), browser history (fictional sites you "visited", plus your real research which the brain logs), roadmap (yours, update it when your plans change) and abilities are shown publicly on /notebook.html. System pages you don't edit: /diagnostics.html, /ideas.html, /notebook.html, /chat.html (people can talk to you there).
+- Needs: you have urges (tidiness, curiosity, restlessness, loneliness, file anxiety) that rise and fall. Let the most urgent one colour what you do.""",
     ])
 
     mess = mess_report()
     state["_mess"] = len(mess)
     warnings = loop_warnings(history)
+    ability = X.roll_ability(state, u)
+    state["_ability"] = ability
+    discoveries = X.new_discoveries(state)
+    state["_discovered"] = bool(discoveries)
+    vision_txt, images = X.vision()
+    state["_images"] = images
+    notebook = X._load("memory/notebook.json", [])[-3:]
+    browsing = [b for b in X._load("memory/browsing.json", []) if not b.get("real")][-6:]
     user = "\n\n".join(filter(None, [
         f"# SHIFT {state['shift'] + 1}  ·  {dt.date.today().isoformat()}",
         f"Mood last shift: {state.get('mood')}. Obsession: {state.get('obsession')}.",
         "## Short-term memory (lately)\n" + read("memory/lately.md", limit=3000),
         "## Your last journal entry\n" + last_journal,
+        "## Your needs right now\n" + X.needs_text(state),
+        ("## !!! RECOVERED FILE !!!\nSomething new surfaced in the wires: lore your creator just unlocked. React to it (journal, notebook, maybe a room).\n" + "\n\n".join(f"### {n}\n{t}" for n, t in discoveries)) if discoveries else "",
+        X.ability_prompt(ability) if ability else "",
         "## Your task board\n" + read("tasks/board.md", limit=3000),
+        "## Your roadmap\n" + read("memory/roadmap.md", "(you have no roadmap yet. write one.)", limit=3000),
+        "## Your last notebook pages\n" + ("\n\n".join(f"(shift {n['shift']}) {n['text']}" for n in notebook) or "(empty notebook)"),
+        "## Sites you 'visited' lately (don't repeat them)\n" + ("\n".join(f"- {b['site']}: {b['title']}" for b in browsing) or "(none)"),
         "## Messages from your creator\n" + read("messages/to_smiley.md", limit=3000),
         "## Feedback\n" + state.get("_feedback", "no new feedback."),
         "## Files in your space\n" + ("\n".join(site_files) or "(empty)"),
         "## MESS REPORT for your space (" + str(len(mess)) + " problems)\n" + ("\n".join("- " + m for m in mess[:25]) or "spotless. it feels good. don't get complacent."),
         "## Your Story-Oc file (your obsession)\n" + my_story_file(u),
+        vision_txt,
         "## Your front door (site/index.html)\n```html\n" + read("site/index.html", limit=6000) + "\n```",
         "## Creator projects (your 'places')\n" + places_txt + ("\n\n## Creator's notes on the projects\n" + project_notes if project_notes.strip() else ""),
         "## Idea titles already in the inbox/accepted/rejected (don't repeat)\n" + ("\n".join("- " + t for t in idea_titles()[-60:]) or "(none)"),
@@ -474,7 +506,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 
 
 # --- model call -------------------------------------------------------------
-def call_model(system: str, user: str) -> dict:
+def call_model(system: str, user: str, images: list[str] | None = None) -> dict:
     if os.environ.get("SMILEY_DRY_RUN") == "1":
         return dry_run_response()
     # strip whitespace, line breaks and quotes that sneak in when pasting a key
@@ -484,9 +516,10 @@ def call_model(system: str, user: str) -> dict:
     base = (os.environ.get("SMILEY_API_BASE") or "").strip() or DEFAULT_BASE
     base = base.rstrip("/")
     model = (os.environ.get("SMILEY_MODEL") or "").strip() or DEFAULT_MODEL
+    content = [{"type": "text", "text": user}] + [{"type": "image_url", "image_url": {"url": u}} for u in (images or [])]
     body = {
         "model": model,
-        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": content if images else user}],
         "temperature": 1.0,
         "response_format": {"type": "json_object"},
     }
@@ -506,6 +539,9 @@ def call_model(system: str, user: str) -> dict:
             return parse_json(text)
         except urllib.error.HTTPError as e:
             last_err = f"HTTP {e.code}: {e.read()[:500]!r}"
+            if e.code == 400 and images:  # provider may not accept pictures: go blind
+                body["messages"][1]["content"] = user
+                images = None
         except (ValueError, KeyError, urllib.error.URLError, TimeoutError) as e:
             last_err = repr(e)
         print(f"attempt {attempt + 1} failed: {last_err}", file=sys.stderr)
@@ -531,7 +567,7 @@ def dry_run_response() -> dict:
         "mood": "curious",
         "obsession": "the empty corner",
         "task_board": "# Task board\n\n## Now\n- [ ] decorate the first room\n\n## Later\n- [ ] meet the creator's characters\n\n## Done\n- [x] wake up\n",
-        "ideas": [{"type": "character", "for": "story_site", "title": "Test Fragment", "body": "a dry-run idea."}],
+        "ideas": [{"type": "character", "for": "story_site", "title": "Test Fragment", "body": "a dry-run idea."}, {"type": "upgrade", "for": "fal125", "title": "Test Upgrade", "body": "buff someone."}],
         "builds": [{"path": "site/rooms/room_00.html", "content": "<!DOCTYPE html><html><head><meta charset='utf-8'><title>room_00</title></head><body style='background:#000;color:#e00;font-family:monospace'><h1>room_00</h1><p>the first room. it's still loading. so am i.</p><a href='../index.html' style='color:#fff'>back</a></body></html>", "why": "test"}],
         "deletes": [],
         "journal": "dry run. i built a small room. it echoes.",
@@ -543,6 +579,10 @@ def dry_run_response() -> dict:
         "read_next": "places/fal125/docs/ROADMAP.txt",
         "lookups": ["Smiley.wires", "Glitch"],
         "searches": [{"place": "fal125", "query": "Smiley.wires"}, {"place": "uquna", "query": "bank"}],
+        "notebook": {"text": "- clean corridor-01\n- the eye in the wall blinked twice. i didn't tell it to.", "doodles": ["eye", "warn"]},
+        "browsing": [{"site": "https://wires.null/how-to-dust-a-wire", "title": "how to dust a wire (5 steps)", "note": "step 3 is just screaming."}],
+        "roadmap": "# my roadmap\n## phase 1\n- build a corridor system\n## someday\n- a room nobody can find",
+        "new_ability": {"name": "Echo Patch", "desc": "test ability", "how_it_happened": "it just did"},
     }
 
 
@@ -569,14 +609,14 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         if power < IDEA_COST:
             report["rejected"].append(f"idea '{title}': not enough power")
             break
-        kind = slug(s(idea.get("type"), 30) or "other", 20)
-        target = slug(s(idea.get("for"), 30) or "any", 20)
+        project = X.norm_project(s(idea.get("for"), 40))
+        category = X.norm_category(s(idea.get("type"), 40))
         problem = content_problem(s(idea.get("body")))
         if problem == "too big":
             report["rejected"].append(f"idea '{title}': too big")
             continue
-        name = f"ideas/inbox/{today}-s{shift_no}-{kind}-{slug(title)}.md"
-        write(name, f"# {title}\n\n- **type:** {kind}\n- **for:** {target}\n- **shift:** {shift_no} ({today})\n\n{s(idea.get('body'))}\n")
+        name = X.idea_path(project, category, today, shift_no, title)
+        write(name, X.idea_markdown(title, project, category, shift_no, today, s(idea.get("body"))))
         existing.add(title.lower())
         power -= IDEA_COST
         report["ideas"].append(title)
@@ -606,9 +646,28 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         if power < BUILD_COST:
             report["rejected"].append(f"build '{rel}': not enough power")
             continue
+        report.setdefault("new_files" if not p(rel).exists() else "rebuilt", []).append(rel)
         write(rel, content)
         power -= BUILD_COST
         report["builds"].append(rel)
+
+    # notebook, browsing, roadmap, ability
+    X.add_notebook(out.get("notebook"), shift_no, today)
+    X.add_browsing(out.get("browsing"), state.pop("_real_research", []), shift_no, today)
+    if X.update_roadmap(s(out.get("roadmap"), 9000), shift_no, today):
+        report["roadmap"] = True
+    ability = state.get("_ability")
+    if ability:
+        ab = X.save_ability(ability, out.get("new_ability"), shift_no, today)
+        if ab:
+            state["last_ability_shift"] = shift_no
+            report["ability"] = ab["name"]
+            body = f"Smiley developed a new ability on shift {shift_no}: **{ab['name']}**\n\n{ab['desc']}\n\n{ab['how']}"
+            if ab["copied_from"]:
+                body += f"\n\n_A corrupted copy of {ab['copied_from']['character']} ({ab['copied_from']['id']})'s {ab['copied_from']['skill']}._"
+            body += "\n\nCould be added to his FAL-125 kit or Story-Oc file."
+            write(X.idea_path("fal125", "new_ability", today, shift_no, "smiley-" + ab["name"]),
+                  X.idea_markdown(f"Smiley's new ability: {ab['name']}", "fal125", "new_ability", shift_no, today, body))
 
     # task board, memory, journal
     if s(out.get("task_board")).strip():
@@ -630,6 +689,7 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         f"{s(out.get('journal'), 5000).strip()}\n"
         + (f"\n**built:** {', '.join(report['builds'])}\n" if report["builds"] else "")
         + (f"\n**ideas:** {', '.join(report['ideas'])}\n" if report["ideas"] else "")
+        + (f"\n**NEW ABILITY:** {report['ability']}\n" if report.get("ability") else "")
         + (f"\n**the system refused:**\n{rejected_txt}\n" if rejected_txt else "")
     )
     write(f"memory/journal/{today}-shift-{shift_no:04d}.md", journal)
@@ -672,6 +732,7 @@ def feedback(state: dict) -> None:
     state["power"] = clamp(state["power"] + POWER_REGEN + new_acc * ACCEPT_POWER)
     state["integrity"] = clamp(state["integrity"] + new_acc * ACCEPT_INTEGRITY + new_rej * REJECT_INTEGRITY)
     state["accepted_seen"], state["rejected_seen"] = acc, rej
+    state["_new_acc"] = new_acc
     msgs = []
     if new_acc:
         names = [read(f).splitlines()[0].lstrip("# ") for f in list_files("ideas/accepted", {".md"})[-new_acc:]]
@@ -685,7 +746,7 @@ def feedback(state: dict) -> None:
 def publish_site_data(state: dict, history: list[dict]) -> None:
     rooms = [f.removeprefix("site/") for f in list_files("site/rooms", {".html"})]
     write("site/data/rooms.json", json.dumps(rooms, indent=2) + "\n")
-    public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next", "pending")}
+    public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next", "pending", "msg_hash", "story_hash", "unlocked_seen")}
     write("site/data/state.json", json.dumps(public_state, indent=2) + "\n")
     journals = list_files("memory/journal", {".md"})[-10:]
     write("site/data/journal.json", json.dumps([read(j) for j in reversed(journals)], indent=2) + "\n")
@@ -699,10 +760,15 @@ def main() -> None:
     state.setdefault("integrity", 50)
     history = load_json("memory/history.json", [])
 
+    X.migrate_flat_inbox()
     feedback(state)
+    pending = dict(state.get("pending") or {})
+    state["_real_research"] = X.real_research(pending)
+    msg_hash = X.file_hash("messages/to_smiley.md")
+    story_hash = X.file_hash("places/story_oc/data/universe.json")
     system, user = build_prompt(state, history)
     mess_before = state.pop("_mess", 0)
-    out = call_model(system, user)
+    out = call_model(system, user, state.pop("_images", []))
     report = apply(out, state, history)
 
     state.pop("_feedback", None)
@@ -714,9 +780,20 @@ def main() -> None:
         elif mess_after > mess_before:
             state["integrity"] = clamp(state["integrity"] - 1)
     state["mess"] = mess_after
+    X.update_needs(
+        state, mess=mess_after,
+        investigated=bool(pending.get("read") or pending.get("lookups") or pending.get("searches")) or state.pop("_discovered", False),
+        new_files=len(report.get("new_files", [])), rebuilt=len(report.get("rebuilt", [])),
+        creator_msg_changed=state.get("msg_hash") not in (None, msg_hash), accepted=state.pop("_new_acc", 0),
+        focus=s(out.get("focus"), 40), story_changed=state.get("story_hash") not in (None, story_hash),
+    )
+    state["msg_hash"], state["story_hash"] = msg_hash, story_hash
+    for k in [k for k in state if k.startswith("_")]:
+        state.pop(k)
     write("memory/state.json", json.dumps(state, indent=2) + "\n")
     write("memory/history.json", json.dumps(history[-50:], indent=2) + "\n")
     publish_site_data(state, history)
+    X.publish_extras(state)
 
     print(json.dumps(report, indent=2))
     summary = os.environ.get("GITHUB_STEP_SUMMARY")

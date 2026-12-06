@@ -69,6 +69,30 @@ Repo → **Actions → Smiley shift → Run workflow**. After it finishes his si
 From then on he wakes 10 times a day by himself (edit the `cron` line in
 `.github/workflows/shift.yml` to change how often).
 
+## His pages
+
+| Page | What's on it |
+|---|---|
+| `/` and `/rooms/…` | his world, built by him |
+| `/ideas.html` | every idea, in tabs per project (Story-Oc, FAL-125, Clash, Uquna, Smiley) and type (new characters, character upgrades, new abilities, lore, features, …) |
+| `/notebook.html` | his notebook pages (with doodles), browser history (fictional sites plus his real research), his own roadmap, and abilities he developed |
+| `/diagnostics.html` | power, integrity, needs, mess count, changelog, journal |
+| `/chat.html` | live chat with him (setup: [`chat/README.md`](chat/README.md)) |
+
+## How he lives
+
+- **Needs** (Pino-style): tidiness urge, curiosity, restlessness, loneliness and
+  Story-Oc file anxiety rise and fall each shift, and the most urgent one steers him.
+- **Eyes**: before each shift, GitHub screenshots the rooms he changed (plus an
+  older one) and shows him the pictures and any browser errors, so he can fix ugly or broken rooms.
+- **Abilities**: rarely (about 4% per shift) he develops a new ability. About a
+  third of the time it's a corrupted copy of another FAL-125 character's ability.
+  Each new ability also lands in his ideas under FAL-125 → New abilities.
+- **Locked lore**: put secrets in `lore/locked/` (he can't read them). Move a file to
+  `lore/unlocked/` and he "recovers" it next shift.
+- **Clean freak**: a mess report each shift (broken links, off-style rooms, browser
+  errors, …); tidying raises his integrity.
+
 ## His "places" (your projects)
 
 At the start of each shift, GitHub downloads the latest version of these public
@@ -90,7 +114,7 @@ Add or remove projects in `brain/places.json`.
 | You want to... | Do this |
 |---|---|
 | Leave him a message | Edit `messages/to_smiley.md`. His replies appear in `messages/from_smiley.md`. |
-| Accept an idea | Move the file from `ideas/inbox/` to `ideas/accepted/` (and copy it into `lore/bible.md` if it becomes canon). |
+| Accept an idea | Move the file from `ideas/inbox/<project>/<type>/` into `ideas/accepted/` (on GitHub: open the file → ✏️ edit → change `inbox` to `accepted` in the file path at the top → commit). |
 | Reject an idea | Move it to `ideas/rejected/`. He learns your taste from both. |
 | Teach him your world | It's read from your projects automatically. Add extra canon to `lore/bible.md` and notes in `projects/`. |
 | Undo something he built | Revert his commit on GitHub. Every shift is one commit. |
