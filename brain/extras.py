@@ -386,6 +386,8 @@ def publish_chat_context(state: dict) -> None:
         "shift": state.get("shift"),
     })
     chat_url = (os.environ.get("SMILEY_CHAT_URL") or "").strip()
+    if "yourname" in chat_url:  # the placeholder from the setup guide
+        chat_url = ""
     cfg = _load("site/data/config.json", {})
     if chat_url:
         # only a real https address is ever published. anything else (like an

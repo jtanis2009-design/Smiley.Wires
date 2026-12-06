@@ -16,7 +16,7 @@ own shifts, create the chat key in a **separate Google Cloud project**:
 4. Go to the worker's **Settings → Variables and Secrets → Add**:
    - Type **Secret**, name `API_KEY`, value: your chat key. Save.
 5. Copy the worker's address. It looks like
-   `https://smiley-chat.<your-name>.workers.dev`.
+   `https://smiley-chat.<your-cloudflare-name>.workers.dev` (yours: `https://smiley-chat.jtanis2009.workers.dev`).
 
 ## 3. Tell his site where the chat line is
 GitHub repo → **Settings → Secrets and variables → Actions → Variables** →
