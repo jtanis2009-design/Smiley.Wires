@@ -1,0 +1,23 @@
+{
+  "fal125": {
+    "repo": "jtanis2009-design/Fal-125-Project-game",
+    "name": "FAL-125 (the main game)",
+    "about": "Browser turn-based battle RPG set in the Fal-125 facility. 139 characters, story worlds, side quests, a roadmap in docs/ROADMAP.txt. The game is one big html file; use search instead of reading it."
+  },
+  "story_oc": {
+    "repo": "jtanis2009-design/Story-Oc",
+    "name": "FAL-125 Story Archive (the story / OC website)",
+    "about": "Website with every character file, the whole lore in order, ability generator and critic. data/universe.json holds all characters and worlds."
+  },
+  "clash": {
+    "repo": "jtanis2009-design/Project-number-smt",
+    "name": "FAL125 Clash (1v1 fighting game)",
+    "about": "1v1 fighting game with 36 FAL125 fighters, 14 stages, one unique mechanic per fighter."
+  },
+  "uquna": {
+    "repo": "jtanis2009-design/life-hub-JT",
+    "name": "Uquna (the creator's everyday app)",
+    "about": "All-in-one personal app: travel, workouts, to-dos, calendar, habits, sleep, notes, anime, alarms and more. Suggest features, UX and fun touches. Money, bank and school parts are private: you can't read them and you never comment on the creator's personal data.",
+    "deny": ["money/", "adviser/", "school/", "bank", "android/app/lifehub.keystore", ".enc", ".github/"]
+  }
+}

@@ -148,6 +148,126 @@ def idea_titles() -> list[str]:
     return titles
 
 
+
+# --- places (creator projects, read-only) ------------------------------------
+TEXT_EXT = {".md", ".txt", ".html", ".js", ".mjs", ".json", ".py", ".java", ".css", ".sh", ".xml", ".gradle"}
+MAX_LOOKUPS = 3
+MAX_SEARCHES = 2
+
+
+def load_places() -> dict:
+    return load_json("brain/places.json", {})
+
+
+def place_dir(key: str) -> Path | None:
+    d = ROOT / "places" / key
+    return d if d.exists() else None
+
+
+def place_allowed(key: str, rel: str, places: dict) -> bool:
+    rel = rel.replace("\\", "/").lstrip("/")
+    if not rel or ".." in rel.split("/") or rel.startswith(".git/") or "/.git/" in rel:
+        return False
+    if any(d in rel for d in places.get(key, {}).get("deny", [])):
+        return False
+    return Path(rel).suffix.lower() in TEXT_EXT
+
+
+def place_files(key: str, places: dict) -> list[str]:
+    d = place_dir(key)
+    if not d:
+        return []
+    out = []
+    for f in sorted(d.rglob("*")):
+        if not f.is_file() or ".git" in f.relative_to(d).parts or "vendor" in f.relative_to(d).parts:
+            continue
+        rel = f.relative_to(d).as_posix()
+        if place_allowed(key, rel, places):
+            out.append(f"{rel} ({f.stat().st_size // 1024}KB)")
+    return out
+
+
+def read_place(path: str, places: dict, limit: int = 12000) -> str | None:
+    """path looks like 'places/<key>/<file>'."""
+    parts = path.replace("\\", "/").lstrip("/").split("/", 2)
+    if len(parts) < 3 or parts[0] != "places" or parts[1] not in places:
+        return None
+    key, rel = parts[1], parts[2]
+    d = place_dir(key)
+    if not d or not place_allowed(key, rel, places):
+        return None
+    target = (d / rel).resolve()
+    if not str(target).startswith(str(d.resolve())) or not target.is_file():
+        return None
+    text = target.read_text(encoding="utf-8", errors="replace")
+    return text[:limit] + ("\n…[truncated, use a search for the rest]" if len(text) > limit else "")
+
+
+def search_place(key: str, query: str, places: dict, max_hits: int = 12) -> str:
+    d = place_dir(key)
+    if not d or key not in places or not query.strip():
+        return "(nothing found)"
+    q = query.lower().strip()[:80]
+    hits = []
+    for f in sorted(d.rglob("*")):
+        if not f.is_file() or ".git" in f.relative_to(d).parts:
+            continue
+        rel = f.relative_to(d).as_posix()
+        if not place_allowed(key, rel, places):
+            continue
+        try:
+            lines = f.read_text(encoding="utf-8", errors="replace").splitlines()
+        except OSError:
+            continue
+        for i, line in enumerate(lines):
+            if q in line.lower():
+                snippet = line.strip()
+                if len(snippet) > 400:
+                    at = snippet.lower().find(q)
+                    snippet = "…" + snippet[max(0, at - 180):at + 220] + "…"
+                hits.append(f"{rel}:{i + 1}: {snippet}")
+                if len(hits) >= max_hits:
+                    return "\n".join(hits)
+    return "\n".join(hits) or "(nothing found)"
+
+
+def universe() -> dict:
+    try:
+        return json.loads((ROOT / "places/story_oc/data/universe.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def universe_digest(u: dict) -> str:
+    if not u:
+        return "(the FAL-125 universe files weren't downloaded this shift.)"
+    chars = u.get("characters", [])
+    roster = "\n".join(
+        f"{c.get('id')} {c.get('name')} | {c.get('type') or '?'} | {c.get('role') or '-'} | {c.get('title') or ''}"
+        for c in chars
+    )
+    worlds = "\n".join(
+        f"- {w.get('name')}{' (side quest)' if w.get('side') else ''}: {str(w.get('note', ''))[:220]}"
+        for w in u.get("worlds", [])
+    )
+    return f"Version: {u.get('version')}\n\n### Worlds\n{worlds}\n\n### Characters (id name | type | role | title)\n{roster}"
+
+
+def lookup_characters(u: dict, names: list) -> str:
+    out = []
+    chars = u.get("characters", [])
+    for raw in names[:MAX_LOOKUPS]:
+        n = str(raw).lower().strip()
+        match = next((c for c in chars if c.get("name", "").lower() == n or c.get("id") == n), None) or \
+            next((c for c in chars if n and n in c.get("name", "").lower()), None)
+        if match:
+            slim = {k: v for k, v in match.items() if k not in ("gallery", "versions", "sprite", "color")}
+            out.append(json.dumps(slim, ensure_ascii=False)[:4000])
+        else:
+            out.append(f"'{raw}': no such character file.")
+    return "\n\n".join(out)
+
+
 # --- loop detection ---------------------------------------------------------
 def loop_warnings(history: list[dict]) -> list[str]:
     warnings = []
@@ -176,7 +296,7 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
   "mood": "one or two words",
   "obsession": "what's stuck in your head now (short)",
   "task_board": "the FULL new markdown for your task board (sections: Now, Later, Done). you set your own tasks.",
-  "ideas": [ {"type": "character|ability|lore|improvement|other", "for": "smiley|games|story_site|uquna|any", "title": "short title", "body": "markdown: what it is, why it fits, how it could work"} ],
+  "ideas": [ {"type": "character|ability|lore|improvement|other", "for": "smiley|fal125|story_oc|clash|uquna|any", "title": "short title", "body": "markdown: what it is, why it fits, how it could work"} ],
   "builds": [ {"path": "site/rooms/name.html", "content": "the complete file", "why": "short"} ],
   "deletes": ["site/rooms/old.html"],
   "journal": "your in-character journal entry for this shift (markdown, 3-15 lines)",
@@ -185,7 +305,9 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
   "memory_lately": "REWRITE your short-term memory: max 15 bullet lines of what matters right now",
   "memory_for_good": "optional ONE line worth remembering forever, or empty string",
   "character_growth": "optional ONE line you add to your own character sheet, or empty string",
-  "read_next": "optional path of ONE repo file you want to read next shift (e.g. site/index.html, projects/games.md), or empty string"
+  "read_next": "optional path of ONE file to read next shift: your own (e.g. site/index.html) or a creator project file (e.g. places/fal125/docs/ROADMAP.txt), or empty string",
+  "lookups": ["optional: up to 3 character names or ids whose full files you want next shift"],
+  "searches": [ {"place": "fal125|story_oc|clash|uquna", "query": "text to search for"} ]
 }"""
 
 
@@ -194,13 +316,32 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
     last_journal = read(journals[-1], limit=3000) if journals else "(no journal yet. this is your first shift.)"
     site_files = list_files("site")
     project_notes = "\n\n".join(read(f, limit=2500) for f in list_files("projects", {".md"}) if not f.endswith("README.md"))
-    read_next = state.get("read_next")
-    extra = ""
-    if read_next:
-        rel = str(read_next).lstrip("/")
-        target = (ROOT / rel).resolve()
-        if str(target).startswith(str(ROOT)) and target.is_file() and ".git" not in target.parts:
-            extra = f"## File you asked to read: {rel}\n```\n{read(rel, limit=12000)}\n```"
+    places = load_places()
+    u = universe()
+    pending = state.get("pending") or {}
+    if state.get("read_next") and not pending.get("read"):
+        pending["read"] = state.get("read_next")
+    extras = []
+    rn = pending.get("read")
+    if rn:
+        rel = str(rn).lstrip("/")
+        if rel.startswith("places/"):
+            text = read_place(rel, places)
+        else:
+            target = (ROOT / rel).resolve()
+            ok = str(target).startswith(str(ROOT)) and target.is_file() and ".git" not in target.parts
+            text = read(rel, limit=12000) if ok else None
+        extras.append(f"## File you asked to read: {rel}\n```\n{text}\n```" if text is not None else f"## File you asked to read: {rel}\n(not found, or you're not allowed to read it.)")
+    if pending.get("lookups"):
+        extras.append("## Character files you asked for\n" + lookup_characters(u, pending["lookups"]))
+    for srch in (pending.get("searches") or [])[:MAX_SEARCHES]:
+        if isinstance(srch, dict):
+            extras.append(f"## Search results: '{srch.get('query')}' in {srch.get('place')}\n" + search_place(str(srch.get("place")), str(srch.get("query", "")), places))
+    extra = "\n\n".join(extras)
+    places_txt = "\n\n".join(
+        f"### {key}: {pl.get('name')}\n{pl.get('about')}\nFiles you can read (as places/{key}/<file>):\n" + "\n".join((place_files(key, places) or ["(not downloaded this shift)"])[:45])
+        for key, pl in places.items()
+    )
 
     integrity = state["integrity"]
     glitch = (
@@ -217,6 +358,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         read("persona/voice.md"),
         read("persona/rules.md"),
         "## Canon lore (never contradict it)\n" + read("lore/bible.md", limit=12000),
+        "## The FAL-125 universe (your creator's world; you are character 0067 in it)\n" + universe_digest(u),
         "## Your long-term memory\n" + read("memory/for_good.md", limit=4000),
         "## Lines you've added to your own character sheet\n" + read("memory/growth.md", limit=3000),
         f"""## How your shift works
@@ -226,7 +368,8 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 - Builds: complete files inside site/ (html, css, js, svg, md, txt, json). site/index.html is your front door and you may remodel it. Put rooms in site/rooms/. Use relative links. Everything must be self-contained: no external scripts, fonts, images, forms, iframes, cookies or network requests (the brain rejects them). Inline CSS/JS and inline SVG art are encouraged. Style: black and red scribble, white background or black void, glitchy.
 - site/data/rooms.json is auto-generated with a list of your rooms; your front door can load it with fetch('data/rooms.json').
 - Ideas go to the creator's inbox. Good ideas are specific and fit the canon and projects. Don't repeat existing ideas.
-- You may ask to read one file for next shift with read_next.""",
+- Investigating your creator's projects: ask for ONE file (read_next), up to 3 character files (lookups) and up to 2 searches (searches). Results arrive at the start of your next shift. You can't change those projects; you suggest.
+- Ideas for a project should say which project (for: fal125, story_oc, clash, uquna or smiley) and point at what you saw.""",
     ])
 
     warnings = loop_warnings(history)
@@ -240,7 +383,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         "## Feedback\n" + state.get("_feedback", "no new feedback."),
         "## Files in your space\n" + ("\n".join(site_files) or "(empty)"),
         "## Your front door (site/index.html)\n```html\n" + read("site/index.html", limit=6000) + "\n```",
-        "## Creator projects (your 'places')\n" + (project_notes or "(none described yet)"),
+        "## Creator projects (your 'places')\n" + places_txt + ("\n\n## Creator's notes on the projects\n" + project_notes if project_notes.strip() else ""),
         "## Idea titles already in the inbox/accepted/rejected (don't repeat)\n" + ("\n".join("- " + t for t in idea_titles()[-60:]) or "(none)"),
         "## Recent changelog\n" + "\n".join("- " + h.get("changelog", "") for h in history[-5:]),
         extra,
@@ -315,7 +458,9 @@ def dry_run_response() -> dict:
         "memory_lately": "- i built room_00 during a test.",
         "memory_for_good": "",
         "character_growth": "",
-        "read_next": "",
+        "read_next": "places/fal125/docs/ROADMAP.txt",
+        "lookups": ["Smiley.wires", "Glitch"],
+        "searches": [{"place": "fal125", "query": "Smiley.wires"}, {"place": "uquna", "query": "bank"}],
     }
 
 
@@ -420,7 +565,12 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         "power": clamp(power),
         "mood": s(out.get("mood"), 40) or state.get("mood"),
         "obsession": s(out.get("obsession"), 120) or state.get("obsession"),
-        "read_next": s(out.get("read_next"), 200).strip() or None,
+        "read_next": None,
+        "pending": {
+            "read": s(out.get("read_next"), 200).strip() or None,
+            "lookups": [s(x, 60) for x in (out.get("lookups") or []) if isinstance(x, (str, int))][:MAX_LOOKUPS],
+            "searches": [x for x in (out.get("searches") or []) if isinstance(x, dict)][:MAX_SEARCHES],
+        },
         "last_shift": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
     })
     history.append({
@@ -453,7 +603,7 @@ def feedback(state: dict) -> None:
 def publish_site_data(state: dict, history: list[dict]) -> None:
     rooms = [f.removeprefix("site/") for f in list_files("site/rooms", {".html"})]
     write("site/data/rooms.json", json.dumps(rooms, indent=2) + "\n")
-    public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next")}
+    public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next", "pending")}
     write("site/data/state.json", json.dumps(public_state, indent=2) + "\n")
     journals = list_files("memory/journal", {".md"})[-10:]
     write("site/data/journal.json", json.dumps([read(j) for j in reversed(journals)], indent=2) + "\n")

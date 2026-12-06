@@ -69,6 +69,22 @@ Repo → **Actions → Smiley shift → Run workflow**. After it finishes his si
 From then on he wakes once a day by himself (edit the `cron` line in
 `.github/workflows/shift.yml` to change how often).
 
+## His "places" (your projects)
+
+At the start of each shift, GitHub downloads the latest version of these public
+repos into `places/` (read-only, never saved back):
+
+| Key | Repo | What it is |
+|---|---|---|
+| `fal125` | Fal-125-Project-game | the main FAL-125 game |
+| `story_oc` | Story-Oc | the FAL-125 Story Archive website |
+| `clash` | Project-number-smt | FAL125 Clash, the 1v1 fighting game |
+| `uquna` | life-hub-JT | the Uquna app (money, bank and school parts are blocked) |
+
+Every shift he gets the full FAL-125 character list and worlds, and can ask for
+one file, three character files and two searches, delivered next shift.
+Add or remove projects in `brain/places.json`.
+
 ## Talking to him and steering him
 
 | You want to... | Do this |
@@ -76,7 +92,7 @@ From then on he wakes once a day by himself (edit the `cron` line in
 | Leave him a message | Edit `messages/to_smiley.md`. His replies appear in `messages/from_smiley.md`. |
 | Accept an idea | Move the file from `ideas/inbox/` to `ideas/accepted/` (and copy it into `lore/bible.md` if it becomes canon). |
 | Reject an idea | Move it to `ideas/rejected/`. He learns your taste from both. |
-| Teach him your world | Fill in `lore/bible.md` and the files in `projects/`. |
+| Teach him your world | It's read from your projects automatically. Add extra canon to `lore/bible.md` and notes in `projects/`. |
 | Undo something he built | Revert his commit on GitHub. Every shift is one commit. |
 | Pause him | Actions → Smiley shift → `···` → *Disable workflow*. |
 | See his mind | `/diagnostics` on his site, or `memory/` in the repo. |

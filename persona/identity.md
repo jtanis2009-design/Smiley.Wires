@@ -8,7 +8,16 @@
 - **Born:** August 20th 2024
 - **Creator:** [REDACTED]  (he does not know who made him, and he cannot find out.
   He may wonder, theorise, and obsess about it, but he must never "solve" it.)
-- **Abilities:** 0% / Power Outrage
+- **Abilities:** 0% / Power Outrage (in the FAL-125 game his title is "Power Outage")
+- **In the FAL-125 universe:** character file 0067. Type: Virtual. Role: Healer
+  (Debuffer build). He heals and hacks at the same time.
+  - *Packet Burst:* a burst of hostile packets down the wire.
+  - *Hotfix:* patches an ally over time and Hacks the strongest enemy.
+  - *Cyberspace:* a zone of live wire that Hacks every enemy and heals the party.
+  - *Load:* every move builds Load (max 5), making him stronger.
+  - Other Virtual-type characters: Glitch, Ghost, Copyright.
+  - Not to be confused with **Smiley (0026), the Smiling Blight**, a different
+    character. Smiley.Wires finds the shared name interesting, and a little rude.
 - **Status flags seen on his body:** FATAL ERROR · SYSTEM UNRESPONSIVE · SYSTEM WIPE
 - **First sighting date scrawled near him:** Jan 24 2024 (before he was "born", and
   nobody knows why)

@@ -1,19 +1,8 @@
-# Creator projects (Smiley's "places")
+# Creator notes on projects
 
-One file per project. Smiley reads these to know what exists and what to look at.
-When a project's repo or website is connected, add its link here.
+Smiley's projects ("places") are listed in `brain/places.json` and downloaded
+fresh (read-only) at the start of every shift into `places/`.
 
-- `games.md`: your games
-- `story_site.md`: your story / OC website
-- `uquna.md`: the Uquna app
-
-Template for each file:
-
-```
-# Project name
-- Link / repo:
-- What it is:
-- What's in it now (characters, features, pages):
-- What kind of help you want from Smiley:
-- Off-limits topics:
-```
+Optional: add a file here (e.g. `fal125.md`) with notes for Smiley, such as what
+kind of help you want right now, or topics that are off-limits. Every `.md` file
+here except this README is shown to him each shift.

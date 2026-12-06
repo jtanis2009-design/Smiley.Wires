@@ -23,6 +23,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Download creator projects (read-only)
+        run: |
+          mkdir -p places
+          python - <<'EOF'
+          import json, subprocess
+          for key, pl in json.load(open("brain/places.json")).items():
+              url = f"https://github.com/{pl['repo']}.git"
+              r = subprocess.run(["git", "clone", "--depth", "1", "--quiet", url, f"places/{key}"])
+              print(key, "ok" if r.returncode == 0 else "FAILED (he'll skip it this shift)")
+          EOF
       - name: Run one shift
         env:
           SMILEY_API_KEY: ${{ secrets.SMILEY_API_KEY }}
@@ -33,6 +43,7 @@ jobs:
         run: |
           git config user.name "Smiley.Wires"
           git config user.email "smiley-wires@users.noreply.github.com"
+          rm -rf places
           git add -A
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           SHIFT=$(python -c "import json;print(json.load(open('memory/state.json'))['shift'])")
