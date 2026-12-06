@@ -90,6 +90,14 @@ From then on he wakes 10 times a day by himself (edit the `cron` line in
   Each new ability also lands in his ideas under FAL-125 → New abilities.
 - **Locked lore**: put secrets in `lore/locked/` (he can't read them). Move a file to
   `lore/unlocked/` and he "recovers" it next shift.
+- **Ambition**: he always has one grand project (many shifts, 4-10 steps). Finishing
+  it raises his "Abilities" by 1% (0% → 1% → 2%...), and each next one must be bigger.
+- **Big builds**: every 4th shift he puts everything into one room, using the
+  stronger `gemini-3.5-flash` model (override with variable `SMILEY_BIG_MODEL`).
+- **Art director**: each shift a critic scores the screenshots of his rooms (1-10)
+  with specific fixes. Low scores raise his *craft pride* need, so he redoes weak rooms.
+- **Interactive parts** (`site/kit/parts.js`): terminals, doors, hidden secrets, fake
+  file browsers, keypads, cursor-following eyes, dark rooms, sounds.
 - **Clean freak**: a mess report each shift (broken links, off-style rooms, browser
   errors, …); tidying raises his integrity.
 

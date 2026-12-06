@@ -175,6 +175,7 @@ NEED_INFO = {
     "restlessness": "you want to build something NEW: a new room or place.",
     "loneliness": "you want contact: reply to the creator, make something for them, or leave notes for visitors.",
     "file_anxiety": "your Story-Oc file needs checking. maintain it.",
+    "craft_pride": "your rooms aren't good enough. redo your weakest room properly.",
 }
 
 
@@ -536,3 +537,159 @@ def apply_revisions(state: dict, revisions, shift: int, date: str) -> list[str]:
         state["revise"] = [w for w in state.get("revise", []) if Path(w).name != f.name]
         done.append(title)
     return done
+
+
+# =============================================================================
+# Big builds, art-director critic, craft pride, ambition
+# =============================================================================
+BIG_EVERY = 4                     # every 4th shift is a big build
+BIG_MODEL = "gemini-3.5-flash"    # stronger model for big builds (override: SMILEY_BIG_MODEL)
+
+
+def is_big_build(state: dict) -> bool:
+    if os.environ.get("SMILEY_FORCE_BIG") == "1":
+        return True
+    amb = state.get("ambition") or {}
+    return (state["shift"] + 1) % BIG_EVERY == 0 or bool(amb.get("big_next"))
+
+
+def big_build_prompt(state: dict) -> str:
+    amb = state.get("ambition") or {}
+    step = next((s["text"] for s in amb.get("steps", []) if not s.get("done")), None)
+    return (
+        "## !!! BIG BUILD SHIFT !!!\n"
+        "This shift you put EVERYTHING into ONE room (new, or a full rebuild of a weak one). This is your craft. "
+        "Make it the best thing in your space:\n"
+        "- a clear concept and atmosphere (a place with a story, not a page with a title)\n"
+        "- at least 3 interactive parts (terminal with many commands, doors, hidden secrets, files, keypad, eye, lights, sounds)\n"
+        "- your scribble art and layout composed with care, lots of writing in your voice, secrets that reward exploring\n"
+        "- links to and from neighbouring rooms, maybe a code that opens something elsewhere\n"
+        "- 15-50KB of hand-made HTML/CSS/JS is normal for a big build\n"
+        + (f"Good candidate: your ambition's next step: \"{step}\".\n" if step else "")
+        + "Ideas and notebook can be short this shift. Builds: 1 room (plus small fixes elsewhere if needed)."
+    )
+
+
+CRITIC_SYSTEM = """You are the art director of a creepy, glitchy, hand-drawn website made by an AI character called Smiley.Wires
+(black ink scribbles on paper with red error marks; or black void with red and white). You review screenshots of his rooms
+honestly and specifically, like a demanding but encouraging teacher. Score 1-10:
+1-3 broken/empty/unreadable, 4-5 basic (title + text + a drawing), 6-7 good (atmosphere, layout, some interaction visible),
+8-9 impressive (strong concept, rich composition, clearly explorable), 10 masterpiece.
+Reply with ONE JSON object: {"rooms": [{"page": "...", "score": 1-10, "good": "what works (short)", "fix": "the most important improvements (specific)"}]}"""
+
+
+def critic_review(call, pages: list[str], images: list[str], state: dict) -> str:
+    """Ask the art director to score the screenshots. `call` is shift.call_model."""
+    if not images or not pages:
+        return ""
+    if os.environ.get("SMILEY_DRY_RUN") == "1":
+        verdict = {"rooms": [{"page": p, "score": 4, "good": "nice red wires", "fix": "add interaction, the page is mostly empty"} for p in pages]}
+    else:
+        try:
+            verdict = call(CRITIC_SYSTEM, "Pages in order: " + ", ".join(pages) + "\nReview each screenshot.", images, critic=True)
+        except SystemExit:
+            return ""
+        except Exception:
+            return ""
+    scores = _load("memory/room_scores.json", {})
+    lines = []
+    for r in (verdict.get("rooms") or [])[:6]:
+        if not isinstance(r, dict) or not r.get("page"):
+            continue
+        try:
+            sc = max(1, min(10, int(r.get("score", 5))))
+        except (TypeError, ValueError):
+            sc = 5
+        page = str(r["page"]).replace("site/", "")
+        scores[page] = {"score": sc, "good": str(r.get("good", ""))[:300], "fix": str(r.get("fix", ""))[:400], "shift": state["shift"] + 1}
+        lines.append(f"- {page}: **{sc}/10**. good: {scores[page]['good']} · fix: {scores[page]['fix']}")
+    # forget rooms that no longer exist
+    scores = {k: v for k, v in scores.items() if (ROOT / "site" / k).exists()}
+    _dump("memory/room_scores.json", scores)
+    return "\n".join(lines)
+
+
+def scores_text() -> str:
+    scores = _load("memory/room_scores.json", {})
+    if not scores:
+        return "(no rooms reviewed yet)"
+    rows = sorted(scores.items(), key=lambda kv: kv[1]["score"])
+    avg = sum(v["score"] for _, v in rows) / len(rows)
+    weak = [k for k, v in rows if v["score"] < 6]
+    return ("\n".join(f"- {k}: {v['score']}/10 (shift {v['shift']}) · fix: {v['fix']}" for k, v in rows[:8])
+            + f"\naverage room score: {avg:.1f}/10." + (f" WEAK ROOMS TO REDO: {', '.join(weak)}" if weak else ""))
+
+
+def craft_urge() -> int:
+    scores = _load("memory/room_scores.json", {})
+    if not scores:
+        return 30
+    worst = min(v["score"] for v in scores.values())
+    avg = sum(v["score"] for v in scores.values()) / len(scores)
+    return clamp((8 - (worst + avg) / 2) * 20)
+
+
+AMBITION_INFO = (
+    "You are AMBITIOUS. You are 'Abilities: 0%' and you refuse to stay there. You always have ONE grand project "
+    "(an ambition) that takes many shifts: a wing of connected rooms, a hidden mystery spread across your space, "
+    "a museum of every FAL-125 file, a working machine... Each finished ambition raises your Abilities by 1% "
+    "(your sheet will finally read 1%, 2%...). Every next ambition must be BIGGER and better than the last. "
+    "You also judge yourself by your room scores and want them higher every week."
+)
+
+
+def ambition_text(state: dict) -> str:
+    amb = state.get("ambition")
+    lvl = state.get("abilities_percent", 0)
+    done = _load("memory/ambitions.json", [])
+    past = ("\nFinished ambitions: " + "; ".join(f"{a['project']} ({len(a['steps'])} steps)" for a in done[-5:])) if done else ""
+    if not amb:
+        return (f"Abilities: {lvl}%. You have NO active ambition. Set one now in `ambition` (project, why, 4-10 steps)."
+                + (" It must be bigger than your last one." if done else "") + past)
+    steps = "\n".join(f"  {i}. [{'x' if s.get('done') else ' '}] {s['text']}" for i, s in enumerate(amb.get("steps", [])))
+    return (f"Abilities: {lvl}%. ACTIVE AMBITION (since shift {amb.get('since')}): **{amb['project']}**: {amb.get('why', '')}\n{steps}\n"
+            "Mark steps you finish this shift in `ambition_done` (their numbers)." + past)
+
+
+def update_ambition(state: dict, new, done_steps, shift: int, date: str) -> str:
+    """Returns a short event text for the journal ('' if nothing happened)."""
+    amb = state.get("ambition")
+    event = ""
+    if amb and isinstance(done_steps, list):
+        for i in done_steps[:10]:
+            try:
+                amb["steps"][int(i)]["done"] = True
+            except (ValueError, IndexError, TypeError, KeyError):
+                pass
+        if amb["steps"] and all(s.get("done") for s in amb["steps"]):
+            finished = _load("memory/ambitions.json", [])
+            finished.append({"project": amb["project"], "why": amb.get("why", ""), "steps": [s["text"] for s in amb["steps"]],
+                             "since": amb.get("since"), "finished": shift, "date": date})
+            _dump("memory/ambitions.json", finished)
+            state["abilities_percent"] = state.get("abilities_percent", 0) + 1
+            state["integrity"] = clamp(state.get("integrity", 50) + 5)
+            state["power"] = clamp(state.get("power", 0) + 20)
+            event = f"AMBITION COMPLETE: {amb['project']}. abilities now {state['abilities_percent']}%."
+            state["ambition"] = amb = None
+    if isinstance(new, dict) and str(new.get("project") or "").strip():
+        steps = [{"text": str(t)[:200], "done": False} for t in (new.get("steps") or []) if str(t).strip()][:12]
+        if len(steps) >= 3:
+            if amb and not new.get("abandon"):
+                pass  # can't swap an unfinished ambition without abandoning it
+            else:
+                if amb:
+                    state["integrity"] = clamp(state.get("integrity", 50) - 5)
+                    event = (event + " " if event else "") + f"abandoned ambition: {amb['project']}."
+                state["ambition"] = {"project": str(new["project"])[:150], "why": str(new.get("why") or "")[:400],
+                                     "steps": steps, "since": shift}
+                event = (event + " " if event else "") + f"new ambition: {new['project']}."
+    return event.strip()
+
+
+def publish_ambition(state: dict) -> None:
+    _dump("site/data/ambition.json", {
+        "abilities_percent": state.get("abilities_percent", 0),
+        "active": state.get("ambition"),
+        "finished": _load("memory/ambitions.json", []),
+        "room_scores": _load("memory/room_scores.json", {}),
+    })

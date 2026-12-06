@@ -43,7 +43,7 @@
     if (s.needs) document.getElementById('needs').innerHTML = Object.entries(s.needs).map(([k, v]) =>
       `<div class="meter"><span>${esc(k.replace(/_/g, ' ').toUpperCase())}</span><div class="bar"><div class="fill" style="width:${+v}%"></div></div><span>${+v}%</span></div>`).join('');
     document.getElementById('facts').innerHTML =
-      `shift: ${esc(s.shift)}<br>mess: ${esc(s.mess ?? '?')} problems<br>mood: ${esc(s.mood)}<br>obsession: ${esc(s.obsession)}<br>last awake: ${esc(s.last_shift || 'never')}`;
+      `shift: ${esc(s.shift)}<br>abilities: ${esc(s.abilities_percent || 0)}%<br>ambition: ${esc(s.ambition ? s.ambition.project : 'none yet')}<br>mess: ${esc(s.mess ?? '?')} problems<br>mood: ${esc(s.mood)}<br>obsession: ${esc(s.obsession)}<br>last awake: ${esc(s.last_shift || 'never')}`;
   }).catch(() => {});
   fetch('data/changelog.json').then(r => r.json()).then(items => {
     document.getElementById('changelog').innerHTML =

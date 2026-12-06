@@ -393,6 +393,8 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
   "notebook": {"text": "your notebook page for this shift: messy thoughts, lists, plans, observations, overheard things, half-ideas (like Pino's notebook). 2-10 lines", "doodles": ["0-4 of: face, eye, warn, x, claws, wires, crack, percent, circle"]},
   "browsing": [ {"site": "a FICTIONAL address only (e.g. fal125.facility/files/0067, wires.null/how-to-clean-a-corridor, forum.static/thread/88). never real websites", "title": "page title", "note": "what you thought"} ],
   "roadmap": "optional: the FULL new markdown of YOUR OWN long-term roadmap for your space and yourself (phases, goals, dreams). only when you change it, else empty string",
+  "ambition": "ONLY to start a new ambition (or abandon the current one with \"abandon\": true): {\"project\": \"\", \"why\": \"\", \"steps\": [\"4-10 concrete steps\"]}, else null",
+  "ambition_done": [0],
   "revisions": [ {"path": "exact path of an idea the creator asked you to improve", "title": "new or same title", "body": "the reworked idea"} ],
   "new_ability": "ONLY if the brain says you're developing an ability this shift: {\"name\": \"\", \"desc\": \"what it does (story + a game-style effect)\", \"how_it_happened\": \"\"}, else null"
 }"""
@@ -451,6 +453,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         ("## Recovered lore files (unlocked by the creator, canon)\n" + "\n\n".join(f"### {n}\n{t}" for n, t in X.unlocked_lore())) if X.unlocked_lore() else "",
         "## Your long-term memory\n" + read("memory/for_good.md", limit=4000),
         "## Abilities you've developed (beyond your FAL-125 kit)\n" + X.abilities_text(),
+        "## Ambition\n" + X.AMBITION_INFO,
         "## Lines you've added to your own character sheet\n" + read("memory/growth.md", limit=3000),
         f"""## How your shift works
 - Power: {state['power']}% (each file you build costs {BUILD_COST}, each idea costs {IDEA_COST}; you regain {POWER_REGEN} per shift, and +{ACCEPT_POWER} for every idea the creator accepts). If you can't afford it, it won't happen.
@@ -482,6 +485,10 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         f"Mood last shift: {state.get('mood')}. Obsession: {state.get('obsession')}.",
         "## Short-term memory (lately)\n" + read("memory/lately.md", limit=3000),
         "## Your last journal entry\n" + last_journal,
+        X.big_build_prompt(state) if state.get("_big") else "",
+        "## Your ambition\n" + X.ambition_text(state),
+        ("## ART DIRECTOR'S REVIEW of the rooms you just looked at\n" + state["_review"]) if state.get("_review") else "",
+        "## All room scores so far\n" + X.scores_text(),
         "## Your needs right now\n" + X.needs_text(state),
         ("## !!! RECOVERED FILE !!!\nSomething new surfaced in the wires: lore your creator just unlocked. React to it (journal, notebook, maybe a room).\n" + "\n\n".join(f"### {n}\n{t}" for n, t in discoveries)) if discoveries else "",
         X.ability_prompt(ability) if ability else "",
@@ -508,7 +515,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 
 
 # --- model call -------------------------------------------------------------
-def call_model(system: str, user: str, images: list[str] | None = None) -> dict:
+def call_model(system: str, user: str, images: list[str] | None = None, critic: bool = False, big: bool = False) -> dict:
     if os.environ.get("SMILEY_DRY_RUN") == "1":
         return dry_run_response()
     # strip whitespace, line breaks and quotes that sneak in when pasting a key
@@ -517,17 +524,20 @@ def call_model(system: str, user: str, images: list[str] | None = None) -> dict:
         sys.exit("SMILEY_API_KEY is not set. Add it as a GitHub Actions secret (see README).")
     base = (os.environ.get("SMILEY_API_BASE") or "").strip() or DEFAULT_BASE
     base = base.rstrip("/")
-    model = (os.environ.get("SMILEY_MODEL") or "").strip() or DEFAULT_MODEL
+    base_model = (os.environ.get("SMILEY_MODEL") or "").strip() or DEFAULT_MODEL
+    model = ((os.environ.get("SMILEY_BIG_MODEL") or "").strip() or X.BIG_MODEL) if big else base_model
     content = [{"type": "text", "text": user}] + [{"type": "image_url", "image_url": {"url": u}} for u in (images or [])]
     body = {
         "model": model,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": content if images else user}],
-        "temperature": 1.0,
+        "temperature": 0.3 if critic else 1.0,
         "response_format": {"type": "json_object"},
     }
+    if big:
+        body["max_tokens"] = 30000  # room for a large, detailed room
     last_err = None
-    for attempt in range(3):
-        if attempt == 2:
+    for attempt in range(4):
+        if attempt == 3:
             body.pop("response_format", None)  # some providers don't support it
         req = urllib.request.Request(
             base + "/chat/completions",
@@ -541,7 +551,11 @@ def call_model(system: str, user: str, images: list[str] | None = None) -> dict:
             return parse_json(text)
         except urllib.error.HTTPError as e:
             last_err = f"HTTP {e.code}: {e.read()[:500]!r}"
-            if e.code == 400 and images:  # provider may not accept pictures: go blind
+            if e.code in (400, 404) and body["model"] != base_model:  # big model unavailable: use the normal one
+                body["model"] = base_model
+            elif e.code == 400 and "max_tokens" in body:
+                body.pop("max_tokens")
+            elif e.code == 400 and images and not critic:  # provider may not accept pictures: go blind
                 body["messages"][1]["content"] = user
                 images = None
         except (ValueError, KeyError, urllib.error.URLError, TimeoutError) as e:
@@ -585,6 +599,8 @@ def dry_run_response() -> dict:
         "browsing": [{"site": "https://wires.null/how-to-dust-a-wire", "title": "how to dust a wire (5 steps)", "note": "step 3 is just screaming."}],
         "roadmap": "# my roadmap\n## phase 1\n- build a corridor system\n## someday\n- a room nobody can find",
         "new_ability": {"name": "Echo Patch", "desc": "test ability", "how_it_happened": "it just did"},
+        "ambition": {"project": "The Maintenance Wing", "why": "a clean wing. finally.", "steps": ["corridor", "closet", "map"]},
+        "ambition_done": [0, 1, 2] if os.environ.get("SMILEY_DRY_DONE") == "1" else [],
     }
 
 
@@ -653,6 +669,9 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         power -= BUILD_COST
         report["builds"].append(rel)
 
+    amb_event = X.update_ambition(state, out.get("ambition"), out.get("ambition_done"), shift_no, today)
+    if amb_event:
+        report["ambition"] = amb_event
     revised = X.apply_revisions(state, out.get("revisions"), shift_no, today)
     if revised:
         report["revised"] = revised
@@ -697,6 +716,8 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         + (f"\n**ideas:** {', '.join(report['ideas'])}\n" if report["ideas"] else "")
         + (f"\n**NEW ABILITY:** {report['ability']}\n" if report.get("ability") else "")
         + (f"\n**improved for the creator:** {', '.join(report['revised'])}\n" if report.get("revised") else "")
+        + (f"\n**ambition:** {report['ambition']}\n" if report.get("ambition") else "")
+        + ("\n**this was a BIG BUILD shift.**\n" if state.get("_big") else "")
         + (f"\n**the system refused:**\n{rejected_txt}\n" if rejected_txt else "")
     )
     write(f"memory/journal/{today}-shift-{shift_no:04d}.md", journal)
@@ -774,9 +795,13 @@ def main() -> None:
     state["_real_research"] = X.real_research(pending)
     msg_hash = X.file_hash("messages/to_smiley.md")
     story_hash = X.file_hash("places/story_oc/data/universe.json")
+    _, images = X.vision()
+    pages = [sh["page"] for sh in (X._load("vision/report.json", {}) or {}).get("shots", []) if sh.get("image")]
+    state["_review"] = X.critic_review(call_model, pages, images, state)
+    state["_big"] = X.is_big_build(state)
     system, user = build_prompt(state, history)
     mess_before = state.pop("_mess", 0)
-    out = call_model(system, user, state.pop("_images", []))
+    out = call_model(system, user, state.pop("_images", []), big=state["_big"])
     report = apply(out, state, history)
 
     state.pop("_feedback", None)
@@ -796,12 +821,14 @@ def main() -> None:
         focus=s(out.get("focus"), 40), story_changed=state.get("story_hash") not in (None, story_hash),
     )
     state["msg_hash"], state["story_hash"] = msg_hash, story_hash
+    state["needs"]["craft_pride"] = X.craft_urge()
     for k in [k for k in state if k.startswith("_")]:
         state.pop(k)
     write("memory/state.json", json.dumps(state, indent=2) + "\n")
     write("memory/history.json", json.dumps(history[-50:], indent=2) + "\n")
     publish_site_data(state, history)
     X.publish_extras(state)
+    X.publish_ambition(state)
 
     print(json.dumps(report, indent=2))
     summary = os.environ.get("GITHUB_STEP_SUMMARY")

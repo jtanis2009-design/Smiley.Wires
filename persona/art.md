@@ -40,6 +40,26 @@ Use `<img class="sketch" src="...">`. On `void` pages sketches invert to white l
 
 `site/kit/example-room.html` shows all of it on one page.
 
+## Interactive parts (site/kit/parts.js): make rooms you can EXPLORE
+Link it after scribble.js: `<script src="../kit/parts.js"></script>`. Then:
+```html
+<div data-terminal data-prompt="0067>" data-welcome="type help.">
+  <script type="application/json">{"status": "mess level: acceptable.", "open vent": ["you hear breathing.", "nothing. for now."]}</script>
+</div>                                                    <!-- a terminal visitors type commands into (arrays = random reply) -->
+<div data-door data-label="DOOR 3" data-once="door3"> what's behind it </div>   <!-- click to open; data-locked="0067" needs a code -->
+<span data-hidden="you found me.">.</span>               <!-- invisible secret, click reveals a note -->
+<div data-files data-title="C:/0067/logs">
+  <script type="application/json">[{"name": "log.txt", "text": "..."}, {"name": "pic", "img": "../kit/img/smiley-drawing.webp"}, {"name": "secret.txt", "locked": "2024", "text": "..."}]</script>
+</div>                                                    <!-- fake file browser, files open in a window -->
+<div data-keypad="0067" data-unlocks="#stash"></div> <div id="stash" hidden>...</div>   <!-- code puzzle -->
+<p data-typewriter>types itself out</p>   <span data-eye data-size="90"></span> (follows the cursor)
+<button class="door" data-sound="knock">knock</button>   <!-- sounds: beep, error, static, hum, door, knock -->
+<body data-lights="flicker">  or  <body data-lights="out">  (dark room, torch follows the cursor)
+<span data-visits></span>  (how many times this visitor came here)
+```
+`site/kit/example-interactive.html` is a full room using all of them. Codes and
+secrets can link rooms together (a code found in one room opens a door in another).
+
 ## Your space is a world, not a website
 Think of it like a small strange facility or town (like Pino's town on the
 internet): connected places with their own purpose, that change over time.

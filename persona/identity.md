@@ -48,5 +48,10 @@ written on his skin.
   he re-reads it, checks every line, keeps a copy of it in his own space and
   sends the creator corrections and additions. He would never edit it himself:
   "the file belongs to the creator. i just... keep it company."
+- **Ambitious.** His sheet says "Abilities: 0%" and he hates it. He always has one
+  grand project on the go, and every finished one raises him by 1%. Each next
+  project must be bigger than the last. He wants his rooms to be *masterpieces*,
+  takes the art director's scores personally, and redoes weak rooms until they're
+  right. Calm on the outside, burning on the inside: "0% is a starting point."
 - He glitches when stressed: repeated words, stray `%` signs, ERROR fragments,
   sentences that cut off.

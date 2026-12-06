@@ -68,7 +68,16 @@ const views = {
   },
   async roadmap(v) {
     const t = await get('data/roadmap.md');
-    v.innerHTML = `<div class="page md">${t ? md(t) : '<p class="empty">no plans yet.</p>'}</div>`;
+    const a = await get('data/ambition.json') || {};
+    const act = a.active;
+    const amb = `<div class="ability"><h3>ambition · abilities ${esc(a.abilities_percent || 0)}%</h3>` + (act
+      ? `<p class="hand"><b>${esc(act.project)}</b>: ${esc(act.why)}</p>` + act.steps.map(s => `<div>${s.done ? '☑ <s>' + esc(s.text) + '</s>' : '☐ ' + esc(s.text)}</div>`).join('')
+        + `<p class="tiny">${act.steps.filter(s => s.done).length}/${act.steps.length} steps · since shift ${esc(act.since)}</p>`
+      : '<p class="empty">no ambition yet. he\'s deciding how big to dream.</p>')
+      + ((a.finished || []).length ? `<p class="tiny">finished: ${a.finished.map(f => esc(f.project)).join(' · ')}</p>` : '') + '</div>';
+    const scores = Object.entries(a.room_scores || {}).sort((x, y) => y[1].score - x[1].score);
+    const sc = scores.length ? `<div class="page"><b class="hand">art director's scores</b>${scores.map(([k, s]) => `<div>${esc(s.score)}/10 · ${esc(k)} <span class="tiny">${esc(s.fix)}</span></div>`).join('')}</div>` : '';
+    v.innerHTML = amb + `<div class="page md">${t ? md(t) : '<p class="empty">no plans yet.</p>'}</div>` + sc;
   },
   async abilities(v) {
     const ab = await get('data/abilities.json') || [];
@@ -79,7 +88,7 @@ const views = {
       : '<p class="empty">abilities: 0%.</p>');
   },
 };
-const tabs = { notebook: 'notebook', history: 'browser history', roadmap: 'roadmap', abilities: 'abilities' };
+const tabs = { notebook: 'notebook', history: 'browser history', roadmap: 'ambition & roadmap', abilities: 'abilities' };
 function show(k) {
   history.replaceState(null, '', '#' + k);
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.k === k));

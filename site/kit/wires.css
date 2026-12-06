@@ -65,8 +65,8 @@ body.alarm { background: var(--red-dark); color: #fff; }
 .note { font-family: var(--hand); background: #fffbe0; color: #222; padding: .8rem 1rem; transform: rotate(-2deg); box-shadow: 3px 4px 0 rgba(0,0,0,.25); max-width: 22rem; }
 
 /* links that look like they're drawn on */
-a.door { color: inherit; text-decoration: none; border: 2px solid var(--red); padding: .3rem .7rem; border-radius: 10px 4px 12px 3px; font-family: var(--hand); }
-a.door:hover { background: var(--red); color: #fff; }
+a.door, button.door { color: inherit; background: none; font-size: inherit; cursor: pointer; text-decoration: none; border: 2px solid var(--red); padding: .3rem .7rem; border-radius: 10px 4px 12px 3px; font-family: var(--hand); }
+a.door:hover, button.door:hover { background: var(--red); color: #fff; }
 
 /* scribble drawings made by scribble.js */
 [data-scribble] { display: inline-block; line-height: 0; }

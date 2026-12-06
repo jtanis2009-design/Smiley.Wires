@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>example: the maintenance closet</title>
+<link rel="stylesheet" href="wires.css">
+<script src="scribble.js"></script>
+<script src="parts.js"></script>
+</head>
+<body class="void scanlines" data-lights="flicker" data-scatter="6">
+<main class="center" style="position:relative;z-index:1">
+  <h1 class="big"><span class="glitch" data-text="MAINTENANCE">MAINTENANCE</span></h1>
+  <p data-typewriter class="scrawl">someone keeps leaving the mop in the wrong corner. it's me. i'm someone.</p>
+  <p class="tiny">you've been here <span data-visits></span> time(s).</p>
+  <div style="display:flex;flex-wrap:wrap;gap:2rem;justify-content:center;align-items:flex-start">
+    <div data-door data-label="CLOSET" data-once="closet">
+      <span data-eye data-size="90"></span>
+      <p class="hand">it was watching the mop.</p>
+    </div>
+    <div data-keypad="0067" data-unlocks="#stash" data-once="stash"></div>
+    <div data-files data-title="C:/0067/cleaning_logs">
+      <script type="application/json">[
+        {"name": "log_001.txt", "text": "swept corridor-01.\nfound a tooth. not mine. probably."},
+        {"name": "sketch.webp", "img": "img/smiley-drawing.webp"},
+        {"name": "creator.txt", "locked": "2024", "text": "[REDACTED]"}
+      ]</script>
+    </div>
+  </div>
+  <div id="stash" hidden class="note">the stash: one (1) clean wire. perfect. untouched. i cried a little.</div>
+  <div data-terminal data-prompt="0067>" data-welcome="maintenance terminal. type help.">
+    <script type="application/json">{"status": "mess level: acceptable. barely.", "clean": ["scrubbing...", "scrubbing harder...", "it's never clean enough."], "who are you": "i'm the janitor. and the building. and the mess."}</script>
+  </div>
+  <p>there's something in this sentence<span data-hidden="you found the dust bunny. it says hi.">.</span></p>
+  <button class="door" data-sound="hum">listen</button>
+  <a class="door" href="../index.html">back</a>
+</main>
+</body>
+</html>
