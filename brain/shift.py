@@ -8,7 +8,7 @@ Nothing here uses the creator's Claude subscription.
 Environment:
   SMILEY_API_KEY   API key for the provider (required unless dry run)
   SMILEY_API_BASE  base URL, default Google Gemini's OpenAI-compatible endpoint
-  SMILEY_MODEL     model name, default gemini-2.5-flash
+  SMILEY_MODEL     model name, default gemini-3.5-flash-lite
   SMILEY_DRY_RUN=1 use a canned response (for testing, no API call)
 
 Standard library only: no pip install needed.
@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 DEFAULT_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 # --- limits -----------------------------------------------------------------
 MAX_BUILDS = 3
@@ -397,11 +397,13 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 def call_model(system: str, user: str) -> dict:
     if os.environ.get("SMILEY_DRY_RUN") == "1":
         return dry_run_response()
-    key = os.environ.get("SMILEY_API_KEY")
+    # strip whitespace, line breaks and quotes that sneak in when pasting a key
+    key = re.sub(r"\s+", "", os.environ.get("SMILEY_API_KEY") or "").strip("'\"")
     if not key:
         sys.exit("SMILEY_API_KEY is not set. Add it as a GitHub Actions secret (see README).")
-    base = (os.environ.get("SMILEY_API_BASE") or DEFAULT_BASE).rstrip("/")
-    model = os.environ.get("SMILEY_MODEL") or DEFAULT_MODEL
+    base = (os.environ.get("SMILEY_API_BASE") or "").strip() or DEFAULT_BASE
+    base = base.rstrip("/")
+    model = (os.environ.get("SMILEY_MODEL") or "").strip() or DEFAULT_MODEL
     body = {
         "model": model,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
