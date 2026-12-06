@@ -40,7 +40,7 @@ Alternatives that work the same way (set the two variables in step 3):
 
 | Provider | `SMILEY_API_BASE` | `SMILEY_MODEL` example |
 |---|---|---|
-| Google Gemini (default) | *(leave empty)* | `gemini-2.5-flash` |
+| Google Gemini (default) | *(leave empty)* | `gemini-3.5-flash-lite` |
 | Groq (free tier) | `https://api.groq.com/openai/v1` | `llama-3.3-70b-versatile` |
 | OpenRouter | `https://openrouter.ai/api/v1` | any model they list |
 | Anthropic API (separate, pay-as-you-go billing) | `https://api.anthropic.com/v1` | a Claude model name |

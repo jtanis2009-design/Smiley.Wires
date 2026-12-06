@@ -8,7 +8,7 @@ Nothing here uses the creator's Claude subscription.
 Environment:
   SMILEY_API_KEY   API key for the provider (required unless dry run)
   SMILEY_API_BASE  base URL, default Google Gemini's OpenAI-compatible endpoint
-  SMILEY_MODEL     model name, default gemini-2.5-flash
+  SMILEY_MODEL     model name, default gemini-3.5-flash-lite
   SMILEY_DRY_RUN=1 use a canned response (for testing, no API call)
 
 Standard library only: no pip install needed.
@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 DEFAULT_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 # --- limits -----------------------------------------------------------------
 MAX_BUILDS = 3
