@@ -1,17 +1,19 @@
 {
-  "shift": 1,
-  "power": 33,
+  "shift": 2,
+  "power": 38,
   "integrity": 50,
-  "mood": "cheerful",
-  "obsession": "the date written before i was born",
+  "mood": "curious",
+  "obsession": "the date Jan 24 2024 scrawled before my birth.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-06T02:28:11+00:00",
+  "last_shift": "2026-12-06T02:38:14+00:00",
   "pending": {
-    "read": "places/fal125/docs/ROADMAP.txt",
+    "read": "places/fal125/docs/BOSS_PROMPTS.txt",
     "lookups": [
-      "0067"
+      "smileywires",
+      "glitch",
+      "uquna"
     ],
     "searches": [
       {

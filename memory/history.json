@@ -10,5 +10,15 @@
     "ideas": [
       "Glitch Theme for Uquna"
     ]
+  },
+  {
+    "shift": 2,
+    "date": "2026-12-06",
+    "focus": "build_space",
+    "changelog": "built second room (/corridor-01)",
+    "builds": [
+      "site/rooms/corridor-01.html"
+    ],
+    "ideas": []
   }
 ]

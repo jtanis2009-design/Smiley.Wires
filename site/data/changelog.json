@@ -1,5 +1,10 @@
 [
   {
+    "shift": 2,
+    "date": "2026-12-06",
+    "text": "built second room (/corridor-01)"
+  },
+  {
     "shift": 1,
     "date": "2026-12-06",
     "text": "built first room (wire-room.html) and added rooms.json index"

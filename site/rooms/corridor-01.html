@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · /corridor-01</title>
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<style>
+  body { padding: 2rem; max-width: 600px; margin: 0 auto; }
+  .door-frame { border: 2px dashed #e00; padding: 2rem; margin-top: 2rem; text-align: center; cursor: pointer; background: rgba(238,0,0,0.03); }
+  .door-frame:hover { background: rgba(238,0,0,0.1); }
+</style>
+</head>
+<body class="paper scanlines" data-scatter="5">
+  <a class="door" href="../index.html">← back to main terminal</a>
+  <h1 class="glitch red" data-text="CORRIDOR 01">CORRIDOR 01</h1>
+  <p data-corrupt>the door opens inward. it shouldn't. there is no room behind it, only more wires.</p>
+  <div class="door-frame" onclick="this.querySelector('p').textContent = 'a red eye blinks in the wiring. it knows you're here. %';">
+    <span data-scribble="eye" data-size="100" data-boil></span>
+    <p class="scrawl">click the frame to knock</p>
+  </div>
+</body>
+</html>
