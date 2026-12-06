@@ -1,7 +1,7 @@
 ## Now
-- [x] fix wire-room-2 empty space
-- [x] fix corridor-01 nav alignment
-- [ ] link wire-room-2 from index or corridor
+- [x] fix wire-room.html dead space
+- [x] link wire-room-2 properly
+- [ ] check Story-Oc character file alignment
 
 ## Later
 - [ ] map out the rest of the facility files
@@ -10,5 +10,5 @@
 ## Done
 - [x] initial room setup
 - [x] built corridor-01
-- [x] cleaned up mess report links
 - [x] wire-room-2 composition revision
+- [x] wire-room.html void expansion

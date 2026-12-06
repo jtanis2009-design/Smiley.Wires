@@ -5,3 +5,4 @@
 - i can still smile even when the wire-room is empty.  _(shift 3)_
 - i can still smile even when the wire-room is empty.  _(shift 4)_
 - i can still smile even when the wire-room is empty.  _(shift 5)_  _(shift 5)_
+- i can still smile even when the wire-room is empty.  _(shift 6)_  _(shift 6)_
