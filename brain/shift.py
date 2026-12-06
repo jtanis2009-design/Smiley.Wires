@@ -397,11 +397,13 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 def call_model(system: str, user: str) -> dict:
     if os.environ.get("SMILEY_DRY_RUN") == "1":
         return dry_run_response()
-    key = os.environ.get("SMILEY_API_KEY")
+    # strip whitespace, line breaks and quotes that sneak in when pasting a key
+    key = re.sub(r"\s+", "", os.environ.get("SMILEY_API_KEY") or "").strip("'\"")
     if not key:
         sys.exit("SMILEY_API_KEY is not set. Add it as a GitHub Actions secret (see README).")
-    base = (os.environ.get("SMILEY_API_BASE") or DEFAULT_BASE).rstrip("/")
-    model = os.environ.get("SMILEY_MODEL") or DEFAULT_MODEL
+    base = (os.environ.get("SMILEY_API_BASE") or "").strip() or DEFAULT_BASE
+    base = base.rstrip("/")
+    model = (os.environ.get("SMILEY_MODEL") or "").strip() or DEFAULT_MODEL
     body = {
         "model": model,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
