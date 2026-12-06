@@ -1,0 +1,19 @@
+{
+  "abilities_percent": 0,
+  "active": null,
+  "finished": [],
+  "room_scores": {
+    "rooms/wire-room-2.html": {
+      "score": 6,
+      "good": "The wavy wire drawings and eerie text about warm wires talking to someone else create a creepy, intimate atmosphere.",
+      "fix": "Fill out the empty lower half of the screen with more overlapping scribbles or stray error symbols to balance the composition.",
+      "shift": 5
+    },
+    "rooms/corridor-01.html": {
+      "score": 7,
+      "good": "Great interactive concept with the knocking frame, glitchy overlapping header text, and unsettling eye motifs.",
+      "fix": "Fix the messy placement of navigation buttons and floating '%' symbols that currently collide awkwardly near the top left.",
+      "shift": 5
+    }
+  }
+}

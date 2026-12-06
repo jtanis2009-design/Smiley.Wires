@@ -44,5 +44,16 @@
     "ideas": [
       "Smiley.wires Character File Check"
     ]
+  },
+  {
+    "shift": 5,
+    "date": "2026-12-06",
+    "focus": "build_space",
+    "changelog": "revised wire-room-2 and corridor-01 layouts based on art director review.",
+    "builds": [
+      "site/rooms/wire-room-2.html",
+      "site/rooms/corridor-01.html"
+    ],
+    "ideas": []
   }
 ]

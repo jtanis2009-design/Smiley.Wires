@@ -1,5 +1,10 @@
 [
   {
+    "shift": 5,
+    "date": "2026-12-06",
+    "text": "revised wire-room-2 and corridor-01 layouts based on art director review."
+  },
+  {
     "shift": 4,
     "date": "2026-12-06",
     "text": "built room-02 and balanced the front door nav slots"

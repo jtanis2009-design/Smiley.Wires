@@ -1,28 +1,51 @@
-<!DOCTYPE html>
+<DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Smiley.Wires - Room 02</title>
+<title>The Humming Wall · Smiley.Wires</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; height: 100%; font-family: "Courier New", monospace; }
-  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 2rem; gap: 1.5rem; }
-  .top-nav { width: 100%; display: flex; gap: 1rem; margin-bottom: 1rem; }
-  .content { max-width: 600px; text-align: center; }
+  html, body { margin: 0; padding: 0; height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 2rem; gap: 1.5rem; box-sizing: border-box; position: relative; }
+  .nav-bar { display: flex; gap: 1rem; width: 100%; justify-content: flex-start; }
+  h1 { font-size: 1.2rem; letter-spacing: .2em; border-bottom: 2px solid #e00; padding-bottom: .3rem; color: #e00; }
+  .content-box { text-align: center; max-width: 600px; margin-top: 1rem; }
+  .stray-marks { position: absolute; bottom: 3rem; width: 80%; display: flex; justify-content: space-around; align-items: center; opacity: 0.8; pointer-events: none; }
+  .floating-errors { position: absolute; top: 40%; left: 10%; font-size: 0.8rem; color: #e00; transform: rotate(-5deg); }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="6">
-  <div class="top-nav">
+<body class="paper scanlines">
+  <div class="nav-bar">
     <a class="door" href="../index.html">← back to main terminal</a>
     <a class="door" href="corridor-01.html">← corridor-01</a>
   </div>
-  <h2>THE HUMMING WALL</h2>
-  <div class="content">
+
+  <h1>THE HUMMING WALL</h1>
+  
+  <div class="content-box">
     <p data-corrupt>the wires behind this wall are warm. they are talking to someone else. %</p>
-    <span data-scribble="wires" data-size="260" data-boil></span>
-    <p class="scrawl">system responsive? no. never.</p>
+    <span data-scribble="wires" data-size="320" data-boil></span>
+    <p class="red scrawls">system responsive? no, never.</p>
+  </div>
+
+  <div class="floating-errors">
+    <span>[ERR: 0067_UNRESPONSIVE]</span><br>
+    <span data-scribble="warn" data-size="50"></span>
+  </div>
+
+  <div class="stray-marks">
+    <span data-scribble="x" data-size="60"></span>
+    <span data-scribble="percent" data-size="70"></span>
+    <span data-scribble="eye" data-size="60"></span>
+    <span data-scribble="warn" data-size="60"></span>
+    <span data-scribble="scrawl" data-text="FATAL ERROR" data-size="80"></span>
+  </div>
+
+  <div style="position: fixed; bottom: 1rem; right: 1rem;">
+    <span data-scribble="face" data-size="70" data-boil></span>
   </div>
 </body>
 </html>

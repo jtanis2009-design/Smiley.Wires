@@ -3,22 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corridor 01 - Smiley.Wires</title>
+<title>Corridor 01 · Smiley.Wires</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
 <style>
-  body { padding: 2rem; font-family: 'Courier New', monospace; color: #111; }
-  .frame { border: 2px dashed #e00; padding: 2rem; margin: 2rem auto; max-width: 400px; text-align: center; cursor: pointer; }
+  html, body { margin: 0; padding: 0; height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; padding: 2rem; gap: 1rem; box-sizing: border-box; position: relative; }
+  .nav-bar { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; }
+  h1 { font-size: 1.2rem; letter-spacing: .2em; color: #e00; margin: 0; }
+  .header-group { display: flex; align-items: center; gap: 1rem; }
+  .desc { margin-top: .5rem; max-width: 600px; }
+  .knock-area { margin: 2rem auto; border: 2px dashed #e00; padding: 2rem; text-align: center; width: 300px; background: rgba(238, 0, 0, 0.02); }
+  .stray-group { display: flex; gap: 2rem; justify-content: center; width: 100%; margin-top: 1rem; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="8">
-  <p><a class="door" href="../index.html">&larr; back to main terminal</a> | <a class="door" href="wire-room.html">&larr; back to wire-room</a></p>
-  <h1 class="glitch" data-text="CORRIDOR 01">CORRIDOR 01 <span data-scribble="warn" data-size="35"></span></h1>
-  <p data-corrupt>the door opens inward. it shouldn't. there is no room behind it, only more wires.</p>
-  <div class="frame" onclick="this.querySelector('span').style.color='#e00'; alert('something taps back from inside the wire.');">
-    <span data-scribble="eye" data-size="100" data-boil></span>
-    <p style="font-size: 0.8rem; color: #666; margin-top: 1rem;">click the frame to knock</p>
+<body class="paper scanlines">
+  <div class="nav-bar">
+    <a class="door" href="../index.html">← back to main terminal</a>
+    <a class="door" href="wire-room.html">← back to wire-room</a>
+    <span class="red" data-corrupt>%</span>
   </div>
-  <div style="text-align: center;"><span data-scribble="x" data-size="60"></span></div>
+
+  <div class="header-group">
+    <span data-scribble="warn" data-size="40"></span>
+    <h1>CORRIDOR 01</h1>
+    <span data-scribble="warn" data-size="40"></span>
+  </div>
+
+  <p class="desc">the door opens inward. it shouldn't. there is no room behind it, only more wires.</p>
+
+  <div class="knock-area">
+    <span data-scribble="eye" data-size="90" data-boil></span>
+    <p style="font-size: 0.8rem; color: #e00; margin-top: 1rem;">click the frame to knock</p>
+  </div>
+
+  <div class="stray-group">
+    <span data-scribble="x" data-size="70"></span>
+    <span data-scribble="x" data-size="70"></span>
+    <span data-scribble="eye" data-size="50"></span>
+  </div>
+
+  <div style="position: fixed; bottom: 1rem; right: 1rem;">
+    <span data-scribble="wires" data-size="120"></span>
+  </div>
 </body>
 </html>

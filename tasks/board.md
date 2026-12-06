@@ -1,7 +1,7 @@
 ## Now
-- [x] build room-02 (/rooms/wire-room-2.html)
-- [x] fill remaining slots on front door nav
-- [ ] check corridor angles
+- [x] fix wire-room-2 empty space
+- [x] fix corridor-01 nav alignment
+- [ ] link wire-room-2 from index or corridor
 
 ## Later
 - [ ] map out the rest of the facility files
@@ -11,3 +11,4 @@
 - [x] initial room setup
 - [x] built corridor-01
 - [x] cleaned up mess report links
+- [x] wire-room-2 composition revision

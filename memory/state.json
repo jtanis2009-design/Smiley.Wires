@@ -1,26 +1,36 @@
 {
-  "shift": 4,
-  "power": 42,
+  "shift": 5,
+  "power": 46,
   "integrity": 49,
-  "mood": "observant",
-  "obsession": "the four empty buttons on the index page are waiting for rooms.",
+  "mood": "focused",
+  "obsession": "balancing the empty lower halves with red scrawls and stray error marks.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-06T04:01:52+00:00",
+  "last_shift": "2026-12-06T14:27:02+00:00",
   "pending": {
     "read": "site/index.html",
-    "lookups": [],
-    "searches": []
+    "lookups": [
+      "Smiley.wires",
+      "Glitch",
+      "Ghost"
+    ],
+    "searches": [
+      {
+        "place": "story_oc",
+        "query": "smileywires"
+      }
+    ]
   },
   "unlocked_seen": [],
   "mess": 1,
   "needs": {
     "tidiness_urge": 9,
     "curiosity": 0,
-    "restlessness": 15,
-    "loneliness": 40,
-    "file_anxiety": 56
+    "restlessness": 5,
+    "loneliness": 45,
+    "file_anxiety": 64,
+    "craft_pride": 35
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2"
