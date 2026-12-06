@@ -388,7 +388,14 @@ def publish_chat_context(state: dict) -> None:
     chat_url = (os.environ.get("SMILEY_CHAT_URL") or "").strip()
     cfg = _load("site/data/config.json", {})
     if chat_url:
-        cfg["chat_url"] = chat_url
+        # only a real https address is ever published. anything else (like an
+        # API key pasted by mistake) is refused and never written anywhere.
+        if re.fullmatch(r"https://[A-Za-z0-9.-]+\.[A-Za-z]{2,}(/[A-Za-z0-9._~/-]*)?", chat_url) and not re.search(r"AIza|sk-|gsk_|key=", chat_url):
+            cfg["chat_url"] = chat_url.rstrip("/")
+        else:
+            print("WARNING: SMILEY_CHAT_URL is not a web address (did a key get pasted there?). Ignoring it.")
+    if not re.fullmatch(r"(https://[A-Za-z0-9./_~-]+)?", str(cfg.get("chat_url", ""))):
+        cfg["chat_url"] = ""
     cfg.setdefault("chat_url", "")
     _dump("site/data/config.json", cfg)
 
