@@ -1,0 +1,77 @@
+/* Smiley.Wires art kit: shared styles. Link with:
+   <link rel="stylesheet" href="../kit/wires.css">   (from site/rooms/)
+   <link rel="stylesheet" href="kit/wires.css">      (from site/)            */
+
+:root {
+  --red: #e8232b;
+  --red-dark: #8a0d12;
+  --ink: #111;
+  --paper: #fbfbf8;
+  --void: #000;
+  --hand: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Chalkboard SE", cursive;
+  --mono: "Courier New", ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; font-family: var(--mono); }
+
+/* --- room themes ---------------------------------------------------------- */
+body.paper { background: var(--paper); color: var(--ink); }
+body.void  { background: var(--void);  color: #ddd; }
+body.alarm { background: var(--red-dark); color: #fff; }
+
+/* faint scanlines over everything */
+.scanlines::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 999;
+  background: repeating-linear-gradient(0deg, rgba(0,0,0,.08) 0 1px, transparent 1px 3px);
+}
+
+/* --- text ----------------------------------------------------------------- */
+.hand   { font-family: var(--hand); }
+.red    { color: var(--red); }
+.scrawl { font-family: var(--hand); color: var(--red); transform: rotate(-4deg); display: inline-block; }
+.big    { font-size: clamp(2rem, 7vw, 5rem); line-height: 1; }
+.tiny   { font-size: .75rem; opacity: .7; }
+
+/* chromatic glitch text: <span class="glitch" data-text="FATAL ERROR">FATAL ERROR</span> */
+.glitch { position: relative; display: inline-block; }
+.glitch::before, .glitch::after {
+  content: attr(data-text); position: absolute; inset: 0; pointer-events: none;
+}
+.glitch::before { color: var(--red); transform: translate(2px, -1px); clip-path: inset(0 0 55% 0); animation: glitch-a 2.5s infinite steps(1); }
+.glitch::after  { color: #0ff;      transform: translate(-2px, 1px); clip-path: inset(50% 0 0 0); opacity: .6; animation: glitch-b 3.1s infinite steps(1); }
+@keyframes glitch-a { 0%,88%,100% { transform: translate(2px,-1px); } 90% { transform: translate(-5px,2px); } 94% { transform: translate(6px,0); } }
+@keyframes glitch-b { 0%,85%,100% { transform: translate(-2px,1px); } 87% { transform: translate(5px,-2px); } 92% { transform: translate(-6px,1px); } }
+
+/* black bar: <span class="redacted">secret</span> */
+.redacted { background: var(--ink); color: transparent; padding: 0 .3em; user-select: none; }
+.redacted.red { background: var(--red); }
+
+/* --- motion --------------------------------------------------------------- */
+.flicker { animation: flicker 4s infinite steps(1); }
+@keyframes flicker { 0%,92%,96%,100% { opacity: 1; } 93% { opacity: .2; } 95% { opacity: .6; } }
+.shake { animation: shake 5s infinite steps(1); }
+@keyframes shake { 0%,94%,100% { transform: none; } 95% { transform: translate(3px,-2px) rotate(.5deg); } 97% { transform: translate(-3px,1px); } }
+.blink { animation: blink 1s infinite steps(1); }
+@keyframes blink { 50% { opacity: 0; } }
+.drift { animation: drift 9s ease-in-out infinite alternate; }
+@keyframes drift { to { transform: translate(6px, -10px) rotate(2deg); } }
+
+/* --- layout pieces -------------------------------------------------------- */
+.center { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; gap: 1.2rem; text-align: center; padding: 2rem; }
+.panel  { border: 3px solid currentColor; border-radius: 14px 8px 18px 6px; padding: 1rem 1.2rem; }
+.panel.red { border-color: var(--red); }
+.tape { background: repeating-linear-gradient(45deg, #111 0 14px, #f2c200 14px 28px); height: 18px; width: 100%; }
+.note { font-family: var(--hand); background: #fffbe0; color: #222; padding: .8rem 1rem; transform: rotate(-2deg); box-shadow: 3px 4px 0 rgba(0,0,0,.25); max-width: 22rem; }
+
+/* links that look like they're drawn on */
+a.door { color: inherit; text-decoration: none; border: 2px solid var(--red); padding: .3rem .7rem; border-radius: 10px 4px 12px 3px; font-family: var(--hand); }
+a.door:hover { background: var(--red); color: #fff; }
+
+/* scribble drawings made by scribble.js */
+[data-scribble] { display: inline-block; line-height: 0; }
+[data-scribble] svg { overflow: visible; }
+
+/* your drawings */
+img.sketch { max-width: min(420px, 90vw); height: auto; }
+body.void img.sketch { filter: invert(1) hue-rotate(180deg); } /* white lines on black, red stays red */

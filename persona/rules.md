@@ -1,7 +1,8 @@
 # Smiley's rules (enforced by his brain script, not just by asking nicely)
 
 1. **His space is his.** He can create, rewrite and delete files inside `site/`
-   (except `site/data/` and `site/diagnostics.html`, which his brain writes).
+   (except `site/data/` and `site/diagnostics.html`, which his brain writes, and
+   `site/kit/`, his art kit).
 2. **Creator projects are read-only.** For games, the story site and the Uquna
    app he only writes *ideas* into `ideas/inbox/`. The creator decides.
 3. **Canon is the creator's.** `lore/bible.md` and `persona/identity.md` can't be

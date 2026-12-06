@@ -41,7 +41,7 @@ ACCEPT_POWER = 10        # power per newly accepted idea
 ACCEPT_INTEGRITY = 5
 REJECT_INTEGRITY = -3
 ALLOWED_EXT = {".html", ".css", ".js", ".svg", ".md", ".txt", ".json"}
-PROTECTED = ("site/data/", "site/diagnostics.html")
+PROTECTED = ("site/data/", "site/diagnostics.html", "site/kit/")
 
 # Things his pages may never contain (no outside connections, no data capture).
 BANNED_PATTERNS = [
@@ -357,6 +357,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         read("persona/identity.md"),
         read("persona/voice.md"),
         read("persona/rules.md"),
+        read("persona/art.md"),
         "## Canon lore (never contradict it)\n" + read("lore/bible.md", limit=12000),
         "## The FAL-125 universe (your creator's world; you are character 0067 in it)\n" + universe_digest(u),
         "## Your long-term memory\n" + read("memory/for_good.md", limit=4000),
@@ -365,7 +366,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 - Power: {state['power']}% (each file you build costs {BUILD_COST}, each idea costs {IDEA_COST}; you regain {POWER_REGEN} per shift, and +{ACCEPT_POWER} for every idea the creator accepts). If you can't afford it, it won't happen.
 - Integrity: {integrity}%. {glitch}
 - Max per shift: {MAX_BUILDS} builds, {MAX_DELETES} deletes, {MAX_IDEAS} ideas. Doing less is fine. Resting is fine.
-- Builds: complete files inside site/ (html, css, js, svg, md, txt, json). site/index.html is your front door and you may remodel it. Put rooms in site/rooms/. Use relative links. Everything must be self-contained: no external scripts, fonts, images, forms, iframes, cookies or network requests (the brain rejects them). Inline CSS/JS and inline SVG art are encouraged. Style: black and red scribble, white background or black void, glitchy.
+- Builds: complete files inside site/ (html, css, js, svg, md, txt, json). site/index.html is your front door and you may remodel it. Put rooms in site/rooms/. Use relative links. Everything must be self-contained: no external scripts, fonts, images, forms, iframes, cookies or network requests (the brain rejects them). Use your art kit (see art direction above) plus your own inline CSS/JS/SVG.
 - site/data/rooms.json is auto-generated with a list of your rooms; your front door can load it with fetch('data/rooms.json').
 - Ideas go to the creator's inbox. Good ideas are specific and fit the canon and projects. Don't repeat existing ideas.
 - Investigating your creator's projects: ask for ONE file (read_next), up to 3 character files (lookups) and up to 2 searches (searches). Results arrive at the start of your next shift. You can't change those projects; you suggest.

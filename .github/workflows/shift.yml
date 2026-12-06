@@ -47,7 +47,8 @@ jobs:
           git add -A
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           SHIFT=$(python -c "import json;print(json.load(open('memory/state.json'))['shift'])")
-          git commit -m "shift ${SHIFT}: $(tail -n 1 memory/changelog.md | cut -c1-150)"
+          MSG=$(python -c "import json;h=json.load(open('memory/history.json'));print(h[-1]['changelog'][:150] if h else '')")
+          git commit -m "shift ${SHIFT}: ${MSG}"
           git push
 
   deploy:
