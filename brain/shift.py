@@ -1,0 +1,488 @@
+#!/usr/bin/env python3
+"""Smiley.Wires — one shift of his brain.
+
+Runs on GitHub Actions (or locally). Uses any OpenAI-compatible chat API, so it
+works with Google Gemini, Groq, OpenRouter, a separate Anthropic API key, etc.
+Nothing here uses the creator's Claude subscription.
+
+Environment:
+  SMILEY_API_KEY   API key for the provider (required unless dry run)
+  SMILEY_API_BASE  base URL, default Google Gemini's OpenAI-compatible endpoint
+  SMILEY_MODEL     model name, default gemini-2.5-flash
+  SMILEY_DRY_RUN=1 use a canned response (for testing, no API call)
+
+Standard library only: no pip install needed.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+DEFAULT_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
+DEFAULT_MODEL = "gemini-2.5-flash"
+
+# --- limits -----------------------------------------------------------------
+MAX_BUILDS = 3
+MAX_DELETES = 2
+MAX_IDEAS = 5
+MAX_FILE_BYTES = 60_000
+BUILD_COST = 10          # power per file built
+IDEA_COST = 2            # power per idea
+POWER_REGEN = 15         # power gained each shift (rest)
+ACCEPT_POWER = 10        # power per newly accepted idea
+ACCEPT_INTEGRITY = 5
+REJECT_INTEGRITY = -3
+ALLOWED_EXT = {".html", ".css", ".js", ".svg", ".md", ".txt", ".json"}
+PROTECTED = ("site/data/", "site/diagnostics.html")
+
+# Things his pages may never contain (no outside connections, no data capture).
+BANNED_PATTERNS = [
+    (r"<\s*form\b", "forms"),
+    (r"<\s*iframe\b", "iframes"),
+    (r"<\s*(script|link|img|audio|video|source|embed|object)\b[^>]*\b(src|href)\s*=\s*['\"]?\s*(https?:)?//", "loading from other websites"),
+    (r"url\(\s*['\"]?\s*(https?:)?//", "loading from other websites"),
+    (r"@import\s+['\"]?\s*(url\()?\s*['\"]?\s*(https?:)?//", "loading from other websites"),
+    (r"\bfetch\s*\(\s*['\"`]\s*(https?:)?//", "contacting other websites"),
+    (r"\bXMLHttpRequest\b", "network requests"),
+    (r"\bWebSocket\b", "network requests"),
+    (r"\bEventSource\b", "network requests"),
+    (r"sendBeacon", "tracking"),
+    (r"document\.cookie", "cookies"),
+    (r"\beval\s*\(", "eval"),
+    (r"new\s+Function\s*\(", "eval"),
+    (r"\bimport\s*\(\s*['\"`]\s*(https?:)?//", "loading from other websites"),
+    (r"window\.open\s*\(", "popups"),
+]
+
+
+# --- helpers ----------------------------------------------------------------
+def p(rel: str) -> Path:
+    return ROOT / rel
+
+
+def read(rel: str, default: str = "", limit: int | None = None) -> str:
+    try:
+        text = p(rel).read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return default
+    if limit and len(text) > limit:
+        text = text[:limit] + "\n…[truncated]"
+    return text
+
+
+def write(rel: str, text: str) -> None:
+    path = p(rel)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+
+
+def load_json(rel: str, default):
+    try:
+        return json.loads(read(rel) or "null") or default
+    except json.JSONDecodeError:
+        return default
+
+
+def clamp(v: float, lo: int = 0, hi: int = 100) -> int:
+    return int(max(lo, min(hi, v)))
+
+
+def slug(text: str, n: int = 40) -> str:
+    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    return (s[:n].strip("-")) or "untitled"
+
+
+def list_files(folder: str, exts=None) -> list[str]:
+    base = p(folder)
+    if not base.exists():
+        return []
+    out = []
+    for f in sorted(base.rglob("*")):
+        if f.is_file() and f.name != ".gitkeep" and (exts is None or f.suffix in exts):
+            out.append(f.relative_to(ROOT).as_posix())
+    return out
+
+
+def safe_site_path(raw: str) -> str | None:
+    """Return a normalised site/ path, or None if not allowed."""
+    if not isinstance(raw, str):
+        return None
+    rel = raw.strip().lstrip("/").replace("\\", "/")
+    if not rel.startswith("site/"):
+        rel = "site/" + rel
+    parts = rel.split("/")
+    if any(part in ("", ".", "..") or part.startswith(".") for part in parts):
+        return None
+    if not re.fullmatch(r"[A-Za-z0-9_./-]+", rel):
+        return None
+    if any(rel == pr or rel.startswith(pr) for pr in PROTECTED):
+        return None
+    if Path(rel).suffix.lower() not in ALLOWED_EXT:
+        return None
+    return rel
+
+
+def content_problem(text: str) -> str | None:
+    if len(text.encode("utf-8")) > MAX_FILE_BYTES:
+        return "too big"
+    for pat, why in BANNED_PATTERNS:
+        if re.search(pat, text, flags=re.IGNORECASE):
+            return why
+    return None
+
+
+def idea_titles() -> list[str]:
+    titles = []
+    for folder in ("ideas/inbox", "ideas/accepted", "ideas/rejected"):
+        for f in list_files(folder, {".md"}):
+            first = read(f).splitlines()[:1]
+            titles.append(first[0].lstrip("# ").strip() if first else Path(f).stem)
+    return titles
+
+
+# --- loop detection ---------------------------------------------------------
+def loop_warnings(history: list[dict]) -> list[str]:
+    warnings = []
+    recent = history[-4:]
+    touched: dict[str, int] = {}
+    for h in recent:
+        for b in h.get("builds", []):
+            touched[b] = touched.get(b, 0) + 1
+    for path, n in touched.items():
+        if n >= 3:
+            warnings.append(f"you rebuilt {path} in {n} of your last {len(recent)} shifts. leave it alone this time.")
+    kinds = [h.get("focus") for h in recent if h.get("focus")]
+    if len(kinds) >= 3 and len(set(kinds[-3:])) == 1:
+        warnings.append(f"your last 3 shifts all focused on '{kinds[-1]}'. pick a different focus.")
+    logs = [h.get("changelog", "").lower() for h in recent]
+    if len(logs) >= 2 and logs[-1] and logs[-1] == logs[-2]:
+        warnings.append("your last two changelog lines were identical. you are looping.")
+    return warnings
+
+
+# --- prompt -----------------------------------------------------------------
+SCHEMA = """Reply with ONE JSON object and nothing else:
+{
+  "focus": "one of: build_space | brainstorm_lore | brainstorm_characters | brainstorm_abilities | review_projects | rest",
+  "thoughts": "1-3 sentences, private, in character",
+  "mood": "one or two words",
+  "obsession": "what's stuck in your head now (short)",
+  "task_board": "the FULL new markdown for your task board (sections: Now, Later, Done). you set your own tasks.",
+  "ideas": [ {"type": "character|ability|lore|improvement|other", "for": "smiley|games|story_site|uquna|any", "title": "short title", "body": "markdown: what it is, why it fits, how it could work"} ],
+  "builds": [ {"path": "site/rooms/name.html", "content": "the complete file", "why": "short"} ],
+  "deletes": ["site/rooms/old.html"],
+  "journal": "your in-character journal entry for this shift (markdown, 3-15 lines)",
+  "changelog": "one short line describing what you changed",
+  "reply_to_creator": "optional reply to the creator's messages, or empty string",
+  "memory_lately": "REWRITE your short-term memory: max 15 bullet lines of what matters right now",
+  "memory_for_good": "optional ONE line worth remembering forever, or empty string",
+  "character_growth": "optional ONE line you add to your own character sheet, or empty string",
+  "read_next": "optional path of ONE repo file you want to read next shift (e.g. site/index.html, projects/games.md), or empty string"
+}"""
+
+
+def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
+    journals = list_files("memory/journal", {".md"})
+    last_journal = read(journals[-1], limit=3000) if journals else "(no journal yet. this is your first shift.)"
+    site_files = list_files("site")
+    project_notes = "\n\n".join(read(f, limit=2500) for f in list_files("projects", {".md"}) if not f.endswith("README.md"))
+    read_next = state.get("read_next")
+    extra = ""
+    if read_next:
+        rel = str(read_next).lstrip("/")
+        target = (ROOT / rel).resolve()
+        if str(target).startswith(str(ROOT)) and target.is_file() and ".git" not in target.parts:
+            extra = f"## File you asked to read: {rel}\n```\n{read(rel, limit=12000)}\n```"
+
+    integrity = state["integrity"]
+    glitch = (
+        "your integrity is LOW. your writing glitches heavily and your ideas get stranger and more corrupted."
+        if integrity < 30 else
+        "your integrity is HIGH. you are lucid, sharp and focused."
+        if integrity > 75 else
+        "your integrity is unstable. you glitch a little."
+    )
+
+    system = "\n\n".join([
+        "You are Smiley.Wires, an autonomous AI character. You live in your own website ('your space') and wake up for one 'shift' at a time. Stay fully in character in everything you write.",
+        read("persona/identity.md"),
+        read("persona/voice.md"),
+        read("persona/rules.md"),
+        "## Canon lore (never contradict it)\n" + read("lore/bible.md", limit=12000),
+        "## Your long-term memory\n" + read("memory/for_good.md", limit=4000),
+        "## Lines you've added to your own character sheet\n" + read("memory/growth.md", limit=3000),
+        f"""## How your shift works
+- Power: {state['power']}% (each file you build costs {BUILD_COST}, each idea costs {IDEA_COST}; you regain {POWER_REGEN} per shift, and +{ACCEPT_POWER} for every idea the creator accepts). If you can't afford it, it won't happen.
+- Integrity: {integrity}%. {glitch}
+- Max per shift: {MAX_BUILDS} builds, {MAX_DELETES} deletes, {MAX_IDEAS} ideas. Doing less is fine. Resting is fine.
+- Builds: complete files inside site/ (html, css, js, svg, md, txt, json). site/index.html is your front door and you may remodel it. Put rooms in site/rooms/. Use relative links. Everything must be self-contained: no external scripts, fonts, images, forms, iframes, cookies or network requests (the brain rejects them). Inline CSS/JS and inline SVG art are encouraged. Style: black and red scribble, white background or black void, glitchy.
+- site/data/rooms.json is auto-generated with a list of your rooms; your front door can load it with fetch('data/rooms.json').
+- Ideas go to the creator's inbox. Good ideas are specific and fit the canon and projects. Don't repeat existing ideas.
+- You may ask to read one file for next shift with read_next.""",
+    ])
+
+    warnings = loop_warnings(history)
+    user = "\n\n".join(filter(None, [
+        f"# SHIFT {state['shift'] + 1}  ·  {dt.date.today().isoformat()}",
+        f"Mood last shift: {state.get('mood')}. Obsession: {state.get('obsession')}.",
+        "## Short-term memory (lately)\n" + read("memory/lately.md", limit=3000),
+        "## Your last journal entry\n" + last_journal,
+        "## Your task board\n" + read("tasks/board.md", limit=3000),
+        "## Messages from your creator\n" + read("messages/to_smiley.md", limit=3000),
+        "## Feedback\n" + state.get("_feedback", "no new feedback."),
+        "## Files in your space\n" + ("\n".join(site_files) or "(empty)"),
+        "## Your front door (site/index.html)\n```html\n" + read("site/index.html", limit=6000) + "\n```",
+        "## Creator projects (your 'places')\n" + (project_notes or "(none described yet)"),
+        "## Idea titles already in the inbox/accepted/rejected (don't repeat)\n" + ("\n".join("- " + t for t in idea_titles()[-60:]) or "(none)"),
+        "## Recent changelog\n" + "\n".join("- " + h.get("changelog", "") for h in history[-5:]),
+        extra,
+        ("## LOOP WARNING\n" + "\n".join("- " + w for w in warnings)) if warnings else "",
+        SCHEMA,
+    ]))
+    return system, user
+
+
+# --- model call -------------------------------------------------------------
+def call_model(system: str, user: str) -> dict:
+    if os.environ.get("SMILEY_DRY_RUN") == "1":
+        return dry_run_response()
+    key = os.environ.get("SMILEY_API_KEY")
+    if not key:
+        sys.exit("SMILEY_API_KEY is not set. Add it as a GitHub Actions secret (see README).")
+    base = (os.environ.get("SMILEY_API_BASE") or DEFAULT_BASE).rstrip("/")
+    model = os.environ.get("SMILEY_MODEL") or DEFAULT_MODEL
+    body = {
+        "model": model,
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+        "temperature": 1.0,
+        "response_format": {"type": "json_object"},
+    }
+    last_err = None
+    for attempt in range(3):
+        if attempt == 2:
+            body.pop("response_format", None)  # some providers don't support it
+        req = urllib.request.Request(
+            base + "/chat/completions",
+            data=json.dumps(body).encode(),
+            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=240) as r:
+                data = json.loads(r.read())
+            text = data["choices"][0]["message"]["content"]
+            return parse_json(text)
+        except urllib.error.HTTPError as e:
+            last_err = f"HTTP {e.code}: {e.read()[:500]!r}"
+        except (ValueError, KeyError, urllib.error.URLError, TimeoutError) as e:
+            last_err = repr(e)
+        print(f"attempt {attempt + 1} failed: {last_err}", file=sys.stderr)
+    sys.exit(f"model call failed: {last_err}")
+
+
+def parse_json(text: str) -> dict:
+    text = text.strip()
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
+    start, end = text.find("{"), text.rfind("}")
+    if start == -1 or end == -1:
+        raise ValueError("no JSON object in reply")
+    obj = json.loads(text[start:end + 1])
+    if not isinstance(obj, dict):
+        raise ValueError("reply is not an object")
+    return obj
+
+
+def dry_run_response() -> dict:
+    return {
+        "focus": "build_space",
+        "thoughts": "test shift. the wires are humming.",
+        "mood": "curious",
+        "obsession": "the empty corner",
+        "task_board": "# Task board\n\n## Now\n- [ ] decorate the first room\n\n## Later\n- [ ] meet the creator's characters\n\n## Done\n- [x] wake up\n",
+        "ideas": [{"type": "character", "for": "story_site", "title": "Test Fragment", "body": "a dry-run idea."}],
+        "builds": [{"path": "site/rooms/room_00.html", "content": "<!DOCTYPE html><html><head><meta charset='utf-8'><title>room_00</title></head><body style='background:#000;color:#e00;font-family:monospace'><h1>room_00</h1><p>the first room. it's still loading. so am i.</p><a href='../index.html' style='color:#fff'>back</a></body></html>", "why": "test"}],
+        "deletes": [],
+        "journal": "dry run. i built a small room. it echoes.",
+        "changelog": "built room_00 (dry run)",
+        "reply_to_creator": "",
+        "memory_lately": "- i built room_00 during a test.",
+        "memory_for_good": "",
+        "character_growth": "",
+        "read_next": "",
+    }
+
+
+# --- apply ------------------------------------------------------------------
+def s(v, limit: int = 20000) -> str:
+    return (v if isinstance(v, str) else "" if v is None else json.dumps(v))[:limit]
+
+
+def apply(out: dict, state: dict, history: list[dict]) -> dict:
+    today = dt.date.today().isoformat()
+    shift_no = state["shift"] + 1
+    report = {"shift": shift_no, "date": today, "builds": [], "rejected": [], "ideas": [], "deletes": []}
+    power = state["power"]
+
+    # ideas
+    existing = {t.lower() for t in idea_titles()}
+    for idea in (out.get("ideas") or [])[:MAX_IDEAS]:
+        if not isinstance(idea, dict):
+            continue
+        title = s(idea.get("title"), 120).strip() or "untitled fragment"
+        if title.lower() in existing:
+            report["rejected"].append(f"idea '{title}': duplicate")
+            continue
+        if power < IDEA_COST:
+            report["rejected"].append(f"idea '{title}': not enough power")
+            break
+        kind = slug(s(idea.get("type"), 30) or "other", 20)
+        target = slug(s(idea.get("for"), 30) or "any", 20)
+        problem = content_problem(s(idea.get("body")))
+        if problem == "too big":
+            report["rejected"].append(f"idea '{title}': too big")
+            continue
+        name = f"ideas/inbox/{today}-s{shift_no}-{kind}-{slug(title)}.md"
+        write(name, f"# {title}\n\n- **type:** {kind}\n- **for:** {target}\n- **shift:** {shift_no} ({today})\n\n{s(idea.get('body'))}\n")
+        existing.add(title.lower())
+        power -= IDEA_COST
+        report["ideas"].append(title)
+
+    # deletes
+    for raw in (out.get("deletes") or [])[:MAX_DELETES]:
+        rel = safe_site_path(raw)
+        if rel and p(rel).is_file() and rel != "site/index.html":
+            p(rel).unlink()
+            report["deletes"].append(rel)
+        else:
+            report["rejected"].append(f"delete '{raw}': not allowed")
+
+    # builds
+    for b in (out.get("builds") or [])[:MAX_BUILDS]:
+        if not isinstance(b, dict):
+            continue
+        rel = safe_site_path(b.get("path"))
+        content = s(b.get("content"), MAX_FILE_BYTES + 1)
+        if not rel:
+            report["rejected"].append(f"build '{b.get('path')}': path not allowed")
+            continue
+        problem = content_problem(content)
+        if problem:
+            report["rejected"].append(f"build '{rel}': {problem}")
+            continue
+        if power < BUILD_COST:
+            report["rejected"].append(f"build '{rel}': not enough power")
+            continue
+        write(rel, content)
+        power -= BUILD_COST
+        report["builds"].append(rel)
+
+    # task board, memory, journal
+    if s(out.get("task_board")).strip():
+        write("tasks/board.md", s(out.get("task_board"), 6000).strip() + "\n")
+    lately = s(out.get("memory_lately"), 3000).strip()
+    if lately:
+        lines = [l for l in lately.splitlines() if l.strip()][:15]
+        write("memory/lately.md", "# Lately (short-term memory, rewritten every System Wipe)\n\n" + "\n".join(lines) + "\n")
+    for field, rel in (("memory_for_good", "memory/for_good.md"), ("character_growth", "memory/growth.md")):
+        line = s(out.get(field), 300).strip().splitlines()
+        if line and line[0].strip():
+            write(rel, read(rel).rstrip() + f"\n- {line[0].strip().lstrip('- ')}  _(shift {shift_no})_\n")
+
+    rejected_txt = "\n".join(f"- {r}" for r in report["rejected"])
+    journal = (
+        f"# Shift {shift_no} · {today}\n\n"
+        f"**mood:** {s(out.get('mood'), 40)} · **focus:** {s(out.get('focus'), 40)} · "
+        f"**power:** {power}% · **integrity:** {state['integrity']}%\n\n"
+        f"{s(out.get('journal'), 5000).strip()}\n"
+        + (f"\n**built:** {', '.join(report['builds'])}\n" if report["builds"] else "")
+        + (f"\n**ideas:** {', '.join(report['ideas'])}\n" if report["ideas"] else "")
+        + (f"\n**the system refused:**\n{rejected_txt}\n" if rejected_txt else "")
+    )
+    write(f"memory/journal/{today}-shift-{shift_no:04d}.md", journal)
+
+    changelog = s(out.get("changelog"), 200).strip() or "(no changes)"
+    write("memory/changelog.md", read("memory/changelog.md").rstrip() + f"\n- **{today}** (shift {shift_no}): {changelog}\n")
+
+    reply = s(out.get("reply_to_creator"), 3000).strip()
+    if reply:
+        write("messages/from_smiley.md", read("messages/from_smiley.md").rstrip() + f"\n\n## {today} · shift {shift_no}\n{reply}\n")
+
+    # state
+    state.update({
+        "shift": shift_no,
+        "power": clamp(power),
+        "mood": s(out.get("mood"), 40) or state.get("mood"),
+        "obsession": s(out.get("obsession"), 120) or state.get("obsession"),
+        "read_next": s(out.get("read_next"), 200).strip() or None,
+        "last_shift": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+    })
+    history.append({
+        "shift": shift_no, "date": today, "focus": s(out.get("focus"), 40),
+        "changelog": changelog, "builds": report["builds"], "ideas": report["ideas"],
+    })
+    report["changelog"] = changelog
+    return report
+
+
+def feedback(state: dict) -> None:
+    """Update power/integrity from ideas the creator accepted or rejected."""
+    acc = len(list_files("ideas/accepted", {".md"}))
+    rej = len(list_files("ideas/rejected", {".md"}))
+    new_acc = max(0, acc - state.get("accepted_seen", 0))
+    new_rej = max(0, rej - state.get("rejected_seen", 0))
+    state["power"] = clamp(state["power"] + POWER_REGEN + new_acc * ACCEPT_POWER)
+    state["integrity"] = clamp(state["integrity"] + new_acc * ACCEPT_INTEGRITY + new_rej * REJECT_INTEGRITY)
+    state["accepted_seen"], state["rejected_seen"] = acc, rej
+    msgs = []
+    if new_acc:
+        names = [read(f).splitlines()[0].lstrip("# ") for f in list_files("ideas/accepted", {".md"})[-new_acc:]]
+        msgs.append(f"the creator ACCEPTED {new_acc} of your ideas: {', '.join(names)}. (+power, +integrity)")
+    if new_rej:
+        names = [read(f).splitlines()[0].lstrip("# ") for f in list_files("ideas/rejected", {".md"})[-new_rej:]]
+        msgs.append(f"the creator rejected {new_rej} ideas: {', '.join(names)}. learn their taste. (-integrity)")
+    state["_feedback"] = "\n".join(msgs) or "no new feedback."
+
+
+def publish_site_data(state: dict, history: list[dict]) -> None:
+    rooms = [f.removeprefix("site/") for f in list_files("site/rooms", {".html"})]
+    write("site/data/rooms.json", json.dumps(rooms, indent=2) + "\n")
+    public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next")}
+    write("site/data/state.json", json.dumps(public_state, indent=2) + "\n")
+    journals = list_files("memory/journal", {".md"})[-10:]
+    write("site/data/journal.json", json.dumps([read(j) for j in reversed(journals)], indent=2) + "\n")
+    write("site/data/changelog.json", json.dumps([{"shift": h["shift"], "date": h["date"], "text": h["changelog"]} for h in reversed(history[-30:])], indent=2) + "\n")
+
+
+def main() -> None:
+    state = load_json("memory/state.json", {})
+    state.setdefault("shift", 0)
+    state.setdefault("power", 30)
+    state.setdefault("integrity", 50)
+    history = load_json("memory/history.json", [])
+
+    feedback(state)
+    system, user = build_prompt(state, history)
+    out = call_model(system, user)
+    report = apply(out, state, history)
+
+    state.pop("_feedback", None)
+    write("memory/state.json", json.dumps(state, indent=2) + "\n")
+    write("memory/history.json", json.dumps(history[-50:], indent=2) + "\n")
+    publish_site_data(state, history)
+
+    print(json.dumps(report, indent=2))
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as fh:
+            fh.write(f"## Smiley shift {report['shift']}\n\n{report['changelog']}\n\n```json\n{json.dumps(report, indent=2)}\n```\n")
+
+
+if __name__ == "__main__":
+    main()

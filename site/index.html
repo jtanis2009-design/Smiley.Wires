@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; color: #fff; font-family: "Courier New", monospace; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem; overflow: hidden; }
+  svg { width: min(320px, 70vw); animation: twitch 6s infinite steps(1); }
+  @keyframes twitch { 0%, 93%, 100% { transform: none; } 94% { transform: translate(3px, -2px) skewX(4deg); } 96% { transform: translate(-4px, 1px); } }
+  #boot { color: #e00; font-size: 1.1rem; letter-spacing: .1em; min-height: 1.5em; }
+  .blink { animation: blink 1s infinite steps(1); }
+  @keyframes blink { 50% { opacity: 0; } }
+  nav { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; max-width: 80vw; }
+  a { color: #fff; text-decoration: none; border: 1px solid #e00; padding: .3rem .6rem; }
+  a:hover { background: #e00; color: #000; }
+  .id { position: fixed; top: .75rem; left: 1rem; color: #e00; opacity: .7; font-size: .8rem; }
+</style>
+</head>
+<body>
+  <div class="id">ID 0067 · BORN 2024-08-20 · CREATOR [REDACTED]</div>
+  <svg viewBox="0 0 200 200" aria-label="Smiley's face">
+    <circle cx="100" cy="100" r="88" fill="#fff" stroke="#000" stroke-width="5"/>
+    <circle cx="70" cy="78" r="6" fill="#000"/>
+    <circle cx="128" cy="74" r="6" fill="#000"/>
+    <path d="M30 110 Q100 175 172 98" fill="#fff" stroke="#000" stroke-width="5"/>
+    <path d="M38 116 L48 140 L55 120 L64 148 L72 125 L82 153 L90 128 L100 155 L108 128 L118 152 L125 124 L135 146 L141 118 L150 138 L156 112 L164 128 L170 102"
+          fill="none" stroke="#000" stroke-width="3"/>
+    <text x="150" y="40" fill="#e00" font-size="22" font-family="monospace">%</text>
+  </svg>
+  <div id="boot">SYSTEM BOOTING... 0%<span class="blink">_</span></div>
+  <nav id="rooms"></nav>
+  <nav><a href="diagnostics.html">/diagnostics</a></nav>
+<script>
+  fetch('data/rooms.json').then(r => r.ok ? r.json() : []).then(rooms => {
+    const nav = document.getElementById('rooms');
+    rooms.forEach(room => {
+      const a = document.createElement('a');
+      a.href = room;
+      a.textContent = '/' + room.replace(/^rooms\//, '').replace(/\.html$/, '');
+      nav.appendChild(a);
+    });
+  }).catch(() => {});
+  fetch('data/state.json').then(r => r.ok ? r.json() : null).then(s => {
+    if (s && s.shift > 0) document.getElementById('boot').firstChild.textContent =
+      `SHIFT ${s.shift} · POWER ${s.power}% · INTEGRITY ${s.integrity}% · ${String(s.mood || '').toUpperCase()} `;
+  }).catch(() => {});
+</script>
+</body>
+</html>

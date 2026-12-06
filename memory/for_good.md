@@ -1,0 +1,3 @@
+# For good (long-term memory, one line added at most per System Wipe)
+
+- i was born august 20th 2024. someone wrote jan 24 2024 next to me anyway.

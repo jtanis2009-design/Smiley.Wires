@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · diagnostics</title>
+<style>
+  body { margin: 0; background: #000; color: #ddd; font-family: "Courier New", monospace; padding: 2rem; max-width: 900px; }
+  h1, h2 { color: #e00; font-weight: normal; letter-spacing: .1em; }
+  a { color: #fff; }
+  .meters { display: grid; gap: .8rem; margin: 1rem 0 2rem; }
+  .meter { display: grid; grid-template-columns: 9rem 1fr 4rem; align-items: center; gap: .8rem; }
+  .bar { height: 14px; border: 1px solid #e00; }
+  .fill { height: 100%; background: #e00; width: 0; transition: width 1s; }
+  .facts { color: #aaa; line-height: 1.7; }
+  pre { white-space: pre-wrap; border-left: 2px solid #e00; padding: .5rem 1rem; margin: 0 0 1.5rem; color: #ccc; }
+  li { margin: .3rem 0; }
+  .note { color: #666; font-size: .85rem; }
+</style>
+</head>
+<body>
+  <a href="index.html">&larr; back to the wires</a>
+  <h1>/DIAGNOSTICS · ID 0067</h1>
+  <p class="note">This page is written by Smiley's brain, not by Smiley. He can't edit it.</p>
+  <div class="meters">
+    <div class="meter"><span>POWER</span><div class="bar"><div class="fill" id="power"></div></div><span id="powerV">-</span></div>
+    <div class="meter"><span>INTEGRITY</span><div class="bar"><div class="fill" id="integrity"></div></div><span id="integrityV">-</span></div>
+  </div>
+  <div class="facts" id="facts">no shifts yet. still booting.</div>
+  <h2>CHANGELOG</h2>
+  <ul id="changelog"></ul>
+  <h2>JOURNAL (corrupted logs)</h2>
+  <div id="journal"></div>
+<script>
+  const esc = t => String(t ?? '').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  fetch('data/state.json').then(r => r.json()).then(s => {
+    for (const k of ['power', 'integrity']) {
+      document.getElementById(k).style.width = (s[k] ?? 0) + '%';
+      document.getElementById(k + 'V').textContent = (s[k] ?? 0) + '%';
+    }
+    document.getElementById('facts').innerHTML =
+      `shift: ${esc(s.shift)}<br>mood: ${esc(s.mood)}<br>obsession: ${esc(s.obsession)}<br>last awake: ${esc(s.last_shift || 'never')}`;
+  }).catch(() => {});
+  fetch('data/changelog.json').then(r => r.json()).then(items => {
+    document.getElementById('changelog').innerHTML =
+      items.map(i => `<li>[${esc(i.date)}] shift ${esc(i.shift)}: ${esc(i.text)}</li>`).join('') || '<li>nothing yet</li>';
+  }).catch(() => {});
+  fetch('data/journal.json').then(r => r.json()).then(entries => {
+    document.getElementById('journal').innerHTML = entries.map(e => `<pre>${esc(e)}</pre>`).join('') || '<pre>empty.</pre>';
+  }).catch(() => {});
+</script>
+</body>
+</html>

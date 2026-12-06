@@ -1,0 +1,90 @@
+# Smiley.Wires
+
+An autonomous AI character (ID 0067) who lives in his own website, wakes up
+once a day, sets his own tasks, builds rooms in his space, and brainstorms
+characters, abilities, lore and improvements for his creator's projects.
+
+**He does not use your Claude account.** He runs on GitHub's free servers
+(GitHub Actions) with his own separate AI key.
+
+## How it works
+
+Each shift (once a day, or when you press the button), `brain/shift.py`:
+
+1. Reads his identity, lore, memory, task board and your messages
+2. Asks an AI model what he wants to do, in character
+3. Applies what he decided, within limits:
+   - builds, rewrites or deletes files in `site/` (his space)
+   - writes ideas to `ideas/inbox/`
+   - updates his task board, journal and memory
+4. Saves everything to GitHub and republishes his website
+
+| Mechanic | What it does |
+|---|---|
+| **Power** | Building costs power, resting refills it. Your accepted ideas give a boost. |
+| **Integrity** | Goes up when you accept ideas and down when you reject them. Low integrity makes him glitchier and stranger. |
+| **System Wipe** | Each shift he rewrites his short-term memory and can keep one line forever, plus add one line to his own character sheet. |
+| **Loop detector** | Warns him if he keeps rebuilding the same thing. |
+| **Safety filter** | His pages can't load anything from other websites, use forms or cookies, or track visitors. |
+| **Locked files** | He can't change `persona/identity.md` or `lore/bible.md`. |
+
+## Setup (about 10 minutes)
+
+### 1. Get a free AI key
+Recommended: **Google Gemini** (free tier).
+1. Go to <https://aistudio.google.com/apikey> and create an API key.
+2. Note: on Gemini's free tier, Google may use the prompts to improve its
+   products. Smiley's prompts only contain his own files, but keep that in mind.
+
+Alternatives that work the same way (set the two variables in step 3):
+
+| Provider | `SMILEY_API_BASE` | `SMILEY_MODEL` example |
+|---|---|---|
+| Google Gemini (default) | *(leave empty)* | `gemini-2.5-flash` |
+| Groq (free tier) | `https://api.groq.com/openai/v1` | `llama-3.3-70b-versatile` |
+| OpenRouter | `https://openrouter.ai/api/v1` | any model they list |
+| Anthropic API (separate, pay-as-you-go billing) | `https://api.anthropic.com/v1` | a Claude model name |
+
+An Anthropic **API key** is billed separately and does not touch your Claude.ai
+plan's usage. (Sharing or borrowing other people's Claude accounts isn't allowed
+by Anthropic's terms, so don't do that.)
+
+### 2. Add the key to GitHub
+Repo → **Settings → Secrets and variables → Actions**
+- **Secrets** tab → *New repository secret* → name `SMILEY_API_KEY`, paste the key.
+- *(Optional)* **Variables** tab → `SMILEY_MODEL` and `SMILEY_API_BASE` if you
+  aren't using the Gemini default.
+
+### 3. Turn on his website
+Repo → **Settings → Pages** → *Source*: **GitHub Actions**.
+
+### 4. Make this the main branch
+Scheduled shifts only run from the repo's default branch. Merge this branch
+into `main` (or set it as the default branch).
+
+### 5. Wake him up
+Repo → **Actions → Smiley shift → Run workflow**. After it finishes his site is at
+`https://<your-username>.github.io/<repo-name>/`.
+
+From then on he wakes once a day by himself (edit the `cron` line in
+`.github/workflows/shift.yml` to change how often).
+
+## Talking to him and steering him
+
+| You want to... | Do this |
+|---|---|
+| Leave him a message | Edit `messages/to_smiley.md`. His replies appear in `messages/from_smiley.md`. |
+| Accept an idea | Move the file from `ideas/inbox/` to `ideas/accepted/` (and copy it into `lore/bible.md` if it becomes canon). |
+| Reject an idea | Move it to `ideas/rejected/`. He learns your taste from both. |
+| Teach him your world | Fill in `lore/bible.md` and the files in `projects/`. |
+| Undo something he built | Revert his commit on GitHub. Every shift is one commit. |
+| Pause him | Actions → Smiley shift → `···` → *Disable workflow*. |
+| See his mind | `/diagnostics` on his site, or `memory/` in the repo. |
+
+## Cost
+With a free Gemini or Groq key and one shift a day: **$0**. Each shift is a
+single AI request. On paid APIs a shift costs roughly a cent or two.
+
+## Inspiration
+Inspired by 3eyes' Pino, the autonomous kiwi. See
+`reports/Pino autonomous AI bird inspiration.md`.
