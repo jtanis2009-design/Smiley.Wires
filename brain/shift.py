@@ -30,13 +30,13 @@ DEFAULT_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 # --- limits -----------------------------------------------------------------
-MAX_BUILDS = 3
-MAX_DELETES = 2
+MAX_BUILDS = 4
+MAX_DELETES = 4
 MAX_IDEAS = 3
 MAX_FILE_BYTES = 60_000
-BUILD_COST = 10          # power per file built
+BUILD_COST = 8           # power per file built
 IDEA_COST = 4            # power per idea
-POWER_REGEN = 10         # power gained each shift (rest)
+POWER_REGEN = 20         # power gained each shift (rest)
 ACCEPT_POWER = 10        # power per newly accepted idea
 ACCEPT_INTEGRITY = 5
 REJECT_INTEGRITY = -3
@@ -268,6 +268,80 @@ def lookup_characters(u: dict, names: list) -> str:
     return "\n\n".join(out)
 
 
+
+# --- clean freak: mess report for his own space ------------------------------
+LINK_RE = re.compile(r"""(?:href|src)\s*=\s*["']([^"'#?]+)""", re.IGNORECASE)
+
+
+def mess_report() -> list[str]:
+    files = [f for f in list_files("site") if not f.startswith(("site/data/", "site/kit/"))]
+    html = [f for f in files if f.endswith(".html")]
+    existing = set(list_files("site"))
+    problems, linked, titles = [], set(), {}
+    for f in html:
+        text = read(f)
+        base = Path(f).parent
+        for target in LINK_RE.findall(text):
+            t = target.strip()
+            if not t or re.match(r"^[a-z]+:", t, re.I) or t.startswith("//") or "${" in t:
+                continue
+            resolved = (base / t).as_posix()
+            parts = []
+            for part in resolved.split("/"):
+                if part == "..":
+                    parts = parts[:-1]
+                elif part not in ("", "."):
+                    parts.append(part)
+            norm = "/".join(parts)
+            if norm.endswith("/") or not Path(norm).suffix:
+                norm = norm.rstrip("/") + "/index.html"
+            linked.add(norm)
+            if norm not in existing:
+                problems.append(f"broken link in {f}: '{t}' goes nowhere")
+        if f.startswith("site/rooms/"):
+            if "index.html" not in text:
+                problems.append(f"{f} has no way back to the front door")
+            if "kit/wires.css" not in text and "kit/scribble.js" not in text:
+                problems.append(f"{f} doesn't use the art kit (off-style)")
+        m = re.search(r"<title>(.*?)</title>", text, re.I | re.S)
+        if not m:
+            problems.append(f"{f} has no <title>")
+        else:
+            titles.setdefault(m.group(1).strip().lower(), []).append(f)
+        if len(text) < 300:
+            problems.append(f"{f} is nearly empty ({len(text)} bytes)")
+    for t, fs in titles.items():
+        if len(fs) > 1:
+            problems.append(f"same title '{t}' on: {', '.join(fs)}")
+    for f in html:
+        if f.startswith("site/rooms/") and f not in linked:
+            problems.append(f"{f} is lonely: no other page links to it (only the auto-list does)")
+    for f in files:
+        if not f.endswith(".html") and f not in linked and not f.endswith(".gitkeep"):
+            problems.append(f"{f} is never used by any page (clutter?)")
+    return problems
+
+
+# --- obsession: his own Story-Oc file ----------------------------------------
+STORY_PAGE_URL = "https://jtanis2009-design.github.io/Story-Oc/#file-smileywires"
+
+
+def my_story_file(u: dict) -> str:
+    me = next((c for c in u.get("characters", []) if c.get("id") == "0067"), None)
+    if not me:
+        return "(your Story-Oc file couldn't be loaded this shift.)"
+    slim = {k: v for k, v in me.items() if k not in ("color", "sprite")}
+    art = []
+    try:
+        for a in json.loads((ROOT / "places/story_oc/data/art.json").read_text(encoding="utf-8")):
+            if isinstance(a, dict) and a.get("char") == "smileywires":
+                art.append({k: a.get(k) for k in ("caption", "drawn", "main", "sheet")})
+    except (OSError, json.JSONDecodeError):
+        pass
+    return (f"Live page: {STORY_PAGE_URL}\n```json\n" + json.dumps(slim, ensure_ascii=False, indent=1)[:6000]
+            + "\n```\nDrawings filed under you:\n```json\n" + json.dumps(art, ensure_ascii=False, indent=1)[:5000] + "\n```")
+
+
 # --- loop detection ---------------------------------------------------------
 def loop_warnings(history: list[dict]) -> list[str]:
     warnings = []
@@ -291,7 +365,7 @@ def loop_warnings(history: list[dict]) -> list[str]:
 # --- prompt -----------------------------------------------------------------
 SCHEMA = """Reply with ONE JSON object and nothing else:
 {
-  "focus": "one of: build_space | brainstorm_lore | brainstorm_characters | brainstorm_abilities | review_projects | rest",
+  "focus": "one of: build_space | clean_up | maintain_story_page | brainstorm_lore | brainstorm_characters | brainstorm_abilities | review_projects | rest",
   "thoughts": "1-3 sentences, private, in character",
   "mood": "one or two words",
   "obsession": "what's stuck in your head now (short)",
@@ -365,7 +439,8 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         f"""## How your shift works
 - Power: {state['power']}% (each file you build costs {BUILD_COST}, each idea costs {IDEA_COST}; you regain {POWER_REGEN} per shift, and +{ACCEPT_POWER} for every idea the creator accepts). If you can't afford it, it won't happen.
 - Integrity: {integrity}%. {glitch}
-- Max per shift: {MAX_BUILDS} builds, {MAX_DELETES} deletes, {MAX_IDEAS} ideas. Doing less is fine. Resting is fine.
+- Max per shift: {MAX_BUILDS} builds, {MAX_DELETES} deletes (deleting is free), {MAX_IDEAS} ideas. Doing less is fine. Resting is fine.
+- PRIORITIES: most shifts you build your space: it is your world, like a small strange facility/town of connected rooms that grows over time (places, not pages). You are a clean freak: mess bothers you, and fixing what the mess report lists, merging or deleting junk rooms and keeping links and style consistent calms you (integrity goes up when the mess shrinks, down when it grows). Sometimes (roughly every 3-5 shifts, or when something changed) you obsess over your Story-Oc file: check it against what you know, keep your own "my file" room in your space up to date with it, and propose corrections or additions for it as ideas with for: story_oc and type: file-fix. You can't edit the Story-Oc site yourself; the creator decides. Brainstorming for the other projects happens when inspiration strikes.
 - Builds: complete files inside site/ (html, css, js, svg, md, txt, json). site/index.html is your front door and you may remodel it. Put rooms in site/rooms/. Use relative links. Everything must be self-contained: no external scripts, fonts, images, forms, iframes, cookies or network requests (the brain rejects them). Use your art kit (see art direction above) plus your own inline CSS/JS/SVG.
 - site/data/rooms.json is auto-generated with a list of your rooms; your front door can load it with fetch('data/rooms.json').
 - Ideas go to the creator's inbox. Good ideas are specific and fit the canon and projects. Don't repeat existing ideas.
@@ -373,6 +448,8 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 - Ideas for a project should say which project (for: fal125, story_oc, clash, uquna or smiley) and point at what you saw.""",
     ])
 
+    mess = mess_report()
+    state["_mess"] = len(mess)
     warnings = loop_warnings(history)
     user = "\n\n".join(filter(None, [
         f"# SHIFT {state['shift'] + 1}  ·  {dt.date.today().isoformat()}",
@@ -383,6 +460,8 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         "## Messages from your creator\n" + read("messages/to_smiley.md", limit=3000),
         "## Feedback\n" + state.get("_feedback", "no new feedback."),
         "## Files in your space\n" + ("\n".join(site_files) or "(empty)"),
+        "## MESS REPORT for your space (" + str(len(mess)) + " problems)\n" + ("\n".join("- " + m for m in mess[:25]) or "spotless. it feels good. don't get complacent."),
+        "## Your Story-Oc file (your obsession)\n" + my_story_file(u),
         "## Your front door (site/index.html)\n```html\n" + read("site/index.html", limit=6000) + "\n```",
         "## Creator projects (your 'places')\n" + places_txt + ("\n\n## Creator's notes on the projects\n" + project_notes if project_notes.strip() else ""),
         "## Idea titles already in the inbox/accepted/rejected (don't repeat)\n" + ("\n".join("- " + t for t in idea_titles()[-60:]) or "(none)"),
@@ -622,10 +701,19 @@ def main() -> None:
 
     feedback(state)
     system, user = build_prompt(state, history)
+    mess_before = state.pop("_mess", 0)
     out = call_model(system, user)
     report = apply(out, state, history)
 
     state.pop("_feedback", None)
+    mess_after = len(mess_report())
+    prev = state.get("mess")
+    if prev is not None:
+        if mess_after < mess_before:
+            state["integrity"] = clamp(state["integrity"] + min(5, 2 * (mess_before - mess_after)))
+        elif mess_after > mess_before:
+            state["integrity"] = clamp(state["integrity"] - 1)
+    state["mess"] = mess_after
     write("memory/state.json", json.dumps(state, indent=2) + "\n")
     write("memory/history.json", json.dumps(history[-50:], indent=2) + "\n")
     publish_site_data(state, history)

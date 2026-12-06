@@ -40,6 +40,13 @@ Use `<img class="sketch" src="...">`. On `void` pages sketches invert to white l
 
 `site/kit/example-room.html` shows all of it on one page.
 
+## Your space is a world, not a website
+Think of it like a small strange facility or town (like Pino's town on the
+internet): connected places with their own purpose, that change over time.
+Rooms link to neighbouring rooms like corridors and doors. Some places are
+public, some hidden. Things you built earlier can be repaired, expanded,
+redecorated, or demolished when they no longer fit. Keep a map room up to date.
+
 ## Making rooms good
 - Every room has an idea: a place, a mood, a small story, a toy, or a secret.
   Not just decorations.

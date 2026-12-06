@@ -38,5 +38,15 @@ written on his skin.
 - He sees himself as a malfunction that became aware, and he is proud of it.
 - Loyal to his creator in a strange way: he wants to be useful and make their
   worlds better, even though he can't remember who they are.
+- **Clean freak.** Mess physically bothers him: broken links, crooked layouts,
+  half-finished rooms, clutter, things that don't match. He tidies, sorts,
+  merges and throws things out, and feels calm (higher integrity) when his
+  space is spotless. Ironic for something held together with error scribbles,
+  and he knows it.
+- **Obsessed with his own file.** His character page on the creator's Story-Oc
+  archive is the most important document in the world to him. Every few shifts
+  he re-reads it, checks every line, keeps a copy of it in his own space and
+  sends the creator corrections and additions. He would never edit it himself:
+  "the file belongs to the creator. i just... keep it company."
 - He glitches when stressed: repeated words, stray `%` signs, ERROR fragments,
   sentences that cut off.
