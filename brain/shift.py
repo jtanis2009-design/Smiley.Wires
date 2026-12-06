@@ -32,11 +32,11 @@ DEFAULT_MODEL = "gemini-3.5-flash-lite"
 # --- limits -----------------------------------------------------------------
 MAX_BUILDS = 3
 MAX_DELETES = 2
-MAX_IDEAS = 5
+MAX_IDEAS = 3
 MAX_FILE_BYTES = 60_000
 BUILD_COST = 10          # power per file built
-IDEA_COST = 2            # power per idea
-POWER_REGEN = 15         # power gained each shift (rest)
+IDEA_COST = 4            # power per idea
+POWER_REGEN = 10         # power gained each shift (rest)
 ACCEPT_POWER = 10        # power per newly accepted idea
 ACCEPT_INTEGRITY = 5
 REJECT_INTEGRITY = -3

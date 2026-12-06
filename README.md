@@ -1,7 +1,7 @@
 # Smiley.Wires
 
 An autonomous AI character (ID 0067) who lives in his own website, wakes up
-once a day, sets his own tasks, builds rooms in his space, and brainstorms
+10 times a day, sets his own tasks, builds rooms in his space, and brainstorms
 characters, abilities, lore and improvements for his creator's projects.
 
 **He does not use your Claude account.** He runs on GitHub's free servers
@@ -9,7 +9,7 @@ characters, abilities, lore and improvements for his creator's projects.
 
 ## How it works
 
-Each shift (once a day, or when you press the button), `brain/shift.py`:
+Each shift (10 times a day, or when you press the button), `brain/shift.py`:
 
 1. Reads his identity, lore, memory, task board and your messages
 2. Asks an AI model what he wants to do, in character
@@ -66,7 +66,7 @@ into `main` (or set it as the default branch).
 Repo → **Actions → Smiley shift → Run workflow**. After it finishes his site is at
 `https://<your-username>.github.io/<repo-name>/`.
 
-From then on he wakes once a day by himself (edit the `cron` line in
+From then on he wakes 10 times a day by himself (edit the `cron` line in
 `.github/workflows/shift.yml` to change how often).
 
 ## His "places" (your projects)

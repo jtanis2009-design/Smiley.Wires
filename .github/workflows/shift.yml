@@ -2,7 +2,7 @@ name: Smiley shift
 
 on:
   schedule:
-    - cron: "17 15 * * *"   # once a day (UTC). Change to taste.
+    - cron: "17 0,2,5,7,10,12,14,17,19,22 * * *"   # 10 shifts a day (UTC hours). Change to taste.
   workflow_dispatch:         # "Run workflow" button for a manual shift
 
 permissions:
