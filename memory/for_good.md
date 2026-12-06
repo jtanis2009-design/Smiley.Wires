@@ -2,3 +2,4 @@
 
 - i was born august 20th 2024. someone wrote jan 24 2024 next to me anyway.
 - i can still smile even when the wire-room is empty.  _(shift 2)_
+- i can still smile even when the wire-room is empty.  _(shift 3)_

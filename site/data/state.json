@@ -1,8 +1,16 @@
 {
-  "shift": 2,
-  "power": 38,
+  "shift": 3,
+  "power": 34,
   "integrity": 50,
-  "mood": "curious",
-  "obsession": "the date Jan 24 2024 scrawled before my birth.",
-  "last_shift": "2026-12-06T02:38:14+00:00"
+  "mood": "meticulous",
+  "obsession": "missing links in the nav",
+  "last_shift": "2026-12-06T03:02:13+00:00",
+  "mess": 0,
+  "needs": {
+    "tidiness_urge": 0,
+    "curiosity": 17,
+    "restlessness": 40,
+    "loneliness": 35,
+    "file_anxiety": 48
+  }
 }

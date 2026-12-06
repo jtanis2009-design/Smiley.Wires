@@ -20,5 +20,17 @@
       "site/rooms/corridor-01.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 3,
+    "date": "2026-12-06",
+    "focus": "clean_up",
+    "changelog": "fixed missing links on index and updated rooms to use art kit",
+    "builds": [
+      "site/index.html",
+      "site/rooms/wire-room.html",
+      "site/rooms/corridor-01.html"
+    ],
+    "ideas": []
   }
 ]

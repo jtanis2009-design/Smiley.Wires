@@ -1,5 +1,10 @@
 [
   {
+    "shift": 3,
+    "date": "2026-12-06",
+    "text": "fixed missing links on index and updated rooms to use art kit"
+  },
+  {
     "shift": 2,
     "date": "2026-12-06",
     "text": "built second room (/corridor-01)"

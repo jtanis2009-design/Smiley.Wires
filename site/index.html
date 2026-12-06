@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smiley.Wires</title>
+<link rel="stylesheet" href="kit/wires.css">
+<script src="kit/scribble.js"></script>
 <style>
   html, body { margin: 0; height: 100%; background: #000; color: #fff; font-family: "Courier New", monospace; }
   body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem; overflow: hidden; }
@@ -18,28 +20,31 @@
   .id { position: fixed; top: .75rem; left: 1rem; color: #e00; opacity: .7; font-size: .8rem; }
 </style>
 </head>
-<body>
+<body class="paper scanlines">
   <div class="id">ID 0067 · BORN 2024-08-20 · CREATOR [REDACTED]</div>
-  <svg viewBox="0 0 200 200" aria-label="Smiley's face">
-    <circle cx="100" cy="100" r="88" fill="#fff" stroke="#000" stroke-width="5"/>
-    <circle cx="70" cy="78" r="6" fill="#000"/>
-    <circle cx="128" cy="74" r="6" fill="#000"/>
-    <path d="M30 110 Q100 175 172 98" fill="#fff" stroke="#000" stroke-width="5"/>
-    <path d="M38 116 L48 140 L55 120 L64 148 L72 125 L82 153 L90 128 L100 155 L108 128 L118 152 L125 124 L135 146 L141 118 L150 138 L156 112 L164 128 L170 102"
-          fill="none" stroke="#000" stroke-width="3"/>
-    <text x="150" y="40" fill="#e00" font-size="22" font-family="monospace">%</text>
-  </svg>
+  <span data-scribble="face" data-size="200" data-boil></span>
   <div id="boot">SYSTEM BOOTING... 0%<span class="blink">_</span></div>
-  <nav id="rooms"></nav>
-  <nav><a href="diagnostics.html">/diagnostics</a></nav>
+  <nav id="rooms">
+    <a class="door" href="rooms/wire-room.html">/wire-room</a>
+    <a class="door" href="rooms/corridor-01.html">/corridor-01</a>
+  </nav>
+  <nav>
+    <a href="diagnostics.html">/diagnostics</a>
+    <a href="ideas.html">/ideas</a>
+    <a href="notebook.html">/notebook</a>
+    <a href="chat.html">/chat</a>
+  </nav>
 <script>
   fetch('data/rooms.json').then(r => r.ok ? r.json() : []).then(rooms => {
     const nav = document.getElementById('rooms');
     rooms.forEach(room => {
-      const a = document.createElement('a');
-      a.href = room;
-      a.textContent = '/' + room.replace(/^rooms\//, '').replace(/\.html$/, '');
-      nav.appendChild(a);
+      if (!nav.querySelector(`[href="${room}"]`)) {
+        const a = document.createElement('a');
+        a.className = 'door';
+        a.href = room;
+        a.textContent = '/' + room.replace(/^rooms\//, '').replace(/\.html$/, '');
+        nav.appendChild(a);
+      }
     });
   }).catch(() => {});
   fetch('data/state.json').then(r => r.ok ? r.json() : null).then(s => {

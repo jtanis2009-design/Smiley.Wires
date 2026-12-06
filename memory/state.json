@@ -1,25 +1,27 @@
 {
-  "shift": 2,
-  "power": 38,
+  "shift": 3,
+  "power": 34,
   "integrity": 50,
-  "mood": "curious",
-  "obsession": "the date Jan 24 2024 scrawled before my birth.",
+  "mood": "meticulous",
+  "obsession": "missing links in the nav",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-06T02:38:14+00:00",
+  "last_shift": "2026-12-06T03:02:13+00:00",
   "pending": {
-    "read": "places/fal125/docs/BOSS_PROMPTS.txt",
-    "lookups": [
-      "smileywires",
-      "glitch",
-      "uquna"
-    ],
-    "searches": [
-      {
-        "place": "fal125",
-        "query": "Power Outage"
-      }
-    ]
-  }
+    "read": "places/fal125/docs/ROADMAP.txt",
+    "lookups": [],
+    "searches": []
+  },
+  "unlocked_seen": [],
+  "mess": 0,
+  "needs": {
+    "tidiness_urge": 0,
+    "curiosity": 17,
+    "restlessness": 40,
+    "loneliness": 35,
+    "file_anxiety": 48
+  },
+  "msg_hash": "60689478c307",
+  "story_hash": "f8374c4723c2"
 }

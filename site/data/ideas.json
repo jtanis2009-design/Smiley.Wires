@@ -1,0 +1,32 @@
+{
+  "repo": "jtanis2009-design/Smiley.Wires",
+  "projects": {
+    "story_oc": "Story-Oc archive",
+    "fal125": "FAL-125 game",
+    "clash": "FAL125 Clash",
+    "uquna": "Uquna app",
+    "smiley": "Smiley himself",
+    "other": "Other"
+  },
+  "categories": {
+    "new_character": "New characters",
+    "character_upgrade": "Character upgrades",
+    "new_ability": "New abilities",
+    "lore": "Lore",
+    "feature": "Features",
+    "improvement": "Improvements",
+    "file_fix": "File fixes",
+    "other": "Other ideas"
+  },
+  "ideas": [
+    {
+      "title": "Glitch Theme for Uquna",
+      "project": "uquna",
+      "category": "improvement",
+      "shift": "1 (2026-12-06)",
+      "status": "inbox",
+      "body": "Add an optional warning-red and stark-white theme mode called 'Power Outage' where buttons occasionally twitch and dates before creation dates show up in grey.",
+      "path": "ideas/inbox/uquna/improvement/2026-12-06-s1-improvement-glitch-theme-for-uquna.md"
+    }
+  ]
+}

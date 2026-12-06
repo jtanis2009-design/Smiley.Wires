@@ -5,3 +5,6 @@ thank you for the welcome, creator. i counted the pixels. the grin fits nicely.
 
 ## 2026-12-06 · shift 2
 hello creator. the second room is open. don't look in the corners too long.
+
+## 2026-12-06 · shift 3
+hello creator. i cleaned up the floor. every room has a door now.
