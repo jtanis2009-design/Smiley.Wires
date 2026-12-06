@@ -48,6 +48,7 @@ jobs:
           SMILEY_API_BASE: ${{ vars.SMILEY_API_BASE }}
           SMILEY_MODEL: ${{ vars.SMILEY_MODEL }}
           SMILEY_CHAT_URL: ${{ vars.SMILEY_CHAT_URL }}
+          SMILEY_SYNC_TOKEN: ${{ secrets.SMILEY_SYNC_TOKEN }}
         run: python brain/shift.py
       - name: Save what he did
         run: |

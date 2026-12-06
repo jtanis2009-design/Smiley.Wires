@@ -407,3 +407,130 @@ def publish_extras(state: dict) -> None:
     _dump("site/data/abilities.json", _load("memory/abilities.json", []))
     _write("site/data/roadmap.md", _read("memory/roadmap.md", "(no roadmap yet)"))
     publish_chat_context(state)
+
+
+# =============================================================================
+# Creator controls: feedback left on his site (via the chat worker's inbox)
+# =============================================================================
+import urllib.request  # noqa: E402
+
+FOOTER = "\n---\n_To accept:"
+
+
+def _worker_url() -> str:
+    url = (os.environ.get("SMILEY_CHAT_URL") or "").strip() or str(_load("site/data/config.json", {}).get("chat_url") or "")
+    return url.rstrip("/") if re.fullmatch(r"https://[A-Za-z0-9./_~-]+", url or "") else ""
+
+
+def _find_idea(rel: str) -> Path | None:
+    p = ROOT / rel
+    if p.is_file():
+        return p
+    name = Path(rel).name
+    for f in (ROOT / "ideas").rglob(name):
+        return f
+    return None
+
+
+def _move_idea(f: Path, status: str) -> Path:
+    info = parse_idea(f.relative_to(ROOT).as_posix())
+    dest = ROOT / "ideas" / status / info["project"] / info["category"] / f.name
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if dest != f:
+        f.rename(dest)
+    return dest
+
+
+def _add_note(f: Path, note: str, date: str) -> None:
+    text = f.read_text(encoding="utf-8")
+    body, sep, foot = text.partition(FOOTER)
+    if "\n## Creator notes\n" not in body:
+        body = body.rstrip() + "\n\n## Creator notes\n"
+    body = body.rstrip() + f"\n- ({date}) {note.strip()}\n"
+    f.write_text(body + (sep + foot if sep else ""), encoding="utf-8")
+
+
+def creator_sync(state: dict, date: str) -> str:
+    url, token = _worker_url(), (os.environ.get("SMILEY_SYNC_TOKEN") or "").strip()
+    if not url or not token:
+        return ""
+    try:
+        req = urllib.request.Request(url + "/sync/pending", headers={"Authorization": f"Bearer {token}"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            items = json.loads(r.read()).get("items", [])
+    except Exception as e:  # never let the inbox break a shift
+        print(f"creator inbox unreachable: {e!r}")
+        return ""
+    done, lines = [], []
+    revise = state.setdefault("revise", [])
+    for it in sorted(items, key=lambda i: i.get("at", "")):
+        action, note = it.get("action"), str(it.get("note") or "").strip()
+        if action == "message":
+            _write("messages/to_smiley.md", _read("messages/to_smiley.md").rstrip() + f"\n\n## {date} (left on your site)\n{note}\n")
+            lines.append(f"- the creator left you a message on your site: \"{note[:300]}\"")
+        else:
+            f = _find_idea(str(it.get("path", "")))
+            if f:
+                title = parse_idea(f.relative_to(ROOT).as_posix())["title"]
+                if note:
+                    _add_note(f, note, date)
+                if action in ("accept", "reject"):
+                    f = _move_idea(f, "accepted" if action == "accept" else "rejected")
+                    lines.append(f"- the creator {action.upper()}ED \"{title}\"" + (f" and said: \"{note[:300]}\"" if note else ""))
+                elif action == "undo":
+                    f = _move_idea(f, "inbox")
+                    lines.append(f"- the creator moved \"{title}\" back to the inbox")
+                elif action == "improve":
+                    rel = f.relative_to(ROOT).as_posix()
+                    if rel not in revise:
+                        revise.append(rel)
+                    lines.append(f"- the creator wants \"{title}\" IMPROVED: \"{note[:300]}\"")
+        done.append(it.get("key"))
+    if done:
+        try:
+            req = urllib.request.Request(url + "/sync/ack", data=json.dumps({"keys": done}).encode(), method="POST",
+                                         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"})
+            urllib.request.urlopen(req, timeout=30).read()
+        except Exception as e:
+            print(f"couldn't clear creator inbox: {e!r}")
+    return "\n".join(lines)
+
+
+def revise_prompt(state: dict) -> str:
+    parts = []
+    for rel in (state.get("revise") or [])[:3]:
+        f = _find_idea(rel)
+        if f:
+            parts.append(f"### {f.relative_to(ROOT).as_posix()}\n```\n{f.read_text(encoding='utf-8')[:4000]}\n```")
+    if not parts:
+        return ""
+    return ("## IDEAS THE CREATOR WANTS IMPROVED\nRework each one using their notes (keep what they liked, change what they asked). "
+            "Put them in `revisions` with the exact path. These cost no power.\n\n" + "\n\n".join(parts))
+
+
+def apply_revisions(state: dict, revisions, shift: int, date: str) -> list[str]:
+    done = []
+    wanted = state.get("revise") or []
+    for rv in (revisions or [])[:3]:
+        if not isinstance(rv, dict):
+            continue
+        f = _find_idea(str(rv.get("path", "")))
+        if not f:
+            continue
+        rel = f.relative_to(ROOT).as_posix()
+        if not any(Path(w).name == f.name for w in wanted):
+            continue  # only ideas the creator asked to improve
+        info = parse_idea(rel)
+        text = f.read_text(encoding="utf-8")
+        notes = text[text.index("\n## Creator notes\n"):].partition(FOOTER)[0].strip() if "\n## Creator notes\n" in text else ""
+        title = str(rv.get("title") or info["title"]).strip()[:120]
+        body = str(rv.get("body") or "").strip()[:6000]
+        if not body:
+            continue
+        new = idea_markdown(title, info["project"], info["category"], shift, date, body)
+        main, sep, foot = new.partition(FOOTER)
+        main = main.rstrip() + f"\n\n_revised by Smiley in shift {shift}_\n" + (f"\n{notes}\n" if notes else "")
+        f.write_text(main + sep + foot, encoding="utf-8")
+        state["revise"] = [w for w in state.get("revise", []) if Path(w).name != f.name]
+        done.append(title)
+    return done

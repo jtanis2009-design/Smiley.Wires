@@ -25,6 +25,22 @@ GitHub repo → **Settings → Secrets and variables → Actions → Variables**
 His next shift publishes it, and `/chat.html` goes online. (Or run **Actions →
 Smiley shift → Run workflow** to do it now.)
 
+## 4. Creator controls (accept / reject / improve ideas and message him from his site)
+This uses the same worker, plus a small free storage box.
+1. Cloudflare: **Storage & Databases → KV → Create** a namespace called `smiley-inbox`.
+2. Your worker → **Bindings → Add → KV namespace**: variable name `INBOX`,
+   namespace `smiley-inbox`. Deploy.
+3. Your worker → **Settings → Variables and Secrets → Add**, two **Secrets**:
+   - `CREATOR_PASS`: a password you'll type on his ideas page.
+   - `SYNC_TOKEN`: a long random text (mash the keyboard, 30+ characters).
+4. GitHub → **Settings → Secrets and variables → Actions → Secrets** → new secret
+   `SMILEY_SYNC_TOKEN` with **the same** random text as `SYNC_TOKEN`.
+5. Open `/ideas.html` on his site, type your password under *creator controls*.
+   Every idea now has **accept**, **reject** and **improve…** buttons, plus a message box.
+   His next shift picks it all up. For "improve", he rewrites the idea using your notes.
+
+If you update `chat/worker.js` later, paste the new version into the worker again.
+
 ## How it works and what's protected
 - He knows his current mood, needs, memories, journal and roadmap: the brain
   publishes `data/chat-context.json` every shift.

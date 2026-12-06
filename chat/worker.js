@@ -7,6 +7,11 @@
 //   API_BASE       (optional)          default Gemini's OpenAI-compatible endpoint
 //   ALLOWED_ORIGIN (optional)          default https://jtanis2009-design.github.io
 //   CONTEXT_URL    (optional)          default his site's data/chat-context.json
+//
+// Creator controls (accept / reject / improve ideas, message Smiley from his site):
+//   INBOX          (KV namespace binding) where your feedback waits for his next shift
+//   CREATOR_PASS   (Secret) the password you type on his site
+//   SYNC_TOKEN     (Secret) long random text; the same value goes in GitHub secret SMILEY_SYNC_TOKEN
 
 const DEFAULTS = {
   MODEL: 'gemini-3.5-flash-lite',
@@ -72,14 +77,67 @@ function systemPrompt(c) {
   ].join('\n\n');
 }
 
+function same(a, b) {
+  a = String(a || ''); b = String(b || '');
+  if (!a || !b || a.length !== b.length) return false;
+  let d = 0;
+  for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return d === 0;
+}
+
+const fails = new Map();
+async function creator(req, env, headers) {
+  if (!env.INBOX || !env.CREATOR_PASS) return json({ error: 'creator controls not set up (INBOX / CREATOR_PASS).' }, 500, headers);
+  const ip = req.headers.get('CF-Connecting-IP') || 'unknown';
+  const now = Date.now(), recent = (fails.get(ip) || []).filter(t => now - t < WINDOW_MS);
+  if (recent.length >= 5) return json({ error: 'too many wrong passwords. wait 10 minutes.' }, 429, headers);
+  let b;
+  try { b = await req.json(); } catch { return json({ error: 'garbled signal.' }, 400, headers); }
+  if (!same(b.pass, env.CREATOR_PASS)) { recent.push(now); fails.set(ip, recent); return json({ error: 'wrong password.' }, 403, headers); }
+  if (b.check) return json({ ok: true }, 200, headers);
+  const action = String(b.action || '');
+  if (!['accept', 'reject', 'improve', 'message', 'undo'].includes(action)) return json({ error: 'unknown action.' }, 400, headers);
+  const item = {
+    action,
+    path: String(b.path || '').slice(0, 300),
+    note: String(b.note || '').slice(0, 3000),
+    at: new Date().toISOString(),
+  };
+  if (action !== 'message' && !/^ideas\/(inbox|accepted|rejected)\/[A-Za-z0-9_./-]+\.md$/.test(item.path)) return json({ error: 'bad idea path.' }, 400, headers);
+  if ((action === 'message' || action === 'improve') && !item.note.trim()) return json({ error: 'write something first.' }, 400, headers);
+  await env.INBOX.put(`fb:${Date.now()}:${Math.random().toString(36).slice(2, 8)}`, JSON.stringify(item), { expirationTtl: 60 * 60 * 24 * 30 });
+  return json({ ok: true }, 200, headers);
+}
+
+async function sync(req, env) {
+  const auth = (req.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '');
+  if (!env.INBOX || !env.SYNC_TOKEN || !same(auth, env.SYNC_TOKEN)) return json({ error: 'no.' }, 403, {});
+  const url = new URL(req.url);
+  if (url.pathname.endsWith('/pending')) {
+    const list = await env.INBOX.list({ prefix: 'fb:' });
+    const items = [];
+    for (const k of list.keys) { const v = await env.INBOX.get(k.name); if (v) items.push({ key: k.name, ...JSON.parse(v) }); }
+    return json({ items }, 200, {});
+  }
+  if (url.pathname.endsWith('/ack') && req.method === 'POST') {
+    const { keys } = await req.json();
+    for (const k of (keys || []).slice(0, 500)) if (String(k).startsWith('fb:')) await env.INBOX.delete(String(k));
+    return json({ ok: true }, 200, {});
+  }
+  return json({ error: 'unknown.' }, 404, {});
+}
+
 export default {
   async fetch(req, env) {
     const allowed = cfg(env, 'ALLOWED_ORIGIN').split(',').map(s => s.trim());
     const origin = req.headers.get('Origin') || '';
     const headers = cors(origin, allowed);
+    const path = new URL(req.url).pathname;
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers });
+    if (path.startsWith('/sync/')) return sync(req, env);
     if (req.method !== 'POST') return json({ error: 'the wires only listen to POST.' }, 405, headers);
     if (!allowed.includes(origin)) return json({ error: 'wrong door.' }, 403, headers);
+    if (path.startsWith('/creator')) return creator(req, env, headers);
     if (!env.API_KEY) return json({ error: 'chat line not configured (no API_KEY).' }, 500, headers);
 
     const ip = req.headers.get('CF-Connecting-IP') || 'unknown';

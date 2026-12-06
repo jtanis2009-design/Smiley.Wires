@@ -23,12 +23,27 @@
   .card a { color: #aaa; font-size: .8rem; }
   .empty { color: #666; padding: 2rem 0; }
   .help { color: #777; font-size: .8rem; }
+  #creator { border: 2px dashed #333; padding: .7rem 1rem; margin: 1rem 0; font-size: .85rem; }
+  #creator input, #creator textarea, .card textarea { font: inherit; background: #111; color: #fff; border: 1px solid #444; padding: .4rem .5rem; border-radius: 6px; }
+  #creator textarea, .card textarea { width: 100%; min-height: 4rem; margin: .4rem 0; }
+  .act { font: inherit; font-size: .8rem; background: none; border: 1px solid #555; color: #ddd; border-radius: 8px 3px 9px 3px; padding: .25rem .7rem; cursor: pointer; margin: .5rem .3rem 0 0; }
+  .act.yes { border-color: #3a3; color: #6d6; } .act.no { border-color: #666; color: #aaa; } .act.imp { border-color: var(--red); color: #f66; }
+  .act:hover { background: #222; }
+  .queued { color: #e8c547; font-size: .8rem; margin-top: .4rem; }
 </style>
 </head>
 <body class="void scanlines">
   <a class="door" href="index.html">&larr; back to the wires</a>
   <h1><span data-scribble="percent" data-size="34"></span> SIGNALS / IDEAS</h1>
   <p class="help">Every idea Smiley sends his creator, sorted by project and type. Written by his brain; he can't edit this page.</p>
+  <div id="creator">
+    <div id="login"><b>creator controls</b> · <input id="pass" type="password" placeholder="password" size="14"> <button class="act" id="loginBtn">unlock</button> <span id="loginMsg" class="help"></span></div>
+    <div id="panel" hidden>
+      <b class="red">creator mode</b> · accept, reject or improve ideas below. Smiley sees it on his next shift. <button class="act" id="logout">lock</button>
+      <textarea id="msg" maxlength="3000" placeholder="leave Smiley a message (he reads it next shift)..."></textarea>
+      <button class="act imp" id="sendMsg">send message</button> <span id="msgState" class="queued"></span>
+    </div>
+  </div>
   <div class="tabs" id="projects"></div>
   <div class="tabs sub" id="cats"></div>
   <div class="tabs sub" id="status"></div>
@@ -70,8 +85,64 @@ function render() {
       <div class="meta"><span class="badge ${i.status}">${esc(i.status)}</span>${esc(D.categories[i.category] || i.category)} · shift ${esc(i.shift)}</div>
       <div class="body">${esc(i.body)}</div>
       <a href="https://github.com/${D.repo}/blob/main/${encodeURI(i.path)}" target="_blank" rel="noopener">open on GitHub</a>
+      <div class="controls" data-path="${esc(i.path)}" data-status="${esc(i.status)}"></div>
     </div>`).join('') || '<p class="empty">nothing here yet. he\'s thinking.</p>';
+  drawControls();
 }
+// --- creator controls ---------------------------------------------------
+let CHAT = '', PASS = localStorage.getItem('smiley-creator') || '';
+const queued = JSON.parse(localStorage.getItem('smiley-queued') || '{}');
+for (const [k, v] of Object.entries(queued)) if (!v.t || Date.now() - v.t > 3 * 3600e3) delete queued[k]; // shifts run every ~2-3h
+async function call(body) {
+  const r = await fetch(CHAT + '/creator', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pass: PASS, ...body }) });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(d.error || 'the line is down');
+  return d;
+}
+function setMode() {
+  document.getElementById('login').hidden = !!PASS;
+  document.getElementById('panel').hidden = !PASS;
+  drawControls();
+}
+function drawControls() {
+  document.querySelectorAll('.controls').forEach(c => {
+    const path = c.dataset.path, st = c.dataset.status;
+    if (!PASS) { c.innerHTML = ''; return; }
+    if (queued[path]) { c.innerHTML = `<div class="queued">⏳ ${esc(queued[path].a)}: Smiley will see it next shift.</div>`; return; }
+    c.innerHTML = (st === 'inbox'
+      ? `<button class="act yes" data-a="accept">accept</button><button class="act no" data-a="reject">reject</button>`
+      : `<button class="act no" data-a="undo">back to inbox</button>`) +
+      `<button class="act imp" data-a="improve">improve…</button>`;
+    c.querySelectorAll('button').forEach(b => b.onclick = () => act(c, path, b.dataset.a));
+  });
+}
+function act(c, path, action) {
+  c.innerHTML = `<textarea maxlength="3000" placeholder="${action === 'improve' ? 'what should he change? (required)' : 'optional note for Smiley'}"></textarea>
+    <button class="act ${action === 'reject' ? 'no' : action === 'improve' ? 'imp' : 'yes'}">${action}</button><button class="act">cancel</button><span class="queued"></span>`;
+  const [go, cancel] = c.querySelectorAll('button'), note = c.querySelector('textarea'), msg = c.querySelector('.queued');
+  note.focus();
+  cancel.onclick = drawControls;
+  go.onclick = async () => {
+    go.disabled = true;
+    try { await call({ action, path, note: note.value }); queued[path] = { a: action, t: Date.now() }; localStorage.setItem('smiley-queued', JSON.stringify(queued)); drawControls(); }
+    catch (e) { msg.textContent = e.message; go.disabled = false; }
+  };
+}
+document.getElementById('loginBtn').onclick = async () => {
+  PASS = document.getElementById('pass').value;
+  const m = document.getElementById('loginMsg');
+  if (!CHAT) { m.textContent = 'the chat line isn\'t connected, so creator controls are offline.'; PASS = ''; return; }
+  try { await call({ check: true }); localStorage.setItem('smiley-creator', PASS); setMode(); }
+  catch (e) { m.textContent = e.message; PASS = ''; }
+};
+document.getElementById('logout').onclick = () => { PASS = ''; localStorage.removeItem('smiley-creator'); setMode(); };
+document.getElementById('sendMsg').onclick = async () => {
+  const t = document.getElementById('msg'), st = document.getElementById('msgState');
+  try { await call({ action: 'message', note: t.value }); t.value = ''; st.textContent = '⏳ sent. he reads it next shift.'; }
+  catch (e) { st.textContent = e.message; }
+};
+fetch('data/config.json').then(r => r.ok ? r.json() : {}).then(c => { CHAT = (c.chat_url || '').replace(/\/$/, ''); setMode(); }).catch(() => {});
+
 fetch('data/ideas.json').then(r => r.json()).then(d => {
   D = d; render();
   document.getElementById('howto').innerHTML = `Creator: to accept or reject an idea, move its file on GitHub from <code>ideas/inbox/…</code> into <code>ideas/accepted/</code> or <code>ideas/rejected/</code>.`;

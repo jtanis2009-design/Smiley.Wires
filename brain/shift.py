@@ -393,6 +393,7 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
   "notebook": {"text": "your notebook page for this shift: messy thoughts, lists, plans, observations, overheard things, half-ideas (like Pino's notebook). 2-10 lines", "doodles": ["0-4 of: face, eye, warn, x, claws, wires, crack, percent, circle"]},
   "browsing": [ {"site": "a FICTIONAL address only (e.g. fal125.facility/files/0067, wires.null/how-to-clean-a-corridor, forum.static/thread/88). never real websites", "title": "page title", "note": "what you thought"} ],
   "roadmap": "optional: the FULL new markdown of YOUR OWN long-term roadmap for your space and yourself (phases, goals, dreams). only when you change it, else empty string",
+  "revisions": [ {"path": "exact path of an idea the creator asked you to improve", "title": "new or same title", "body": "the reworked idea"} ],
   "new_ability": "ONLY if the brain says you're developing an ability this shift: {\"name\": \"\", \"desc\": \"what it does (story + a game-style effect)\", \"how_it_happened\": \"\"}, else null"
 }"""
 
@@ -489,7 +490,8 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         "## Your last notebook pages\n" + ("\n\n".join(f"(shift {n['shift']}) {n['text']}" for n in notebook) or "(empty notebook)"),
         "## Sites you 'visited' lately (don't repeat them)\n" + ("\n".join(f"- {b['site']}: {b['title']}" for b in browsing) or "(none)"),
         "## Messages from your creator\n" + read("messages/to_smiley.md", limit=3000),
-        "## Feedback\n" + state.get("_feedback", "no new feedback."),
+        "## Feedback\n" + state.get("_feedback", "no new feedback.") + ("\n" + state["_creator_actions"] if state.get("_creator_actions") else ""),
+        X.revise_prompt(state),
         "## Files in your space\n" + ("\n".join(site_files) or "(empty)"),
         "## MESS REPORT for your space (" + str(len(mess)) + " problems)\n" + ("\n".join("- " + m for m in mess[:25]) or "spotless. it feels good. don't get complacent."),
         "## Your Story-Oc file (your obsession)\n" + my_story_file(u),
@@ -651,6 +653,10 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         power -= BUILD_COST
         report["builds"].append(rel)
 
+    revised = X.apply_revisions(state, out.get("revisions"), shift_no, today)
+    if revised:
+        report["revised"] = revised
+
     # notebook, browsing, roadmap, ability
     X.add_notebook(out.get("notebook"), shift_no, today)
     X.add_browsing(out.get("browsing"), state.pop("_real_research", []), shift_no, today)
@@ -690,6 +696,7 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         + (f"\n**built:** {', '.join(report['builds'])}\n" if report["builds"] else "")
         + (f"\n**ideas:** {', '.join(report['ideas'])}\n" if report["ideas"] else "")
         + (f"\n**NEW ABILITY:** {report['ability']}\n" if report.get("ability") else "")
+        + (f"\n**improved for the creator:** {', '.join(report['revised'])}\n" if report.get("revised") else "")
         + (f"\n**the system refused:**\n{rejected_txt}\n" if rejected_txt else "")
     )
     write(f"memory/journal/{today}-shift-{shift_no:04d}.md", journal)
@@ -746,7 +753,7 @@ def feedback(state: dict) -> None:
 def publish_site_data(state: dict, history: list[dict]) -> None:
     rooms = [f.removeprefix("site/") for f in list_files("site/rooms", {".html"})]
     write("site/data/rooms.json", json.dumps(rooms, indent=2) + "\n")
-    public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next", "pending", "msg_hash", "story_hash", "unlocked_seen")}
+    public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next", "pending", "msg_hash", "story_hash", "unlocked_seen", "revise")}
     write("site/data/state.json", json.dumps(public_state, indent=2) + "\n")
     journals = list_files("memory/journal", {".md"})[-10:]
     write("site/data/journal.json", json.dumps([read(j) for j in reversed(journals)], indent=2) + "\n")
@@ -761,6 +768,7 @@ def main() -> None:
     history = load_json("memory/history.json", [])
 
     X.migrate_flat_inbox()
+    state["_creator_actions"] = X.creator_sync(state, dt.date.today().isoformat())
     feedback(state)
     pending = dict(state.get("pending") or {})
     state["_real_research"] = X.real_research(pending)
