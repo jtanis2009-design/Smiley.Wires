@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "shift": 1,
+    "date": "2026-12-06",
+    "focus": "build_space",
+    "changelog": "built first room (wire-room.html) and added rooms.json index",
+    "builds": [
+      "site/rooms/wire-room.html"
+    ],
+    "ideas": [
+      "Glitch Theme for Uquna"
+    ]
+  }
+]

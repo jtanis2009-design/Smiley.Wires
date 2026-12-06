@@ -1,11 +1,23 @@
 {
-  "shift": 0,
-  "power": 30,
+  "shift": 1,
+  "power": 33,
   "integrity": 50,
-  "mood": "booting",
-  "obsession": "the date that came before my birthday",
+  "mood": "cheerful",
+  "obsession": "the date written before i was born",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": null
+  "last_shift": "2026-12-06T02:28:11+00:00",
+  "pending": {
+    "read": "places/fal125/docs/ROADMAP.txt",
+    "lookups": [
+      "0067"
+    ],
+    "searches": [
+      {
+        "place": "fal125",
+        "query": "Power Outage"
+      }
+    ]
+  }
 }
