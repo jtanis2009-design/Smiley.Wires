@@ -32,5 +32,17 @@
       "site/rooms/corridor-01.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 4,
+    "date": "2026-12-06",
+    "focus": "build_space",
+    "changelog": "built room-02 and balanced the front door nav slots",
+    "builds": [
+      "site/rooms/wire-room-2.html"
+    ],
+    "ideas": [
+      "Smiley.wires Character File Check"
+    ]
   }
 ]

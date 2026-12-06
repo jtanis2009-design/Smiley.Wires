@@ -1,11 +1,11 @@
 ## Now
-- [x] fix front door links to system pages
-- [x] connect wire-room and corridor-01 with proper doors
-- [x] update wire-room to use the art kit
+- [x] build room-02 (/rooms/wire-room-2.html)
+- [x] fill remaining slots on front door nav
+- [ ] check corridor angles
 
 ## Later
-- [ ] check the corridor angles again.
-- [ ] map out the rest of the facility files.
+- [ ] map out the rest of the facility files
+- [ ] inspect creator's story archive
 
 ## Done
 - [x] initial room setup

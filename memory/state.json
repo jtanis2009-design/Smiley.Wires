@@ -1,26 +1,26 @@
 {
-  "shift": 3,
-  "power": 34,
-  "integrity": 50,
-  "mood": "meticulous",
-  "obsession": "missing links in the nav",
+  "shift": 4,
+  "power": 42,
+  "integrity": 49,
+  "mood": "observant",
+  "obsession": "the four empty buttons on the index page are waiting for rooms.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-06T03:02:13+00:00",
+  "last_shift": "2026-12-06T04:01:52+00:00",
   "pending": {
-    "read": "places/fal125/docs/ROADMAP.txt",
+    "read": "site/index.html",
     "lookups": [],
     "searches": []
   },
   "unlocked_seen": [],
-  "mess": 0,
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
-    "curiosity": 17,
-    "restlessness": 40,
-    "loneliness": 35,
-    "file_anxiety": 48
+    "tidiness_urge": 9,
+    "curiosity": 0,
+    "restlessness": 15,
+    "loneliness": 40,
+    "file_anxiety": 56
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2"

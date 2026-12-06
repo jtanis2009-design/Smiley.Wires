@@ -1,5 +1,21 @@
 [
   {
+    "site": "places/fal125/docs/ROADMAP.txt",
+    "title": "opened a file",
+    "note": "",
+    "shift": 4,
+    "date": "2026-12-06",
+    "real": true
+  },
+  {
+    "shift": 4,
+    "date": "2026-12-06",
+    "real": false,
+    "site": "wires.null/button-count",
+    "title": "Symmetry in Terminal Design",
+    "note": "an even number of doors prevents the facility from listing to one side."
+  },
+  {
     "site": "fal125/search?q=Power Outage",
     "title": "searched fal125 for 'Power Outage'",
     "note": "",
