@@ -1,10 +1,10 @@
 ## Now
-- [x] check Story-Oc character file alignment
-- [x] rebuild wire-room-2 into the Grand Terminal
-- [ ] update rooms.json manifest
+- [x] patch corridor-01 typo and add hover jitter
+- [x] enrich wire-room-2 with intersecting red wire scribbles
+- [x] update rooms.json manifest and central map node
 
 ## Later
-- [ ] map out the rest of the facility files
+- [x] map out the rest of the facility files
 - [ ] inspect creator's story archive
 
 ## Done

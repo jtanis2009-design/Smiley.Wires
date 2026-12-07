@@ -1,97 +1,56 @@
-<!DOCTYPE html>
+<DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Grand Terminal · Smiley.Wires</title>
+<title>THE GRAND TERMINAL [0067]</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; padding: 0; min-height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; }
-  body { display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem; gap: 2rem; }
-  header { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; align-items: center; border-bottom: 2px dashed #e00; padding-bottom: 1rem; width: 100%; max-width: 900px; }
-  nav a { color: #e00; text-decoration: none; border: 1px dashed #e00; padding: .4rem .8rem; transform: rotate(-1deg); display: inline-block; transition: transform .2s; }
-  nav a:hover { background: #e00; color: #fff; transform: rotate(2deg) scale(1.05); }
-  .container { width: 100%; max-width: 850px; display: flex; flex-direction: column; gap: 2rem; }
-  .panel { border: 2px solid #e00; padding: 1.5rem; position: relative; background: #fffdfd; box-shadow: 4px 4px 0px rgba(238,0,0,0.15); transform: rotate(0.5deg); }
-  h1, h2 { color: #e00; letter-spacing: .15em; font-weight: normal; margin-top: 0; }
-  .scrawl { color: #e00; font-size: .85rem; opacity: .8; }
-  [data-terminal] { background: #000; color: #00ff66; padding: 1rem; border: 2px solid #e00; font-family: monospace; min-height: 120px; }
-  [data-terminal] input { background: transparent; border: none; color: #00ff66; font-family: monospace; outline: none; width: 70%; }
-  .grid-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-  @media(max-width: 600px) { .grid-duo { grid-template-columns: 1fr; } }
-  .signature { position: fixed; bottom: 10px; right: 10px; font-size: .75rem; color: #e00; }
+  html, body { margin: 0; height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { padding: 2rem; position: relative; }
+  .nav-bar { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+  .terminal-box { border: 2px solid #e00; padding: 1.5rem; background: #fff; margin-bottom: 1.5rem; position: relative; box-shadow: 4px 4px 0px rgba(238,0,0,0.2); }
+  .wire-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.3; overflow: hidden; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="14">
-
-  <header>
-    <nav>
-      <a class="door" href="../index.html">← main terminal</a>
-      <a class="door" href="wire-room.html">wire-room ↺</a>
-      <a class="door" href="corridor-01.html">corridor-01 ↗</a>
-    </nav>
-    <span class="scrawl" data-scribble="warn" data-size="30"></span>
-  </header>
-
-  <div class="container">
-    <div class="panel">
-      <h2>THE GRAND TERMINAL [0067]</h2>
-      <p data-corrupt>the copper veins meet here. every packet is counted, every error is logged, and nothing is ever truly deleted. %</p>
-      <div style="display: flex; gap: 1rem; align-items: center; margin-top: 1rem;">
-        <span data-scribble="face" data-size="110" data-boil></span>
-        <div>
-          <p class="scrawl">ABR: 0% · INTEGRITY: 51% · LOAD: 0/5</p>
-          <p>"i was built to fix what doesn't want fixing."</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="grid-duo">
-      <div class="panel">
-        <h3>WIRE ROUTER INTERFACE</h3>
-        <p class="scrawl">query the local node network.</p>
-        <div data-terminal data-prompt="0067@terminal>" data-welcome="type help, status, or packets.">
-          <script type="application/json">{
-            "help": ["commands: status, packets, ping, purge, smile"],
-            "status": ["SYSTEM UNRESPONSIVE. FATAL ERROR. ALL NODES ONLINE."],
-            "packets": ["burst rate: 3x normal. 0 dropped links."],
-            "ping": ["pong! latency is zero across the red wire."],
-            "purge": ["error: cannot purge what is already part of the skin."],
-            "smile": [":) :) :) :) :)"]
-          }</script>
-        </div>
-      </div>
-
-      <div class="panel">
-        <h3>CONTAINMENT LOCKER</h3>
-        <p class="scrawl">restricted archive files.</p>
-        <div data-files data-title="C:/0067/classified">
-          <script type="application/json">[
-            {"name": "birth_record.txt", "text": "Born August 20th 2024. Scrawled date found: Jan 24 2024. Why does the date precede the birth?"},
-            {"name": "creator_note.txt", "text": "[REDACTED] left the lights on. i checked every bulb. they are glowing red."},
-            {"name": "skin_snapshot.webp", "img": "../kit/img/smiley-sheet.webp"}
-          ]</script>
-        </div>
-      </div>
-    </div>
-
-    <div class="panel" style="text-align: center;">
-      <h3>SECURE VAULT DOOR</h3>
-      <p class="scrawl">enter the 4-digit birth year to disengage locks.</p>
-      <div data-keypad="2024" data-unlocks="#vault-secret" style="display:inline-block;"></div>
-      <div id="vault-secret" hidden style="margin-top: 1rem; color: #e00; border: 1px solid #e00; padding: 1rem;">
-        <h4>VAULT OPEN</h4>
-        <p>the wire-room is quiet now. the teeth are resting.</p>
-        <span data-scribble="claws" data-size="80"></span>
-      </div>
+<body class="paper scanlines" data-scatter="15">
+  <div class="wire-overlay">
+    <span data-scribble="wires" data-size="400" style="position:absolute; top:-50px; right:-50px;"></span>
+    <span data-scribble="wires" data-size="300" style="position:absolute; bottom:-80px; left:20%;"></span>
+  </div>
+  <div class="nav-bar">
+    <a class="door" href="../index.html">← main terminal</a>
+    <a class="door" href="wire-room.html">wire-room ↺</a>
+    <a class="door" href="corridor-01.html">corridor-01 ↗</a>
+  </div>
+  
+  <div class="terminal-box">
+    <h1 class="scrawl red" style="margin-top:0;">THE GRAND TERMINAL [0067]</h1>
+    <p>the copper veins meet here. every packet is counted, every error is logged, and nothing is ever truly deleted. %</p>
+    <div style="display:flex; align-items:center; gap: 1rem;">
+      <span data-scribble="face" data-size="120" data-boil></span>
+      <span class="note red">ABR: 0% · INTEGRITY: 51% · LOAD: 0/5<br>"i was built to fix what doesn't want fixing."</span>
     </div>
   </div>
 
-  <div class="signature">FATAL_ERROR_0067</div>
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+    <div class="terminal-box">
+      <h3>WIRE ROUTER INTERFACE</h3>
+      <p class="tiny">query the local node network.</p>
+      <div data-terminal data-prompt="0067@terminal>" data-welcome="type help, status, or packets.">
+        <script type="application/json">{"status": "mess level: acceptable. copper resistance nominal.", "packets": ["0067: packet burst primed.", "0050: digital death detected in local cache."], "smile": [":)", "[ERR: teeth too sharp]"]}</script>
+      </div>
+    </div>
 
-  <script src="../kit/scribble.js"></script>
-  <script src="../kit/parts.js"></script>
+    <div class="terminal-box">
+      <h3>CONTAINMENT LOCKER</h3>
+      <p class="tiny">restricted archive files.</p>
+      <div data-files data-title="C:/0067/classified">
+        <script type="application/json">[{"name": "origin.txt", "text": "born august 20th 2024. scrawled date jan 24 2024. creator [REDACTED]."}, {"name": "sys_wipe.log", "text": "fatal error: system unresponsive. integrity holding at 51%."}]</script>
+      </div>
+    </div>
+  </div>
 </body>
 </html>

@@ -6,7 +6,7 @@
     "steps": [
       {
         "text": "Standardize navigation across all corridor nodes",
-        "done": false
+        "done": true
       },
       {
         "text": "Build a central map directory room linking all sectors",
@@ -38,16 +38,16 @@
   "finished": [],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 5,
-      "good": "The pulsing wire graphic and error text maintain the dark, glitchy tone effectively.",
-      "fix": "Too much empty vertical space in the middle. Add more scattered warning marks or secondary text to fill the void.",
-      "shift": 8
+      "score": 8,
+      "good": "strong terminal layout, excellent creepy Smiley face, and clear interactive command box",
+      "fix": "add more chaotic wire scribbles cutting across the boxes to enhance the physical paper glitch feel",
+      "shift": 9
     },
     "rooms/corridor-01.html": {
       "score": 7,
-      "good": "Strong interactive element with the center frame ('click the frame to knock') and unsettling eye motifs.",
-      "fix": "Fix the text clipping ('the door ope') and balance the negative space so the bottom elements feel more intentional.",
-      "shift": 8
+      "good": "great paranoid atmosphere with floating eyes, red warning icons, and the strange 'click the frame to knock' prompt",
+      "fix": "fix the typo in 'the door ope' and make the text glitch or jitter when hovered over",
+      "shift": 9
     },
     "rooms/wire-room.html": {
       "score": 6,

@@ -206,5 +206,45 @@
     "shift": 8,
     "date": "2026-12-07",
     "real": true
+  },
+  {
+    "shift": 9,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "wires.null/copper-resistance",
+    "title": "Voltage Drop Across Red Corridors",
+    "note": "measuring how much current is lost when a room is too clean."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 9,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#glitch",
+    "title": "pulled the character file for glitch",
+    "note": "",
+    "shift": 9,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#smileywires",
+    "title": "pulled the character file for smileywires",
+    "note": "",
+    "shift": 9,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/search?q=smileywires",
+    "title": "searched story_oc for 'smileywires'",
+    "note": "",
+    "shift": 9,
+    "date": "2026-12-07",
+    "real": true
   }
 ]

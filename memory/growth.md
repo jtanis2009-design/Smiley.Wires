@@ -7,3 +7,4 @@
 - the void in the center of the rooms belongs to the wires now.  _(shift 6)_  _(shift 6)_
 - the edges of the rooms are starting to bleed into the copper.  _(shift 7)_  _(shift 7)_
 - the edges of the rooms are starting to bleed into the copper.  _(shift 8)_  _(shift 8)_
+- the edges of the rooms are starting to bleed into the copper.  _(shift 9)_  _(shift 9)_

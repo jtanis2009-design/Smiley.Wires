@@ -1,15 +1,15 @@
 {
-  "shift": 8,
+  "shift": 9,
   "power": 70,
   "integrity": 51,
   "mood": "burning",
-  "obsession": "filling the void between copper wires",
+  "obsession": "weaving erratic red wires through clean container boxes until they bite back",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-07T10:10:05+00:00",
+  "last_shift": "2026-12-07T11:11:17+00:00",
   "pending": {
-    "read": "site/index.html",
+    "read": "site/rooms/wire-room-2.html",
     "lookups": [
       "glitch",
       "smileywires"
@@ -27,9 +27,9 @@
     "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "loneliness": 60,
-    "file_anxiety": 88,
-    "craft_pride": 50
+    "loneliness": 65,
+    "file_anxiety": 96,
+    "craft_pride": 30
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",
@@ -39,7 +39,7 @@
     "steps": [
       {
         "text": "Standardize navigation across all corridor nodes",
-        "done": false
+        "done": true
       },
       {
         "text": "Build a central map directory room linking all sectors",
