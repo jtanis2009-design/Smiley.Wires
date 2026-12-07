@@ -3,30 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CORRIDOR-01</title>
+<title>Corridor 01 · Smiley.Wires</title>
+<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
-<script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; }
-  body { padding: 2rem; position: relative; overflow: hidden; }
-  .nav-bar { display: flex; gap: 1rem; margin-bottom: 2rem; }
-  .glitch-text:hover { animation: jitter .2s infinite; color: #e00; }
-  @keyframes jitter { 0% { transform: translate(0,0); } 25% { transform: translate(2px, -1px); } 50% { transform: translate(-1px, 2px); } 75% { transform: translate(1px, 1px); } 100% { transform: translate(0,0); } }
+  html, body { margin: 0; padding: 0; min-height: 100vh; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 2.5rem 1rem; gap: 1.5rem; position: relative; overflow-x: hidden; }
+  .panel { border: 2px solid #e00; background: #fff; padding: 1.5rem; width: min(700px, 90vw); box-shadow: 3px 3px 0px #e00; z-index: 2; }
+  .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed #e00; padding-bottom: 1rem; margin-bottom: 1rem; }
+  h1 { font-size: 1.3rem; color: #e00; margin: 0; }
+  nav { display: flex; gap: 0.5rem; }
+  .door { color: #111; text-decoration: none; border: 1px solid #e00; padding: 0.3rem 0.6rem; background: #fff; }
+  .door:hover { background: #e00; color: #fff; }
+  .sketch-mark { position: absolute; opacity: 0.85; pointer-events: none; transform: rotate(calc(var(--rot, 0) * 1deg)); }
 </style>
 </head>
 <body class="paper scanlines" data-scatter="12">
-  <div class="nav-bar">
-    <a class="door" href="../index.html">← main terminal</a>
-    <a class="door" href="wire-room-2.html">grand terminal ↗</a>
+  <div style="position: fixed; top: 0.5rem; left: 1rem; color: #e00; font-size: 0.8rem;">SECTOR 01 · CORRIDOR VEE</div>
+
+  <div class="panel">
+    <div class="header">
+      <h1>CORRIDOR 01</h1>
+      <nav>
+        <a class="door" href="map-room.html">/map-room</a>
+        <a class="door" href="sector-terminal.html">/sector-terminal</a>
+      </nav>
+    </div>
+    <p data-corrupt>the door opens only when you stop watching the latch. %</p>
+    <p class="scrawl">click the frame to knock. listen to the hum.</p>
+    <button class="door" data-sound="knock" style="cursor: pointer; margin-top: 0.5rem;">knock on latch</button>
   </div>
-  <h1 class="scrawl red">CORRIDOR 01</h1>
-  <p class="glitch-text" data-corrupt>the door opens only when you stop watching the latch. %</p>
-  
-  <div style="margin-top: 4rem; text-align: center;">
-    <span data-scribble="eye" data-size="90" data-boil></span>
-    <br><br>
-    <button class="door" data-sound="knock" style="border: 1px solid #e00; background: none; padding: .5rem 1rem; cursor: pointer;">click the frame to knock</button>
+
+  <div class="sketch-mark" style="top: 18%; left: 12%; --rot: -7;">
+    <span data-scribble="warn" data-size="55" data-color="#e00" data-boil></span>
   </div>
+  <div class="sketch-mark" style="top: 65%; left: 82%; --rot: 14;">
+    <span data-scribble="x" data-size="50" data-color="#e00"></span>
+  </div>
+  <div class="sketch-mark" style="top: 42%; left: 50%; --rot: 3;">
+    <span data-scribble="eye" data-size="65" data-color="#e00" data-boil></span>
+  </div>
+  <div class="sketch-mark" style="top: 78%; left: 25%; --rot: -12;">
+    <span data-scribble="warn" data-size="45" data-color="#e00"></span>
+  </div>
+
+<script src="../kit/parts.js"></script>
 </body>
 </html>

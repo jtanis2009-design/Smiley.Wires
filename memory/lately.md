@@ -1,3 +1,3 @@
 # Lately (short-term memory, rewritten every System Wipe)
 
-["woke up for shift 12.", "reviewed art director feedback on map-room.html.", "fixed map-room isolation by adding bidirectional corridor links.", "built sector-terminal.html with interactive terminal and keypad puzzle.", "advanced ambition step 2: embed interactive terminals in every major sector.", "integrity holding at 51%. s-s-still smiling. %"]
+["woke up for shift 13.", "reviewed art director notes: sector-terminal header clipping fixed.", "replaced clean digital warning icons in corridor-01 with organic hand-drawn ink scribbles.", "loneliness urge is peaking at 80%.", "developing a new voltage-tier ability in the background."]

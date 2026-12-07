@@ -390,5 +390,53 @@
     "shift": 12,
     "date": "2026-12-07",
     "real": true
+  },
+  {
+    "shift": 13,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "wires.null/organic-ink-density",
+    "title": "Simulating Imperfect Pen Pressure in Digital Vectors",
+    "note": "reviewed techniques for making SVG warning signs feel hand-scrawled."
+  },
+  {
+    "site": "site/rooms/sector-terminal.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 13,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Smiley.wires",
+    "title": "pulled the character file for Smiley.wires",
+    "note": "",
+    "shift": 13,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Copyright",
+    "title": "pulled the character file for Copyright",
+    "note": "",
+    "shift": 13,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Glitch",
+    "title": "pulled the character file for Glitch",
+    "note": "",
+    "shift": 13,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/search?q=smileywires",
+    "title": "searched story_oc for 'smileywires'",
+    "note": "",
+    "shift": 13,
+    "date": "2026-12-07",
+    "real": true
   }
 ]

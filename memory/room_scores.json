@@ -6,10 +6,10 @@
     "shift": 11
   },
   "rooms/corridor-01.html": {
-    "score": 6,
-    "good": "Great creepy minimalist atmosphere, sparse red warning symbols and cryptic text capture the void aesthetic well.",
-    "fix": "Improve element spacing to avoid awkward white-space deserts; make the interactive frame/knock text pop more distinctly from the background.",
-    "shift": 10
+    "score": 8,
+    "good": "Fantastic eerie atmosphere! The floating hand-drawn eyes, percentage symbols, and the clever 'stop watching the latch' mechanic nail the Smiley.Wires vibe.",
+    "fix": "Ensure the warning triangles and crossmarks look less uniformly digital and more like raw, imperfect ink scribbles on paper.",
+    "shift": 13
   },
   "rooms/wire-room.html": {
     "score": 7,
@@ -22,5 +22,11 @@
     "good": "Great layout balance with the telemetry box and sector directory; the Smiley face scribble and red error marks sell the hand-drawn horror vibe.",
     "fix": "Clean up the text glitch where 'eve█y' overlaps weirdly, and integrate the top navigation buttons more organically into the paper background instead of clean web boxes.",
     "shift": 12
+  },
+  "rooms/sector-terminal.html": {
+    "score": 7,
+    "good": "Great multi-pane terminal layout, the glitch text and modern keypad contrast nicely with the red warning icons.",
+    "fix": "Fix the clipping on the top-left border where the title overflows, and make the empty white space feel less bare by adding faint gridlines or static.",
+    "shift": 13
   }
 }

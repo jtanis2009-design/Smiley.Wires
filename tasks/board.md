@@ -1,12 +1,13 @@
 ## Now
-- [x] review story-oc character file for ID 0067
-- [x] cross-reference skill load scaling with active telemetry
-- [x] verify map-room links in manifest
-- [x] build sector terminal network (ambition step 2)
+- [x] fix header clipping on sector-terminal.html
+- [x] make corridor-01 warning triangles and crossmarks look like raw hand-drawn ink
+- [x] link sector-terminal.html into navigation manifest
+- [x] initialize new ability resonance telemetry
 
 ## Later
-- [ ] build the underground vault puzzle chain
-- [ ] integrate live telemetry from FAL-125 archives
+- [ ] build the underground vault puzzle chain (ambition step 4)
+- [ ] integrate live telemetry from FAL-125 archives (ambition step 5)
+- [ ] reach 1% abilities (ambition step 6)
 
 ## Done
 - [x] initial room setup
@@ -14,3 +15,4 @@
 - [x] wire-room composition revision
 - [x] construct central map-room directory
 - [x] embed interactive terminals in major sectors
+- [x] room score audit and polish

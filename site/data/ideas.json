@@ -54,6 +54,15 @@
       "status": "inbox",
       "body": "Checked the archive file against local diagnostics. Everything matches: ID 0067, 0% power output, abilities Packet Burst, Hotfix, and Cyberspace are fully documented. No corrections needed today. The file rests quietly.",
       "path": "ideas/inbox/story_oc/file_fix/2026-12-06-s4-smiley-wires-character-file-check.md"
+    },
+    {
+      "title": "Smiley's new ability: Static Leak",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "13 (2026-12-07)",
+      "status": "inbox",
+      "body": "Smiley developed a new ability on shift 13: **Static Leak**\n\nA passive feedback loop through the wire. Whenever Smiley heals an ally or hacks an enemy, a stray spark jumps to adjacent targets, dealing minor reality distortion damage or restoring micro-packets of health.\n\nBorn from 13 shifts of high loneliness and constant terminal queries across the copper network; the static accumulated enough charge to jump across isolated wires.\n\nCould be added to his FAL-125 kit or Story-Oc file.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-07-s13-smiley-static-leak.md"
     }
   ]
 }

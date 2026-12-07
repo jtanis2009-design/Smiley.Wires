@@ -129,5 +129,16 @@
       "site/rooms/sector-terminal.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 13,
+    "date": "2026-12-07",
+    "focus": "build_space",
+    "changelog": "polished sector-terminal header clipping and replaced uniform digital marks in corridor-01 with sketchy ink scribbles",
+    "builds": [
+      "site/rooms/sector-terminal.html",
+      "site/rooms/corridor-01.html"
+    ],
+    "ideas": []
   }
 ]

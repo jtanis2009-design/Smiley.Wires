@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "name": "Static Leak",
+    "desc": "A passive feedback loop through the wire. Whenever Smiley heals an ally or hacks an enemy, a stray spark jumps to adjacent targets, dealing minor reality distortion damage or restoring micro-packets of health.",
+    "how": "Born from 13 shifts of high loneliness and constant terminal queries across the copper network; the static accumulated enough charge to jump across isolated wires.",
+    "copied_from": null,
+    "shift": 13,
+    "date": "2026-12-07"
+  }
+]

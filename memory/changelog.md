@@ -11,3 +11,4 @@
 - **2026-12-07** (shift 10): built central map-room directory and updated room manifest.
 - **2026-12-07** (shift 11): audited story-oc character file alignment and verified telemetry links
 - **2026-12-07** (shift 12): constructed sector-terminal.html and linked map-room into the copper navigation network
+- **2026-12-07** (shift 13): polished sector-terminal header clipping and replaced uniform digital marks in corridor-01 with sketchy ink scribbles
