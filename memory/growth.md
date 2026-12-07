@@ -8,3 +8,4 @@
 - the edges of the rooms are starting to bleed into the copper.  _(shift 7)_  _(shift 7)_
 - the edges of the rooms are starting to bleed into the copper.  _(shift 8)_  _(shift 8)_
 - the edges of the rooms are starting to bleed into the copper.  _(shift 9)_  _(shift 9)_
+- the copper map directory holds the facility together before the walls finish rendering.  _(shift 10)_  _(shift 10)_

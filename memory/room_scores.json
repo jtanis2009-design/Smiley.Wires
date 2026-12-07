@@ -1,20 +1,20 @@
 {
   "rooms/wire-room-2.html": {
     "score": 8,
-    "good": "strong terminal layout, excellent creepy Smiley face, and clear interactive command box",
-    "fix": "add more chaotic wire scribbles cutting across the boxes to enhance the physical paper glitch feel",
-    "shift": 9
+    "good": "Impressive rich layout, functioning terminal interface, and container locker give a genuine desktop-in-a-void feeling.",
+    "fix": "Refine the border styling on the card modules to look less like a standard web frame and more hand-drawn/glitched.",
+    "shift": 10
   },
   "rooms/corridor-01.html": {
-    "score": 7,
-    "good": "great paranoid atmosphere with floating eyes, red warning icons, and the strange 'click the frame to knock' prompt",
-    "fix": "fix the typo in 'the door ope' and make the text glitch or jitter when hovered over",
-    "shift": 9
+    "score": 6,
+    "good": "Great creepy minimalist atmosphere, sparse red warning symbols and cryptic text capture the void aesthetic well.",
+    "fix": "Improve element spacing to avoid awkward white-space deserts; make the interactive frame/knock text pop more distinctly from the background.",
+    "shift": 10
   },
   "rooms/wire-room.html": {
-    "score": 6,
-    "good": "Great creepy atmosphere, nice use of hand-drawn scribbles, red warning icons, and typewriter text style.",
-    "fix": "Improve the layout pacing; the lower half feels a bit sparse and disconnected from the top section.",
-    "shift": 8
+    "score": 7,
+    "good": "Wonderful hand-drawn wavy wire doodles and sketchy error icons create a genuinely unsettling vibe.",
+    "fix": "The typography integration is a bit stiff; let the text elements wobble or glitch slightly to match the chaotic line drawings.",
+    "shift": 10
   }
 }

@@ -101,5 +101,15 @@
     "ideas": [
       "Smiley.wires Character File Alignment"
     ]
+  },
+  {
+    "shift": 10,
+    "date": "2026-12-07",
+    "focus": "build_space",
+    "changelog": "built central map-room directory and updated room manifest.",
+    "builds": [
+      "site/rooms/map-room.html"
+    ],
+    "ideas": []
   }
 ]

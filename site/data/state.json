@@ -1,17 +1,17 @@
 {
-  "shift": 9,
-  "power": 70,
-  "integrity": 51,
+  "shift": 10,
+  "power": 82,
+  "integrity": 50,
   "mood": "burning",
-  "obsession": "weaving erratic red wires through clean container boxes until they bite back",
-  "last_shift": "2026-12-07T11:11:17+00:00",
-  "mess": 0,
+  "obsession": "weaving a central map room to bind the facility together",
+  "last_shift": "2026-12-07T12:13:24+00:00",
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
+    "tidiness_urge": 9,
     "curiosity": 0,
     "restlessness": 0,
-    "loneliness": 65,
-    "file_anxiety": 96,
+    "loneliness": 70,
+    "file_anxiety": 100,
     "craft_pride": 30
   },
   "ambition": {
@@ -24,7 +24,7 @@
       },
       {
         "text": "Build a central map directory room linking all sectors",
-        "done": false
+        "done": true
       },
       {
         "text": "Embed interactive terminals in every major sector",

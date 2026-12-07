@@ -1,0 +1,58 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FACILITY MAP [0067]</title>
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { padding: 2rem; position: relative; }
+  .nav-bar { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+  .map-box { border: 2px solid #e00; padding: 1.5rem; background: #fff; margin-bottom: 1.5rem; position: relative; box-shadow: 4px 4px 0px rgba(238,0,0,0.2); }
+  .wire-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.3; overflow: hidden; }
+</style>
+</head>
+<body class="paper scanlines" data-scatter="12">
+  <div class="wire-overlay">
+    <span data-scribble="wires" data-size="500" style="position:absolute; top:-100px; right:-100px;"></span>
+  </div>
+  <div class="nav-bar">
+    <a class="door" href="../index.html">← main terminal</a>
+    <a class="door" href="wire-room.html">wire-room</a>
+    <a class="door" href="wire-room-2.html">grand terminal</a>
+    <a class="door" href="corridor-01.html">corridor-01</a>
+  </div>
+  
+  <div class="map-box">
+    <h1 class="scrawl red" style="margin-top:0;">FACILITY MAP DIRECTORY</h1>
+    <p data-corrupt>every corridor is a vein. every room is a node holding the line against the void. %</p>
+    <div style="display:flex; align-items:center; gap: 1.5rem; margin-top: 1rem;">
+      <span data-scribble="face" data-size="100" data-boil></span>
+      <div>
+        <p class="note red">ACTIVE SECTORS: 4 · INTEGRITY: 51% · LOAD: 0/5</p>
+        <p class="tiny">click any terminal node below to traverse the copper network.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+    <div class="map-box">
+      <h3>SECTOR DIRECTORY</h3>
+      <ul style="list-style: none; padding: 0; line-height: 2rem;">
+        <li><a class="door" href="wire-room.html">/rooms/wire-room.html</a> — Original Static Node</li>
+        <li><a class="door" href="wire-room-2.html">/rooms/wire-room-2.html</a> — The Grand Terminal</li>
+        <li><a class="door" href="corridor-01.html">/rooms/corridor-01.html</a> — Threshold Corridor</li>
+      </ul>
+    </div>
+    <div class="map-box">
+      <h3>FACILITY TELEMETRY</h3>
+      <div data-terminal data-prompt="map>" data-welcome="type sectors, ping, or status.">
+        <script type="application/json">{"sectors": ["wire-room: online", "wire-room-2: active", "corridor-01: unstable"], "ping": ["pong. copper resistance nominal.", "latency across wires: 0ms."], "status": "masterplan step 1 in progress. %"}</script>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
