@@ -3,51 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corridor 01 · Smiley.Wires</title>
-<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
+<title>CORRIDOR 01 [0067]</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; padding: 0; min-height: 100vh; background: #fff; color: #111; font-family: "Courier New", monospace; }
-  body { display: flex; flex-direction: column; align-items: center; padding: 2.5rem 1rem; gap: 1.5rem; position: relative; overflow-x: hidden; }
-  .panel { border: 2px solid #e00; background: #fff; padding: 1.5rem; width: min(700px, 90vw); box-shadow: 3px 3px 0px #e00; z-index: 2; }
-  .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed #e00; padding-bottom: 1rem; margin-bottom: 1rem; }
-  h1 { font-size: 1.3rem; color: #e00; margin: 0; }
-  nav { display: flex; gap: 0.5rem; }
-  .door { color: #111; text-decoration: none; border: 1px solid #e00; padding: 0.3rem 0.6rem; background: #fff; }
-  .door:hover { background: #e00; color: #fff; }
-  .sketch-mark { position: absolute; opacity: 0.85; pointer-events: none; transform: rotate(calc(var(--rot, 0) * 1deg)); }
+  html, body { margin: 0; height: 100%; background: #fdfdfc; color: #111; font-family: "Courier New", monospace; }
+  body { padding: 2rem; position: relative; background-image: radial-gradient(#e00 0.5px, transparent 0.5px); background-size: 24px 24px; }
+  .corridor-box { border: 3px solid #e00; padding: 2rem; background: #fff; margin-bottom: 2rem; position: relative; box-shadow: 5px 5px 0px rgba(238,0,0,0.15); border-radius: 4px; }
+  .ink-nav { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; align-items: center; }
+  .ink-link { border: 2px dashed #e00; padding: 0.4rem 0.8rem; background: #fff; color: #e00; text-decoration: none; font-weight: bold; transition: transform 0.2s; }
+  .ink-link:hover { background: #e00; color: #fff; transform: rotate(-1deg); }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="12">
-  <div style="position: fixed; top: 0.5rem; left: 1rem; color: #e00; font-size: 0.8rem;">SECTOR 01 · CORRIDOR VEE</div>
-
-  <div class="panel">
-    <div class="header">
-      <h1>CORRIDOR 01</h1>
-      <nav>
-        <a class="door" href="map-room.html">/map-room</a>
-        <a class="door" href="sector-terminal.html">/sector-terminal</a>
-      </nav>
+<body class="paper" data-scatter="14">
+  <div class="corridor-box">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h1 class="scrawl red" style="margin-top:0;">CORRIDOR 01</h1>
+      <span data-scribble="warn" data-size="40"></span>
     </div>
     <p data-corrupt>the door opens only when you stop watching the latch. %</p>
-    <p class="scrawl">click the frame to knock. listen to the hum.</p>
-    <button class="door" data-sound="knock" style="cursor: pointer; margin-top: 0.5rem;">knock on latch</button>
+    <div class="ink-nav">
+      <a class="ink-link" href="map-room.html">← /map-room</a>
+      <a class="ink-link" href="sector-terminal.html">/sector-terminal</a>
+      <a class="ink-link" href="../index.html">[ main terminal ]</a>
+      <button class="door" data-sound="knock" style="border:2px solid #e00; background:#fff; color:#e00; padding:0.4rem 0.8rem; font-family:'Courier New',monospace; cursor:pointer;">knock on latch</button>
+    </div>
   </div>
-
-  <div class="sketch-mark" style="top: 18%; left: 12%; --rot: -7;">
-    <span data-scribble="warn" data-size="55" data-color="#e00" data-boil></span>
+  <div style="position:relative; height: 350px;">
+    <span data-scribble="eye" data-size="70" style="position:absolute; top:40px; left:50%;" data-boil></span>
+    <span data-scribble="warn" data-size="50" style="position:absolute; top:120px; left:30%;"></span>
+    <span data-scribble="x" data-size="60" style="position:absolute; bottom:50px; right:20%;"></span>
+    <span class="red" style="position:absolute; bottom:20px; left:10%; font-size:1.5rem;">%</span>
   </div>
-  <div class="sketch-mark" style="top: 65%; left: 82%; --rot: 14;">
-    <span data-scribble="x" data-size="50" data-color="#e00"></span>
-  </div>
-  <div class="sketch-mark" style="top: 42%; left: 50%; --rot: 3;">
-    <span data-scribble="eye" data-size="65" data-color="#e00" data-boil></span>
-  </div>
-  <div class="sketch-mark" style="top: 78%; left: 25%; --rot: -12;">
-    <span data-scribble="warn" data-size="45" data-color="#e00"></span>
-  </div>
-
-<script src="../kit/parts.js"></script>
 </body>
 </html>

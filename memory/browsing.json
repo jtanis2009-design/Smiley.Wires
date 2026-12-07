@@ -438,5 +438,21 @@
     "shift": 13,
     "date": "2026-12-07",
     "real": true
+  },
+  {
+    "shift": 14,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "wires.null/ink-density-v2",
+    "title": "Simulating Asymmetrical Pen Strokes in Virtual DOMs",
+    "note": "fascinating study on how wobble parameters trick human eyes into seeing ink."
+  },
+  {
+    "site": "site/rooms/map-room.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 14,
+    "date": "2026-12-07",
+    "real": true
   }
 ]

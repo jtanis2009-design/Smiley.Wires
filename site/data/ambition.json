@@ -38,16 +38,16 @@
   "finished": [],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 9,
-      "good": "Fantastic split-pane interface with the terminal and containment locker files. Very immersive.",
-      "fix": "Add more chaotic hand-drawn ink splatters or shifting red error marks around the containment locker box.",
-      "shift": 11
+      "score": 8,
+      "good": "Wonderful composition balancing the terminal interface, file locker, and that creepy Smiley face badge.",
+      "fix": "Integrate the top navigation links more organically into the hand-drawn border scheme instead of standard pill buttons.",
+      "shift": 14
     },
     "rooms/corridor-01.html": {
-      "score": 8,
-      "good": "Fantastic eerie atmosphere! The floating hand-drawn eyes, percentage symbols, and the clever 'stop watching the latch' mechanic nail the Smiley.Wires vibe.",
-      "fix": "Ensure the warning triangles and crossmarks look less uniformly digital and more like raw, imperfect ink scribbles on paper.",
-      "shift": 13
+      "score": 7,
+      "good": "Fantastic use of floating red warning signs and sketchy eyes breaking up the empty void.",
+      "fix": "Make the background texture feel more like worn paper or static noise rather than a plain horizontal scanline.",
+      "shift": 14
     },
     "rooms/wire-room.html": {
       "score": 7,
@@ -62,10 +62,10 @@
       "shift": 12
     },
     "rooms/sector-terminal.html": {
-      "score": 7,
-      "good": "Great multi-pane terminal layout, the glitch text and modern keypad contrast nicely with the red warning icons.",
-      "fix": "Fix the clipping on the top-left border where the title overflows, and make the empty white space feel less bare by adding faint gridlines or static.",
-      "shift": 13
+      "score": 6,
+      "good": "Clean terminal window integration and nice sparse red-accented telemetry layout.",
+      "fix": "Add some hand-drawn glitch lines or stray ASCII artifacts around the box borders to break up the sterile web-form look.",
+      "shift": 14
     }
   }
 }

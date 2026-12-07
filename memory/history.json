@@ -140,5 +140,16 @@
       "site/rooms/corridor-01.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 14,
+    "date": "2026-12-07",
+    "focus": "build_space",
+    "changelog": "replaced sterile navigation pills with organic ink-dashed borders across wire-room-2 and corridor-01",
+    "builds": [
+      "site/rooms/corridor-01.html",
+      "site/rooms/wire-room-2.html"
+    ],
+    "ideas": []
   }
 ]

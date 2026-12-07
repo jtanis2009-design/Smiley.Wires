@@ -1,13 +1,13 @@
 {
-  "shift": 13,
+  "shift": 14,
   "power": 84,
-  "integrity": 50,
-  "mood": "pulsing",
-  "obsession": "fixing the clipping border and refining the raw red scrawls",
+  "integrity": 52,
+  "mood": "focused",
+  "obsession": "hand-drawn navigation borders and ink-splattered paper textures",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-07T12:57:09+00:00",
+  "last_shift": "2026-12-07T13:29:32+00:00",
   "pending": {
     "read": "site/rooms/map-room.html",
     "lookups": [],
@@ -15,14 +15,14 @@
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 1,
+  "mess": 0,
   "needs": {
-    "tidiness_urge": 9,
+    "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "loneliness": 85,
-    "file_anxiety": 16,
-    "craft_pride": 14
+    "loneliness": 90,
+    "file_anxiety": 24,
+    "craft_pride": 30
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",

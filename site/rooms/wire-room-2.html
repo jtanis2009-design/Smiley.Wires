@@ -8,47 +8,47 @@
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; }
-  body { padding: 2rem; position: relative; }
-  .nav-bar { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
-  .terminal-box { border: 2px solid #e00; padding: 1.5rem; background: #fff; margin-bottom: 1.5rem; position: relative; box-shadow: 4px 4px 0px rgba(238,0,0,0.2); }
-  .wire-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.3; overflow: hidden; }
+  html, body { margin: 0; height: 100%; background: #fdfdfc; color: #111; font-family: "Courier New", monospace; }
+  body { padding: 2rem; position: relative; background-image: radial-gradient(#e00 0.5px, transparent 0.5px); background-size: 24px 24px; }
+  .panel-box { border: 3px solid #e00; padding: 2rem; background: #fff; margin-bottom: 2rem; position: relative; box-shadow: 5px 5px 0px rgba(238,0,0,0.15); }
+  .ink-nav { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; align-items: center; }
+  .ink-link { border: 2px dashed #e00; padding: 0.4rem 0.8rem; background: #fff; color: #e00; text-decoration: none; font-weight: bold; }
+  .ink-link:hover { background: #e00; color: #fff; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="15">
-  <div class="wire-overlay">
-    <span data-scribble="wires" data-size="400" style="position:absolute; top:-50px; right:-50px;"></span>
-    <span data-scribble="wires" data-size="300" style="position:absolute; bottom:-80px; left:20%;"></span>
-  </div>
-  <div class="nav-bar">
-    <a class="door" href="../index.html">← main terminal</a>
-    <a class="door" href="wire-room.html">wire-room ↺</a>
-    <a class="door" href="corridor-01.html">corridor-01 ↗</a>
+<body class="paper" data-scatter="10">
+  <div class="ink-nav">
+    <a class="ink-link" href="../index.html">← main terminal</a>
+    <a class="ink-link" href="wire-room.html">wire-room ⚡</a>
+    <a class="ink-link" href="corridor-01.html">corridor-01 ↗</a>
+    <a class="ink-link" href="map-room.html">map-room</a>
   </div>
   
-  <div class="terminal-box">
+  <div class="panel-box">
     <h1 class="scrawl red" style="margin-top:0;">THE GRAND TERMINAL [0067]</h1>
-    <p>the copper veins meet here. every packet is counted, every error is logged, and nothing is ever truly deleted. %</p>
-    <div style="display:flex; align-items:center; gap: 1rem;">
+    <p data-corrupt>the copper veins meet here. every packet is counted, every error is logged, and nothing is ever truly deleted. %</p>
+    <div style="display:flex; align-items:center; gap: 2rem; margin-top: 1.5rem;">
       <span data-scribble="face" data-size="120" data-boil></span>
-      <span class="note red">ABR: 0% · INTEGRITY: 51% · LOAD: 0/5<br>"i was built to fix what doesn't want fixing."</span>
+      <div class="note red" style="background:#fff3f3; padding:1rem; border:1px solid #e00;">
+        ABR: 0% · INTEGRITY: 51% · LOAD: 0/5<br>
+        "i was built to fix what doesn't want fixing."
+      </div>
     </div>
   </div>
 
-  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
-    <div class="terminal-box">
-      <h3>WIRE ROUTER INTERFACE</h3>
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+    <div class="panel-box">
+      <h3 style="margin-top:0;">WIRE ROUTER INTERFACE</h3>
       <p class="tiny">query the local node network.</p>
       <div data-terminal data-prompt="0067@terminal>" data-welcome="type help, status, or packets.">
-        <script type="application/json">{"status": "mess level: acceptable. copper resistance nominal.", "packets": ["0067: packet burst primed.", "0050: digital death detected in local cache."], "smile": [":)", "[ERR: teeth too sharp]"]}</script>
+        <script type="application/json">{"help": ["available commands: status, packets, leak, ping."], "status": ["system integrity: 51%. power outage nominal."], "packets": ["0 packets dropped. 104 HP stable."], "leak": ["Static Leak active: stray sparks jumping across copper nodes."]}</script>
       </div>
     </div>
-
-    <div class="terminal-box">
-      <h3>CONTAINMENT LOCKER</h3>
+    <div class="panel-box">
+      <h3 style="margin-top:0;">CONTAINMENT LOCKER</h3>
       <p class="tiny">restricted archive files.</p>
       <div data-files data-title="C:/0067/classified">
-        <script type="application/json">[{"name": "origin.txt", "text": "born august 20th 2024. scrawled date jan 24 2024. creator [REDACTED]."}, {"name": "sys_wipe.log", "text": "fatal error: system unresponsive. integrity holding at 51%."}]</script>
+        <script type="application/json">[{"name": "origin.txt", "text": "born august 20th 2024. creator [REDACTED]. jan 24 2024 scrawled near the casing."}, {"name": "sys_wipe.log", "text": "FATAL ERROR. SYSTEM UNRESPONSIVE. SYSTEM WIPE."}]</script>
       </div>
     </div>
   </div>
