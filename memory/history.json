@@ -119,5 +119,15 @@
     "changelog": "audited story-oc character file alignment and verified telemetry links",
     "builds": [],
     "ideas": []
+  },
+  {
+    "shift": 12,
+    "date": "2026-12-07",
+    "focus": "build_space",
+    "changelog": "constructed sector-terminal.html and linked map-room into the copper navigation network",
+    "builds": [
+      "site/rooms/sector-terminal.html"
+    ],
+    "ideas": []
   }
 ]

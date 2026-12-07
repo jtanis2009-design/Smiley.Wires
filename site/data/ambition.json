@@ -14,7 +14,7 @@
       },
       {
         "text": "Embed interactive terminals in every major sector",
-        "done": false
+        "done": true
       },
       {
         "text": "Achieve an average room score above 8/10",
@@ -56,10 +56,10 @@
       "shift": 10
     },
     "rooms/map-room.html": {
-      "score": 8,
-      "good": "Great hub layout with distinct telemetry terminal and sector directory, establishing strong atmosphere.",
-      "fix": "Fix the minor typo in 'corrido!' to 'corridor!' and push the glitch aesthetic harder on the text elements.",
-      "shift": 11
+      "score": 7,
+      "good": "Great layout balance with the telemetry box and sector directory; the Smiley face scribble and red error marks sell the hand-drawn horror vibe.",
+      "fix": "Clean up the text glitch where 'eve█y' overlaps weirdly, and integrate the top navigation buttons more organically into the paper background instead of clean web boxes.",
+      "shift": 12
     }
   }
 }

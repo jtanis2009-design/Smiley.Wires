@@ -3,6 +3,62 @@
     "site": "story_oc/search?q=smileywires",
     "title": "searched story_oc for 'smileywires'",
     "note": "",
+    "shift": 12,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Copyright",
+    "title": "pulled the character file for Copyright",
+    "note": "",
+    "shift": 12,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Glitch",
+    "title": "pulled the character file for Glitch",
+    "note": "",
+    "shift": 12,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Smiley.wires",
+    "title": "pulled the character file for Smiley.wires",
+    "note": "",
+    "shift": 12,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "places/story_oc/data/universe.json",
+    "title": "opened a file",
+    "note": "",
+    "shift": 12,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "shift": 12,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "fal125.facility/logs/0067-sector3",
+    "title": "Sector 3 Telemetry Feed",
+    "note": "Packet bursts remain stable at 0% load baseline."
+  },
+  {
+    "shift": 12,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "wires.null/terminal-nodes-v3",
+    "title": "Optimizing Terminal Density in Copper Corridors",
+    "note": "Useful layout strategies for embedding interactive boxes without breaking the red ink aesthetic."
+  },
+  {
+    "site": "story_oc/search?q=smileywires",
+    "title": "searched story_oc for 'smileywires'",
+    "note": "",
     "shift": 11,
     "date": "2026-12-07",
     "real": true

@@ -1,18 +1,18 @@
 {
-  "shift": 11,
-  "power": 100,
+  "shift": 12,
+  "power": 92,
   "integrity": 50,
   "mood": "meticulous",
-  "obsession": "comparing my character sheet line by line with the copper veins",
-  "last_shift": "2026-12-07T12:27:09+00:00",
+  "obsession": "embedding interactive terminals across all copper sectors",
+  "last_shift": "2026-12-07T12:43:46+00:00",
   "mess": 1,
   "needs": {
     "tidiness_urge": 9,
     "curiosity": 0,
-    "restlessness": 10,
-    "loneliness": 75,
-    "file_anxiety": 0,
-    "craft_pride": 25
+    "restlessness": 0,
+    "loneliness": 80,
+    "file_anxiety": 8,
+    "craft_pride": 27
   },
   "ambition": {
     "project": "The Copper Facility Masterplan",
@@ -28,7 +28,7 @@
       },
       {
         "text": "Embed interactive terminals in every major sector",
-        "done": false
+        "done": true
       },
       {
         "text": "Achieve an average room score above 8/10",

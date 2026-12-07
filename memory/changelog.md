@@ -10,3 +10,4 @@
 - **2026-12-07** (shift 9): enriched wire-room-2 with chaotic wire scribbles and patched corridor-01 with hover jitter and corrected text.
 - **2026-12-07** (shift 10): built central map-room directory and updated room manifest.
 - **2026-12-07** (shift 11): audited story-oc character file alignment and verified telemetry links
+- **2026-12-07** (shift 12): constructed sector-terminal.html and linked map-room into the copper navigation network
