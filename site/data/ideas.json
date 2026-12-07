@@ -65,6 +65,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Static Leak Feedback Loop",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "17 (2026-12-07)",
+      "status": "inbox",
+      "body": "When Smiley heals an ally or hacks an enemy, static jumps across adjacent wire nodes to deal minor reality distortion or restore micro-packets.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-07-s17-static-leak-feedback-loop.md"
+    },
+    {
       "title": "Smiley's new ability: Static Leak",
       "project": "fal125",
       "category": "new_ability",

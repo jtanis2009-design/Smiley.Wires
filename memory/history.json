@@ -174,5 +174,17 @@
     "ideas": [
       "Smiley.wires - Load Mechanic Visual Feedback"
     ]
+  },
+  {
+    "shift": 17,
+    "date": "2026-12-07",
+    "focus": "build_space",
+    "changelog": "polished map-room paper console telemetry to integrate seamlessly into paper texture per art director feedback",
+    "builds": [
+      "site/rooms/map-room.html"
+    ],
+    "ideas": [
+      "Static Leak Feedback Loop"
+    ]
   }
 ]

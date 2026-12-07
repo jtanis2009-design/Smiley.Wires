@@ -45,9 +45,9 @@
     },
     "rooms/corridor-01.html": {
       "score": 7,
-      "good": "Great use of glitch text, warning notes, and eerie eye motifs that reinforce the surveillance theme.",
-      "fix": "Integrate the navigation buttons more naturally into the paper layout so they don't look like generic web forms.",
-      "shift": 16
+      "good": "Great unsettling text about the latch and solid use of the red-and-white surveillance motif.",
+      "fix": "The layout feels a bit sparse compared to the map room; add more hand-drawn scribbles or chaotic red error markings to fill the void.",
+      "shift": 17
     },
     "rooms/wire-room.html": {
       "score": 6,
@@ -57,9 +57,9 @@
     },
     "rooms/map-room.html": {
       "score": 8,
-      "good": "Fantastic multi-pane layout featuring a terminal box, clear sector directory, and Smiley's signature grin icon.",
-      "fix": "Make the terminal prompt feel more integrated with the hand-drawn paper aesthetic instead of a standard black box.",
-      "shift": 16
+      "good": "Fantastic command-center feel with the blueprint aesthetic, clear routing table, and the creepy hand-drawn Smiley face.",
+      "fix": "Push the glitch factor further; make the console telemetry input look more integrated into the paper texture.",
+      "shift": 17
     },
     "rooms/sector-terminal.html": {
       "score": 6,

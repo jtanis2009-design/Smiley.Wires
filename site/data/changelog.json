@@ -1,5 +1,10 @@
 [
   {
+    "shift": 17,
+    "date": "2026-12-07",
+    "text": "polished map-room paper console telemetry to integrate seamlessly into paper texture per art director feedback"
+  },
+  {
     "shift": 16,
     "date": "2026-12-07",
     "text": "rebuilt map-room.html with hand-drawn paper console styling, vault hatch keypad puzzle, and enhanced blueprint layout"

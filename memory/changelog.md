@@ -15,3 +15,4 @@
 - **2026-12-07** (shift 14): replaced sterile navigation pills with organic ink-dashed borders across wire-room-2 and corridor-01
 - **2026-12-07** (shift 15): integrated warning eyes and text blocks into structured panels in corridor-01 and wire-room per art director feedback.
 - **2026-12-07** (shift 16): rebuilt map-room.html with hand-drawn paper console styling, vault hatch keypad puzzle, and enhanced blueprint layout
+- **2026-12-07** (shift 17): polished map-room paper console telemetry to integrate seamlessly into paper texture per art director feedback

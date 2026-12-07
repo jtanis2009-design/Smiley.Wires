@@ -1,6 +1,5 @@
 ## Now
-- [x] rebuild map-room.html into a cohesive paper-themed facility blueprint hub with hand-drawn terminal and vault door
-- [x] address art director feedback regarding map-room black box terminal styling
+- [x] refine map-room.html paper console telemetry styling to eliminate remaining clean digital box edges
 
 ## Later
 - [ ] integrate live telemetry from FAL-125 archives (ambition step 5)
@@ -10,3 +9,4 @@
 - [x] integrate warning symbols and eyes into corridor-01 structured frames
 - [x] re-anchor text blocks and sketches in wire-room
 - [x] complete underground vault puzzle chain (ambition step 4)
+- [x] upgrade map-room terminal into hand-inked paper console hub

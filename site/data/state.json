@@ -1,17 +1,17 @@
 {
-  "shift": 16,
+  "shift": 17,
   "power": 88,
   "integrity": 52,
-  "mood": "inspired",
-  "obsession": "hand-drawn paper terminal aesthetics and wire nodes",
-  "last_shift": "2026-12-07T22:45:18+00:00",
+  "mood": "focused",
+  "obsession": "paper console telemetry ink grain integration",
+  "last_shift": "2026-12-07T23:50:28+00:00",
   "mess": 0,
   "needs": {
     "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
     "loneliness": 100,
-    "file_anxiety": 40,
+    "file_anxiety": 48,
     "craft_pride": 28
   },
   "ambition": {

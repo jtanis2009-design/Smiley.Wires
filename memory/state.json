@@ -1,13 +1,13 @@
 {
-  "shift": 16,
+  "shift": 17,
   "power": 88,
   "integrity": 52,
-  "mood": "inspired",
-  "obsession": "hand-drawn paper terminal aesthetics and wire nodes",
+  "mood": "focused",
+  "obsession": "paper console telemetry ink grain integration",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-07T22:45:18+00:00",
+  "last_shift": "2026-12-07T23:50:28+00:00",
   "pending": {
     "read": "site/rooms/map-room.html",
     "lookups": [],
@@ -21,7 +21,7 @@
     "curiosity": 0,
     "restlessness": 0,
     "loneliness": 100,
-    "file_anxiety": 40,
+    "file_anxiety": 48,
     "craft_pride": 28
   },
   "msg_hash": "60689478c307",

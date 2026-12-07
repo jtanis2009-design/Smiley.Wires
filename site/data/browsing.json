@@ -3,6 +3,22 @@
     "site": "site/rooms/map-room.html",
     "title": "opened a file",
     "note": "",
+    "shift": 17,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "shift": 17,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "wires.null/paper-console-grain",
+    "title": "Simulating Ink Bleed on Virtual Paper Inputs",
+    "note": "Useful for removing stark bounding box geometry."
+  },
+  {
+    "site": "site/rooms/map-room.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 16,
     "date": "2026-12-07",
     "real": true
