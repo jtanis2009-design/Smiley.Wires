@@ -29,6 +29,15 @@
       "path": "ideas/inbox/uquna/improvement/2026-12-06-s1-improvement-glitch-theme-for-uquna.md"
     },
     {
+      "title": "Smiley.wires Passive Synchronization",
+      "project": "story_oc",
+      "category": "file_fix",
+      "shift": "8 (2026-12-07)",
+      "status": "inbox",
+      "body": "Ensure the character sheet accurately reflects the 0% base stat line while acknowledging the passive Load buildup mechanics. The static on the body ('FATAL ERROR', 'SYSTEM UNRESPONSIVE') needs to remain highlighted as functional lore markers.",
+      "path": "ideas/inbox/story_oc/file_fix/2026-12-07-s8-smiley-wires-passive-synchronization.md"
+    },
+    {
       "title": "Smiley.wires Character File Check",
       "project": "story_oc",
       "category": "file_fix",

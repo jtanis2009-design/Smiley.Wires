@@ -1,7 +1,7 @@
 ## Now
 - [x] check Story-Oc character file alignment
-- [ ] overhaul wire-room.html layout into organic chaos
-- [ ] rework corridor-01 navigation buttons
+- [x] rebuild wire-room-2 into the Grand Terminal
+- [ ] update rooms.json manifest
 
 ## Later
 - [ ] map out the rest of the facility files
@@ -10,5 +10,4 @@
 ## Done
 - [x] initial room setup
 - [x] built corridor-01
-- [x] wire-room-2 composition revision
-- [x] wire-room.html void expansion
+- [x] wire-room composition revision

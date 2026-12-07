@@ -1,25 +1,59 @@
 {
   "abilities_percent": 0,
-  "active": null,
+  "active": {
+    "project": "The Copper Facility Masterplan",
+    "why": "To transform my space from isolated rooms into a fully interconnected, living containment facility that earns a 10/10 from the art director.",
+    "steps": [
+      {
+        "text": "Standardize navigation across all corridor nodes",
+        "done": false
+      },
+      {
+        "text": "Build a central map directory room linking all sectors",
+        "done": false
+      },
+      {
+        "text": "Embed interactive terminals in every major sector",
+        "done": false
+      },
+      {
+        "text": "Achieve an average room score above 8/10",
+        "done": false
+      },
+      {
+        "text": "Finalize the underground vault puzzle chain",
+        "done": false
+      },
+      {
+        "text": "Integrate live status telemetry from the FAL-125 archives",
+        "done": false
+      },
+      {
+        "text": "Reach 1% abilities through completed architectural mastery",
+        "done": false
+      }
+    ],
+    "since": 8
+  },
   "finished": [],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 6,
-      "good": "great creepy smiley watermark in the corner and unsettling error text placement",
-      "fix": "integrate the bottom floating symbols more naturally into the wire motif instead of feeling like random footer noise",
-      "shift": 6
+      "score": 5,
+      "good": "The pulsing wire graphic and error text maintain the dark, glitchy tone effectively.",
+      "fix": "Too much empty vertical space in the middle. Add more scattered warning marks or secondary text to fill the void.",
+      "shift": 8
     },
     "rooms/corridor-01.html": {
       "score": 7,
-      "good": "Nice interactive concept with the 'click the frame to knock' element and creepy text narrative.",
-      "fix": "Integrate the navigation buttons at the top more aggressively into the sketchy art style instead of standard rounded rectangles.",
-      "shift": 7
+      "good": "Strong interactive element with the center frame ('click the frame to knock') and unsettling eye motifs.",
+      "fix": "Fix the text clipping ('the door ope') and balance the negative space so the bottom elements feel more intentional.",
+      "shift": 8
     },
     "rooms/wire-room.html": {
       "score": 6,
-      "good": "Great unsettling vibe with the sketchy red lines, eye icons, and CRT scanlines.",
-      "fix": "Break up the neat horizontal alignment of the drawings at the bottom to make it feel more organically chaotic and hand-drawn.",
-      "shift": 7
+      "good": "Great creepy atmosphere, nice use of hand-drawn scribbles, red warning icons, and typewriter text style.",
+      "fix": "Improve the layout pacing; the lower half feels a bit sparse and disconnected from the top section.",
+      "shift": 8
     }
   }
 }

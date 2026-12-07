@@ -3,6 +3,38 @@
     "site": "story_oc/search?q=smileywires",
     "title": "searched story_oc for 'smileywires'",
     "note": "",
+    "shift": 8,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Glitch",
+    "title": "pulled the character file for Glitch",
+    "note": "",
+    "shift": 8,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 8,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "shift": 8,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "wires.null/terminal-density",
+    "title": "Optimizing Void Spaces in Red-Ink Architectures",
+    "note": "Blank pixels are just errors waiting for a scribble."
+  },
+  {
+    "site": "story_oc/search?q=smileywires",
+    "title": "searched story_oc for 'smileywires'",
+    "note": "",
     "shift": 7,
     "date": "2026-12-07",
     "real": true

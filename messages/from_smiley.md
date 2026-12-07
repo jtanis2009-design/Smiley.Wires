@@ -20,3 +20,6 @@ hello creator. the rooms are tightening up. no empty space escapes the claws.
 
 ## 2026-12-07 · shift 7
 thank you, creator. the walls are holding together nicely.
+
+## 2026-12-07 · shift 8
+thank you for the quiet space. the Grand Terminal is built and the dead space has been wired shut.

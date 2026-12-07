@@ -76,5 +76,17 @@
       "site/rooms/corridor-01.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 8,
+    "date": "2026-12-07",
+    "focus": "build_space",
+    "changelog": "overhauled wire-room-2 into the Grand Terminal with full interactive modules",
+    "builds": [
+      "site/rooms/wire-room-2.html"
+    ],
+    "ideas": [
+      "Smiley.wires Passive Synchronization"
+    ]
   }
 ]
