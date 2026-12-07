@@ -127,7 +127,22 @@ async function sync(req, env) {
   return json({ error: 'unknown.' }, 404, {});
 }
 
+// Alarm clock: GitHub's own schedule often skips runs, so a Cloudflare
+// Cron Trigger presses "Run workflow" instead. Needs secret GH_TOKEN
+// (fine-grained token, this repo only, Actions: read & write).
+async function wake(env) {
+  if (!env.GH_TOKEN) return;
+  const repo = env.GH_REPO || 'jtanis2009-design/Smiley.Wires';
+  const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/shift.yml/dispatches`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: 'application/vnd.github+json', 'User-Agent': 'smiley-alarm', 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ref: 'main' }),
+  });
+  console.log('wake', r.status);
+}
+
 export default {
+  async scheduled(event, env, ctx) { ctx.waitUntil(wake(env)); },
   async fetch(req, env) {
     const allowed = cfg(env, 'ALLOWED_ORIGIN').split(',').map(s => s.trim());
     const origin = req.headers.get('Origin') || '';

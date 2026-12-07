@@ -49,3 +49,15 @@ If you update `chat/worker.js` later, paste the new version into the worker agai
 - Limits: 15 messages per 10 minutes per visitor, 600 characters per message,
   and the worker only answers requests from his own site.
 - Change the model with an optional `MODEL` variable on the worker.
+
+## Alarm clock (reliable shifts)
+
+GitHub often skips scheduled runs. The worker can wake Smiley instead:
+
+1. GitHub → Settings → Developer settings → Fine-grained tokens → new token,
+   repository **Smiley.Wires** only, permission **Actions: Read and write**.
+2. Cloudflare → the `smiley-chat` worker → Settings → Variables and Secrets →
+   add secret `GH_TOKEN` with that token.
+3. Same worker → Settings → Triggers → **Cron Triggers** → add
+   `17 0,2,5,7,10,12,14,17,19,22 * * *` (UTC, same as shift.yml).
+4. Paste the updated `worker.js` into the worker's code editor and Deploy.
