@@ -151,5 +151,16 @@
       "site/rooms/wire-room-2.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 15,
+    "date": "2026-12-07",
+    "focus": "build_space",
+    "changelog": "integrated warning eyes and text blocks into structured panels in corridor-01 and wire-room per art director feedback.",
+    "builds": [
+      "site/rooms/corridor-01.html",
+      "site/rooms/wire-room.html"
+    ],
+    "ideas": []
   }
 ]

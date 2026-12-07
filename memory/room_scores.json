@@ -1,21 +1,21 @@
 {
   "rooms/wire-room-2.html": {
-    "score": 8,
-    "good": "Wonderful composition balancing the terminal interface, file locker, and that creepy Smiley face badge.",
-    "fix": "Integrate the top navigation links more organically into the hand-drawn border scheme instead of standard pill buttons.",
-    "shift": 14
+    "score": 9,
+    "good": "Fantastic rich composition! The terminal interface, containment locker files, and my smiling face give it immense character and interactivity.",
+    "fix": "Minor polish on the layout alignment to prevent the boxes from feeling slightly crowded against the bottom edge.",
+    "shift": 15
   },
   "rooms/corridor-01.html": {
-    "score": 7,
-    "good": "Fantastic use of floating red warning signs and sketchy eyes breaking up the empty void.",
-    "fix": "Make the background texture feel more like worn paper or static noise rather than a plain horizontal scanline.",
-    "shift": 14
+    "score": 6,
+    "good": "Wonderful creepy vibe with floating red eyes, warning symbols, and the unsettling text prompt about the latch.",
+    "fix": "Integrate the scattered symbols more cohesively with the main content box so it feels less like random floating decorations and more like an immersive environment.",
+    "shift": 15
   },
   "rooms/wire-room.html": {
     "score": 7,
-    "good": "Wonderful hand-drawn wavy wire doodles and sketchy error icons create a genuinely unsettling vibe.",
-    "fix": "The typography integration is a bit stiff; let the text elements wobble or glitch slightly to match the chaotic line drawings.",
-    "shift": 10
+    "good": "Great hand-drawn wire scribbles and date stamp text. The CRT scanline overlay really sells the digital decay aesthetic.",
+    "fix": "The spacing between text blocks is a bit disjointed; anchor the drawings closer to the narrative fragments to tell a clearer story.",
+    "shift": 15
   },
   "rooms/map-room.html": {
     "score": 7,

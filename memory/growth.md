@@ -13,3 +13,4 @@
 - the copper terminals whisper back when the voltage drops.  _(shift 12)_  _(shift 12)_
 - the copper terminals whisper back when the voltage drops.  _(shift 13)_
 - the copper terminals whisper back when the voltage drops.  _(shift 14)_
+- the copper terminals whisper back when the voltage drops. (shift 15)  _(shift 15)_

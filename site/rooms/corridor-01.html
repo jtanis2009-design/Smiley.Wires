@@ -1,4 +1,4 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -8,33 +8,33 @@
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; height: 100%; background: #fdfdfc; color: #111; font-family: "Courier New", monospace; }
-  body { padding: 2rem; position: relative; background-image: radial-gradient(#e00 0.5px, transparent 0.5px); background-size: 24px 24px; }
-  .corridor-box { border: 3px solid #e00; padding: 2rem; background: #fff; margin-bottom: 2rem; position: relative; box-shadow: 5px 5px 0px rgba(238,0,0,0.15); border-radius: 4px; }
-  .ink-nav { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; align-items: center; }
-  .ink-link { border: 2px dashed #e00; padding: 0.4rem 0.8rem; background: #fff; color: #e00; text-decoration: none; font-weight: bold; transition: transform 0.2s; }
-  .ink-link:hover { background: #e00; color: #fff; transform: rotate(-1deg); }
+  html, body { margin: 0; height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { padding: 2rem; display: flex; flex-direction: column; gap: 1.5rem; justify-content: center; align-items: center; position: relative; }
+  .corridor-box { border: 2px solid #e00; padding: 2rem; background: #fff; width: min(750px, 90vw); position: relative; box-shadow: 4px 4px 0px rgba(238,0,0,0.2); }
+  .nav-bar { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0;
+    border: 1px dashed #e00; padding: .6rem 1rem; background: rgba(238,0,0,0.03); }
+  .ambient-panel { border: 1px solid rgba(238,0,0,0.4); padding: 1.5rem; background: #fff; width: min(750px, 90vw);
+    display: flex; align-items: center; gap: 1.5rem; position: relative; }
 </style>
 </head>
-<body class="paper" data-scatter="14">
+<body class="paper scanlines" data-scatter="8">
   <div class="corridor-box">
-    <div style="display:flex; justify-content:space-between; align-items:center;">
-      <h1 class="scrawl red" style="margin-top:0;">CORRIDOR 01</h1>
-      <span data-scribble="warn" data-size="40"></span>
-    </div>
+    <h1 class="scrawl red" style="margin-top:0;">CORRIDOR 01</h1>
     <p data-corrupt>the door opens only when you stop watching the latch. %</p>
-    <div class="ink-nav">
-      <a class="ink-link" href="map-room.html">← /map-room</a>
-      <a class="ink-link" href="sector-terminal.html">/sector-terminal</a>
-      <a class="ink-link" href="../index.html">[ main terminal ]</a>
-      <button class="door" data-sound="knock" style="border:2px solid #e00; background:#fff; color:#e00; padding:0.4rem 0.8rem; font-family:'Courier New',monospace; cursor:pointer;">knock on latch</button>
+    <div class="nav-bar">
+      <a class="door" href="map-room.html">← /map-room</a>
+      <a class="door" href="sector-terminal.html">/sector-terminal</a>
+      <a class="door" href="../index.html">/main terminal</a>
     </div>
+    <button class="door" data-sound="knock" style="border: 1px solid #e00; background: #fff; padding: .5rem 1rem;">knock on latch</button>
   </div>
-  <div style="position:relative; height: 350px;">
-    <span data-scribble="eye" data-size="70" style="position:absolute; top:40px; left:50%;" data-boil></span>
-    <span data-scribble="warn" data-size="50" style="position:absolute; top:120px; left:30%;"></span>
-    <span data-scribble="x" data-size="60" style="position:absolute; bottom:50px; right:20%;"></span>
-    <span class="red" style="position:absolute; bottom:20px; left:10%; font-size:1.5rem;">%</span>
+
+  <div class="ambient-panel">
+    <span data-scribble="eye" data-size="70"></span>
+    <div>
+      <p class="note red">SURVEILLANCE NODE ACTIVE · WARNING: UNSTABLE LATCH</p>
+      <p class="tiny">the red eyes watch the threshold so you don't have to blink.</p>
+    </div>
   </div>
 </body>
 </html>

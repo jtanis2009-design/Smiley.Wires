@@ -1,7 +1,6 @@
 ## Now
-- [x] add return link to corridor-01
-- [x] integrate organic hand-drawn style navigation links into wire-room-2 and map-room
-- [x] replace plain scanlines with noisy paper grain texture
+- [x] integrate scattered warning symbols and eyes into corridor-01 structured frames
+- [x] re-anchor text blocks and sketches in wire-room to eliminate disjointed spacing
 
 ## Later
 - [ ] build the underground vault puzzle chain (ambition step 4)
