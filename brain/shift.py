@@ -519,7 +519,7 @@ def call_model(system: str, user: str, images: list[str] | None = None, critic: 
     if os.environ.get("SMILEY_DRY_RUN") == "1":
         return dry_run_response()
     # strip whitespace, line breaks and quotes that sneak in when pasting a key
-    key = re.sub(r"\\s+", "", os.environ.get("SMILEY_API_KEY") or "").strip("'\\\"")
+    key = "".join((os.environ.get("SMILEY_API_KEY") or "").split()).strip(chr(39) + chr(34))
     if not key:
         sys.exit("SMILEY_API_KEY is not set. Add it as a GitHub Actions secret (see README).")
     base = (os.environ.get("SMILEY_API_BASE") or "").strip() or DEFAULT_BASE
