@@ -16,6 +16,7 @@ concurrency:
 
 jobs:
   shift:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -50,31 +51,76 @@ jobs:
           SMILEY_CHAT_URL: ${{ vars.SMILEY_CHAT_URL }}
           SMILEY_SYNC_TOKEN: ${{ secrets.SMILEY_SYNC_TOKEN }}
         run: python brain/shift.py
-      - name: Save what he did
+      - name: Save what he did (safe against duplicate shifts and concurrent pushes)
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "Smiley.Wires"
           git config user.email "smiley-wires@users.noreply.github.com"
           rm -rf places vision node_modules
           git add -A
-          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
-          SHIFT=$(python -c "import json;print(json.load(open('memory/state.json'))['shift'])")
-          MSG=$(python -c "import json;h=json.load(open('memory/history.json'));print(h[-1]['changelog'][:150] if h else '')")
-          git commit -m "shift ${SHIFT}: ${MSG}"
-          git push
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
 
-  deploy:
+          LOCAL_SHIFT=$(python -c "import json; print(json.load(open('memory/state.json'))['shift'])")
+          MSG=$(python -c "import json; h=json.load(open('memory/history.json')); print(h[-1]['changelog'][:150] if h else '')")
+          git commit -m "shift ${LOCAL_SHIFT}: ${MSG}"
+
+          # A workflow rerun starts from the original commit, not necessarily
+          # the latest main. Never push a shift number that main already has.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            REMOTE_SHIFT=$(git show origin/main:memory/state.json | python -c "import json, sys; print(json.load(sys.stdin)['shift'])")
+
+            if [ "${REMOTE_SHIFT}" -ge "${LOCAL_SHIFT}" ]; then
+              echo "Shift ${LOCAL_SHIFT} is already saved (main is at shift ${REMOTE_SHIFT}); skipping duplicate commit."
+              exit 0
+            fi
+
+            # Rebase the new shift on the latest main so unrelated commits
+            # are preserved. Conflicts fail safely instead of overwriting.
+            git rebase origin/main
+
+            if git push origin HEAD:main; then
+              echo "Saved shift ${LOCAL_SHIFT} to main."
+              exit 0
+            fi
+
+            echo "main moved during push attempt ${attempt}; checking again."
+          done
+
+          echo "Could not safely push after 3 attempts."
+          exit 1
+
+  publish:
     needs: shift
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     steps:
+      # The shift job may have pushed new site files to main. Check out the
+      # current branch head only after that job has completely finished.
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.ref }}
+          ref: main
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+
+  deploy:
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
