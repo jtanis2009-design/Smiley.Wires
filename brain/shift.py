@@ -519,7 +519,7 @@ def call_model(system: str, user: str, images: list[str] | None = None, critic: 
     if os.environ.get("SMILEY_DRY_RUN") == "1":
         return dry_run_response()
     # strip whitespace, line breaks and quotes that sneak in when pasting a key
-    key = re.sub(r"\s+", "", os.environ.get("SMILEY_API_KEY") or "").strip("'\"")
+    key = re.sub(r"\\s+", "", os.environ.get("SMILEY_API_KEY") or "").strip("'\\\"")
     if not key:
         sys.exit("SMILEY_API_KEY is not set. Add it as a GitHub Actions secret (see README).")
     base = (os.environ.get("SMILEY_API_BASE") or "").strip() or DEFAULT_BASE
@@ -527,18 +527,18 @@ def call_model(system: str, user: str, images: list[str] | None = None, critic: 
     base_model = (os.environ.get("SMILEY_MODEL") or "").strip() or DEFAULT_MODEL
     model = ((os.environ.get("SMILEY_BIG_MODEL") or "").strip() or X.BIG_MODEL) if big else base_model
     content = [{"type": "text", "text": user}] + [{"type": "image_url", "image_url": {"url": u}} for u in (images or [])]
+    messages = [{"role": "system", "content": system}, {"role": "user", "content": content if images else user}]
     body = {
         "model": model,
-        "messages": [{"role": "system", "content": system}, {"role": "user", "content": content if images else user}],
+        "messages": messages,
         "temperature": 0.3 if critic else 1.0,
         "response_format": {"type": "json_object"},
     }
     if big:
         body["max_tokens"] = 30000  # room for a large, detailed room
     last_err = None
-    for attempt in range(4):
-        if attempt == 3:
-            body.pop("response_format", None)  # some providers don't support it
+    attempts = 6
+    for attempt in range(attempts):
         req = urllib.request.Request(
             base + "/chat/completions",
             data=json.dumps(body).encode(),
@@ -548,21 +548,42 @@ def call_model(system: str, user: str, images: list[str] | None = None, critic: 
             with urllib.request.urlopen(req, timeout=240) as r:
                 data = json.loads(r.read())
             text = data["choices"][0]["message"]["content"]
-            return parse_json(text)
+            try:
+                return parse_json(text)
+            except (ValueError, TypeError) as e:
+                last_err = f"invalid JSON from model: {e}"
+                # Ask the model to repair its own previous output rather than
+                # repeating the same prompt and receiving the same broken JSON.
+                messages.append({"role": "assistant", "content": text})
+                messages.append({
+                    "role": "user",
+                    "content": (
+                        "Your previous response was not valid JSON (" + str(e) + "). "
+                        "Return the COMPLETE corrected response as exactly one valid JSON object. "
+                        "Do not omit required fields, use markdown fences, or add commentary. "
+                        "Ensure every string is correctly escaped and every comma and quote is valid."
+                    ),
+                })
         except urllib.error.HTTPError as e:
             last_err = f"HTTP {e.code}: {e.read()[:500]!r}"
-            if e.code in (400, 404) and body["model"] != base_model:  # big model unavailable: use the normal one
+            if e.code in (400, 404) and body["model"] != base_model:
                 body["model"] = base_model
             elif e.code == 400 and "max_tokens" in body:
                 body.pop("max_tokens")
-            elif e.code == 400 and images and not critic:  # provider may not accept pictures: go blind
+            elif e.code == 400 and images and not critic:
                 body["messages"][1]["content"] = user
                 images = None
+            elif e.code in (429, 500, 502, 503, 504) and big and body["model"] != base_model:
+                # A busy premium model should not prevent a normal shift.
+                body["model"] = base_model
         except (ValueError, KeyError, urllib.error.URLError, TimeoutError) as e:
             last_err = repr(e)
-        print(f"attempt {attempt + 1} failed: {last_err}", file=sys.stderr)
-    sys.exit(f"model call failed: {last_err}")
-
+        print(f"attempt {attempt + 1}/{attempts} failed: {last_err}", file=sys.stderr)
+        if attempt + 1 < attempts:
+            # Back off for transient provider outages and malformed generations.
+            import time
+            time.sleep(min(2 ** attempt, 20))
+    sys.exit(f"model call failed after {attempts} attempts: {last_err}")
 
 def parse_json(text: str) -> dict:
     text = text.strip()
