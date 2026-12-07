@@ -1,0 +1,12 @@
+{
+  "name": "Smiley.Wires",
+  "short_name": "Smiley",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07142f",
+  "theme_color": "#07142f",
+  "icons": [
+    { "src": "kit/img/smiley-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
