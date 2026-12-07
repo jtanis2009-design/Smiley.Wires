@@ -23,6 +23,8 @@
   th { background: #111; color: #fff; font-weight: normal; }
   td.site { color: #1a3fbf; text-decoration: underline; word-break: break-all; }
   td.site.real { color: var(--red); text-decoration: none; }
+  td.site a { color: inherit; text-decoration: underline; overflow-wrap: anywhere; }
+  td.site a:hover { background: #ffe3e3; }
   .tag { font-size: .7rem; border: 1px solid var(--red); color: var(--red); padding: 0 .3rem; border-radius: 3px; }
   .md h1, .md h2, .md h3 { font-family: var(--hand); font-weight: normal; color: var(--red); margin: .4rem 0; }
   .ability { border: 3px solid var(--red); border-radius: 12px 4px 14px 5px; background: #fff; padding: .8rem 1rem; margin: 1rem 0; }
@@ -64,7 +66,7 @@ const views = {
     const log = await get('data/browsing.json') || [];
     v.innerHTML = `<p class="tiny">Blue: places he says he "visited" (they don't exist). <span class="red">Red</span>: real research he did in his creator's projects.</p>
       <table><tr><th>shift</th><th>address</th><th>page</th><th>note</th></tr>${log.map(b => `
-      <tr><td>${esc(b.shift)}</td><td class="site ${b.real ? 'real' : ''}">${b.real ? '<span class="tag">real</span> ' : ''}${esc(b.site)}</td><td>${esc(b.title)}</td><td>${esc(b.note)}</td></tr>`).join('') || '<tr><td colspan="4" class="empty">no history. incognito, maybe.</td></tr>'}</table>`;
+      <tr><td>${esc(b.shift)}</td><td class="site ${b.real ? 'real' : ''}">${b.real ? '<span class="tag">real</span> ' : ''}${b.url ? '<a href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer">' + esc(b.url) + '</a>' : esc(b.site)}</td><td>${esc(b.title)}</td><td>${esc(b.note)}</td></tr>`).join('') || '<tr><td colspan="4" class="empty">no history. incognito, maybe.</td></tr>'}</table>`;
   },
   async roadmap(v) {
     const t = await get('data/roadmap.md');
