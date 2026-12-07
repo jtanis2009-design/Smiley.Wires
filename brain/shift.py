@@ -803,7 +803,7 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
     # task board, memory, journal
     creative_log = s(out.get("creative_log"), 1200).strip()
     if creative_log:
-        old = [line for line in read("memory/creative_log.md").splitlines() if line.strip() and not line.startswith("#")]
+        old = [line.strip().lstrip("- ") for line in read("memory/creative_log.md").splitlines() if line.strip() and not line.startswith("#") and not line.startswith("No entries yet.")]
         new = [line.strip().lstrip("- ") for line in creative_log.splitlines() if line.strip()]
         combined = (old + [f"- {line} _(shift {shift_no})_" for line in new[:3]])[-40:]
         write("memory/creative_log.md", "# Creative log\n\n" + "\n".join(combined) + "\n")
