@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07142f"/><stop offset="1" stop-color="#064b91"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8cecff"/><stop offset="1" stop-color="#1684ff"/></linearGradient>
+</defs>
+<rect x="18" y="18" width="476" height="476" rx="104" fill="url(#bg)" stroke="#55c9ff" stroke-width="14"/>
+<path d="M116 185Q130 91 256 91t140 94" fill="none" stroke="#55c9ff" stroke-width="14" stroke-linecap="round" opacity=".8"/>
+<path d="M122 229Q122 139 256 139t134 90v94q0 89-134 89t-134-89z" fill="#101b38" stroke="url(#blue)" stroke-width="13"/>
+<path d="M180 252q18-20 38 0" fill="none" stroke="#dffaff" stroke-width="16" stroke-linecap="round"/>
+<ellipse cx="306" cy="248" rx="19" ry="25" fill="#8cecff"/>
+<circle cx="312" cy="240" r="7" fill="#fff"/>
+<path d="M183 315q73 86 146 0" fill="none" stroke="#8cecff" stroke-width="18" stroke-linecap="round"/>
+<path d="M256 139v-32m-28 0h56" stroke="#55c9ff" stroke-width="12" stroke-linecap="round"/>
+<circle cx="256" cy="91" r="15" fill="#8cecff"/>
+<path d="M100 365l-30 20m342-20 30 20" stroke="#1684ff" stroke-width="12" stroke-linecap="round"/>
+<text x="256" y="454" font-family="Arial,sans-serif" font-size="35" font-weight="700" fill="#dffaff" text-anchor="middle" letter-spacing="5">SMILEY</text>
+</svg>
