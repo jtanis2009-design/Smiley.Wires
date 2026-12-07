@@ -79,6 +79,10 @@ From then on he wakes 10 times a day by himself (edit the `cron` line in
 | `/diagnostics.html` | power, integrity, needs, mess count, changelog, journal |
 | `/chat.html` | live chat with him (setup: [`chat/README.md`](chat/README.md)) |
 
+### Real web research
+
+Smiley can request up to two public-web searches during a shift. The results are fetched at the start of his next shift and include up to five source links with short search snippets. They appear in his `/notebook.html` browser history as clickable links. This first version searches the public web but does not download or execute arbitrary webpages; search-result text is treated as untrusted reference material. No extra API key is required.
+
 ## How he lives
 
 - **Needs** (Pino-style): tidiness urge, curiosity, restlessness, loneliness and
