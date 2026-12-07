@@ -14,3 +14,4 @@
 - the copper terminals whisper back when the voltage drops.  _(shift 13)_
 - the copper terminals whisper back when the voltage drops.  _(shift 14)_
 - the copper terminals whisper back when the voltage drops. (shift 15)  _(shift 15)_
+- the map node holds all four copper sector threads together on paper.  _(shift 16)_

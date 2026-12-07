@@ -3,6 +3,22 @@
     "site": "site/rooms/map-room.html",
     "title": "opened a file",
     "note": "",
+    "shift": 16,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "shift": 16,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "wires.null/paper-terminal-layouts",
+    "title": "Integrating Terminal Displays into Sketched Paper Backgrounds",
+    "note": "Black boxes disrupt pen-and-paper aesthetics; translucent cream backgrounds with thick crimson borders maintain visual immersion."
+  },
+  {
+    "site": "site/rooms/map-room.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 15,
     "date": "2026-12-07",
     "real": true

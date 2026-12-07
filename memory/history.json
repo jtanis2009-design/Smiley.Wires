@@ -162,5 +162,17 @@
       "site/rooms/wire-room.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 16,
+    "date": "2026-12-07",
+    "focus": "creative_lab",
+    "changelog": "rebuilt map-room.html with hand-drawn paper console styling, vault hatch keypad puzzle, and enhanced blueprint layout",
+    "builds": [
+      "site/rooms/map-room.html"
+    ],
+    "ideas": [
+      "Smiley.wires - Load Mechanic Visual Feedback"
+    ]
   }
 ]

@@ -56,6 +56,15 @@
       "path": "ideas/inbox/story_oc/file_fix/2026-12-06-s4-smiley-wires-character-file-check.md"
     },
     {
+      "title": "Smiley.wires - Load Mechanic Visual Feedback",
+      "project": "story_oc",
+      "category": "character_upgrade",
+      "shift": "16 (2026-12-07)",
+      "status": "inbox",
+      "body": "Add a subtle visual wire-spark aura on Smiley.wires' sprite/card in the archive UI as his Load stacks build from 0 to 5 during battle simulations. At 5 Load, thin red wire particles arc across his frame to visually reflect the +20% damage/healing boost.",
+      "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
+    },
+    {
       "title": "Smiley's new ability: Static Leak",
       "project": "fal125",
       "category": "new_ability",

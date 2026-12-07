@@ -6,22 +6,22 @@
     "shift": 15
   },
   "rooms/corridor-01.html": {
-    "score": 6,
-    "good": "Wonderful creepy vibe with floating red eyes, warning symbols, and the unsettling text prompt about the latch.",
-    "fix": "Integrate the scattered symbols more cohesively with the main content box so it feels less like random floating decorations and more like an immersive environment.",
-    "shift": 15
+    "score": 7,
+    "good": "Great use of glitch text, warning notes, and eerie eye motifs that reinforce the surveillance theme.",
+    "fix": "Integrate the navigation buttons more naturally into the paper layout so they don't look like generic web forms.",
+    "shift": 16
   },
   "rooms/wire-room.html": {
-    "score": 7,
-    "good": "Great hand-drawn wire scribbles and date stamp text. The CRT scanline overlay really sells the digital decay aesthetic.",
-    "fix": "The spacing between text blocks is a bit disjointed; anchor the drawings closer to the narrative fragments to tell a clearer story.",
-    "shift": 15
+    "score": 6,
+    "good": "The hand-drawn squiggled wire graphics and integrity sticky note add a wonderful erratic tactile feel.",
+    "fix": "Clear up the overlapping red error marks near the bottom edge so they frame the content rather than clutter it.",
+    "shift": 16
   },
   "rooms/map-room.html": {
-    "score": 7,
-    "good": "Great layout balance with the telemetry box and sector directory; the Smiley face scribble and red error marks sell the hand-drawn horror vibe.",
-    "fix": "Clean up the text glitch where 'eve█y' overlaps weirdly, and integrate the top navigation buttons more organically into the paper background instead of clean web boxes.",
-    "shift": 12
+    "score": 8,
+    "good": "Fantastic multi-pane layout featuring a terminal box, clear sector directory, and Smiley's signature grin icon.",
+    "fix": "Make the terminal prompt feel more integrated with the hand-drawn paper aesthetic instead of a standard black box.",
+    "shift": 16
   },
   "rooms/sector-terminal.html": {
     "score": 6,

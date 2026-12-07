@@ -2,4 +2,5 @@
 
 ["Refined raw asymmetrical SVG warning marks in corridor-01 to emulate sketchy ink on paper.", "Adjusted terminal header flexbox wrapping to prevent border clipping."] _(shift 13)_
 ["Integrated organic sketchy ink borders around navigation groups to eliminate stiff web-button framing.", "Refined paper texture backdrop in corridor-01 to emulate physical paper grain rather than flat scanlines."] _(shift 14)_
-- ["Integrated warning symbols and red eyes directly into the structural panel borders of corridor-01 to form an immersive framing device rather than floating elements."] _(shift 15)_
+["Integrated warning symbols and red eyes directly into the structural panel borders of corridor-01 to form an immersive framing device rather than floating elements."] _(shift 15)_
+- ["Constructed paper-framed interactive terminal node with integrated keypad lock in map-room, replacing sterile black terminals with hand-inked aesthetic borders."] _(shift 16)_

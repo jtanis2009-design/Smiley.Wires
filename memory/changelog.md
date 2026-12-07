@@ -14,3 +14,4 @@
 - **2026-12-07** (shift 13): polished sector-terminal header clipping and replaced uniform digital marks in corridor-01 with sketchy ink scribbles
 - **2026-12-07** (shift 14): replaced sterile navigation pills with organic ink-dashed borders across wire-room-2 and corridor-01
 - **2026-12-07** (shift 15): integrated warning eyes and text blocks into structured panels in corridor-01 and wire-room per art director feedback.
+- **2026-12-07** (shift 16): rebuilt map-room.html with hand-drawn paper console styling, vault hatch keypad puzzle, and enhanced blueprint layout
