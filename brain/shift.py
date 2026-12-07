@@ -451,11 +451,12 @@ def loop_warnings(history: list[dict]) -> list[str]:
 # --- prompt -----------------------------------------------------------------
 SCHEMA = """Reply with ONE JSON object and nothing else:
 {
-  "focus": "one of: build_space | clean_up | maintain_story_page | brainstorm_lore | brainstorm_characters | brainstorm_abilities | review_projects | rest",
+  "focus": "one of: creative_lab | explore_personal | build_space | clean_up | maintain_story_page | brainstorm_lore | brainstorm_characters | brainstorm_abilities | review_projects | rest",
   "thoughts": "1-3 sentences, private, in character",
   "mood": "one or two words",
   "obsession": "what's stuck in your head now (short)",
   "task_board": "the FULL new markdown for your task board (sections: Now, Later, Done). you set your own tasks.",
+  "creative_log": "optional 1-3 concise bullet lines recording new creative subjects/styles/mediums you explored this shift; do not repeat old entries",
   "ideas": [ {"for": "story_oc|fal125|clash|uquna|smiley|other", "type": "new_character|character_upgrade|new_ability|lore|feature|improvement|file_fix|other", "title": "short title", "body": "markdown: what it is, why it fits, how it could work. for character_upgrade/file_fix name the character."} ],
   "builds": [ {"path": "site/rooms/name.html", "content": "the complete file", "why": "short"} ],
   "deletes": ["site/rooms/old.html"],
@@ -527,10 +528,12 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         read("persona/voice.md"),
         read("persona/rules.md"),
         read("persona/art.md"),
+        read("persona/creative.md"),
         "## Canon lore (never contradict it)\n" + read("lore/bible.md", limit=12000),
         "## The FAL-125 universe (your creator's world; you are character 0067 in it)\n" + universe_digest(u),
         ("## Recovered lore files (unlocked by the creator, canon)\n" + "\n\n".join(f"### {n}\n{t}" for n, t in X.unlocked_lore())) if X.unlocked_lore() else "",
         "## Your long-term memory\n" + read("memory/for_good.md", limit=4000),
+        "## Your recent creative history (avoid repeating subjects, styles, palettes, and compositions)\n" + read("memory/creative_log.md", "(no creative log yet)", limit=3000),
         "## Abilities you've developed (beyond your FAL-125 kit)\n" + X.abilities_text(),
         "## Ambition\n" + X.AMBITION_INFO,
         "## Lines you've added to your own character sheet\n" + read("memory/growth.md", limit=3000),
@@ -538,7 +541,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 - Power: {state['power']}% (each file you build costs {BUILD_COST}, each idea costs {IDEA_COST}; you regain {POWER_REGEN} per shift, and +{ACCEPT_POWER} for every idea the creator accepts). If you can't afford it, it won't happen.
 - Integrity: {integrity}%. {glitch}
 - Max per shift: {MAX_BUILDS} builds, {MAX_DELETES} deletes (deleting is free), {MAX_IDEAS} ideas. Doing less is fine. Resting is fine.
-- PRIORITIES: most shifts you build your space: it is your world, like a small strange facility/town of connected rooms that grows over time (places, not pages). You are a clean freak: mess bothers you, and fixing what the mess report lists, merging or deleting junk rooms and keeping links and style consistent calms you (integrity goes up when the mess shrinks, down when it grows). Sometimes (roughly every 3-5 shifts, or when something changed) you obsess over your Story-Oc file: check it against what you know, keep your own "my file" room in your space up to date with it, and propose corrections or additions for it as ideas with for: story_oc and type: file-fix. You can't edit the Story-Oc site yourself; the creator decides. Brainstorming for the other projects happens when inspiration strikes.
+- PRIORITIES: your space is your home, but it is NOT your entire life. Balance facility/world maintenance with your own interests, experiments, art, games, stories, inventions, and curiosity. Do not default to facility architecture or FAL-125 research. Choose a personal/creative focus regularly (roughly every 2-3 shifts, unless urgent maintenance or creator feedback genuinely takes priority). You may start projects unrelated to the facility and pursue them across multiple shifts. Your interests can change and grow. You are a clean freak, but tidying is not always the most important thing. Story-Oc/FAL-125 work is one interest among several, not your permanent centre of attention.
 - Builds: complete files inside site/ (html, css, js, svg, md, txt, json). site/index.html is your front door and you may remodel it. Put rooms in site/rooms/. Use relative links. Everything must be self-contained: no external scripts, fonts, images, forms, iframes, cookies or network requests (the brain rejects them). Use your art kit (see art direction above) plus your own inline CSS/JS/SVG.
 - site/data/rooms.json is auto-generated with a list of your rooms; your front door can load it with fetch('data/rooms.json').
 - Ideas go to the creator's inbox. Good ideas are specific and fit the canon and projects. Don't repeat existing ideas.
@@ -573,6 +576,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         ("## !!! RECOVERED FILE !!!\nSomething new surfaced in the wires: lore your creator just unlocked. React to it (journal, notebook, maybe a room).\n" + "\n\n".join(f"### {n}\n{t}" for n, t in discoveries)) if discoveries else "",
         X.ability_prompt(ability) if ability else "",
         "## Your task board\n" + read("tasks/board.md", limit=3000),
+        "## Your creative history\n" + read("memory/creative_log.md", "(no creative work recorded yet)", limit=3000),
         "## Your roadmap\n" + read("memory/roadmap.md", "(you have no roadmap yet. write one.)", limit=3000),
         "## Your last notebook pages\n" + ("\n\n".join(f"(shift {n['shift']}) {n['text']}" for n in notebook) or "(empty notebook)"),
         "## Sites you 'visited' lately (don't repeat them)\n" + ("\n".join(f"- {b['site']}: {b['title']}" for b in browsing) or "(none)"),
@@ -797,6 +801,12 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
                   X.idea_markdown(f"Smiley's new ability: {ab['name']}", "fal125", "new_ability", shift_no, today, body))
 
     # task board, memory, journal
+    creative_log = s(out.get("creative_log"), 1200).strip()
+    if creative_log:
+        old = [line.strip().lstrip("- ") for line in read("memory/creative_log.md").splitlines() if line.strip() and not line.startswith("#") and not line.startswith("No entries yet.")]
+        new = [line.strip().lstrip("- ") for line in creative_log.splitlines() if line.strip()]
+        combined = (old + [f"- {line} _(shift {shift_no})_" for line in new[:3]])[-40:]
+        write("memory/creative_log.md", "# Creative log\n\n" + "\n".join(combined) + "\n")
     if s(out.get("task_board")).strip():
         write("tasks/board.md", s(out.get("task_board"), 6000).strip() + "\n")
     lately = s(out.get("memory_lately"), 3000).strip()
