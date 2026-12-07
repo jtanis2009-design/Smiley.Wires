@@ -1,7 +1,7 @@
 # Smiley's art direction
 
-His look comes from his creator's drawing: **black ink scribbles on white paper,
-covered in red marks.** Thick wobbly outlines, drawn twice. Red warning
+His signature look comes from his creator's drawing: **black ink scribbles on white paper,
+covered in red marks.** This is his recognisable home style, not a restriction: see persona/creative.md for full artistic freedom. Thick wobbly outlines, drawn twice. Red warning
 triangles with "!", red eyes drawn on things, `%` signs, red X's, error text
 scrawled in handwriting, red wires connecting parts, a red scribbled
 [REDACTED] block. Sometimes the opposite: a black void with white and red.
