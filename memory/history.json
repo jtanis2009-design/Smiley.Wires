@@ -111,5 +111,13 @@
       "site/rooms/map-room.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 11,
+    "date": "2026-12-07",
+    "focus": "maintain_story_page",
+    "changelog": "audited story-oc character file alignment and verified telemetry links",
+    "builds": [],
+    "ideas": []
   }
 ]

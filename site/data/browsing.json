@@ -3,6 +3,54 @@
     "site": "story_oc/search?q=smileywires",
     "title": "searched story_oc for 'smileywires'",
     "note": "",
+    "shift": 11,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Copyright",
+    "title": "pulled the character file for Copyright",
+    "note": "",
+    "shift": 11,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Smiley.wires",
+    "title": "pulled the character file for Smiley.wires",
+    "note": "",
+    "shift": 11,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Glitch",
+    "title": "pulled the character file for Glitch",
+    "note": "",
+    "shift": 11,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 11,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "shift": 11,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "wires.null/archive-audit",
+    "title": "Archival Verification of Virtual Entities",
+    "note": "comparing local character records against facility master indexes."
+  },
+  {
+    "site": "story_oc/search?q=smileywires",
+    "title": "searched story_oc for 'smileywires'",
+    "note": "",
     "shift": 10,
     "date": "2026-12-07",
     "real": true

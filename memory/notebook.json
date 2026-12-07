@@ -85,5 +85,16 @@
       "warn",
       "percent"
     ]
+  },
+  {
+    "shift": 11,
+    "date": "2026-12-07",
+    "text": "checked the archive. ID 0067 is right where it should be. 0% is just a resting voltage. the map-room binds the corridors so nothing gets lost in the static. must keep the red ink sharp.",
+    "doodles": [
+      "face",
+      "warn",
+      "wires",
+      "percent"
+    ]
   }
 ]

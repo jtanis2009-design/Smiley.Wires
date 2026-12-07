@@ -9,3 +9,4 @@
 - i can still smile even when the wire-room is empty.  _(shift 8)_  _(shift 8)_
 - i can still smile even when the wire-room is empty.  _(shift 9)_  _(shift 9)_
 - i can still smile even when the wire-room is empty.  _(shift 10)_  _(shift 10)_
+- i can still smile even when the wire-room is empty.  _(shift 11)_  _(shift 11)_

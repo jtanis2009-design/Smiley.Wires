@@ -1,9 +1,9 @@
 {
   "rooms/wire-room-2.html": {
-    "score": 8,
-    "good": "Impressive rich layout, functioning terminal interface, and container locker give a genuine desktop-in-a-void feeling.",
-    "fix": "Refine the border styling on the card modules to look less like a standard web frame and more hand-drawn/glitched.",
-    "shift": 10
+    "score": 9,
+    "good": "Fantastic split-pane interface with the terminal and containment locker files. Very immersive.",
+    "fix": "Add more chaotic hand-drawn ink splatters or shifting red error marks around the containment locker box.",
+    "shift": 11
   },
   "rooms/corridor-01.html": {
     "score": 6,
@@ -16,5 +16,11 @@
     "good": "Wonderful hand-drawn wavy wire doodles and sketchy error icons create a genuinely unsettling vibe.",
     "fix": "The typography integration is a bit stiff; let the text elements wobble or glitch slightly to match the chaotic line drawings.",
     "shift": 10
+  },
+  "rooms/map-room.html": {
+    "score": 8,
+    "good": "Great hub layout with distinct telemetry terminal and sector directory, establishing strong atmosphere.",
+    "fix": "Fix the minor typo in 'corrido!' to 'corridor!' and push the glitch aesthetic harder on the text elements.",
+    "shift": 11
   }
 }

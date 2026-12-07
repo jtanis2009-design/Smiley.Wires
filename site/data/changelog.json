@@ -1,5 +1,10 @@
 [
   {
+    "shift": 11,
+    "date": "2026-12-07",
+    "text": "audited story-oc character file alignment and verified telemetry links"
+  },
+  {
     "shift": 10,
     "date": "2026-12-07",
     "text": "built central map-room directory and updated room manifest."

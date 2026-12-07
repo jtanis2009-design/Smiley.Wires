@@ -1,24 +1,29 @@
 {
-  "shift": 10,
-  "power": 82,
+  "shift": 11,
+  "power": 100,
   "integrity": 50,
-  "mood": "burning",
-  "obsession": "weaving a central map room to bind the facility together",
+  "mood": "meticulous",
+  "obsession": "comparing my character sheet line by line with the copper veins",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-07T12:13:24+00:00",
+  "last_shift": "2026-12-07T12:27:09+00:00",
   "pending": {
-    "read": "site/index.html",
+    "read": "places/story_oc/data/universe.json",
     "lookups": [
-      "Glitch",
       "Smiley.wires",
+      "Glitch",
       "Copyright"
     ],
     "searches": [
       {
         "place": "story_oc",
         "query": "smileywires"
+      }
+    ],
+    "web_searches": [
+      {
+        "query": "virtual character error log architectures"
       }
     ]
   },
@@ -27,10 +32,10 @@
   "needs": {
     "tidiness_urge": 9,
     "curiosity": 0,
-    "restlessness": 0,
-    "loneliness": 70,
-    "file_anxiety": 100,
-    "craft_pride": 30
+    "restlessness": 10,
+    "loneliness": 75,
+    "file_anxiety": 0,
+    "craft_pride": 25
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",
