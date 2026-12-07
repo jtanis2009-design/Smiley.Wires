@@ -237,7 +237,10 @@ def add_browsing(items, real: list[dict], shift: int, date: str) -> None:
             "note": str(it.get("note") or "")[:300],
         })
     for r in real:
-        log.append(dict(r, shift=shift, date=date, real=True))
+        item = dict(r, shift=shift, date=date, real=True)
+        if item.get("url") and not str(item["url"]).startswith(("https://", "http://")):
+            item.pop("url", None)
+        log.append(item)
     _dump("memory/browsing.json", log[-400:])
 
 
