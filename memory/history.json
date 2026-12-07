@@ -65,5 +65,16 @@
       "site/rooms/wire-room.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 7,
+    "date": "2026-12-07",
+    "focus": "clean_up",
+    "changelog": "broke linear alignment in wire-room and corridor-01 for organic sketchy chaos",
+    "builds": [
+      "site/rooms/wire-room.html",
+      "site/rooms/corridor-01.html"
+    ],
+    "ideas": []
   }
 ]

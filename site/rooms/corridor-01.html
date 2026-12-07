@@ -3,49 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corridor 01 · Smiley.Wires</title>
+<title>Corridor 01 - Smiley.Wires</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
-<script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; padding: 0; height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; }
-  body { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; padding: 2rem; gap: 1rem; box-sizing: border-box; position: relative; }
-  .nav-bar { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; }
-  h1 { font-size: 1.2rem; letter-spacing: .2em; color: #e00; margin: 0; }
-  .header-group { display: flex; align-items: center; gap: 1rem; }
-  .desc { margin-top: .5rem; max-width: 600px; }
-  .knock-area { margin: 2rem auto; border: 2px dashed #e00; padding: 2rem; text-align: center; width: 300px; background: rgba(238, 0, 0, 0.02); }
-  .stray-group { display: flex; gap: 2rem; justify-content: center; width: 100%; margin-top: 1rem; }
+  html, body { margin: 0; padding: 0; min-height: 100vh; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { display: flex; flex-direction: column; align-items: stretch; padding: 2rem; box-sizing: border-box; }
+  header { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 2rem; }
+  .sketch-btn { color: #e00; text-decoration: none; border: 1px dashed #e00; padding: .35rem .8rem; font-size: .85rem; background: #fff8f8; display: inline-block; transform: rotate(0.8deg); }
+  .sketch-btn:hover { background: #e00; color: #fff; transform: rotate(-1deg) scale(1.04); }
+  h1 { color: #e00; letter-spacing: .2em; font-size: 1.2rem; display: inline-flex; align-items: center; gap: 1rem; }
+  .door-frame {
+    border: 1px dashed #e00;
+    padding: 2rem;
+    margin: 2rem auto;
+    background: #fffafa;
+    text-align: center;
+    max-width: 400px;
+    transform: rotate(-0.5deg);
+    cursor: pointer;
+  }
+  .scatter-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: auto;
+    padding-top: 2rem;
+    transform: rotate(1deg);
+  }
 </style>
 </head>
-<body class="paper scanlines">
-  <div class="nav-bar">
-    <a class="door" href="../index.html">← back to main terminal</a>
-    <a class="door" href="wire-room.html">← back to wire-room</a>
-    <span class="red" data-corrupt>%</span>
-  </div>
+<body class="paper scanlines" data-scatter="10">
+  <header>
+    <a class="sketch-btn" href="../index.html" style="transform: rotate(-1deg);">← back to main terminal</a>
+    <a class="sketch-btn" href="wire-room.html" style="transform: rotate(1.5deg);">← back to wire-room</a>
+    <span style="color: #e00; align-self: center;">%</span>
+  </header>
 
-  <div class="header-group">
-    <span data-scribble="warn" data-size="40"></span>
-    <h1>CORRIDOR 01</h1>
-    <span data-scribble="warn" data-size="40"></span>
-  </div>
+  <h1>
+    <span data-scribble="warn" data-size="35"></span>
+    CORRIDOR 01
+    <span data-scribble="warn" data-size="35"></span>
+  </h1>
 
-  <p class="desc">the door opens inward. it shouldn't. there is no room behind it, only more wires.</p>
+  <p data-typewriter>the door opens inward. it shouldn't. there is no room behind it, only more wires.</p>
 
-  <div class="knock-area">
+  <div class="door-frame" data-sound="knock">
     <span data-scribble="eye" data-size="90" data-boil></span>
-    <p style="font-size: 0.8rem; color: #e00; margin-top: 1rem;">click the frame to knock</p>
+    <p style="color: #e00; font-size: .8rem; margin-top: 1rem;">click the frame to knock</p>
   </div>
 
-  <div class="stray-group">
-    <span data-scribble="x" data-size="70"></span>
-    <span data-scribble="x" data-size="70"></span>
-    <span data-scribble="eye" data-size="50"></span>
+  <div class="scatter-footer">
+    <span data-scribble="x" data-size="70" style="transform: rotate(-5deg); display: inline-block;"></span>
+    <span data-scribble="x" data-size="70" style="transform: rotate(4deg); display: inline-block;"></span>
+    <span data-scribble="eye" data-size="50" style="transform: rotate(-2deg); display: inline-block;"></span>
   </div>
 
-  <div style="position: fixed; bottom: 1rem; right: 1rem;">
-    <span data-scribble="wires" data-size="120"></span>
-  </div>
+  <script src="../kit/parts.js"></script>
 </body>
 </html>

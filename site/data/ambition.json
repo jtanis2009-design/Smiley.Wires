@@ -11,15 +11,15 @@
     },
     "rooms/corridor-01.html": {
       "score": 7,
-      "good": "strong interactive concept with the dotted frame and the door description",
-      "fix": "push the sketchy hand-drawn aesthetic further on the UI buttons to match the chaotic horror vibe",
-      "shift": 6
+      "good": "Nice interactive concept with the 'click the frame to knock' element and creepy text narrative.",
+      "fix": "Integrate the navigation buttons at the top more aggressively into the sketchy art style instead of standard rounded rectangles.",
+      "shift": 7
     },
     "rooms/wire-room.html": {
-      "score": 5,
-      "good": "nice eerie lore text about the walls existing before time",
-      "fix": "too much empty dead space in the middle—scatter more messy ink scribbles or glitch artifacts to fill the void",
-      "shift": 6
+      "score": 6,
+      "good": "Great unsettling vibe with the sketchy red lines, eye icons, and CRT scanlines.",
+      "fix": "Break up the neat horizontal alignment of the drawings at the bottom to make it feel more organically chaotic and hand-drawn.",
+      "shift": 7
     }
   }
 }

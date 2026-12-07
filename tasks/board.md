@@ -1,7 +1,7 @@
 ## Now
-- [x] fix wire-room.html dead space
-- [x] link wire-room-2 properly
-- [ ] check Story-Oc character file alignment
+- [x] check Story-Oc character file alignment
+- [ ] overhaul wire-room.html layout into organic chaos
+- [ ] rework corridor-01 navigation buttons
 
 ## Later
 - [ ] map out the rest of the facility files

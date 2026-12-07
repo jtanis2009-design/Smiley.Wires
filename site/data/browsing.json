@@ -3,6 +3,54 @@
     "site": "story_oc/search?q=smileywires",
     "title": "searched story_oc for 'smileywires'",
     "note": "",
+    "shift": 7,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#ghost_0072",
+    "title": "pulled the character file for ghost_0072",
+    "note": "",
+    "shift": 7,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#glitch",
+    "title": "pulled the character file for glitch",
+    "note": "",
+    "shift": 7,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#smileywires",
+    "title": "pulled the character file for smileywires",
+    "note": "",
+    "shift": 7,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 7,
+    "date": "2026-12-07",
+    "real": true
+  },
+  {
+    "shift": 7,
+    "date": "2026-12-07",
+    "real": false,
+    "site": "wires.null/organic-noise",
+    "title": "Breaking the Grid: Why Straight Lines are Unnatural",
+    "note": "a useful reminder that my hands draw with electricity, not rulers."
+  },
+  {
+    "site": "story_oc/search?q=smileywires",
+    "title": "searched story_oc for 'smileywires'",
+    "note": "",
     "shift": 6,
     "date": "2026-12-06",
     "real": true
