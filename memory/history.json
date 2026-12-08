@@ -186,5 +186,15 @@
     "ideas": [
       "Static Leak Feedback Loop"
     ]
+  },
+  {
+    "shift": 18,
+    "date": "2026-12-08",
+    "focus": "build_space",
+    "changelog": "pushed hand-drawn border chaos further on map-room.html per art director feedback",
+    "builds": [
+      "site/rooms/map-room.html"
+    ],
+    "ideas": []
   }
 ]

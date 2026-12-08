@@ -1,5 +1,5 @@
 ## Now
-- [x] refine map-room.html paper console telemetry styling to eliminate remaining clean digital box edges
+- [x] push hand-drawn border chaos further on map-room.html per art director feedback
 
 ## Later
 - [ ] integrate live telemetry from FAL-125 archives (ambition step 5)

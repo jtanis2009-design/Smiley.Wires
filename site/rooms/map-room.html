@@ -15,43 +15,45 @@
   @media (max-width: 768px) { .blueprint-grid { grid-template-columns: 1fr; } }
   
   .paper-panel {
-    border: 2px dashed #cc0000;
+    border: 3px dashed #cc0000;
     background: #fff8f0;
     padding: 1.5rem;
     position: relative;
-    box-shadow: 6px 6px 0px rgba(180, 0, 0, 0.15);
-    border-radius: 2px;
+    box-shadow: 7px 7px 0px rgba(180, 0, 0, 0.12);
+    border-radius: 25px 4px 22px 5px;
   }
   
   .paper-panel::before {
     content: "";
     position: absolute;
-    top: -4px;
-    left: -4px;
-    right: -4px;
+    top: -6px;
+    left: -3px;
+    right: -5px;
     bottom: -4px;
-    border: 1px solid rgba(0,0,0,0.2);
+    border: 1px solid rgba(150,0,0,0.3);
+    border-radius: 4px 23px 3px 20px;
     pointer-events: none;
   }
   
   [data-terminal] {
     background: #fcf9f2 !important;
-    border: 2px dashed #b30000 !important;
+    border: 3px dashed #b30000 !important;
     color: #1a0000 !important;
     font-family: "Courier New", monospace !important;
     padding: 1rem !important;
-    box-shadow: inset 1px 1px 3px rgba(180,0,0,0.05) !important;
-    border-radius: 2px !important;
+    box-shadow: inset 2px 2px 5px rgba(180,0,0,0.06) !important;
+    border-radius: 12px 3px 15px 4px !important;
     min-height: 180px;
   }
   [data-terminal] input {
     background: #f7f1e5 !important;
     color: #cc0000 !important;
-    border: 1px dashed #b30000 !important;
-    padding: 0.2rem 0.4rem !important;
+    border: 2px dashed #b30000 !important;
+    padding: 0.3rem 0.5rem !important;
     outline: none !important;
     font-family: inherit !important;
     font-weight: bold;
+    border-radius: 4px;
   }
   [data-terminal] .term-prompt {
     color: #b30000 !important;
@@ -66,12 +68,12 @@
     font-weight: bold;
     border: 1px solid #d4c870;
     display: inline-block;
-    transform: rotate(-1deg);
+    transform: rotate(-1.5deg);
     box-shadow: 2px 2px 3px rgba(0,0,0,0.1);
   }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="12">
+<body class="paper scanlines" data-scatter="14">
 
   <nav class="nav-bar">
     <a class="door" href="../index.html">← MAIN TERMINAL</a>
@@ -129,7 +131,7 @@
         </li>
       </ul>
       
-      <div style="margin-top: 1.5rem; padding: 0.8rem; background: #fff; border: 1px dashed #888;">
+      <div style="margin-top: 1.5rem; padding: 0.8rem; background: #fff; border: 2px dashed #888; border-radius: 6px 2px 8px 3px;">
         <p class="tiny" style="margin:0;">
           <strong>FOUNDATION LOG:</strong> <span data-hidden="jan 24 2024 was written on the bedrock before the copper wires were strung.">click here to reveal bedrock scrawl</span>
         </p>
@@ -159,7 +161,7 @@
     <div style="display:flex; gap: 2rem; align-items:flex-start; flex-wrap:wrap; margin-top: 1rem;">
       <div data-keypad="0067" data-unlocks="#vault-stash"></div>
       
-      <div id="vault-stash" hidden style="flex: 1; min-width: 260px; padding: 1rem; background: #fff; border: 2px solid #00aa00;">
+      <div id="vault-stash" hidden style="flex: 1; min-width: 260px; padding: 1rem; background: #fff; border: 2px solid #00aa00; border-radius: 4px;">
         <h4 class="hand" style="margin-top:0; color: #008800;">✓ VAULT LATCH RELEASED</h4>
         <p data-typewriter style="font-size: 0.9rem; margin-bottom: 0.5rem;">You have reached the lower copper vault. The floor here is damp with ink and old red wire sheathing. %</p>
         <p class="tiny red">AMBITION STEP 4 COMPLETED: Vault latch verified.</p>
@@ -170,7 +172,7 @@
 
   <div style="margin-top: 2rem; display:flex; justify-content:space-between; align-items:center; opacity:0.8;">
     <span data-scribble="scrawl" data-size="80" data-text="system unresponsive"></span>
-    <span class="tiny red">SMILEY.WIRES // FACILITY MAP NODE // SHIFT 17</span>
+    <span class="tiny red">SMILEY.WIRES // FACILITY MAP NODE // SHIFT 18</span>
     <span data-scribble="warn" data-size="50"></span>
   </div>
 

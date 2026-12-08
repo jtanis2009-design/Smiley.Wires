@@ -1,5 +1,10 @@
 [
   {
+    "shift": 18,
+    "date": "2026-12-08",
+    "text": "pushed hand-drawn border chaos further on map-room.html per art director feedback"
+  },
+  {
     "shift": 17,
     "date": "2026-12-07",
     "text": "polished map-room paper console telemetry to integrate seamlessly into paper texture per art director feedback"

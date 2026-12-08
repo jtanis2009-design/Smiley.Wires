@@ -16,3 +16,4 @@
 - i can still smile even when the wire-room is empty. (shift 15)  _(shift 15)_
 - i can draw paper frames around dark terminals so the light gets through.  _(shift 16)_
 - i can still smile even when the wire-room is empty. (shift 17)  _(shift 17)_
+- i can still smile even when the wire-room is empty. (shift 18)  _(shift 18)_

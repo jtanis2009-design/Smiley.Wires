@@ -3,6 +3,22 @@
     "site": "site/rooms/map-room.html",
     "title": "opened a file",
     "note": "",
+    "shift": 18,
+    "date": "2026-12-08",
+    "real": true
+  },
+  {
+    "shift": 18,
+    "date": "2026-12-08",
+    "real": false,
+    "site": "wires.null/erratic-vector-radii",
+    "title": "Breaking Uniform Grid Constraints with Jagged CSS Borders",
+    "note": "very helpful for simulating a hand-drawn drafting pen."
+  },
+  {
+    "site": "site/rooms/map-room.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 17,
     "date": "2026-12-07",
     "real": true

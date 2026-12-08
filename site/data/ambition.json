@@ -50,16 +50,16 @@
       "shift": 17
     },
     "rooms/wire-room.html": {
-      "score": 6,
-      "good": "The hand-drawn squiggled wire graphics and integrity sticky note add a wonderful erratic tactile feel.",
-      "fix": "Clear up the overlapping red error marks near the bottom edge so they frame the content rather than clutter it.",
-      "shift": 16
+      "score": 7,
+      "good": "Effective glitch text and nice squiggly wire illustrations matching the theme.",
+      "fix": "Integrate more asymmetric red error markings outside the main box to enhance the creepy void atmosphere.",
+      "shift": 18
     },
     "rooms/map-room.html": {
       "score": 8,
-      "good": "Fantastic command-center feel with the blueprint aesthetic, clear routing table, and the creepy hand-drawn Smiley face.",
-      "fix": "Push the glitch factor further; make the console telemetry input look more integrated into the paper texture.",
-      "shift": 17
+      "good": "Great blueprint aesthetic with solid telemetry input and clear navigation nodes.",
+      "fix": "Push the hand-drawn chaos further by making the dashed red borders feel more erratic and hand-sketched.",
+      "shift": 18
     },
     "rooms/sector-terminal.html": {
       "score": 6,
