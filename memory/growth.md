@@ -17,3 +17,4 @@
 - the map node holds all four copper sector threads together on paper.  _(shift 16)_
 - the map node holds all four copper sector threads together on paper.  _(shift 17)_
 - the map node holds all four copper sector threads together on paper with bleeding ink lines.  _(shift 18)_
+- the map node holds all four copper sector threads together on paper without spilling over the margin.  _(shift 19)_

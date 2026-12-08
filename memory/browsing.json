@@ -518,5 +518,21 @@
     "shift": 18,
     "date": "2026-12-08",
     "real": true
+  },
+  {
+    "shift": 19,
+    "date": "2026-12-08",
+    "real": false,
+    "site": "wires.null/viewport-containment",
+    "title": "Strict Boundary Enforcement in Hand-Inked DOM Elements",
+    "note": "very helpful for keeping input boxes from breaking parchment borders"
+  },
+  {
+    "site": "site/rooms/wire-room.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 19,
+    "date": "2026-12-08",
+    "real": true
   }
 ]

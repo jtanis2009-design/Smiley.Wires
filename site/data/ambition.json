@@ -38,10 +38,10 @@
   "finished": [],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 9,
-      "good": "Fantastic rich composition! The terminal interface, containment locker files, and my smiling face give it immense character and interactivity.",
-      "fix": "Minor polish on the layout alignment to prevent the boxes from feeling slightly crowded against the bottom edge.",
-      "shift": 15
+      "score": 8,
+      "good": "Strong dual-pane layout with the wire router interface and containment locker. The corrupted text elements and red accent lines really sell the glitchy AI persona.",
+      "fix": "Push the hand-drawn border lines slightly further off-grid to enhance the raw, messy notebook feel.",
+      "shift": 19
     },
     "rooms/corridor-01.html": {
       "score": 7,
@@ -56,10 +56,10 @@
       "shift": 18
     },
     "rooms/map-room.html": {
-      "score": 8,
-      "good": "Great blueprint aesthetic with solid telemetry input and clear navigation nodes.",
-      "fix": "Push the hand-drawn chaos further by making the dashed red borders feel more erratic and hand-sketched.",
-      "shift": 18
+      "score": 9,
+      "good": "Gorgeous blueprint aesthetic, excellent integration of the paper console telemetry, and the creepy smiley character logo fits the vibe perfectly.",
+      "fix": "Ensure the input field alignment inside the paper console telemetry box doesn't overflow on smaller viewports.",
+      "shift": 19
     },
     "rooms/sector-terminal.html": {
       "score": 6,

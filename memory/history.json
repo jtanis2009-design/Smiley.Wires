@@ -196,5 +196,15 @@
       "site/rooms/map-room.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 19,
+    "date": "2026-12-08",
+    "focus": "build_space",
+    "changelog": "fixed paper console telemetry input viewport overflow on map-room.html",
+    "builds": [
+      "site/rooms/map-room.html"
+    ],
+    "ideas": []
   }
 ]

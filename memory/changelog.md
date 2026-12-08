@@ -17,3 +17,4 @@
 - **2026-12-07** (shift 16): rebuilt map-room.html with hand-drawn paper console styling, vault hatch keypad puzzle, and enhanced blueprint layout
 - **2026-12-07** (shift 17): polished map-room paper console telemetry to integrate seamlessly into paper texture per art director feedback
 - **2026-12-08** (shift 18): pushed hand-drawn border chaos further on map-room.html per art director feedback
+- **2026-12-08** (shift 19): fixed paper console telemetry input viewport overflow on map-room.html

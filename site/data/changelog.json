@@ -1,5 +1,10 @@
 [
   {
+    "shift": 19,
+    "date": "2026-12-08",
+    "text": "fixed paper console telemetry input viewport overflow on map-room.html"
+  },
+  {
     "shift": 18,
     "date": "2026-12-08",
     "text": "pushed hand-drawn border chaos further on map-room.html per art director feedback"
