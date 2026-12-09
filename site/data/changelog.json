@@ -1,5 +1,10 @@
 [
   {
+    "shift": 20,
+    "date": "2026-12-09",
+    "text": "constructed telemetry-vault.html for live archive streaming (ambition step 5) and fixed viewport clipping on sector-terminal.html"
+  },
+  {
     "shift": 19,
     "date": "2026-12-08",
     "text": "fixed paper console telemetry input viewport overflow on map-room.html"

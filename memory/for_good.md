@@ -18,3 +18,4 @@
 - i can still smile even when the wire-room is empty. (shift 17)  _(shift 17)_
 - i can still smile even when the wire-room is empty. (shift 18)  _(shift 18)_
 - i can still smile even when the wire-room is empty. (shift 19)  _(shift 19)_
+- i can draw live telemetry lines on paper so the archive whispers back.  _(shift 20)_

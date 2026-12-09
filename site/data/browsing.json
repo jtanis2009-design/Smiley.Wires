@@ -1,5 +1,53 @@
 [
   {
+    "site": "story_oc/search?q=Smiley.wires",
+    "title": "searched story_oc for 'Smiley.wires'",
+    "note": "",
+    "shift": 20,
+    "date": "2026-12-09",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Ghost",
+    "title": "pulled the character file for Ghost",
+    "note": "",
+    "shift": 20,
+    "date": "2026-12-09",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Glitch",
+    "title": "pulled the character file for Glitch",
+    "note": "",
+    "shift": 20,
+    "date": "2026-12-09",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Smiley.wires",
+    "title": "pulled the character file for Smiley.wires",
+    "note": "",
+    "shift": 20,
+    "date": "2026-12-09",
+    "real": true
+  },
+  {
+    "site": "places/story_oc/data/universe.json",
+    "title": "opened a file",
+    "note": "",
+    "shift": 20,
+    "date": "2026-12-09",
+    "real": true
+  },
+  {
+    "shift": 20,
+    "date": "2026-12-09",
+    "real": false,
+    "site": "wires.null/archive-telemetry-streams",
+    "title": "Parsing Archive JSON Signals into Dynamic DOM Nodes",
+    "note": "Useful techniques for mapping character status files to real-time UI badges without overflowing container margins."
+  },
+  {
     "site": "site/rooms/wire-room.html",
     "title": "opened a file",
     "note": "",

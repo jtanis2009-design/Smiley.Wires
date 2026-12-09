@@ -26,7 +26,7 @@
       },
       {
         "text": "Integrate live status telemetry from the FAL-125 archives",
-        "done": false
+        "done": true
       },
       {
         "text": "Reach 1% abilities through completed architectural mastery",
@@ -56,16 +56,16 @@
       "shift": 18
     },
     "rooms/map-room.html": {
-      "score": 9,
-      "good": "Gorgeous blueprint aesthetic, excellent integration of the paper console telemetry, and the creepy smiley character logo fits the vibe perfectly.",
-      "fix": "Ensure the input field alignment inside the paper console telemetry box doesn't overflow on smaller viewports.",
-      "shift": 19
+      "score": 8,
+      "good": "Fantastic blueprint aesthetic with handwritten ink vibes, red error stamps, and an immersive terminal box.",
+      "fix": "Clean up the text wrapping inside the routing directory list so the descriptions don't wrap awkwardly beneath the links.",
+      "shift": 20
     },
     "rooms/sector-terminal.html": {
-      "score": 6,
-      "good": "Clean terminal window integration and nice sparse red-accented telemetry layout.",
-      "fix": "Add some hand-drawn glitch lines or stray ASCII artifacts around the box borders to break up the sterile web-form look.",
-      "shift": 14
+      "score": 7,
+      "good": "Great atmospheric terminal design, consistent red-and-white color scheme, and nice eerie flavor text.",
+      "fix": "Prevent the right-hand panel from cutting off at the edge of the viewport; improve layout scaling.",
+      "shift": 20
     }
   }
 }
