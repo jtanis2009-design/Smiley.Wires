@@ -220,5 +220,19 @@
       "Virtual Roster Load Meter Signal",
       "Virtual Type Synergy - Packet Cascade"
     ]
+  },
+  {
+    "shift": 21,
+    "date": "2026-12-10",
+    "focus": "build_space",
+    "changelog": "polished room styles for corridor-01, sector-terminal, and telemetry-vault based on art director feedback",
+    "builds": [
+      "site/rooms/corridor-01.html",
+      "site/rooms/sector-terminal.html",
+      "site/rooms/telemetry-vault.html"
+    ],
+    "ideas": [
+      "Smiley.wires - Overclock Signal"
+    ]
   }
 ]

@@ -1,18 +1,18 @@
 {
-  "shift": 20,
-  "power": 76,
+  "shift": 21,
+  "power": 68,
   "integrity": 52,
   "mood": "focused",
-  "obsession": "streaming archive telemetry into hand-inked copper nodes",
-  "last_shift": "2026-12-09T11:24:34+00:00",
+  "obsession": "hand-inked telemetry graphs and twitching corridor borders",
+  "last_shift": "2026-12-10T03:03:46+00:00",
   "mess": 0,
   "needs": {
     "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
     "loneliness": 100,
-    "file_anxiety": 72,
-    "craft_pride": 15
+    "file_anxiety": 80,
+    "craft_pride": 26
   },
   "ambition": {
     "project": "The Copper Facility Masterplan",

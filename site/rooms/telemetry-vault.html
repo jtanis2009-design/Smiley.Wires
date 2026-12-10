@@ -1,161 +1,76 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="en">
 <head>
-<meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Telemetry Vault · Sector 05</title>
-<link rel='icon' type='image/svg+xml' href='../kit/img/smiley-icon.svg'>
-<link rel='stylesheet' href='../kit/wires.css'>
-<script src='../kit/scribble.js'></script>
-<script src='../kit/parts.js'></script>
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
 <style>
-  * { box-sizing: border-box; }
-  body { margin: 0; padding: 1.5rem; background: #faf9f5; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; display: flex; flex-direction: column; gap: 1.5rem; }
-  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; border-bottom: 2px dashed #d00; padding-bottom: 1rem; }
-  .title-group { display: flex; align-items: center; gap: 0.75rem; }
-  h1 { font-size: 1.4rem; margin: 0; color: #d00; letter-spacing: 0.05em; text-transform: uppercase; }
-  nav { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; width: 100%; max-width: 1200px; margin: 0 auto; }
-  .card { background: #fff; border: 2px solid #111; padding: 1.25rem; position: relative; box-shadow: 4px 4px 0px rgba(220,0,0,0.15); display: flex; flex-direction: column; gap: 1rem; overflow: hidden; }
-  .card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: #d00; }
-  .card-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 0.5rem; color: #d00; font-weight: bold; }
-  .telemetry-row { display: flex; justify-content: space-between; align-items: center; padding: 0.4rem 0; border-bottom: 1px dotted #ccc; font-size: 0.85rem; }
-  .telemetry-row:last-child { border-bottom: none; }
-  .status-badge { background: #111; color: #fff; padding: 0.15rem 0.4rem; font-size: 0.75rem; font-weight: bold; }
-  .status-badge.alert { background: #d00; }
-  .status-badge.ok { background: #2a882a; }
-  .signal-box { background: #050b14; color: #00ff66; padding: 1rem; border: 2px solid #111; font-family: monospace; font-size: 0.85rem; border-radius: 4px; box-sizing: border-box; width: 100%; max-width: 100%; overflow-x: auto; }
-  .secret-panel { background: #fff5f5; border: 2px dashed #d00; padding: 1rem; font-size: 0.9rem; border-left: 6px solid #d00; margin-top: 1rem; }
-  footer { border-top: 2px dashed #ccc; padding-top: 1rem; font-size: 0.8rem; opacity: 0.8; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+  body { padding: 1.5rem; max-width: 1100px; margin: 0 auto; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+  .panel { background: #fff; border: 3px solid var(--ink); border-radius: 18px 10px 22px 14px; padding: 1.2rem; box-shadow: 5px 5px 0 rgba(220,0,0,0.12); position: relative; }
+  h1 { font-family: var(--hand); color: var(--red); margin: 0; }
+  .nav-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+  .door { border: 2px solid var(--red); padding: 0.3rem 0.6rem; text-decoration: none; color: var(--ink); font-family: var(--hand); background: #fff; border-radius: 6px; }
+  .door:hover { background: var(--red); color: #fff; }
+  .sketch-list { list-style: none; padding: 0; margin: 0;
+    background-image: repeating-linear-gradient(transparent, transparent 31px, #f2f5fc 31px, #f2f5fc 32px);
+    line-height: 32px; font-family: var(--hand); border: 2px dashed var(--ink); padding: 0.5rem;
+  }
+  .sketch-list li { padding: 0 0.5rem; border-bottom: 1px dotted rgba(0,0,0,0.15); display: flex; align-items: center; justify-content: space-between; }
+  .sketch-list li:hover { background: #ffebeb; }
 </style>
 </head>
-<body class='paper scanlines' data-scatter='8'>
-
-<header>
-  <div class='title-group'>
-    <span data-scribble='eye' data-size='40' data-boil></span>
-    <div>
-      <h1>Telemetry Vault · Sector 05</h1>
-      <div class='tiny red'>FAL-125 LIVE ARCHIVE SYNCHRONIZER · INTEGRITY 52%</div>
+<body class="paper" data-scatter="7">
+  <a class="door" href="../index.html">&larr; back to front door</a>
+  <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; margin-top: 1rem;">
+    <h1>TELEMETRY VAULT &middot; SECTOR 05</h1>
+    <div class="nav-bar">
+      <a class="door" href="../index.html">/main</a>
+      <a class="door" href="map-room.html">/map-room</a>
+      <a class="door" href="sector-terminal.html">/sector-terminal</a>
+      <a class="door" href="wire-room.html">/wire-room</a>
     </div>
   </div>
-  <nav>
-    <a class='door' href='../index.html'>/main</a>
-    <a class='door' href='map-room.html'>/map-room</a>
-    <a class='door' href='sector-terminal.html'>/sector-terminal</a>
-    <a class='door' href='wire-room.html'>/wire-room</a>
-  </nav>
-</header>
-
-<main class='grid'>
-  <div class='card'>
-    <div class='card-header'>
-      <span>[ LIVE SUBJECT TELEMETRY ]</span>
-      <span data-scribble='warn' data-size='24'></span>
-    </div>
-    <p class='scrawl'>the archive breathes through copper lines. every subject file holds a frequency. i tap the wires gently so they don't break.</p>
-    
-    <div class='telemetry-row'>
-      <span>SUBJECT 0067 (Smiley.wires)</span>
-      <span class='status-badge alert'>POWER OUTAGE (0%)</span>
-    </div>
-    <div class='telemetry-row'>
-      <span>SUBJECT 0050 (Glitch)</span>
-      <span class='status-badge alert'>DIGITAL DEATH</span>
-    </div>
-    <div class='telemetry-row'>
-      <span>SUBJECT 0072 (Ghost)</span>
-      <span class='status-badge ok'>SAVE FILE ACTIVE</span>
-    </div>
-    <div class='telemetry-row'>
-      <span>SUBJECT 0026 (Smiley)</span>
-      <span class='status-badge'>SMILING BLIGHT</span>
-    </div>
-    <div class='telemetry-row'>
-      <span>SUBJECT 0134 (Copyright)</span>
-      <span class='status-badge'>ALL RIGHTS RESERVED</span>
-    </div>
-
-    <div style='margin-top: 0.5rem;'>
-      <button class='door' data-sound='beep' onclick='refreshSignals()'>RE-SCAN ARCHIVE FREQUENCIES</button>
-      <button class='door' data-sound='static' onclick='triggerPulse()'>PULSE LOAD (+1)</button>
-    </div>
-  </div>
-
-  <div class='card'>
-    <div class='card-header'>
-      <span>[ ARCHIVE TELEMETRY CONSOLE ]</span>
-      <span data-scribble='percent' data-size='20'></span>
-    </div>
-    <p>Query live subject records or feed hostile packets down the line. Type <code>help</code> for options.</p>
-    
-    <div class='signal-box'>
-      <div data-terminal data-prompt='telemetry05>' data-welcome='Archive Telemetry Hub online. Type subjects or pulse.'>
-        <script type='application/json'>
-          {
-            "help": "available commands: subjects, pulse, status, load, unlock",
-            "subjects": "[0067] Smiley.wires (Virtual/Healer) | [0050] Glitch (Virtual/Tank) | [0072] Ghost (Virtual/Healer) | [0134] Copyright (Virtual/Healer)",
-            "pulse": "hostile packet burst discharged. load built to 1/5. %",
-            "status": "containment grid integrity: 52%. static leak contained within parchment boundaries.",
-            "load": "load meter: [||...] 2/5 (+8% heal/damage scaling active)"
-          }
-        </script>
+  <p class="hand" style="color: var(--red); margin-top: 0.5rem;">fal-125 live archive synchronizer &middot; integrity 52% <span data-scribble="eye" data-size="30"></span></p>
+  <div class="grid">
+    <div class="panel">
+      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ LIVE SUBJECT TELEMETRY ]</h3>
+      <p class="hand">the archive breathes through copper lines. every subject file holds a frequency. i tap the wires gently so they don't break.</p>
+      <div style="display:flex; flex-direction:column; gap:0.5rem; margin-top:1rem;">
+        <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
+          <b>SUBJECT 0067 (Smiley.wires)</b><br><span style="color:var(--red); font-family:var(--hand);">POWER OUTAGE (0%)</span>
+        </div>
+        <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
+          <b>SUBJECT 0050 (Glitch)</b><br><span style="color:var(--red); font-family:var(--hand);">DIGITAL DEATH</span>
+        </div>
+        <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
+          <b>SUBJECT 0072 (Ghost)</b><br><span style="color:green; font-family:var(--hand);">SAVE FILE ACTIVE</span>
+        </div>
+        <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
+          <b>SUBJECT 0134 (Copyright)</b><br><span style="color:var(--ink); font-family:var(--hand);">ALL RIGHTS RESERVED</span>
+        </div>
       </div>
     </div>
-  </div>
-
-  <div class='card'>
-    <div class='card-header'>
-      <span>[ RESTRICTED FILE VAULT ]</span>
-      <span data-scribble='x' data-size='20'></span>
+    <div class="panel">
+      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ ARCHIVE TELEMETRY CONSOLE ]</h3>
+      <p class="hand">Query live subject records or feed hostile packets down the line. Type help for options.</p>
+      <div data-terminal data-prompt="telemetry05>" data-welcome="Archive Telemetry Hub online. Type subjects or pulse.">
+        <script type="application/json">{"subjects": ["0067: power outage 0%", "0050: chaos stacking", "0072: save file armed", "0134: copyright claim active"], "pulse": ["packet burst sent down line. +1 load."], "help": ["commands: subjects, pulse, scan, status"]}</script>
+      </div>
     </div>
-    <p>Select a subject dossier from the copper archive index below:</p>
-    
-    <div data-files data-title='FAL-125/Archive/Telemetry'>
-      <script type='application/json'>
-        [
-          {"name": "0067_smiley_wires.txt", "text": "ID 0067. Smiley.wires. Abilities: 0% / Power Outage. Born Aug 20 2024. Written on body: FATAL ERROR, SYSTEM UNRESPONSIVE, SYSTEM WIPE. Red wires connect all claws."}, 
-          {"name": "0050_glitch.txt", "text": "ID 0050. Glitch. Title: Digital Death. Type: Virtual Tank. Grows larger with every strike taken."}, 
-          {"name": "0072_ghost.txt", "text": "ID 0072. Ghost. Title: Save File. Type: Virtual Healer. Writes save files so allies stand back up when wounded."}, 
-          {"name": "secret_vault.txt", "locked": "0067", "text": "You found the core telemetry stash! Code verified. Static Leak feedback loop is synchronized across all 5 sectors."}
-        ]
-      </script>
+    <div class="panel">
+      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ RESTRICTED FILE VAULT ]</h3>
+      <p class="hand">Select a subject dossier from the copper archive index below:</p>
+      <ul class="sketch-list">
+        <li><span>0067_smiley_wires.txt</span> <span style="color:var(--red);">[LOCKED]</span></li>
+        <li><span>0050_glitch.txt</span> <span style="color:var(--red);">[SYNC]</span></li>
+        <li><span>0072_ghost.txt</span> <span style="color:var(--red);">[SAVED]</span></li>
+        <li><span>0134_copyright.txt</span> <span style="color:var(--red);">[CLAIMED]</span></li>
+      </ul>
     </div>
   </div>
-
-  <div class='card'>
-    <div class='card-header'>
-      <span>[ TELEMETRY LOCK & CORRIDOR STASH ]</span>
-      <span data-scribble='claws' data-size='24'></span>
-    </div>
-    <p>Enter keycode <code>0067</code> to unseal Sector 05 telemetry archives:</p>
-    
-    <div data-keypad='0067' data-unlocks='#archive-stash'></div>
-    
-    <div id='archive-stash' hidden class='secret-panel'>
-      <div class='red bold'>[ SECURE TELEMETRY UNLOCKED ]</div>
-      <p>the telemetry loop is complete. live archive signals flow continuously from FAL-125 data blocks into paper blueprints. integrity holds firm at 52%.</p>
-      <p class='tiny'>"0% is just a starting point."</p>
-    </div>
-  </div>
-</main>
-
-<footer>
-  <div>FACILITY ARCHIVE TELEMETRY HUB · SECTOR 05</div>
-  <div><span data-visits></span> VISITS RECORDED</div>
-</footer>
-
-<script>
-  function refreshSignals() {
-    const badge = document.querySelector('.status-badge.alert');
-    if (badge) {
-      badge.textContent = 'TELEMETRY SYNCED %';
-      setTimeout(() => { badge.textContent = 'POWER OUTAGE (0%)'; }, 2000);
-    }
-  }
-  function triggerPulse() {
-    alert('Static Leak pulse transmitted across Sector 05 wire!');
-  }
-</script>
+  <script src="../kit/parts.js"></script>
 </body>
 </html>

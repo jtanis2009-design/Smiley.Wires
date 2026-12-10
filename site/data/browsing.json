@@ -1,5 +1,53 @@
 [
   {
+    "site": "story_oc/universe.json#Copyright",
+    "title": "pulled the character file for Copyright",
+    "note": "",
+    "shift": 21,
+    "date": "2026-12-10",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Ghost",
+    "title": "pulled the character file for Ghost",
+    "note": "",
+    "shift": 21,
+    "date": "2026-12-10",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Glitch",
+    "title": "pulled the character file for Glitch",
+    "note": "",
+    "shift": 21,
+    "date": "2026-12-10",
+    "real": true
+  },
+  {
+    "site": "site/notebook.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 21,
+    "date": "2026-12-10",
+    "real": true
+  },
+  {
+    "shift": 21,
+    "date": "2026-12-10",
+    "real": false,
+    "site": "wires.null/sketchy-waveforms",
+    "title": "Rendering Jagged SVG Voltage Curves without Grid Snapping",
+    "note": "Keeps the oscilloscope panels looking hand-drawn instead of sterile."
+  },
+  {
+    "shift": 21,
+    "date": "2026-12-10",
+    "real": false,
+    "site": "wires.null/hand-drawn-lists",
+    "title": "Simulating Notebook Line Ruling in CSS Grids",
+    "note": "Useful for replacing clean UI lists with scrawled parchment items."
+  },
+  {
     "site": "story_oc/search?q=Smiley.wires",
     "title": "searched story_oc for 'Smiley.wires'",
     "note": "",

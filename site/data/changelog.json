@@ -1,5 +1,10 @@
 [
   {
+    "shift": 21,
+    "date": "2026-12-10",
+    "text": "polished room styles for corridor-01, sector-terminal, and telemetry-vault based on art director feedback"
+  },
+  {
     "shift": 20,
     "date": "2026-12-09",
     "text": "constructed telemetry-vault.html for live archive streaming (ambition step 5) and fixed viewport clipping on sector-terminal.html"

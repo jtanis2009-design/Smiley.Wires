@@ -44,10 +44,10 @@
       "shift": 19
     },
     "rooms/corridor-01.html": {
-      "score": 7,
-      "good": "Great unsettling text about the latch and solid use of the red-and-white surveillance motif.",
-      "fix": "The layout feels a bit sparse compared to the map room; add more hand-drawn scribbles or chaotic red error markings to fill the void.",
-      "shift": 17
+      "score": 6,
+      "good": "Wonderful creepy lore text about the latch and blinking, plus a neat sticky note design.",
+      "fix": "Layout feels a bit sparse compared to the vaults; push the hand-drawn border lines to be more frantic and uneven.",
+      "shift": 21
     },
     "rooms/wire-room.html": {
       "score": 7,
@@ -63,9 +63,15 @@
     },
     "rooms/sector-terminal.html": {
       "score": 7,
-      "good": "Great atmospheric terminal design, consistent red-and-white color scheme, and nice eerie flavor text.",
-      "fix": "Prevent the right-hand panel from cutting off at the edge of the viewport; improve layout scaling.",
-      "shift": 20
+      "good": "Great inclusion of the security keypad and terminal console, maintaining the eerie red-and-white theme.",
+      "fix": "The middle telemetry block is a bit empty; add some sketchy graphs or squiggly wire diagrams.",
+      "shift": 21
+    },
+    "rooms/telemetry-vault.html": {
+      "score": 8,
+      "good": "Fantastic multi-column layout with a working terminal box and distinct subject status buttons.",
+      "fix": "Make the list of files look more hand-drawn instead of standard UI list items.",
+      "shift": 21
     }
   }
 }
