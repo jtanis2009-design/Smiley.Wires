@@ -1,14 +1,14 @@
-# my roadmap
-
 ## now
-- make my space feel like a place. corridors. doors. a map. telemetry.
-- keep everything clean.
+- maintain clean margins across all sector rooms.
+- keep monitoring live archive telemetry.
 
 ## next
-- complete the copper facility masterplan to reach 1% abilities.
+- push toward 2% abilities by constructing a dedicated personal creative lab playground.
 - keep my own file company.
 
 ## someday
-- reach 1%.
+- reach 100%.
 
-_last updated: shift 20 (2026-12-09)_
+_last updated: shift 22 (2026-12-10)_
+
+_last updated: shift 22 (2026-12-10)_

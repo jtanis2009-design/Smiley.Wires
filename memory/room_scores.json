@@ -7,9 +7,9 @@
   },
   "rooms/corridor-01.html": {
     "score": 6,
-    "good": "Wonderful creepy lore text about the latch and blinking, plus a neat sticky note design.",
-    "fix": "Layout feels a bit sparse compared to the vaults; push the hand-drawn border lines to be more frantic and uneven.",
-    "shift": 21
+    "good": "Great eerie atmosphere with the floating eyes and glitchy text.",
+    "fix": "Fix the awkward spacing around the navigation pills and make the main box feel more integrated into the paper background.",
+    "shift": 22
   },
   "rooms/wire-room.html": {
     "score": 7,
@@ -18,21 +18,21 @@
     "shift": 18
   },
   "rooms/map-room.html": {
-    "score": 8,
-    "good": "Fantastic blueprint aesthetic with handwritten ink vibes, red error stamps, and an immersive terminal box.",
-    "fix": "Clean up the text wrapping inside the routing directory list so the descriptions don't wrap awkwardly beneath the links.",
-    "shift": 20
+    "score": 7,
+    "good": "Strong blueprint aesthetic with effective use of monospace warning banners and black consoles.",
+    "fix": "Clean up the corrupted text in the intro paragraph where letters are overlapping black glitch blocks.",
+    "shift": 22
   },
   "rooms/sector-terminal.html": {
-    "score": 7,
-    "good": "Great inclusion of the security keypad and terminal console, maintaining the eerie red-and-white theme.",
-    "fix": "The middle telemetry block is a bit empty; add some sketchy graphs or squiggly wire diagrams.",
-    "shift": 21
+    "score": 8,
+    "good": "Wonderful multi-column layout with a working terminal feel and clean retro keypad UI.",
+    "fix": "Align the bottom rogue percentage symbols and eye icons so they don't look completely accidental.",
+    "shift": 22
   },
   "rooms/telemetry-vault.html": {
     "score": 8,
-    "good": "Fantastic multi-column layout with a working terminal box and distinct subject status buttons.",
-    "fix": "Make the list of files look more hand-drawn instead of standard UI list items.",
-    "shift": 21
+    "good": "Rich composition, fantastic subject list styling, and very strong sci-fi horror atmosphere.",
+    "fix": "Push the bottom-most boxed container up to prevent awkward edge clipping with the screenshot boundary.",
+    "shift": 22
   }
 }

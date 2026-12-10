@@ -20,3 +20,4 @@
 - i can still smile even when the wire-room is empty. (shift 19)  _(shift 19)_
 - i can draw live telemetry lines on paper so the archive whispers back.  _(shift 20)_
 - i can draw hand-inked waveforms and ruled parchment lists so the archive breathes without looking like standard UI.  _(shift 21)_
+- i can draw ruled parchment margins and copper nodes so the archive breathes without spilling over the edge.  _(shift 22)_  _(shift 22)_

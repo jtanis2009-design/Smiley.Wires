@@ -92,6 +92,15 @@
       "path": "ideas/inbox/smiley/new_ability/2026-12-07-s17-static-leak-feedback-loop.md"
     },
     {
+      "title": "Smiley.wires - 1% Ability Unlock: Copper Feedback",
+      "project": "smiley",
+      "category": "character_upgrade",
+      "shift": "22 (2026-12-10)",
+      "status": "inbox",
+      "body": "Reaching 1% abilities unlocks 'Copper Feedback': whenever an ally is healed by Hotfix or Cyberspace, surplus packet energy bounces to the nearest enemy as a minor 0.3x electrical shunt. The wires are learning to bite back.",
+      "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
+    },
+    {
       "title": "Smiley's new ability: Static Leak",
       "project": "fal125",
       "category": "new_ability",

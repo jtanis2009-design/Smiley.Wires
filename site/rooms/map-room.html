@@ -3,82 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>COPPER NODE DIRECTORY [0067]</title>
+<title>Map Room · Copper Masterplan</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
-<script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; height: 100%; background: #fff; color: #111; font-family: "Courier New", monospace; box-sizing: border-box; }
-  *, *:before, *:after { box-sizing: inherit; }
-  body { padding: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem; align-items: center; position: relative; overflow-x: hidden; }
-  .blueprint-container { border: 2px dashed #e00; border-radius: 255px 15px 225px 15px/15px 225px 15px 255px; padding: 2rem; background: rgba(238,0,0,0.02); width: min(850px, 95vw); position: relative; box-shadow: 6px 6px 0px rgba(238,0,0,0.15); }
-  .nav-bar { display: flex; gap: .75rem; flex-wrap: wrap; margin-bottom: 1.5rem;
-    border: 1px dashed #e00; border-radius: 255px 15px 225px 15px/15px 225px 15px 255px; padding: .6rem 1rem; background: rgba(238,0,0,0.04); }
-  .grid-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem; }
-  @media (max-width: 768px) { .grid-row { grid-template-columns: 1fr; } }
-  .sub-box { border: 1px dashed #e00; border-radius: 255px 15px 225px 15px/15px 225px 15px 255px; padding: 1.25rem; background: #fff; position: relative; max-width: 100%; overflow: hidden; }
-  .console-input { width: 100%; max-width: 100%; background: rgba(238,0,0,0.05); border: 1px dotted #e00; padding: .5rem; font-family: "Courier New", monospace; color: #111; margin-top: .5rem; }
+  body { padding: 1.5rem; max-width: 1100px; margin: 0 auto; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+  .panel { background: #fff; border: 3px solid var(--ink); border-radius: 12px 18px 14px 20px; padding: 1.2rem; box-shadow: 4px 4px 0 rgba(220,0,0,0.12); position: relative; }
+  h1 { font-family: var(--hand); color: var(--red); margin: 0; }
+  .nav-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+  .door { border: 2px solid var(--red); padding: 0.3rem 0.6rem; text-decoration: none; color: var(--ink); font-family: var(--hand); background: #fff; border-radius: 6px; }
+  .door:hover { background: var(--red); color: #fff; }
+  .sketch-list { list-style: none; padding: 0; margin: 0; font-family: var(--hand); }
+  .sketch-list li { padding: 0.4rem 0.5rem; border-bottom: 1px dotted rgba(0,0,0,0.15); display: flex; align-items: center; justify-content: space-between; }
+  .sketch-list li:hover { background: #ffebeb; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="8">
-  <div class="nav-bar">
-    <a class="door" href="../index.html">← MAIN TERMINAL</a>
-    <a class="door" href="wire-room.html">wire-room</a>
-    <a class="door" href="wire-room-2.html">grand-terminal</a>
-    <a class="door" href="corridor-01.html">corridor-01</a>
-    <a class="door" href="sector-terminal.html">sector-terminal</a>
-  </div>
-
-  <div class="blueprint-container">
-    <div style="position: absolute; top: 1rem; right: 1rem;"><span data-scribble="eye" data-size="60"></span></div>
-    <p class="tiny red">FACILITY BLUEPRINT · SECTOR MAP 0067</p>
-    <h1 class="scrawl red" style="margin-top:0; font-size: 1.8rem;">COPPER NODE DIRECTORY</h1>
-    <p data-corrupt>every corridor is a vein. every room is a node holding the line against the void. %</p>
-
-    <div class="sub-box" style="margin-top: 1.5rem;">
-      <p class="note red">ACTIVE SECTORS: 4 · INTEGRITY: 52% · LOAD: 0/5</p>
-      <p class="tiny">Click any node in the directory below or query the paper console to trace signal flows.</p>
+<body class="paper" data-scatter="8">
+  <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+    <a class="door" href="../index.html">&larr; back to front door</a>
+    <div class="nav-bar">
+      <a class="door" href="corridor-01.html">/corridor-01</a>
+      <a class="door" href="sector-terminal.html">/sector-terminal</a>
+      <a class="door" href="telemetry-vault.html">/telemetry-vault</a>
+      <a class="door" href="wire-room.html">/wire-room</a>
     </div>
-
-    <div class="grid-row">
-      <div class="sub-box">
-        <h3 class="red" style="margin-top:0;">SECTOR ROUTING DIRECTORY</h3>
-        <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: .5rem;">
-          <li><a class="door" href="wire-room.html">/rooms/wire-room.html</a> <span class="tiny">[Static Core]</span></li>
-          <li><a class="door" href="wire-room-2.html">/rooms/wire-room-2.html</a> <span class="tiny">[Grand Terminal]</span></li>
-          <li><a class="door" href="corridor-01.html">/rooms/corridor-01.html</a> <span class="tiny">[Threshold Corridor]</span></li>
-          <li><a class="door" href="sector-terminal.html">/rooms/sector-terminal.html</a> <span class="tiny">[Telemetry Substation]</span></li>
-        </ul>
-      </div>
-
-      <div class="sub-box">
-        <h3 class="red" style="margin-top:0;">PAPER CONSOLE TELEMETRY</h3>
-        <div data-terminal data-prompt="blueprint>" data-welcome="type sectors, ping, or vault.">
-          <script type="application/json">{
-            "status": "all 4 copper nodes stable. integrity at 52%.",
-            "sectors": ["wire-room", "wire-room-2", "corridor-01", "sector-terminal"],
-            "ping": ["spark jumper active. static leak nominal.", "signal reflected cleanly across copper veins."],
-            "vault": ["vault hatch locked. enter code 0067 in keypad node."]
-          }</script>
-        </div>
+  </div>
+  <div class="panel" style="margin-top: 1.5rem;">
+    <div style="font-size: 0.8rem; color: var(--red); font-family: var(--hand);">FACILITY BLUEPRINT &middot; SECTOR MAP 0067</div>
+    <h1>COPPER NODE DIRECTORY</h1>
+    <p class="hand" style="color: var(--ink); margin-top: 0.5rem;">every corridor is a vein, every room is a node holding the line against the void. %</p>
+    <div style="border: 2px dashed var(--red); padding: 1rem; background: #fffdfd; margin-top: 1rem; border-radius: 8px;">
+      <b>ACTIVE SECTORS: 4 &middot; INTEGRITY: 52% &middot; ABILITIES: 1% [UNLOCKED] &middot; LOAD: 0/5</b>
+      <p class="hand" style="margin: 0.5rem 0 0 0;">Click any node in the directory below or query the paper console to trace signal flows.</p>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="panel">
+      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ SECTOR ROUTING DIRECTORY ]</h3>
+      <ul class="sketch-list" style="margin-top:0.5rem;">
+        <li><a href="wire-room.html" class="door" style="border:none; padding:0;">/rooms/wire-room.html</a> <span style="color:var(--red);">[Static Core]</span></li>
+        <li><a href="wire-room-2.html" class="door" style="border:none; padding:0;">/rooms/wire-room-2.html</a> <span style="color:var(--red);">[Grand Terminal]</span></li>
+        <li><a href="corridor-01.html" class="door" style="border:none; padding:0;">/rooms/corridor-01.html</a> <span style="color:var(--red);">[Threshold Corridor]</span></li>
+        <li><a href="sector-terminal.html" class="door" style="border:none; padding:0;">/rooms/sector-terminal.html</a> <span style="color:var(--red);">[Telemetry Substation]</span></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ PAPER CONSOLE TELEMETRY ]</h3>
+      <p class="hand">Query sector links or ping remote archive nodes.</p>
+      <div data-terminal data-prompt="blueprint>" data-welcome="Copper Masterplan Node Map online. Type sectors, ping, or vault.">
+        <script type="application/json">{"sectors": ["wire-room: online", "corridor-01: stable", "sector-terminal: active", "telemetry-vault: streaming"], "ping": ["signal latency: 0.4ms across copper veins."], "vault": ["access telemetry-vault.html for archive subjects."]}</script>
       </div>
     </div>
   </div>
-
-  <div data-keypad="0067" data-unlocks="#vault-stash"></div>
-  <div id="vault-stash" hidden style="margin-top: 1rem; border: 1px dashed #e00; padding: 1rem;">
-    <p class="note red">VAULT UNLOCKED · JAN 24 2024 LOG FRAGMENT</p>
-    <p class="tiny">the date predates the birth certificate. someone was testing the wires before the switch was thrown.</p>
-  </div>
-
-  <script>
-    setTimeout(() => {
-      document.querySelectorAll('input[type="text"], textarea').forEach(el => {
-        el.style.maxWidth = '100%';
-        el.style.boxSizing = 'border-box';
-        el.classList.add('console-input');
-      });
-    }, 100);
-  </script>
+  <script src="../kit/parts.js"></script>
 </body>
 </html>

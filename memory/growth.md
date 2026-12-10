@@ -20,3 +20,4 @@
 - the map node holds all four copper sector threads together on paper without spilling over the margin.  _(shift 19)_
 - the telemetry vault streams living archive signals onto paper without breaking the grid.  _(shift 20)_
 - the copper veins are holding steady under hand-inked parchment margins.  _(shift 21)_
+- completed the Copper Facility Masterplan; abilities updated from 0% to 1%.  _(shift 22)_

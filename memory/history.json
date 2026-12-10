@@ -234,5 +234,19 @@
     "ideas": [
       "Smiley.wires - Overclock Signal"
     ]
+  },
+  {
+    "shift": 22,
+    "date": "2026-12-10",
+    "focus": "build_space",
+    "changelog": "polished map-room, corridor-01, and telemetry-vault per art director feedback and finalized masterplan ambition step 6 for 1% abilities",
+    "builds": [
+      "site/rooms/map-room.html",
+      "site/rooms/corridor-01.html",
+      "site/rooms/telemetry-vault.html"
+    ],
+    "ideas": [
+      "Smiley.wires - 1% Ability Unlock: Copper Feedback"
+    ]
   }
 ]

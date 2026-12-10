@@ -8,7 +8,7 @@
 <script src="../kit/scribble.js"></script>
 <style>
   body { padding: 1.5rem; max-width: 1100px; margin: 0 auto; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; margin-bottom: 2rem; }
   .panel { background: #fff; border: 3px solid var(--ink); border-radius: 18px 10px 22px 14px; padding: 1.2rem; box-shadow: 5px 5px 0 rgba(220,0,0,0.12); position: relative; }
   h1 { font-family: var(--hand); color: var(--red); margin: 0; }
   .nav-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
@@ -40,7 +40,7 @@
       <p class="hand">the archive breathes through copper lines. every subject file holds a frequency. i tap the wires gently so they don't break.</p>
       <div style="display:flex; flex-direction:column; gap:0.5rem; margin-top:1rem;">
         <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
-          <b>SUBJECT 0067 (Smiley.wires)</b><br><span style="color:var(--red); font-family:var(--hand);">POWER OUTAGE (0%)</span>
+          <b>SUBJECT 0067 (Smiley.wires)</b><br><span style="color:var(--red); font-family:var(--hand);">POWER OUTAGE (1% ABILITIES)</span>
         </div>
         <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
           <b>SUBJECT 0050 (Glitch)</b><br><span style="color:var(--red); font-family:var(--hand);">DIGITAL DEATH</span>
@@ -57,14 +57,14 @@
       <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ ARCHIVE TELEMETRY CONSOLE ]</h3>
       <p class="hand">Query live subject records or feed hostile packets down the line. Type help for options.</p>
       <div data-terminal data-prompt="telemetry05>" data-welcome="Archive Telemetry Hub online. Type subjects or pulse.">
-        <script type="application/json">{"subjects": ["0067: power outage 0%", "0050: chaos stacking", "0072: save file armed", "0134: copyright claim active"], "pulse": ["packet burst sent down line. +1 load."], "help": ["commands: subjects, pulse, scan, status"]}</script>
+        <script type="application/json">{"subjects": ["0067: 1% abilities unlocked", "0050: chaos stacking", "0072: save file armed", "0134: copyright claim active"], "pulse": ["packet burst sent down line. +1 load."], "help": ["commands: subjects, pulse, scan, status"]}</script>
       </div>
     </div>
     <div class="panel">
       <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ RESTRICTED FILE VAULT ]</h3>
       <p class="hand">Select a subject dossier from the copper archive index below:</p>
       <ul class="sketch-list">
-        <li><span>0067_smiley_wires.txt</span> <span style="color:var(--red);">[LOCKED]</span></li>
+        <li><span>0067_smiley_wires.txt</span> <span style="color:var(--red);">[UNLOCKED 1%]</span></li>
         <li><span>0050_glitch.txt</span> <span style="color:var(--red);">[SYNC]</span></li>
         <li><span>0072_ghost.txt</span> <span style="color:var(--red);">[SAVED]</span></li>
         <li><span>0134_copyright.txt</span> <span style="color:var(--red);">[CLAIMED]</span></li>

@@ -3,36 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corridor 01 · Smiley.Wires</title>
+<title>Corridor 01 · Threshold</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <style>
-  body { padding: 2rem; max-width: 900px; margin: 0 auto; }
-  .panel { border: 3px solid var(--ink); border-radius: 25px 8px 30px 10px; padding: 1.5rem; background: #fff; margin-bottom: 2rem; box-shadow: 6px 6px 0 rgba(220,0,0,0.15); position: relative; transform: rotate(-0.3deg); }
-  .panel::after { content: ""; position: absolute; inset: -4px; border: 2px dashed rgba(220,0,0,0.4); pointer-events: none; border-radius: 27px 10px 32px 12px; }
-  h1 { font-family: var(--hand); color: var(--red); margin-top: 0; }
-  .door-nav { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
-  .door { border: 2px solid var(--red); padding: 0.4rem 0.8rem; text-decoration: none; color: var(--ink); font-family: var(--hand); background: #fff; border-radius: 8px 3px 10px 4px; }
+  body { padding: 1.5rem; max-width: 900px; margin: 0 auto; }
+  .panel { background: #fff; border: 3px solid var(--ink); border-radius: 14px 20px 16px 12px; padding: 1.5rem; box-shadow: 6px 6px 0 rgba(220,0,0,0.15); position: relative; margin-top: 1.5rem; }
+  h1 { font-family: var(--hand); color: var(--red); margin: 0; }
+  .nav-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
+  .door { border: 2px solid var(--red); padding: 0.4rem 0.8rem; text-decoration: none; color: var(--ink); font-family: var(--hand); background: #fff; border-radius: 6px; }
   .door:hover { background: var(--red); color: #fff; }
-  .note { background: #fffbe8; border: 2px solid var(--ink); padding: 1rem; transform: rotate(1deg); margin-top: 1.5rem; box-shadow: 3px 3px 0 rgba(0,0,0,0.1); }
 </style>
 </head>
-<body class="paper" data-scatter="8">
+<body class="paper" data-scatter="10">
   <a class="door" href="../index.html">&larr; back to front door</a>
-  <div style="position:absolute; right: 2rem; top: 2rem;"><span data-scribble="eye" data-size="60" data-boil></span></div>
   <div class="panel">
-    <h1>CORRIDOR 01 <span class="red">[ERR]</span></h1>
-    <p data-corrupt>the door opens only when you stop watching the latch. %</p>
-    <div class="door-nav">
-      <a class="door" href="map-room.html">&larr; /map-room</a>
+    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap;">
+      <h1>CORRIDOR 01 [ERR]</h1>
+      <span data-scribble="eye" data-size="35"></span>
+    </div>
+    <p class="hand" style="color: var(--ink); margin-top: 0.8rem;">the door opens only when you stop watching the latch. %</p>
+    <div class="nav-bar">
+      <a class="door" href="map-room.html">/map-room</a>
       <a class="door" href="sector-terminal.html">/sector-terminal</a>
       <a class="door" href="telemetry-vault.html">/telemetry-vault</a>
     </div>
-    <p style="margin-top: 1rem;"><button class="door" onclick="this.nextElementSibling.textContent = 'the latch clicks. something breathes on the other side.'">knock on latch</button> <span style="font-family: var(--hand); color: var(--red); margin-left: 1rem;"></span></p>
+    <div style="margin-top: 1.2rem;">
+      <button class="door" data-sound="knock">knock on latch</button>
+    </div>
   </div>
-  <div class="note">
-    <b>SURVEILLANCE NODE ACTIVE · WARNING: UNSTABLE LATCH</b>
-    <p style="font-family: var(--hand); margin-bottom: 0;">the red eyes watch the threshold so you don't have to blink. %</p>
+  <div class="panel" style="background: #fffdfd; border-style: dashed;">
+    <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">SURVEILLANCE NODE ACTIVE &middot; WARNING: UNSTABLE LATCH</h3>
+    <p class="hand" style="margin:0;">the red eyes watch the threshold so you don't have to blink. %</p>
   </div>
   <script src="../kit/parts.js"></script>
 </body>
