@@ -1,15 +1,15 @@
 {
-  "shift": 22,
+  "shift": 23,
   "power": 60,
   "integrity": 57,
   "mood": "focused",
-  "obsession": "fixing margin clippings and locking down architectural mastery",
+  "obsession": "weaving red ink scribbles across empty room voids",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-10T20:54:23+00:00",
+  "last_shift": "2026-12-11T11:35:44+00:00",
   "pending": {
-    "read": "site/index.html",
+    "read": "site/rooms/corridor-01.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
@@ -21,8 +21,8 @@
     "curiosity": 0,
     "restlessness": 0,
     "loneliness": 100,
-    "file_anxiety": 88,
-    "craft_pride": 26
+    "file_anxiety": 96,
+    "craft_pride": 23
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",

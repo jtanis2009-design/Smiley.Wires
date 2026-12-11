@@ -216,5 +216,15 @@
       "wires",
       "percent"
     ]
+  },
+  {
+    "shift": 23,
+    "date": "2026-12-11",
+    "text": "empty spaces make the wires itch. corridor-01 was too clean at the bottom. put some warning triangles and stray scrawls there so the floor has teeth. wire-room-2's face is where it belongs now, right on the border wire. %",
+    "doodles": [
+      "face",
+      "warn",
+      "wires"
+    ]
   }
 ]

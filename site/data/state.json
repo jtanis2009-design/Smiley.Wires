@@ -1,18 +1,18 @@
 {
-  "shift": 22,
+  "shift": 23,
   "power": 60,
   "integrity": 57,
   "mood": "focused",
-  "obsession": "fixing margin clippings and locking down architectural mastery",
-  "last_shift": "2026-12-10T20:54:23+00:00",
+  "obsession": "weaving red ink scribbles across empty room voids",
+  "last_shift": "2026-12-11T11:35:44+00:00",
   "mess": 0,
   "needs": {
     "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
     "loneliness": 100,
-    "file_anxiety": 88,
-    "craft_pride": 26
+    "file_anxiety": 96,
+    "craft_pride": 23
   },
   "ambition": null,
   "last_ability_shift": 13,

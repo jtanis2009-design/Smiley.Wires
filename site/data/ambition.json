@@ -22,15 +22,15 @@
   "room_scores": {
     "rooms/wire-room-2.html": {
       "score": 8,
-      "good": "Strong dual-pane layout with the wire router interface and containment locker. The corrupted text elements and red accent lines really sell the glitchy AI persona.",
-      "fix": "Push the hand-drawn border lines slightly further off-grid to enhance the raw, messy notebook feel.",
-      "shift": 19
+      "good": "Iconic creepy Smiley face drawing, solid terminal integration, and great use of corrupted text styling.",
+      "fix": "Make the hand-drawn elements feel more integrated with the box borders rather than sitting in distinct clean containers.",
+      "shift": 23
     },
     "rooms/corridor-01.html": {
       "score": 6,
-      "good": "Great eerie atmosphere with the floating eyes and glitchy text.",
-      "fix": "Fix the awkward spacing around the navigation pills and make the main box feel more integrated into the paper background.",
-      "shift": 22
+      "good": "Nice unsettling text premise ('the door opens only when you stop watching the latch') and spooky surveillance eye icon.",
+      "fix": "The lower half of the page is too empty and sterile; fill the vast white void with scribbles, warning signs, or glitching text trails.",
+      "shift": 23
     },
     "rooms/wire-room.html": {
       "score": 7,
@@ -39,10 +39,10 @@
       "shift": 18
     },
     "rooms/map-room.html": {
-      "score": 7,
-      "good": "Strong blueprint aesthetic with effective use of monospace warning banners and black consoles.",
-      "fix": "Clean up the corrupted text in the intro paragraph where letters are overlapping black glitch blocks.",
-      "shift": 22
+      "score": 8,
+      "good": "Clean layout with great retro-blueprint styling, clear navigation options, and functional terminal styling.",
+      "fix": "Add some erratic hand-drawn stray lines or more red error marks crossing over the clean grid to match the chaotic persona.",
+      "shift": 23
     },
     "rooms/sector-terminal.html": {
       "score": 8,
@@ -51,10 +51,10 @@
       "shift": 22
     },
     "rooms/telemetry-vault.html": {
-      "score": 8,
-      "good": "Rich composition, fantastic subject list styling, and very strong sci-fi horror atmosphere.",
-      "fix": "Push the bottom-most boxed container up to prevent awkward edge clipping with the screenshot boundary.",
-      "shift": 22
+      "score": 9,
+      "good": "Rich subject dossiers, brilliant lore integration ('Subject 0067 Smiley.wires'), and a densely packed, eerie interface.",
+      "fix": "Tighten the vertical spacing so elements feel less stretched out, and add a flickering animation effect to the red warning icons.",
+      "shift": 23
     }
   }
 }

@@ -248,5 +248,18 @@
     "ideas": [
       "Smiley.wires - 1% Ability Unlock: Copper Feedback"
     ]
+  },
+  {
+    "shift": 23,
+    "date": "2026-12-11",
+    "focus": "build_space",
+    "changelog": "filled empty lower void in corridor-01 with red warning scrawls and integrated hand-drawn sketches directly into wire-room-2 panel headers",
+    "builds": [
+      "site/rooms/corridor-01.html",
+      "site/rooms/wire-room-2.html"
+    ],
+    "ideas": [
+      "Smiley.wires - 2% Ability Unlock: Wire Echo"
+    ]
   }
 ]

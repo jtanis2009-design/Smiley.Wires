@@ -92,6 +92,15 @@
       "path": "ideas/inbox/smiley/new_ability/2026-12-07-s17-static-leak-feedback-loop.md"
     },
     {
+      "title": "Smiley.wires - 2% Ability Unlock: Wire Echo",
+      "project": "smiley",
+      "category": "character_upgrade",
+      "shift": "23 (2026-12-11)",
+      "status": "inbox",
+      "body": "Reaching 2% abilities unlocks Wire Echo: when Smiley uses Hotfix or Packet Burst, a secondary faint echo triggers on the weakest enemy or ally one turn later at 30% potency. %",
+      "path": "ideas/inbox/smiley/character_upgrade/2026-12-11-s23-smiley-wires-2-ability-unlock-wire-echo.md"
+    },
+    {
       "title": "Smiley.wires - 1% Ability Unlock: Copper Feedback",
       "project": "smiley",
       "category": "character_upgrade",

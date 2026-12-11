@@ -1,7 +1,6 @@
 ## Now
-- [x] fix map-room corrupted introductory text overlay and margin blocks
-- [x] adjust corridor-01 navigation spacing and paper container alignment
-- [x] push telemetry-vault bottom container up to prevent screenshot edge clipping
+- [x] patch corridor-01 empty lower half with sprawling SVG red warning scribbles and jitter trails
+- [x] fuse hand-drawn elements directly into wire-room-2 structural panel borders
 
 ## Later
 - [ ] organize personal creative lab playground for paper experiments

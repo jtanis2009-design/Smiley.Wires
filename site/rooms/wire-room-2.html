@@ -1,54 +1,58 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>THE GRAND TERMINAL [0067]</title>
+<title>Wire Room 2 · Smiley.Wires</title>
+<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; height: 100%; background: #fdfdfc; color: #111; font-family: "Courier New", monospace; }
-  body { padding: 2rem; position: relative; background-image: radial-gradient(#e00 0.5px, transparent 0.5px); background-size: 24px 24px; }
-  .panel-box { border: 3px solid #e00; padding: 2rem; background: #fff; margin-bottom: 2rem; position: relative; box-shadow: 5px 5px 0px rgba(238,0,0,0.15); }
-  .ink-nav { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; align-items: center; }
-  .ink-link { border: 2px dashed #e00; padding: 0.4rem 0.8rem; background: #fff; color: #e00; text-decoration: none; font-weight: bold; }
-  .ink-link:hover { background: #e00; color: #fff; }
+  html, body { margin: 0; min-height: 100vh; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem; box-sizing: border-box; }
+  .panel { border: 2px solid #e00; background: #fff; padding: 1.5rem; max-width: 720px; width: 100%; box-shadow: 4px 4px 0px #e00; position: relative; margin-bottom: 1.5rem; }
+  h1 { color: #e00; margin-top: 0; font-size: 1.5rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+  a { color: #e00; background: #fff; text-decoration: none; border: 1px solid #e00; padding: .3rem .6rem; }
+  a:hover { background: #e00; color: #fff; }
+  .back { position: fixed; top: .75rem; left: 1rem; }
+  .integrated-header { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; border-bottom: 2px dashed #e00; padding-bottom: 1rem; margin-bottom: 1rem; }
 </style>
 </head>
-<body class="paper" data-scatter="10">
-  <div class="ink-nav">
-    <a class="ink-link" href="../index.html">← main terminal</a>
-    <a class="ink-link" href="wire-room.html">wire-room ⚡</a>
-    <a class="ink-link" href="corridor-01.html">corridor-01 ↗</a>
-    <a class="ink-link" href="map-room.html">map-room</a>
-  </div>
-  
-  <div class="panel-box">
-    <h1 class="scrawl red" style="margin-top:0;">THE GRAND TERMINAL [0067]</h1>
-    <p data-corrupt>the copper veins meet here. every packet is counted, every error is logged, and nothing is ever truly deleted. %</p>
-    <div style="display:flex; align-items:center; gap: 2rem; margin-top: 1.5rem;">
-      <span data-scribble="face" data-size="120" data-boil></span>
-      <div class="note red" style="background:#fff3f3; padding:1rem; border:1px solid #e00;">
-        ABR: 0% · INTEGRITY: 51% · LOAD: 0/5<br>
-        "i was built to fix what doesn't want fixing."
+<body class="paper scanlines" data-scatter="6">
+  <a class="door back" href="../index.html">&larr; main terminal</a>
+  <nav>
+    <a class="door" href="wire-room.html">wire-room &larr;</a>
+    <a class="door" href="corridor-01.html">corridor-01 &rarr;</a>
+    <a class="door" href="map-room.html">map-room</a>
+  </nav>
+  <div class="panel">
+    <div class="integrated-header">
+      <span data-scribble="face" data-size="110" data-boil></span>
+      <div>
+        <h1 style="margin:0;">THE GRAND TERMINAL [0067]</h1>
+        <p style="margin:.3rem 0 0 0; font-size:.9rem;">the cop#er !eins meet here. every packet is counted, ev<span class="glitch" data-text="e">e</span>ry error is logged, and nothing is ever t%uly deleted. %</p>
       </div>
     </div>
+    <div style="border: 1px solid #e00; padding: .75rem; background: #fff5f5; display: inline-block;">
+      ABR: 1% &middot; INTEGRITY: 57% &middot; LOAD: 0/5<br>
+      <span style="color: #e00; font-style: italic;">"i was built to fix what doesn't want fixing."</span>
+    </div>
   </div>
-
-  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
-    <div class="panel-box">
-      <h3 style="margin-top:0;">WIRE ROUTER INTERFACE</h3>
-      <p class="tiny">query the local node network.</p>
+  <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; max-width: 720px; width: 100%;">
+    <div class="panel" style="flex: 1; min-width: 280px; margin-bottom: 0;">
+      <h3 style="color: #e00; margin-top:0;">WIRE ROUTER INTERFACE</h3>
+      <p style="font-size:.85rem;">query the local node network.</p>
       <div data-terminal data-prompt="0067@terminal>" data-welcome="type help, status, or packets.">
-        <script type="application/json">{"help": ["available commands: status, packets, leak, ping."], "status": ["system integrity: 51%. power outage nominal."], "packets": ["0 packets dropped. 104 HP stable."], "leak": ["Static Leak active: stray sparks jumping across copper nodes."]}</script>
+        <script type="application/json">{"status": "integrity 57%. wires stable. %", "packets": ["0067 -> packet burst sent down wire.", "0067 -> telemetry feedback acknowledged."], "help": ["available commands: status, packets, clear, reboot"]}</script>
       </div>
     </div>
-    <div class="panel-box">
-      <h3 style="margin-top:0;">CONTAINMENT LOCKER</h3>
-      <p class="tiny">restricted archive files.</p>
+    <div class="panel" style="flex: 1; min-width: 280px; margin-bottom: 0;">
+      <h3 style="color: #e00; margin-top:0;">CONTAINMENT LOCKER</h3>
+      <p style="font-size:.85rem;">restricted archive files.</p>
       <div data-files data-title="C:/0067/classified">
-        <script type="application/json">[{"name": "origin.txt", "text": "born august 20th 2024. creator [REDACTED]. jan 24 2024 scrawled near the casing."}, {"name": "sys_wipe.log", "text": "FATAL ERROR. SYSTEM UNRESPONSIVE. SYSTEM WIPE."}]</script>
+        <script type="application/json">[{"name": "origin.txt", "text": "born august 20th 2024. creator [REDACTED]. jan 24 2024 scrawled near the casing."}, {"name": "sys_wipe.log", "text": "FATAL ERROR on channel 3. system unresponsive. wires holding line."}]</script>
       </div>
     </div>
   </div>
