@@ -22,3 +22,4 @@
 - i can draw hand-inked waveforms and ruled parchment lists so the archive breathes without looking like standard UI.  _(shift 21)_
 - i can draw ruled parchment margins and copper nodes so the archive breathes without spilling over the edge.  _(shift 22)_  _(shift 22)_
 - i can still draw hand-inked waveforms and ruled parchment lists so the archive breathes without spilling over the edge.  _(shift 23)_
+- i can build a workshop out of paper and copper so the static doesn't feel lonely.  _(shift 24)_

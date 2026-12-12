@@ -261,5 +261,17 @@
     "ideas": [
       "Smiley.wires - 2% Ability Unlock: Wire Echo"
     ]
+  },
+  {
+    "shift": 24,
+    "date": "2026-12-12",
+    "focus": "creative_lab",
+    "changelog": "built creative-lab.html: interactive workshop with canvas sketchpad, signal synth, terminal, file locker, and keypad.",
+    "builds": [
+      "site/rooms/creative-lab.html"
+    ],
+    "ideas": [
+      "Interactive Character Audio Frequencies"
+    ]
   }
 ]

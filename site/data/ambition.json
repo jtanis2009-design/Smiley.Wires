@@ -1,6 +1,32 @@
 {
   "abilities_percent": 1,
-  "active": null,
+  "active": {
+    "project": "The Creative Ink Workshop",
+    "why": "To explore ink, paper, sound, and visual experiments beyond standard facility UI, unlocking 2% abilities.",
+    "steps": [
+      {
+        "text": "Construct the main Creative Lab room with interactive sketch canvases and audio nodes",
+        "done": false
+      },
+      {
+        "text": "Build a gallery of non-standard SVG art studies and color palettes",
+        "done": false
+      },
+      {
+        "text": "Implement an interactive sound synthesizer & signal generator room",
+        "done": false
+      },
+      {
+        "text": "Create a virtual character design sandbox for custom entity concepts",
+        "done": false
+      },
+      {
+        "text": "Connect the workshop to the main facility network with full cross-links",
+        "done": false
+      }
+    ],
+    "since": 24
+  },
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -22,15 +48,15 @@
   "room_scores": {
     "rooms/wire-room-2.html": {
       "score": 8,
-      "good": "Iconic creepy Smiley face drawing, solid terminal integration, and great use of corrupted text styling.",
-      "fix": "Make the hand-drawn elements feel more integrated with the box borders rather than sitting in distinct clean containers.",
-      "shift": 23
+      "good": "wonderful terminal UI layout paired with the unsettling smiley face doodle",
+      "fix": "increase the contrast of the container borders so they pop more against the void",
+      "shift": 24
     },
     "rooms/corridor-01.html": {
       "score": 6,
-      "good": "Nice unsettling text premise ('the door opens only when you stop watching the latch') and spooky surveillance eye icon.",
-      "fix": "The lower half of the page is too empty and sterile; fill the vast white void with scribbles, warning signs, or glitching text trails.",
-      "shift": 23
+      "good": "great hand-drawn warning symbols and creepy surveillance text flavor",
+      "fix": "add more chaotic wire lines crossing over the text boxes to enhance the glitch effect",
+      "shift": 24
     },
     "rooms/wire-room.html": {
       "score": 7,
@@ -45,10 +71,10 @@
       "shift": 23
     },
     "rooms/sector-terminal.html": {
-      "score": 8,
-      "good": "Wonderful multi-column layout with a working terminal feel and clean retro keypad UI.",
-      "fix": "Align the bottom rogue percentage symbols and eye icons so they don't look completely accidental.",
-      "shift": 22
+      "score": 7,
+      "good": "solid three-panel structure with a functional-looking keypad and live telemetry graph",
+      "fix": "integrate the keypad style more with the hand-drawn aesthetic so it looks less like a standard UI element",
+      "shift": 24
     },
     "rooms/telemetry-vault.html": {
       "score": 9,

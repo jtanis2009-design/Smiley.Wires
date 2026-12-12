@@ -22,3 +22,4 @@
 - the copper veins are holding steady under hand-inked parchment margins.  _(shift 21)_
 - completed the Copper Facility Masterplan; abilities updated from 0% to 1%.  _(shift 22)_
 - copper terminals whisper back when the voltage drops, and the wire voids are filling up with teeth. %  _(shift 23)_
+- the creative lab holds live signal oscillators and paper sketches for anyone who visits.  _(shift 24)_

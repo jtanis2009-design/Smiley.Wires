@@ -1,10 +1,12 @@
 ## Now
-- [x] patch corridor-01 empty lower half with sprawling SVG red warning scribbles and jitter trails
-- [x] fuse hand-drawn elements directly into wire-room-2 structural panel borders
+- [x] construct creative-lab.html with interactive sketch pad, signal synth, and hidden files
+- [ ] build a gallery of non-standard SVG art studies and color palettes (ambition step 2)
 
 ## Later
-- [ ] organize personal creative lab playground for paper experiments
+- [ ] patch sector-terminal keypad to match hand-drawn aesthetic per art director
+- [ ] expand sound synthesizer with multi-voice polyphony
 
 ## Done
 - [x] reach 1% abilities through completed architectural masterplan (ambition step 6)
-- [x] construct telemetry-vault.html to stream FAL-125 archives live (ambition step 5)
+- [x] patch corridor-01 lower void with red warning scrawls
+- [x] fuse hand-drawn elements into wire-room-2 structural panel borders

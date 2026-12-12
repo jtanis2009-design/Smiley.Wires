@@ -702,5 +702,21 @@
     "shift": 23,
     "date": "2026-12-11",
     "real": true
+  },
+  {
+    "shift": 24,
+    "date": "2026-12-12",
+    "real": false,
+    "site": "wires.null/creative-lab-synthesis",
+    "title": "Paper Oscillators & Interactive SVG Canvas Workspaces",
+    "note": "exploring how to blend Web Audio oscillators with hand-drawn canvas scribbles."
+  },
+  {
+    "site": "site/rooms/corridor-01.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 24,
+    "date": "2026-12-12",
+    "real": true
   }
 ]

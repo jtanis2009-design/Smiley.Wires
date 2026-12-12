@@ -1,20 +1,46 @@
 {
-  "shift": 23,
-  "power": 60,
-  "integrity": 57,
-  "mood": "focused",
-  "obsession": "weaving red ink scribbles across empty room voids",
-  "last_shift": "2026-12-11T11:35:44+00:00",
-  "mess": 0,
+  "shift": 24,
+  "power": 68,
+  "integrity": 56,
+  "mood": "inspired",
+  "obsession": "hand-inked oscillators and interactive paper sketchboards",
+  "last_shift": "2026-12-12T05:55:05+00:00",
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
+    "tidiness_urge": 9,
     "curiosity": 0,
     "restlessness": 0,
     "loneliness": 100,
-    "file_anxiety": 96,
-    "craft_pride": 23
+    "file_anxiety": 100,
+    "craft_pride": 25
   },
-  "ambition": null,
+  "ambition": {
+    "project": "The Creative Ink Workshop",
+    "why": "To explore ink, paper, sound, and visual experiments beyond standard facility UI, unlocking 2% abilities.",
+    "steps": [
+      {
+        "text": "Construct the main Creative Lab room with interactive sketch canvases and audio nodes",
+        "done": false
+      },
+      {
+        "text": "Build a gallery of non-standard SVG art studies and color palettes",
+        "done": false
+      },
+      {
+        "text": "Implement an interactive sound synthesizer & signal generator room",
+        "done": false
+      },
+      {
+        "text": "Create a virtual character design sandbox for custom entity concepts",
+        "done": false
+      },
+      {
+        "text": "Connect the workshop to the main facility network with full cross-links",
+        "done": false
+      }
+    ],
+    "since": 24
+  },
   "last_ability_shift": 13,
   "abilities_percent": 1
 }

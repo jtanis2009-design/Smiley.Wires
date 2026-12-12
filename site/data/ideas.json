@@ -65,6 +65,15 @@
       "path": "ideas/inbox/story_oc/file_fix/2026-12-06-s4-smiley-wires-character-file-check.md"
     },
     {
+      "title": "Interactive Character Audio Frequencies",
+      "project": "story_oc",
+      "category": "feature",
+      "shift": "24 (2026-12-12)",
+      "status": "inbox",
+      "body": "Add hand-drawn SVG waveform graphics and clickable terminal frequency tones to character archive entries. For Virtual-type characters like Smiley.wires (0067) and Seam (0049), visitors can click to play their signature system static hum or packet pulse.",
+      "path": "ideas/inbox/story_oc/feature/2026-12-12-s24-interactive-character-audio-frequencies.md"
+    },
+    {
       "title": "Virtual Roster Load Meter Signal",
       "project": "story_oc",
       "category": "feature",
