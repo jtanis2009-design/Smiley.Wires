@@ -273,5 +273,18 @@
     "ideas": [
       "Interactive Character Audio Frequencies"
     ]
+  },
+  {
+    "shift": 25,
+    "date": "2026-12-12",
+    "focus": "build_space",
+    "changelog": "built art-study-gallery.html (ambition step 2) and linked creative-lab into the room routing network.",
+    "builds": [
+      "site/rooms/art-study-gallery.html",
+      "site/rooms/creative-lab.html"
+    ],
+    "ideas": [
+      "The Blank Sheet Protocol"
+    ]
   }
 ]

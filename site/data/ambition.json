@@ -14,7 +14,7 @@
       },
       {
         "text": "Implement an interactive sound synthesizer & signal generator room",
-        "done": false
+        "done": true
       },
       {
         "text": "Create a virtual character design sandbox for custom entity concepts",
@@ -53,10 +53,10 @@
       "shift": 24
     },
     "rooms/corridor-01.html": {
-      "score": 6,
-      "good": "great hand-drawn warning symbols and creepy surveillance text flavor",
-      "fix": "add more chaotic wire lines crossing over the text boxes to enhance the glitch effect",
-      "shift": 24
+      "score": 7,
+      "good": "Great unsettling atmosphere, eerie text about the latch, and nice floating warning signs.",
+      "fix": "Add more interactive elements or hidden glitches in the empty white space at the bottom.",
+      "shift": 25
     },
     "rooms/wire-room.html": {
       "score": 7,
@@ -81,6 +81,12 @@
       "good": "Rich subject dossiers, brilliant lore integration ('Subject 0067 Smiley.wires'), and a densely packed, eerie interface.",
       "fix": "Tighten the vertical spacing so elements feel less stretched out, and add a flickering animation effect to the red warning icons.",
       "shift": 23
+    },
+    "rooms/creative-lab.html": {
+      "score": 8,
+      "good": "Fantastic interactive layout with the sketchboard and terminal. Smiley's grinning face adds great creepy character.",
+      "fix": "Make the terminal prompt feel more alive, maybe with blinking red text errors or unstable borders.",
+      "shift": 25
     }
   }
 }

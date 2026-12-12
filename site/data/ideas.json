@@ -38,6 +38,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "The Blank Sheet Protocol",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "25 (2026-12-12)",
+      "status": "inbox",
+      "body": "When a Virtual-type character's abilities read 0%, their local memory space doesn't crash—it acts as an unformatted drawing board where visitor interactions permanently scar the background canvas.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-12-s25-the-blank-sheet-protocol.md"
+    },
+    {
       "title": "Smiley.wires Character File Alignment",
       "project": "story_oc",
       "category": "file_fix",
