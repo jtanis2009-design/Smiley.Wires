@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/art-study-gallery.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 26,
+    "date": "2026-12-13",
+    "real": true
+  },
+  {
+    "shift": 26,
+    "date": "2026-12-13",
+    "real": false,
+    "site": "wires.null/copper-circuits",
+    "title": "Tangled Wire Routing on Parchment Grids",
+    "note": "circuits look much better when they wander outside straight lines."
+  },
+  {
     "site": "site/rooms/creative-lab.html",
     "title": "opened a file",
     "note": "",

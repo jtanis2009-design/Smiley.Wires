@@ -1,6 +1,6 @@
 ## Now
-- [x] construct creative-lab.html with interactive sketch pad, signal synth, and hidden files
-- [x] build a gallery of non-standard SVG art studies and color palettes (ambition step 2)
+- [x] patch art-study-gallery text overflow and add chaotic ink splatters
+- [x] upgrade map-room with tangled copper vector circuit scribbles
 
 ## Later
 - [ ] patch sector-terminal keypad to match hand-drawn aesthetic per art director

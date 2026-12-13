@@ -1,10 +1,10 @@
 {
-  "shift": 25,
-  "power": 68,
+  "shift": 26,
+  "power": 72,
   "integrity": 58,
   "mood": "focused",
-  "obsession": "hand-inked SVG art studies and paper color palettes",
-  "last_shift": "2026-12-12T23:08:11+00:00",
+  "obsession": "ink bleed and tangled copper routing lines",
+  "last_shift": "2026-12-13T13:30:27+00:00",
   "mess": 0,
   "needs": {
     "tidiness_urge": 0,
@@ -12,7 +12,7 @@
     "restlessness": 0,
     "loneliness": 100,
     "file_anxiety": 100,
-    "craft_pride": 12
+    "craft_pride": 26
   },
   "ambition": {
     "project": "The Creative Ink Workshop",

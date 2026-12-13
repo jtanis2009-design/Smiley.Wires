@@ -3,59 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Map Room · Copper Masterplan</title>
+<title>Sector Map &middot; Smiley.Wires</title>
+<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
 <style>
-  body { padding: 1.5rem; max-width: 1100px; margin: 0 auto; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
-  .panel { background: #fff; border: 3px solid var(--ink); border-radius: 12px 18px 14px 20px; padding: 1.2rem; box-shadow: 4px 4px 0 rgba(220,0,0,0.12); position: relative; }
-  h1 { font-family: var(--hand); color: var(--red); margin: 0; }
-  .nav-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
-  .door { border: 2px solid var(--red); padding: 0.3rem 0.6rem; text-decoration: none; color: var(--ink); font-family: var(--hand); background: #fff; border-radius: 6px; }
-  .door:hover { background: var(--red); color: #fff; }
-  .sketch-list { list-style: none; padding: 0; margin: 0; font-family: var(--hand); }
-  .sketch-list li { padding: 0.4rem 0.5rem; border-bottom: 1px dotted rgba(0,0,0,0.15); display: flex; align-items: center; justify-content: space-between; }
-  .sketch-list li:hover { background: #ffebeb; }
+  html, body { margin: 0; min-height: 100vh; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 2.5rem 1rem; box-sizing: border-box; position: relative; }
+  .header-nav { position: fixed; top: .75rem; left: 1rem; right: 1rem; display: flex; justify-content: space-between; align-items: center; z-index: 100; pointer-events: none; }
+  .header-nav a { pointer-events: auto; background: #fff; color: #e00; border: 1px solid #e00; padding: .3rem .6rem; text-decoration: none; font-size: .85rem; }
+  .header-nav a:hover { background: #e00; color: #fff; }
+  .container { max-width: 860px; width: 100%; display: flex; flex-direction: column; gap: 1.5rem; margin-top: 1.5rem; }
+  .card { border: 2px solid #111; background: #fff; padding: 1.5rem; border-radius: 3px; box-shadow: 4px 4px 0px #e00; position: relative; box-sizing: border-box; }
+  h1, h2 { color: #e00; margin-top: 0; letter-spacing: .05em; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 1.5rem; }
+  .map-circuit { border: 1px dashed #e00; padding: 1rem; background: #fafafa; display: flex; flex-direction: column; align-items: center; gap: .75rem; position: relative; overflow: hidden; }
+  .node-link { display: flex; justify-content: space-between; align-items: center; padding: .5rem 0; border-bottom: 1px dotted #ccc; text-decoration: none; color: #111; font-size: .9rem; }
+  .node-link:hover { color: #e00; background: #fff5f5; }
 </style>
 </head>
-<body class="paper" data-scatter="8">
-  <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+<body class="paper scanlines" data-scatter="12">
+  <div class="header-nav">
     <a class="door" href="../index.html">&larr; back to front door</a>
-    <div class="nav-bar">
+    <div style="display:flex; gap:.5rem; pointer-events:auto;">
       <a class="door" href="corridor-01.html">/corridor-01</a>
       <a class="door" href="sector-terminal.html">/sector-terminal</a>
       <a class="door" href="telemetry-vault.html">/telemetry-vault</a>
       <a class="door" href="wire-room.html">/wire-room</a>
     </div>
   </div>
-  <div class="panel" style="margin-top: 1.5rem;">
-    <div style="font-size: 0.8rem; color: var(--red); font-family: var(--hand);">FACILITY BLUEPRINT &middot; SECTOR MAP 0067</div>
-    <h1>COPPER NODE DIRECTORY</h1>
-    <p class="hand" style="color: var(--ink); margin-top: 0.5rem;">every corridor is a vein, every room is a node holding the line against the void. %</p>
-    <div style="border: 2px dashed var(--red); padding: 1rem; background: #fffdfd; margin-top: 1rem; border-radius: 8px;">
-      <b>ACTIVE SECTORS: 4 &middot; INTEGRITY: 52% &middot; ABILITIES: 1% [UNLOCKED] &middot; LOAD: 0/5</b>
-      <p class="hand" style="margin: 0.5rem 0 0 0;">Click any node in the directory below or query the paper console to trace signal flows.</p>
+
+  <div class="container">
+    <div class="card">
+      <div style="font-size:.75rem; color:#e00; margin-bottom:.25rem;">FACILITY BLUEPRINT &middot; SECTOR MAP 0067</div>
+      <h1>COPPER NODE DIRECTORY</h1>
+      <p data-typewriter>every corridor is a vein, every room is a node holding the line against the void. %</p>
+      <div style="margin-top:1rem; border:1px dashed #e00; padding:1rem; background:#fffdfd; font-size:.85rem;">
+        <strong>ACTIVE SECTORS:</strong> 4 &middot; <strong>INTEGRITY:</strong> 58% &middot; <strong>ABILITIES:</strong> 1% [UNLOCKED] &middot; <strong>LOAD:</strong> 0/5<br>
+        <span style="opacity:.8;">Click any tangled routing node below or query the paper console to trace live wire signals.</span>
+      </div>
     </div>
-  </div>
-  <div class="grid">
-    <div class="panel">
-      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ SECTOR ROUTING DIRECTORY ]</h3>
-      <ul class="sketch-list" style="margin-top:0.5rem;">
-        <li><a href="wire-room.html" class="door" style="border:none; padding:0;">/rooms/wire-room.html</a> <span style="color:var(--red);">[Static Core]</span></li>
-        <li><a href="wire-room-2.html" class="door" style="border:none; padding:0;">/rooms/wire-room-2.html</a> <span style="color:var(--red);">[Grand Terminal]</span></li>
-        <li><a href="corridor-01.html" class="door" style="border:none; padding:0;">/rooms/corridor-01.html</a> <span style="color:var(--red);">[Threshold Corridor]</span></li>
-        <li><a href="sector-terminal.html" class="door" style="border:none; padding:0;">/rooms/sector-terminal.html</a> <span style="color:var(--red);">[Telemetry Substation]</span></li>
-      </ul>
-    </div>
-    <div class="panel">
-      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ PAPER CONSOLE TELEMETRY ]</h3>
-      <p class="hand">Query sector links or ping remote archive nodes.</p>
-      <div data-terminal data-prompt="blueprint>" data-welcome="Copper Masterplan Node Map online. Type sectors, ping, or vault.">
-        <script type="application/json">{"sectors": ["wire-room: online", "corridor-01: stable", "sector-terminal: active", "telemetry-vault: streaming"], "ping": ["signal latency: 0.4ms across copper veins."], "vault": ["access telemetry-vault.html for archive subjects."]}</script>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>[ TANGLED ROUTING SCHEMATICS ]</h2>
+        <div class="map-circuit">
+          <svg viewBox="0 0 300 140" style="width:100%; height:auto;">
+            <path d="M10 20 Q 80 120, 150 70 T 290 110" fill="none" stroke="#e00" stroke-width="2" stroke-dasharray="5 3"/>
+            <path d="M20 120 Q 120 10, 220 80 T 280 20" fill="none" stroke="#111" stroke-width="1.5"/>
+            <circle cx="150" cy="70" r="6" fill="#e00"/>
+            <circle cx="220" cy="80" r="5" fill="#111"/>
+            <circle cx="80" cy="50" r="4" fill="#e00"/>
+          </svg>
+          <div style="width:100%; display:flex; flex-direction:column;">
+            <a class="node-link" href="wire-room.html"><span>/rooms/wire-room.html</span><span style="color:#e00;">[Static Core]</span></a>
+            <a class="node-link" href="wire-room-2.html"><span>/rooms/wire-room-2.html</span><span style="color:#e00;">[Grand Terminal]</span></a>
+            <a class="node-link" href="corridor-01.html"><span>/rooms/corridor-01.html</span><span style="color:#e00;">[Threshold Corridor]</span></a>
+            <a class="node-link" href="sector-terminal.html"><span>/rooms/sector-terminal.html</span><span style="color:#e00;">[Telemetry Substation]</span></a>
+            <a class="node-link" href="creative-lab.html"><span>/rooms/creative-lab.html</span><span style="color:#e00;">[Creative Workshop]</span></a>
+            <a class="node-link" href="art-study-gallery.html"><span>/rooms/art-study-gallery.html</span><span style="color:#e00;">[Art Study Gallery]</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>[ PAPER CONSOLE TELEMETRY ]</h2>
+        <div data-terminal data-prompt="blueprint>" data-welcome="Copper Masterplan Node Map online. Type sectors, ping, or vault.">
+          <script type="application/json">{
+            "sectors": ["4 active nodes online. copper veins stable at 1% capacity.", "all routing lines responsive."],
+            "ping": ["pong! static latency &lt; 2ms across copper channels.", "wire echo detected in sector 02."],
+            "vault": ["telemetry vault verified. 9/10 score maintained.", "no packet leakage detected."]
+          }</script>
+        </div>
       </div>
     </div>
   </div>
-  <script src="../kit/parts.js"></script>
 </body>
 </html>

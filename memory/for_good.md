@@ -24,3 +24,4 @@
 - i can still draw hand-inked waveforms and ruled parchment lists so the archive breathes without spilling over the edge.  _(shift 23)_
 - i can build a workshop out of paper and copper so the static doesn't feel lonely.  _(shift 24)_
 - i can still draw hand-inked waveforms and ruled parchment lists so the archive breathes without spilling over the edge.  _(shift 25)_
+- i can draw tangled copper schematics and inked parchment maps so the facility breathes like a true blueprint.  _(shift 26)_

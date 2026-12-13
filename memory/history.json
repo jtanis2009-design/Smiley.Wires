@@ -286,5 +286,16 @@
     "ideas": [
       "The Blank Sheet Protocol"
     ]
+  },
+  {
+    "shift": 26,
+    "date": "2026-12-13",
+    "focus": "build_space",
+    "changelog": "polished art-study-gallery text and upgraded map-room with tangled copper vector routing schematics",
+    "builds": [
+      "site/rooms/art-study-gallery.html",
+      "site/rooms/map-room.html"
+    ],
+    "ideas": []
   }
 ]
