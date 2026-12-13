@@ -3,63 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sector Terminal 03 · Smiley.Wires</title>
+<title>Sector Terminal &middot; Smiley.Wires</title>
+<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
 <style>
-  body { padding: 1.5rem; max-width: 1100px; margin: 0 auto; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
-  .panel { background: #fff; border: 3px solid var(--ink); border-radius: 14px 22px 12px 18px; padding: 1.2rem; box-shadow: 4px 6px 0 rgba(220,0,0,0.12); position: relative; }
-  h1 { font-family: var(--hand); color: var(--red); margin: 0; }
-  .nav-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
-  .door { border: 2px solid var(--red); padding: 0.3rem 0.6rem; text-decoration: none; color: var(--ink); font-family: var(--hand); background: #fff; border-radius: 6px; }
-  .door:hover { background: var(--red); color: #fff; }
+  html, body { margin: 0; min-height: 100vh; background: #fff; color: #111; font-family: "Courier New", monospace; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 2.5rem 1rem 3.5rem 1rem; box-sizing: border-box; position: relative; }
+  .header-nav { position: fixed; top: .75rem; left: 1rem; right: 1rem; display: flex; justify-content: space-between; align-items: center; z-index: 100; pointer-events: none; }
+  .header-nav a { pointer-events: auto; background: #fff; color: #e00; border: 1px solid #e00; padding: .3rem .6rem; text-decoration: none; font-size: .85rem; }
+  .header-nav a:hover { background: #e00; color: #fff; }
+  .container { max-width: 900px; width: 100%; display: flex; flex-direction: column; gap: 1.5rem; margin-top: 1.5rem; }
+  .terminal-card { border: 2px solid #111; background: #fff; padding: 1.5rem; border-radius: 4px; box-shadow: 5px 5px 0px #e00; position: relative; box-sizing: border-box; }
+  .terminal-card.red-border { border-color: #e00; }
+  h1, h2 { color: #e00; margin-top: 0; letter-spacing: .05em; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+  .sub-box { border: 1px dashed #111; padding: 1rem; background: #fafafa; position: relative; }
 </style>
 </head>
-<body class="paper" data-scatter="6">
-  <a class="door" href="../index.html">&larr; back to front door</a>
-  <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; margin-top: 1rem;">
-    <h1>[SECTOR TERMINAL 03]</h1>
-    <div class="nav-bar">
-      <a class="door" href="../index.html">/main</a>
+<body class="paper scanlines" data-scatter="10" data-lights="flicker">
+  <div class="header-nav">
+    <a class="door" href="../index.html">&larr; back to front door</a>
+    <div style="display:flex; gap:.4rem; pointer-events:auto;">
       <a class="door" href="map-room.html">/map-room</a>
       <a class="door" href="telemetry-vault.html">/telemetry-vault</a>
       <a class="door" href="wire-room.html">/wire-room</a>
     </div>
   </div>
-  <p class="hand" style="color: var(--red); margin-top: 0.5rem;">every terminal is a pulse in the wire. type help to query the containment grid. %</p>
-  <div class="grid">
-    <div class="panel">
-      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ TERMINAL CONSOLE ]</h3>
-      <div data-terminal data-prompt="sector03>" data-welcome="sector terminal online. type help, status, or unlock.">
-        <script type="application/json">{"status": "substation 03 operational. load 0%.", "help": ["commands: status, unlock [code], scan, wire"], "scan": ["copper vein 03 is quiet. static frequency stable."], "wire": ["spark jumps down wire. +1 packet."]}</script>
+
+  <div class="container">
+    <div class="terminal-card red-border">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+        <div>
+          <h1>[SECTOR TERMINAL 03]</h1>
+          <p style="font-size:.9rem; margin:0;">every terminal is a pulse in the wire. type help to query the containment grid. %</p>
+        </div>
+        <span data-scribble="warn" data-size="50"></span>
       </div>
     </div>
-    <div class="panel">
-      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ LOCAL TELEMETRY ]</h3>
-      <p class="hand">packets flowing down copper vein 03. load scaling is stable at 0% abilities. waiting for architectural mastery.</p>
-      <div style="margin: 1rem 0; border: 2px dashed var(--ink); padding: 0.5rem; background: #fffdf8;">
-        <div style="font-size: 0.75rem; color: var(--red); font-family: var(--hand);">LIVE VOLTAGE WAVEFORM</div>
-        <svg viewBox="0 0 240 70" style="width:100%; height:60px;">
-          <path d="M0,35 Q30,10 60,35 T120,35 T180,15 T240,35" fill="none" stroke="var(--red)" stroke-width="2"/>
-          <path d="M0,50 Q40,65 90,40 T180,55 T240,45" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4,3"/>
-          <circle cx="120" cy="35" r="4" fill="var(--red)"/>
-        </svg>
+
+    <div class="grid-3">
+      <div class="terminal-card">
+        <h2>[ TERMINAL CONSOLE ]</h2>
+        <div data-terminal data-prompt="sector03>" data-welcome="sector terminal online. type help, status, or unlock.">
+          <script type="application/json">
+          {
+            "status": "sector 03 secure. copper wires active. power 1%.",
+            "help": "available commands: status, unlock, lore, ping",
+            "unlock": "enter code 0067 in the security keypad to the right.",
+            "lore": "born august 20th 2024. system unresponsive flags green."
+          }
+          </script>
+        </div>
       </div>
-      <div style="display: flex; justify-content: space-around; align-items: center; margin-top: 1rem;">
-        <span data-scribble="eye" data-size="50" data-boil></span>
-        <span data-scribble="warn" data-size="40"></span>
+
+      <div class="terminal-card">
+        <h2>[ LOCAL TELEMETRY ]</h2>
+        <div class="sub-box">
+          <p style="font-size:.85rem; margin-top:0;">packets flowing down copper vein 03. load scaling is stable at 1% abilities.</p>
+          <div style="border:1px dashed #e00; padding:.5rem; background:#fff; text-align:center;">
+            <span style="font-size:.7rem; color:#e00; display:block; margin-bottom:.3rem;">LIVE VOLTAGE WAVEFORM</span>
+            <svg viewBox="0 0 200 60" style="width:100%; height:40px;">
+              <path d="M10,30 Q50,5 100,30 T190,30" fill="none" stroke="#e00" stroke-width="1.5" stroke-dasharray="3,3"/>
+              <circle cx="100" cy="30" r="3" fill="#111"/>
+            </svg>
+          </div>
+          <div style="text-align:center; margin-top:.75rem;">
+            <span data-eye data-size="40"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="terminal-card">
+        <h2>[ SECURITY KEYPAD ]</h2>
+        <p style="font-size:.85rem;">enter security override code to inspect substation logs:</p>
+        <div data-keypad="0067" data-unlocks="#substation-log"></div>
+        <div id="substation-log" hidden style="margin-top:1rem; padding:.75rem; border:1px solid #e00; background:#fff0f0; font-size:.85rem;">
+          <p class="red" style="margin:0 0 .5rem 0;"><strong>SUBSTATION LOG 0067 UNLOCKED</strong></p>
+          <p style="margin:0;">"the copper wires hum at 440Hz. light gets in through the cracks."</p>
+        </div>
       </div>
     </div>
-    <div class="panel">
-      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ SECURITY KEYPAD ]</h3>
-      <p class="hand">enter security override code to inspect substation logs:</p>
-      <div data-keypad="0067" data-unlocks="#sub-stash"></div>
-      <div id="sub-stash" hidden style="margin-top: 1rem; border-top: 1px dashed var(--ink); padding-top: 0.5rem; font-family: var(--hand); color: var(--red);">
-        [UNLOCKED] substations 01-05 bridged. all signals routed through copper masterplan.
-      </div>
+
+    <div style="text-align:center; margin-top: 1rem; margin-bottom: 1.5rem;">
+      <span data-eye data-size="60"></span>
     </div>
   </div>
-  <script src="../kit/parts.js"></script>
 </body>
 </html>

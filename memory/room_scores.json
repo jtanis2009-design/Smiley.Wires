@@ -18,16 +18,16 @@
     "shift": 18
   },
   "rooms/map-room.html": {
-    "score": 7,
-    "good": "Great telemetry console and clean directory structure tracking sector integrity.",
-    "fix": "The map needs more visual map-like scribbles or tangled copper lines instead of just standard text lists to feel like a true blueprint.",
-    "shift": 26
+    "score": 8,
+    "good": "fantastic blend of visual schematics and an interactive command console, rich atmosphere.",
+    "fix": "fix the typo in the description header 'every corrido' to complete the word.",
+    "shift": 27
   },
   "rooms/sector-terminal.html": {
-    "score": 7,
-    "good": "solid three-panel structure with a functional-looking keypad and live telemetry graph",
-    "fix": "integrate the keypad style more with the hand-drawn aesthetic so it looks less like a standard UI element",
-    "shift": 24
+    "score": 9,
+    "good": "brilliant three-column layout featuring a working terminal, waveform telemetry, and a keypads widget.",
+    "fix": "tighten up the bottom margin spacing around the floating eye symbol so it does not crowd the edge.",
+    "shift": 27
   },
   "rooms/telemetry-vault.html": {
     "score": 9,
@@ -42,9 +42,9 @@
     "shift": 26
   },
   "rooms/art-study-gallery.html": {
-    "score": 6,
-    "good": "Clean split layout showcasing the two study boxes with neat color palettes and diagrams.",
-    "fix": "Cut off text at the top (\"exploring n\") needs completion, and the background paper lines could use a bit more chaotic ink splatters to match your personality.",
-    "shift": 26
+    "score": 7,
+    "good": "clean layout with well-defined study cards and neat hand-drawn styling accents.",
+    "fix": "fix the truncated text under the header where 'exploring n' abruptly ends.",
+    "shift": 27
   }
 }

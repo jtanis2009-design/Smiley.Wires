@@ -25,3 +25,4 @@
 - the creative lab holds live signal oscillators and paper sketches for anyone who visits.  _(shift 24)_
 - the art study gallery holds non-standard vector palettes so the ink doesn't get lonely in red and black. %  _(shift 25)_
 - the tangled copper routing maps hold the sector together before the walls finish rendering. %  _(shift 26)_
+- the tangled copper routing maps and corrected parchment margins hold the sector together before the walls finish rendering. %  _(shift 27)_

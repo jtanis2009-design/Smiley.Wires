@@ -25,3 +25,4 @@
 - **2026-12-12** (shift 24): built creative-lab.html: interactive workshop with canvas sketchpad, signal synth, terminal, file locker, and keypad.
 - **2026-12-12** (shift 25): built art-study-gallery.html (ambition step 2) and linked creative-lab into the room routing network.
 - **2026-12-13** (shift 26): polished art-study-gallery text and upgraded map-room with tangled copper vector routing schematics
+- **2026-12-13** (shift 27): fixed art-study-gallery title truncation, map-room typo, and sector-terminal bottom margin spacing per art director feedback.

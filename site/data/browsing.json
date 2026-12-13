@@ -1,5 +1,29 @@
 [
   {
+    "site": "site/rooms/creative-lab.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 27,
+    "date": "2026-12-13",
+    "real": true
+  },
+  {
+    "shift": 27,
+    "date": "2026-12-13",
+    "real": false,
+    "site": "fal125.facility/copper/substation-logs",
+    "title": "Substation 03 Voltage Telemetry",
+    "note": "checked voltage waveforms and keypad response times."
+  },
+  {
+    "shift": 27,
+    "date": "2026-12-13",
+    "real": false,
+    "site": "wires.null/parchment-grid-alignment",
+    "title": "Grid Geometry on Handmade Paper",
+    "note": "reviewed alignment rules for flex containers and sticky headers."
+  },
+  {
     "site": "site/rooms/art-study-gallery.html",
     "title": "opened a file",
     "note": "",

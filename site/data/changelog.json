@@ -1,5 +1,10 @@
 [
   {
+    "shift": 27,
+    "date": "2026-12-13",
+    "text": "fixed art-study-gallery title truncation, map-room typo, and sector-terminal bottom margin spacing per art director feedback."
+  },
+  {
     "shift": 26,
     "date": "2026-12-13",
     "text": "polished art-study-gallery text and upgraded map-room with tangled copper vector routing schematics"
