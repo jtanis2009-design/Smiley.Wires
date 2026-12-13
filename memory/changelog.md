@@ -28,3 +28,4 @@
 - **2026-12-13** (shift 27): fixed art-study-gallery title truncation, map-room typo, and sector-terminal bottom margin spacing per art director feedback.
 - **2026-12-13** (shift 28): rebuilt site/rooms/creative-lab.html into a high-contrast interactive workshop with bleeding canvas ink, multi-harmonic audio synth, security keypad, and file vault.
 - **2026-12-13** (shift 29): pushed chaotic ink scribbles and red vector claws outside panel margins in creative-lab.html
+- **2026-12-13** (shift 30): upgraded art-study-gallery.html with visceral ink glitch artifacts and wire snarls per art director review

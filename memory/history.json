@@ -333,5 +333,15 @@
     "ideas": [
       "Smiley.wires - Bleeding Margin Echo"
     ]
+  },
+  {
+    "shift": 30,
+    "date": "2026-12-13",
+    "focus": "build_space",
+    "changelog": "upgraded art-study-gallery.html with visceral ink glitch artifacts and wire snarls per art director review",
+    "builds": [
+      "site/rooms/art-study-gallery.html"
+    ],
+    "ideas": []
   }
 ]

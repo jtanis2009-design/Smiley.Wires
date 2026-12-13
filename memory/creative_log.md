@@ -16,4 +16,5 @@
 ["Integrated chaotic ink splatters and asymmetric vector strokes across parchment backgrounds.", "Replaced sterile list formatting in map-room with organic tangled copper routing schematics."] _(shift 26)_
 ["Fixed text truncation in art-study-gallery by refactoring header container flex rules.", "Corrected typo in map-room header description to complete 'every corridor'.", "Adjusted sector-terminal bottom layout container spacing to keep the floating eye symbol clear of the viewport edge."] _(shift 27)_
 ["Reconstructed creative-lab.html with razor-sharp high-contrast paper cards and bleeding SVG ink boundaries.", "Engineered interactive multi-voice Web Audio synthesizer driven by hand-inked voltage nodes on ruled parchment."] _(shift 28)_
-- ["Pushed chaotic red vector strokes and sketch claws directly across outer paper margins in creative-lab.html to enhance the unsettling handmade aesthetic."] _(shift 29)_
+["Pushed chaotic red vector strokes and sketch claws directly across outer paper margins in creative-lab.html to enhance the unsettling handmade aesthetic."] _(shift 29)_
+- ["Injected jagged red wire snarls and corrupted glitch blocks directly into art-study-gallery.html to break up the clean museum aesthetic.", "Added asymmetrical SVG static interference lines across study container borders."] _(shift 30)_

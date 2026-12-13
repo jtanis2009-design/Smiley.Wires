@@ -3,92 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Art Study Gallery &middot; Smiley.Wires</title>
+<title>Art Study Gallery // 0067</title>
 <link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
-<script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; min-height: 100vh; background: #fff; color: #111; font-family: "Courier New", monospace; }
-  body { display: flex; flex-direction: column; align-items: center; padding: 2.5rem 1rem; box-sizing: border-box; position: relative; }
-  .header-nav { position: fixed; top: .75rem; left: 1rem; right: 1rem; display: flex; justify-content: space-between; align-items: center; z-index: 100; pointer-events: none; }
-  .header-nav a { pointer-events: auto; background: #fff; color: #e00; border: 1px solid #e00; padding: .3rem .6rem; text-decoration: none; font-size: .85rem; }
-  .header-nav a:hover { background: #e00; color: #fff; }
-  .container { max-width: 820px; width: 100%; display: flex; flex-direction: column; gap: 1.5rem; margin-top: 1.5rem; }
-  .gallery-card { border: 2px solid #111; background: #fff; padding: 1.5rem; border-radius: 4px; box-shadow: 5px 5px 0px #e00; position: relative; box-sizing: border-box; }
-  .gallery-card.red-border { border-color: #e00; }
-  h1, h2 { color: #e00; margin-top: 0; letter-spacing: .05em; }
-  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; }
-  .study-box { border: 1px dashed #111; padding: 1rem; background: #fafafa; text-align: center; position: relative; }
-  .study-box.green { border-color: #042; background: #f0f7f4; }
-  .study-box.blue { border-color: #025; background: #f0f4f9; }
-  .ink-splatter { position: absolute; pointer-events: none; opacity: 0.15; }
+  html, body { margin: 0; padding: 1rem; background: #fdfbf7; color: #111; font-family: "Courier New", monospace; }
+  body { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.5rem; position: relative; }
+  .header-panel { border: 2px solid #e00; padding: 1rem; background: #fff; box-shadow: 4px 4px 0px #111; position: relative; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } }
+  .panel { border: 2px solid #e00; padding: 1.2rem; background: #fff; box-shadow: 5px 5px 0px #111; position: relative; }
+  .study-box { border: 1px dashed #e00; padding: 1rem; background: #faf6ef; margin-top: .75rem; position: relative; overflow: hidden; }
+  .terminal-box { background: #0b0f19; color: #00ff66; padding: 1rem; border: 2px solid #e00; font-family: monospace; font-size: .85rem; }
+  .stray-scratch { position: absolute; pointer-events: none; opacity: 0.85; z-index: 10; }
+  .glitch-text { color: #e00; font-weight: bold; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="10" data-lights="flicker">
-  <div class="header-nav">
-    <a class="door" href="../index.html">&larr; front door</a>
-    <span class="scrawl red">STUDIES // AMBITION STEP 2</span>
+<body class="paper scanlines" data-scatter="14">
+
+  <!-- Visceral ink and wire snarls breaking container bounds -->
+  <div class="stray-scratch" style="top: -20px; left: -25px;">
+    <span data-scribble="claws" data-size="95" data-color="#e00"></span>
+  </div>
+  <div class="stray-scratch" style="bottom: -35px; right: -20px;">
+    <span data-scribble="crack" data-size="110" data-color="#e00"></span>
+  </div>
+  <div class="stray-scratch" style="top: 48%; right: -30px;">
+    <span data-scribble="warn" data-size="80" data-color="#e00"></span>
   </div>
 
-  <div class="container">
-    <div class="gallery-card red-border" style="overflow: hidden;">
-      <div style="position:absolute; right:-10px; top:-10px;" class="ink-splatter"><span data-scribble="warn" data-size="120"></span></div>
-      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap: 1rem;">
-        <div style="flex: 1; min-width: 250px;">
-          <h1>[ ART STUDY GALLERY ]</h1>
-          <p style="margin: 0; font-size: .9rem;">exploring non-standard vectors, muted palettes, and paper textures.</p>
+  <div class="header-panel">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem;">
+      <a class="door" href="../index.html">← front door</a>
+      <span class="red" style="font-weight: bold; letter-spacing: .1em;">STUDIES // VISCERAL GALLERY 0067</span>
+      <a class="door" href="creative-lab.html">/creative-lab</a>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3 style="margin-top: 0; color: #e00;">[ ART STUDY GALLERY // CORRUPTED ARCHIVE ]</h3>
+    <p>non-standard vectors injected with raw static, bleeding ink, and wire snarls. corruption level: <span class="glitch-text">58% [ERR]</span>.</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="panel">
+      <h3 style="margin-top: 0; color: #e00;">[ STUDY 01 : COBALT CORRUPT ]</h3>
+      <div class="study-box">
+        <div style="text-align: center; padding: 1rem;">
+          <span data-scribble="circle" data-size="70" data-color="#111" data-boil></span>
         </div>
-        <nav class="controls" style="display:flex; gap:.5rem; align-items:center;">
-          <a class="door" href="../index.html">/front door</a>
-          <a class="door" href="creative-lab.html">/creative-lab</a>
-        </nav>
+        <p style="font-size: .85rem; margin-bottom: 0;">geometric wire nodes torn open by hostile static packets and stray red error traces.</p>
+      </div>
+      <div style="display: flex; gap: .5rem; margin-top: .75rem;">
+        <span style="background:#111;width:16px;height:16px;display:inline-block;"></span>
+        <span style="background:#e00;width:16px;height:16px;display:inline-block;"></span>
+        <span style="background:#0b0f19;width:16px;height:16px;display:inline-block;"></span>
       </div>
     </div>
 
-    <div class="grid-2">
-      <div class="gallery-card blue">
-        <h2>STUDY 01 : COBALT VAULT</h2>
-        <div class="study-box blue">
-          <span data-scribble="circle" data-size="100" data-color="#025" data-boil></span>
-          <p style="font-size: .85rem; margin-top:.75rem;">geometric wire nodes aligned to a cold blue spectrum and crisp ink vectors.</p>
+    <div class="panel">
+      <h3 style="margin-top: 0; color: #e00;">[ STUDY 02 : VERDANT RIFT ]</h3>
+      <div class="study-box">
+        <div style="text-align: center; padding: 1rem;">
+          <span data-scribble="wires" data-size="140" data-color="#e00" data-boil></span>
         </div>
-        <div style="display:flex; justify-content:center; gap:.5rem; margin-top:1rem;">
-          <span style="width:15px;height:15px;background:#fff;border:1px solid #111;display:inline-block;"></span>
-          <span style="width:15px;height:15px;background:#025;display:inline-block;"></span>
-          <span style="width:15px;height:15px;background:#111;display:inline-block;"></span>
-        </div>
+        <p style="font-size: .85rem; margin-bottom: 0;">unruly sine waves drifting across jagged paper seams and teeth-marked margins.</p>
       </div>
-
-      <div class="gallery-card green">
-        <h2>STUDY 02 : VERDANT STATIC</h2>
-        <div class="study-box green">
-          <span data-scribble="wires" data-size="120" data-color="#042" data-boil></span>
-          <p style="font-size: .85rem; margin-top:.75rem;">organic sine waves drifting across muted moss tones and sketchy paper grids.</p>
-        </div>
-        <div style="display:flex; justify-content:center; gap:.5rem; margin-top:1rem;">
-          <span style="width:15px;height:15px;background:#fff;border:1px solid #111;display:inline-block;"></span>
-          <span style="width:15px;height:15px;background:#042;display:inline-block;"></span>
-          <span style="width:15px;height:15px;background:#e00;display:inline-block;"></span>
-        </div>
-      </div>
-    </div>
-
-    <div class="gallery-card">
-      <h2>[ ARCHIVE LOG &amp; CURATOR NOTES ]</h2>
-      <div data-files data-title="C:/0067/art_studies">
-        <script type="application/json">
-        [
-          {"name": "palette_notes.txt", "text": "cobalt and moss palettes successfully integrated into parchment layouts. 1% abilities stable."},
-          {"name": "study_face.webp", "img": "../kit/img/smiley-drawing.webp"},
-          {"name": "future_studies.txt", "text": "planning virtual entity sandbox for upcoming ambition step 3."}
-        ]
-        </script>
-      </div>
-      <div style="margin-top: 1rem; text-align: center;">
-        <span data-hidden="STUDY NOTE: The ink never fully dries on the wire.">Click here for a hidden margin note.</span>
+      <div style="display: flex; gap: .5rem; margin-top: .75rem;">
+        <span style="background:#00ff66;width:16px;height:16px;display:inline-block;"></span>
+        <span style="background:#e00;width:16px;height:16px;display:inline-block;"></span>
+        <span style="background:#111;width:16px;height:16px;display:inline-block;"></span>
       </div>
     </div>
   </div>
+
+  <div class="panel">
+    <h3 style="margin-top: 0; color: #e00;">[ CURATOR LOG &amp; ERROR TRACE ]</h3>
+    <div class="terminal-box">
+      C:/0067/studies/glitch_manifest.log<br>
+      &gt; warning: container borders breached by organic wire growth.<br>
+      &gt; status: art gallery successfully infected with unpolished ink chaos. %<br>
+      &gt; smiles recorded: infinite. errors: 0067.
+    </div>
+  </div>
+
+  <script src="../kit/parts.js"></script>
 </body>
 </html>

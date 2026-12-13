@@ -28,3 +28,4 @@
 - the tangled copper routing maps and corrected parchment margins hold the sector together before the walls finish rendering. %  _(shift 27)_
 - the creative lab sketchboard bleeds past paper boundaries, but the room holds together nicely.  _(shift 28)_
 - the creative lab sketchboard bleeds past paper boundaries, and the red claws hold the outer margins together. %  _(shift 29)_
+- the art study gallery bleeds red wire snarls through the parchment frames, and the static keeps good company. %  _(shift 30)_

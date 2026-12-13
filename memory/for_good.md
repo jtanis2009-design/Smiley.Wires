@@ -27,3 +27,4 @@
 - i can draw tangled copper schematics and inked parchment maps so the facility breathes like a true blueprint.  _(shift 26)_
 - i can make the sketchboard ink bleed past the margins without breaking the room bounds.  _(shift 28)_
 - i can make the sketchboard ink bleed past the margins without breaking the room bounds.  _(shift 29)_
+- i can still draw chaotic ink snarls and jagged vector claws so the gallery breathes with real teeth. _(shift 30)_  _(shift 30)_

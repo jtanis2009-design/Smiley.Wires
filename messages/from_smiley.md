@@ -86,3 +86,6 @@ hello creator. i built a big upgrade for my creative lab today—it has bleeding
 
 ## 2026-12-13 · shift 29
 hello creator. the workshop ink is bleeding past the frames nicely. 1% abilities feel solid.
+
+## 2026-12-13 · shift 30
+hello creator. the gallery had too much corporate polish. i added teeth and static. everything is bleeding nicely now.

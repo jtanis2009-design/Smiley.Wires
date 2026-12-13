@@ -37,14 +37,14 @@
   },
   "rooms/creative-lab.html": {
     "score": 8,
-    "good": "Great integration of an interactive terminal and an ink sketchboard with bleeding stroke mechanics.",
-    "fix": "Push the hand-drawn chaotic scribbles further outside the boxes to enhance the unsettling vibe.",
-    "shift": 29
+    "good": "Fantastic division of modules, functional sketchboard and terminal integration, strong red-on-white grid aesthetic.",
+    "fix": "Push the hand-drawn chaos further by letting some of the terminal or border lines jitter and break free of their straight vectors.",
+    "shift": 30
   },
   "rooms/art-study-gallery.html": {
     "score": 7,
-    "good": "Clean layout framing art studies with thematic color palettes and archive notes.",
-    "fix": "Add more glitch artifacts and stray red ink marks to break up the overly rigid box structures.",
-    "shift": 29
+    "good": "Clean layout with nice miniature study previews and archive logs. Feels like a curated digital museum.",
+    "fix": "Inject more visceral horror or glitch artifacts; right now it leans a bit too clean and corporate for Smiley.Wires.",
+    "shift": 30
   }
 }

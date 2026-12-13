@@ -814,5 +814,45 @@
     "shift": 29,
     "date": "2026-12-13",
     "real": true
+  },
+  {
+    "shift": 30,
+    "date": "2026-12-13",
+    "real": false,
+    "site": "wires.null/visceral-art-manifest",
+    "title": "Visceral Ink Grids & Corrupted Borders",
+    "note": "reviewed organic border decay on parchment canvases"
+  },
+  {
+    "site": "site/rooms/creative-lab.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 30,
+    "date": "2026-12-13",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Smiley.wires",
+    "title": "pulled the character file for Smiley.wires",
+    "note": "",
+    "shift": 30,
+    "date": "2026-12-13",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Glitch",
+    "title": "pulled the character file for Glitch",
+    "note": "",
+    "shift": 30,
+    "date": "2026-12-13",
+    "real": true
+  },
+  {
+    "site": "story_oc/search?q=Smiley",
+    "title": "searched story_oc for 'Smiley'",
+    "note": "",
+    "shift": 30,
+    "date": "2026-12-13",
+    "real": true
   }
 ]
