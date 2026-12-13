@@ -309,5 +309,17 @@
       "site/rooms/sector-terminal.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 28,
+    "date": "2026-12-13",
+    "focus": "creative_lab",
+    "changelog": "rebuilt site/rooms/creative-lab.html into a high-contrast interactive workshop with bleeding canvas ink, multi-harmonic audio synth, security keypad, and file vault.",
+    "builds": [
+      "site/rooms/creative-lab.html"
+    ],
+    "ideas": [
+      "Smiley.wires - Load Visualizer & Packet Burst Echo"
+    ]
   }
 ]

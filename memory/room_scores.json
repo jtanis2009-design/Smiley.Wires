@@ -13,21 +13,21 @@
   },
   "rooms/wire-room.html": {
     "score": 7,
-    "good": "Effective glitch text and nice squiggly wire illustrations matching the theme.",
-    "fix": "Integrate more asymmetric red error markings outside the main box to enhance the creepy void atmosphere.",
-    "shift": 18
+    "good": "Great eerie lore text and a stark, minimalist wire drawing paired with a yellow sticky note accent.",
+    "fix": "The layout feels a bit sparse compared to the map and terminal rooms; add more tangled background scribbles.",
+    "shift": 28
   },
   "rooms/map-room.html": {
-    "score": 8,
-    "good": "fantastic blend of visual schematics and an interactive command console, rich atmosphere.",
-    "fix": "fix the typo in the description header 'every corrido' to complete the word.",
-    "shift": 27
+    "score": 9,
+    "good": "Extremely strong blueprint concept with interactive routing schematics and functional terminal output.",
+    "fix": "Integrate more erratic hand-drawn red ink scribbles over the structural grid lines to heighten the chaos.",
+    "shift": 28
   },
   "rooms/sector-terminal.html": {
     "score": 9,
-    "good": "brilliant three-column layout featuring a working terminal, waveform telemetry, and a keypads widget.",
-    "fix": "tighten up the bottom margin spacing around the floating eye symbol so it does not crowd the edge.",
-    "shift": 27
+    "good": "Brilliant three-column layout combining a retro terminal, live telemetry, and an operational security keypad.",
+    "fix": "Add subtle static interference or flickering ink bleeds to the keypad numbers to match the creepy vibe.",
+    "shift": 28
   },
   "rooms/telemetry-vault.html": {
     "score": 9,
@@ -42,9 +42,9 @@
     "shift": 26
   },
   "rooms/art-study-gallery.html": {
-    "score": 7,
-    "good": "clean layout with well-defined study cards and neat hand-drawn styling accents.",
-    "fix": "fix the truncated text under the header where 'exploring n' abruptly ends.",
-    "shift": 27
+    "score": 8,
+    "good": "Wonderful hand-drawn layout with a cohesive paper aesthetic and lovely red-error accents.",
+    "fix": "Push the glitch factor further—make the archive log text feel more distorted and raw.",
+    "shift": 28
   }
 }

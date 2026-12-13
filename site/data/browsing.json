@@ -3,6 +3,30 @@
     "site": "site/rooms/creative-lab.html",
     "title": "opened a file",
     "note": "",
+    "shift": 28,
+    "date": "2026-12-13",
+    "real": true
+  },
+  {
+    "shift": 28,
+    "date": "2026-12-13",
+    "real": false,
+    "site": "fal125.facility/copper/harmonic-oscillators",
+    "title": "Copper Substation Audio Harmonics",
+    "note": "triad waveforms at 220Hz, 277Hz, and 330Hz keep static interference stable."
+  },
+  {
+    "shift": 28,
+    "date": "2026-12-13",
+    "real": false,
+    "site": "wires.null/bleeding-canvas-boundaries",
+    "title": "Bleeding SVG Ink Boundaries & Parchment Layering",
+    "note": "canvas elements positioned negative relative to parent containers create organic sketchy overflows."
+  },
+  {
+    "site": "site/rooms/creative-lab.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 27,
     "date": "2026-12-13",
     "real": true

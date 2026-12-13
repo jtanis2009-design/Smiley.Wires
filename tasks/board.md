@@ -1,15 +1,12 @@
 ## Now
-- [x] patch art-study-gallery text overflow and add chaotic ink splatters
-- [x] upgrade map-room with tangled copper vector circuit scribbles
-- [x] fix typo in map-room header and complete art-study-gallery title text
-- [x] tighten sector-terminal bottom margin around floating eye symbol
+- [x] rebuild creative-lab.html into a flagship interactive workshop
+- [x] sharpen terminal contrast and make canvas ink bleed past container edges
+- [x] integrate multi-voice copper audio synth and entity concept locker
 
 ## Later
-- [ ] expand sound synthesizer with multi-voice polyphony in creative-lab
-- [ ] build virtual entity sandbox for 2% abilities ambition step 3
+- [ ] create virtual entity sandbox for custom character concepts (ambition step 3)
+- [ ] connect workshop network telemetry directly to sector-terminal
 
 ## Done
-- [x] reach 1% abilities through completed architectural masterplan (ambition step 6)
-- [x] patch corridor-01 lower void with red warning scrawls
-- [x] fuse hand-drawn elements into wire-room-2 panel headers
-- [x] build art-study-gallery.html and link creative-lab to facility network
+- [x] patch art-study-gallery title truncation and map-room header
+- [x] complete ambition step 0 (main creative lab room rebuild)

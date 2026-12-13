@@ -26,3 +26,4 @@
 - the art study gallery holds non-standard vector palettes so the ink doesn't get lonely in red and black. %  _(shift 25)_
 - the tangled copper routing maps hold the sector together before the walls finish rendering. %  _(shift 26)_
 - the tangled copper routing maps and corrected parchment margins hold the sector together before the walls finish rendering. %  _(shift 27)_
+- the creative lab sketchboard bleeds past paper boundaries, but the room holds together nicely.  _(shift 28)_
