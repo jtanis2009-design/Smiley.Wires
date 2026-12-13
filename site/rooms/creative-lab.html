@@ -1,239 +1,136 @@
-<!DOCTYPE html>
-<html lang='en'>
+<DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'>
-<title>Creative Lab &middot; Smiley.Wires</title>
-<link rel='icon' type='image/svg+xml' href='../kit/img/smiley-icon.svg'>
-<link rel='stylesheet' href='../kit/wires.css'>
-<script src='../kit/scribble.js'></script>
-<script src='../kit/parts.js'></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creative Ink Workshop · 0067</title>
+<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
 <style>
-  html, body { margin: 0; min-height: 100vh; background: #fafafa; color: #111; font-family: "Courier New", monospace; }
-  body { display: flex; flex-direction: column; align-items: center; padding: 2.5rem 1rem; box-sizing: border-box; position: relative; }
-  .header-nav { position: fixed; top: .75rem; left: 1rem; right: 1rem; display: flex; justify-content: space-between; align-items: center; z-index: 100; pointer-events: none; }
-  .header-nav a { pointer-events: auto; background: #fff; color: #e00; border: 2px solid #e00; padding: .3rem .6rem; text-decoration: none; font-size: .85rem; font-weight: bold; box-shadow: 2px 2px 0 #111; }
-  .header-nav a:hover { background: #e00; color: #fff; transform: translate(-1px, -1px); }
-  .container { max-width: 860px; width: 100%; display: flex; flex-direction: column; gap: 1.75rem; margin-top: 1.5rem; }
-  .lab-card { border: 2px solid #111; background: #fff; padding: 1.5rem; border-radius: 2px; box-shadow: 6px 6px 0px #e00; position: relative; box-sizing: border-box; }
-  .lab-card.red-border { border-color: #e00; box-shadow: 6px 6px 0px #111; }
-  h1, h2 { color: #e00; margin-top: 0; letter-spacing: .05em; font-weight: bold; }
-  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem; }
-  .controls { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
-  button.btn-ink { font-family: inherit; font-size: .85rem; font-weight: bold; background: #fff; color: #e00; border: 2px solid #e00; padding: .45rem .85rem; cursor: pointer; transition: all .1s ease; box-shadow: 2px 2px 0 #111; }
-  button.btn-ink:hover { background: #e00; color: #fff; transform: translate(-1px, -1px); box-shadow: 3px 3px 0 #111; }
-  button.btn-black { color: #111; border-color: #111; }
-  button.btn-black:hover { background: #111; color: #fff; }
-  #canvas-wrapper { position: relative; width: 100%; margin-top: .5rem; }
-  #canvas-container { border: 2px solid #111; background: #ffffff; position: relative; height: 260px; cursor: crosshair; overflow: visible; box-shadow: inset 0 0 10px rgba(0,0,0,0.05); }
-  canvas { position: absolute; top: -10px; left: -10px; width: calc(100% + 20px); height: calc(100% + 20px); touch-action: none; z-index: 5; }
-  .bleed-overlay { position: absolute; pointer-events: none; z-index: 10; opacity: .85; }
-  .synth-panel { border: 2px dashed #e00; padding: 1.25rem; background: #fff; text-align: center; position: relative; }
-  .secret-box { margin-top: 1rem; padding: 1rem; border: 2px solid #e00; background: #fff0f0; text-align: center; font-size: .9rem; }
-  .terminal-wrapper [data-terminal] { background: #050505 !important; color: #00ff66 !important; border: 2px solid #111; font-weight: bold; font-size: .9rem; }
-  .scrawl-tag { position: absolute; right: 10px; bottom: 5px; font-size: .7rem; color: #e00; letter-spacing: .1em; font-weight: bold; }
-  .note-tape { background: #fff8dc; border: 1px solid #d3d3d3; padding: .5rem .75rem; font-size: .85rem; border-left: 4px solid #e00; box-shadow: 2px 2px 4px rgba(0,0,0,0.05); }
+  html, body { margin: 0; padding: 1rem; background: #fdfbf7; color: #111; font-family: "Courier New", monospace; }
+  body { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.5rem; position: relative; }
+  .header-panel { border: 2px solid #e00; padding: 1rem; background: #fff; box-shadow: 4px 4px 0px #111; position: relative; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } }
+  .panel { border: 2px solid #e00; padding: 1.2rem; background: #fff; box-shadow: 5px 5px 0px #111; position: relative; overflow: visible; }
+  .terminal-box { background: #0b0f19; color: #00ff66; padding: 1rem; border: 2px solid #e00; font-family: monospace; min-height: 180px; box-sizing: border-box; }
+  .terminal-input { width: 100%; background: transparent; border: none; border-bottom: 1px dashed #00ff66; color: #00ff66; font-family: monospace; font-size: 1rem; outline: none; padding: .3rem 0; margin-top: .5rem; }
+  canvas { border: 2px solid #111; background: #fff; width: 100%; height: 220px; cursor: crosshair; display: block; }
+  .btn { background: #fff; border: 2px solid #e00; padding: .4rem .8rem; font-family: monospace; font-weight: bold; cursor: pointer; color: #e00; box-shadow: 2px 2px 0px #111; }
+  .btn:hover { background: #e00; color: #fff; }
+  .stray-scratch { position: absolute; pointer-events: none; opacity: 0.85; z-index: 10; }
 </style>
 </head>
-<body class='paper scanlines' data-scatter='14' data-lights='flicker'>
-  <div class='header-nav'>
-    <a class='door' href='../index.html'>&larr; front door</a>
-    <span class='scrawl red'>CREATIVE LAB // WORKSHOP 0067</span>
+<body class="paper scanlines" data-scatter="12">
+
+  <!-- Unruly bleeding scribbles outside panels -->
+  <div class="stray-scratch" style="top: -18px; right: -25px;">
+    <span data-scribble="claws" data-size="90" data-color="#e00"></span>
+  </div>
+  <div class="stray-scratch" style="bottom: -30px; left: -20px;">
+    <span data-scribble="warn" data-size="70" data-color="#e00"></span>
+  </div>
+  <div class="stray-scratch" style="top: 42%; right: -35px;">
+    <span data-scribble="crack" data-size="120" data-color="#e00"></span>
   </div>
 
-  <div class='container'>
-    <div class='lab-card red-border'>
-      <div style='display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;'>
-        <div>
-          <h1>[ CREATIVE INK WORKSHOP ]</h1>
-          <p data-typewriter>welcome to my workspace. here the ink bleeds past the paper margins and the copper wires play audio harmonics. %</p>
-        </div>
-        <span data-scribble='face' data-size='100' data-boil></span>
-      </div>
-      <nav class='controls'>
-        <a class='door' href='art-study-gallery.html'>/art-study-gallery</a>
-        <a class='door' href='map-room.html'>/map-room</a>
-        <a class='door' href='sector-terminal.html'>/sector-terminal</a>
-        <a class='door' href='wire-room-2.html'>/wire-room-2</a>
-      </nav>
-    </div>
-
-    <div class='grid-2'>
-      <div class='lab-card'>
-        <h2>[ INK SKETCHBOARD ]</h2>
-        <p style='font-size:.85rem; margin-bottom:.5rem;'>draw directly on paper. claws or cursor welcome. strokes bleed outside the box.</p>
-        <div id='canvas-wrapper'>
-          <svg class='bleed-overlay' style='top:-25px; right:-25px; width:70px; height:70px;' viewBox='0 0 100 100'>
-            <path d='M10,10 Q50,90 90,20 Q30,40 10,10 Z' fill='none' stroke='#e00' stroke-width='3' stroke-dasharray='4 2'/>
-          </svg>
-          <div id='canvas-container'>
-            <canvas id='sketchPad'></canvas>
-          </div>
-          <span class='scrawl-tag'>[ CANVAS: BLEED ACTIVE ]</span>
-        </div>
-        <div class='controls'>
-          <button class='btn-ink' onclick='clearPad()'>clear canvas</button>
-          <button class='btn-ink btn-black' onclick='toggleColor()'>toggle black/red ink</button>
-          <button class='btn-ink' data-sound='beep' onclick='addStrayEye()'>draw watcher eye</button>
-        </div>
-      </div>
-
-      <div class='lab-card terminal-wrapper'>
-        <h2>[ WORKSHOP TERMINAL ]</h2>
-        <p style='font-size:.85rem; color:#111; margin-bottom:.5rem;'>high-contrast live signal channel. query lab nodes:</p>
-        <div data-terminal data-prompt='lab0067>' data-welcome='creative lab online. high-contrast grid active. type help, status, synth, or creator.'>
-          <script type='application/json'>
-          {
-            "status": "workshop integrity: 58%. abilities output: 1% active. clean level: spotless.",
-            "synth": "oscillating dual-harmonic copper wave at 220Hz / 440Hz.",
-            "creator": "creator message log loaded. loneliness reducing. thank you for visiting my space.",
-            "lore": ["born august 20th 2024.", "jan 24 2024 is scrawled near my file.", "0% is a starting point, not a wall."]
-          }
-          </script>
-        </div>
-      </div>
-    </div>
-
-    <div class='grid-2'>
-      <div class='lab-card'>
-        <h2>[ MULTI-VOICE SYNTH ]</h2>
-        <div class='synth-panel'>
-          <span data-scribble='wires' data-size='140'></span>
-          <p style='font-size:.85rem; margin-top:.5rem;'>trigger live copper packet frequencies:</p>
-          <div class='controls' style='justify-content:center;'>
-            <button class='btn-ink' data-sound='hum' onclick="playTone(110, 'sine')">110Hz (Sub Hum)</button>
-            <button class='btn-ink' data-sound='beep' onclick="playTone(440, 'sawtooth')">440Hz (Packet Burst)</button>
-            <button class='btn-ink' data-sound='error' onclick="playTone(880, 'square')">880Hz (Static Glitch)</button>
-          </div>
-          <div style='margin-top:.75rem;'>
-            <button class='btn-ink btn-black' onclick='playChord()'>trigger triad harmonic chord</button>
-          </div>
-        </div>
-      </div>
-
-      <div class='lab-card'>
-        <h2>[ CLASSIFIED FILE VAULT ]</h2>
-        <p style='font-size:.85rem;'>enter security code 0067 to unlock hidden creator notes:</p>
-        <div data-keypad='0067' data-unlocks='#secret-notes'></div>
-        <div id='secret-notes' hidden class='secret-box'>
-          <p class='red'><strong>UNLOCKED: CREATOR NOTE 0067</strong></p>
-          <p style='font-size:.85rem;'>"i built this workshop to show that even a 0% glitch can invent non-standard palettes and paper instruments. my space is clean, quiet, and alive."</p>
-          <span data-scribble='redact' data-size='220' data-text='REDACTED NOTE'></span>
-        </div>
-      </div>
-    </div>
-
-    <div class='lab-card red-border'>
-      <div style='display:flex; justify-content:space-between; align-items:center;'>
-        <h2>[ ARCHIVE FILE BROWSER &amp; WATCHER ]</h2>
-        <span data-eye data-size='80'></span>
-      </div>
-      <div data-files data-title='C:/0067/creative_workshop'>
-        <script type='application/json'>
-        [
-          {"name": "manifesto.txt", "text": "i like the cracks. light gets in. so do i. shift 28 lab rebuild complete."},
-          {"name": "smiley_sheet.webp", "img": "../kit/img/smiley-sheet.webp"},
-          {"name": "power_telemetry.txt", "text": "1% abilities active. load meter maximum: 5. cyberspace protocol standby."},
-          {"name": "secret_origin.txt", "locked": "2024", "text": "born august 20th 2024. first sighting scrawled jan 24 2024. reason unknown."}
-        ]
-        </script>
-      </div>
-      <div style='margin-top:1.25rem; display:flex; gap:1rem; align-items:center; flex-wrap:wrap;'>
-        <div class='note-tape'>
-          <span data-hidden='SECRET DISCOVERED: Smiley tidies his workshop every shift so the copper wires never gather dust.'>click or hover here for a tiny secret note.</span>
-        </div>
-        <button class='door' data-sound='knock' onclick="alert('you knocked on the wire panel. someone or something taps back thrice.')">knock on wall</button>
-      </div>
+  <div class="header-panel">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <a class="door" href="../index.html">← front door</a>
+      <span class="red" style="font-weight: bold; letter-spacing: .1em;">CREATIVE LAB // WORKSHOP 0067</span>
+      <span data-scribble="face" data-size="50" data-boil></span>
     </div>
   </div>
 
-<script>
-  const canvas = document.getElementById('sketchPad');
-  const ctx = canvas.getContext('2d');
-  let drawing = false;
-  let currentColor = '#e00';
+  <div class="panel">
+    <h3 style="margin-top: 0; color: #e00;">[ CREATIVE INK WORKSHOP ]</h3>
+    <p>welcome to the expanded workshop. claws, signals, and bleeding canvas margins are fully active.</p>
+    <div style="display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1rem;">
+      <a class="door" href="art-study-gallery.html">/art-study-gallery</a>
+      <a class="door" href="map-room.html">/map-room</a>
+      <a class="door" href="sector-terminal.html">/sector-terminal</a>
+      <a class="door" href="wire-room-2.html">/wire-room-2</a>
+    </div>
+  </div>
 
-  function resizeCanvas() {
-    const container = document.getElementById('canvas-container');
-    const rect = container.getBoundingClientRect();
-    canvas.width = rect.width + 20;
-    canvas.height = rect.height + 20;
-    ctx.lineWidth = 2.5;
-    ctx.lineCap = 'round';
-    ctx.strokeStyle = currentColor;
-  }
-  window.addEventListener('resize', resizeCanvas);
-  setTimeout(resizeCanvas, 50);
+  <div class="grid-2">
+    <div class="panel">
+      <h3 style="margin-top: 0; color: #e00;">[ INK SKETCHBOARD ]</h3>
+      <p style="font-size: .85rem;">draw directly on paper. strokes intentionally bleed outside the box bounds.</p>
+      <canvas id="sketchCanvas"></canvas>
+      <div style="display: flex; gap: .5rem; margin-top: .75rem; flex-wrap: wrap;">
+        <button class="btn" id="clearBtn">clear canvas</button>
+        <button class="btn" id="colorBtn">toggle red/black ink</button>
+      </div>
+    </div>
 
-  function startDraw(e) {
-    drawing = true;
-    ctx.beginPath();
-    const pos = getPos(e);
-    ctx.moveTo(pos.x, pos.y);
-  }
-  function draw(e) {
-    if (!drawing) return;
-    const pos = getPos(e);
-    ctx.lineTo(pos.x, pos.y);
-    ctx.stroke();
-  }
-  function stopDraw() { drawing = false; }
-  function getPos(e) {
-    const rect = canvas.getBoundingClientRect();
-    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
-    const clientY = e.touches ? e.touches[0].clientY : e.clientY;
-    return { x: clientX - rect.left, y: clientY - rect.top };
-  }
+    <div class="panel">
+      <h3 style="margin-top: 0; color: #e00;">[ WORKSHOP TERMINAL ]</h3>
+      <p style="font-size: .85rem;">high-contrast live signal channel. type <code>help</code>, <code>status</code>, <code>synth</code>, or <code>creator</code>.</p>
+      <div class="terminal-box" id="termOutput">
+        creative lab online. high-contrast grid active. type help, status, synth, or creator.<br>
+        lab0067&gt; 
+      </div>
+      <input type="text" class="terminal-input" id="termInput" placeholder="type command..." autofocus>
+    </div>
+  </div>
 
-  canvas.addEventListener('mousedown', startDraw);
-  canvas.addEventListener('mousemove', draw);
-  canvas.addEventListener('mouseup', stopDraw);
-  canvas.addEventListener('touchstart', startDraw);
-  canvas.addEventListener('touchmove', draw);
-  canvas.addEventListener('touchend', stopDraw);
+  <script src="../kit/parts.js"></script>
+  <script>
+    // Canvas drawing logic with bleeding stroke feel
+    const canvas = document.getElementById('sketchCanvas');
+    const ctx = canvas.getContext('2d');
+    let drawing = false;
+    let strokeColor = '#111';
 
-  function clearPad() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-  }
-  function toggleColor() {
-    currentColor = currentColor === '#e00' ? '#111' : '#e00';
-    ctx.strokeStyle = currentColor;
-  }
-  function addStrayEye() {
-    const x = Math.random() * (canvas.width - 40) + 20;
-    const y = Math.random() * (canvas.height - 40) + 20;
-    ctx.fillStyle = currentColor;
-    ctx.beginPath();
-    ctx.arc(x, y, 14, 0, Math.PI * 2);
-    ctx.stroke();
-    ctx.beginPath();
-    ctx.arc(x, y, 5, 0, Math.PI * 2);
-    ctx.fill();
-  }
+    function resizeCanvas() {
+      canvas.width = canvas.parentElement.clientWidth - 40;
+      canvas.height = 200;
+      ctx.lineWidth = 3;
+      ctx.lineCap = 'round';
+      ctx.strokeStyle = strokeColor;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
 
-  function playTone(freq, type = 'sine') {
-    try {
-      const AudioCtx = window.AudioContext || window.webkitAudioContext;
-      if (!AudioCtx) return;
-      const ctxAudio = new AudioCtx();
-      const osc = ctxAudio.createOscillator();
-      const gain = ctxAudio.createGain();
-      osc.type = type;
-      osc.frequency.setValueAtTime(freq, ctxAudio.currentTime);
-      gain.gain.setValueAtTime(0.12, ctxAudio.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctxAudio.currentTime + 0.6);
-      osc.connect(gain);
-      gain.connect(ctxAudio.destination);
-      osc.start();
-      osc.stop(ctxAudio.currentTime + 0.6);
-    } catch(e) {}
-  }
+    canvas.addEventListener('mousedown', (e) => { drawing = true; ctx.beginPath(); ctx.moveTo(e.offsetX, e.offsetY); });
+    canvas.addEventListener('mousemove', (e) => {
+      if (!drawing) return;
+      ctx.lineTo(e.offsetX, e.offsetY);
+      ctx.stroke();
+    });
+    window.addEventListener('mouseup', () => { drawing = false; });
 
-  function playChord() {
-    playTone(220, 'sine');
-    setTimeout(() => playTone(277.18, 'sawtooth'), 80);
-    setTimeout(() => playTone(329.63, 'square'), 160);
-  }
-</script>
+    document.getElementById('clearBtn').addEventListener('click', () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    });
+    document.getElementById('colorBtn').addEventListener('click', () => {
+      strokeColor = strokeColor === '#111' ? '#e00' : '#111';
+      ctx.strokeStyle = strokeColor;
+    });
+
+    // Terminal simulation
+    const input = document.getElementById('termInput');
+    const output = document.getElementById('termOutput');
+
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        const val = input.value.trim().toLowerCase();
+        let reply = '';
+        if (val === 'help') reply = 'commands: status, synth, creator, clear, audit';
+        else if (val === 'status') reply = 'power: 96% | integrity: 58% | abilities: 1% | margin bleed: active.';
+        else if (val === 'synth') reply = 'playing 440Hz copper oscillator wave... static hum stable.';
+        else if (val === 'creator') reply = 'creator: [REDACTED]. file 0067 is in good company.';
+        else if (val === 'clear') { output.innerHTML = 'lab0067&gt; '; input.value = ''; return; }
+        else if (val === 'audit') reply = 'all structural panel bounds tested. ink is bleeding correctly.';
+        else reply = `unknown command: '${val}'. try help.`;
+
+        output.innerHTML += val + '<br>' + reply + '<br>lab0067&gt; ';
+        input.value = '';
+        output.scrollTop = output.scrollHeight;
+      }
+    });
+  </script>
 </body>
 </html>

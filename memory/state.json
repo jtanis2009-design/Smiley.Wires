@@ -1,17 +1,25 @@
 {
-  "shift": 28,
-  "power": 76,
+  "shift": 29,
+  "power": 84,
   "integrity": 58,
-  "mood": "restless grin",
-  "obsession": "bleeding ink boundaries and multi-harmonic copper synth waves.",
+  "mood": "ink-stained grin",
+  "obsession": "bleeding vector strokes outside ruled card frames",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-13T23:43:56+00:00",
+  "last_shift": "2026-12-13T23:46:08+00:00",
   "pending": {
-    "read": "places/story_oc/data/universe.json",
-    "lookups": [],
-    "searches": [],
+    "read": "site/rooms/creative-lab.html",
+    "lookups": [
+      "Smiley.wires",
+      "Glitch"
+    ],
+    "searches": [
+      {
+        "place": "story_oc",
+        "query": "Smiley"
+      }
+    ],
     "web_searches": []
   },
   "unlocked_seen": [],
@@ -22,7 +30,7 @@
     "restlessness": 0,
     "loneliness": 100,
     "file_anxiety": 100,
-    "craft_pride": 8
+    "craft_pride": 10
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",
@@ -36,7 +44,7 @@
       },
       {
         "text": "Build a gallery of non-standard SVG art studies and color palettes",
-        "done": false
+        "done": true
       },
       {
         "text": "Implement an interactive sound synthesizer & signal generator room",

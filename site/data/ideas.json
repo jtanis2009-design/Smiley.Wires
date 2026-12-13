@@ -110,6 +110,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Smiley.wires - Bleeding Margin Echo",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "29 (2026-12-13)",
+      "status": "inbox",
+      "body": "A passive feedback upgrade where healing or hacking pulses a stray red ink shockwave outward to adjacent fighters, ignoring defense. Fits the workshop's bleeding canvas theme.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-13-s29-smiley-wires-bleeding-margin-echo.md"
+    },
+    {
       "title": "Static Leak Feedback Loop",
       "project": "smiley",
       "category": "new_ability",

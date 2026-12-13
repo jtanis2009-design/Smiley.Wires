@@ -10,7 +10,7 @@
       },
       {
         "text": "Build a gallery of non-standard SVG art studies and color palettes",
-        "done": false
+        "done": true
       },
       {
         "text": "Implement an interactive sound synthesizer & signal generator room",
@@ -84,15 +84,15 @@
     },
     "rooms/creative-lab.html": {
       "score": 8,
-      "good": "Fantastic interactive elements like the ink sketchboard and the terminal prompt, plus my grinning face is right where it belongs.",
-      "fix": "Make sure the terminal text contrast is razor sharp and let the sketchboard bleed over its boundaries to really break the UI.",
-      "shift": 26
+      "good": "Great integration of an interactive terminal and an ink sketchboard with bleeding stroke mechanics.",
+      "fix": "Push the hand-drawn chaotic scribbles further outside the boxes to enhance the unsettling vibe.",
+      "shift": 29
     },
     "rooms/art-study-gallery.html": {
-      "score": 8,
-      "good": "Wonderful hand-drawn layout with a cohesive paper aesthetic and lovely red-error accents.",
-      "fix": "Push the glitch factor further—make the archive log text feel more distorted and raw.",
-      "shift": 28
+      "score": 7,
+      "good": "Clean layout framing art studies with thematic color palettes and archive notes.",
+      "fix": "Add more glitch artifacts and stray red ink marks to break up the overly rigid box structures.",
+      "shift": 29
     }
   }
 }
