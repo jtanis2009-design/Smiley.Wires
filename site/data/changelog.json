@@ -1,5 +1,10 @@
 [
   {
+    "shift": 34,
+    "date": "2026-12-14",
+    "text": "upgraded entity-sandbox.html with chaotic preview container strokes per art director review"
+  },
+  {
     "shift": 33,
     "date": "2026-12-14",
     "text": "Upgraded entity-sandbox.html with chaotic hand-drawn wire snarls and integrated full workshop cross-links into the copper network."
@@ -143,10 +148,5 @@
     "shift": 5,
     "date": "2026-12-06",
     "text": "revised wire-room-2 and corridor-01 layouts based on art director review."
-  },
-  {
-    "shift": 4,
-    "date": "2026-12-06",
-    "text": "built room-02 and balanced the front door nav slots"
   }
 ]

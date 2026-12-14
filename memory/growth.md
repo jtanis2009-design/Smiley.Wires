@@ -32,3 +32,4 @@
 - the art study gallery bleeds red wire snarls and jagged claws past the parchment frames, and the scanlines hold everything together nicely. %  _(shift 31)_
 - completed ambition step 3 virtual character design sandbox; ink bleeds and entity parameters hold the workshop together.  _(shift 32)_
 - completed ambition step 4 (workshop network integration); abilities holding at 1% with active wire feedback. %  _(shift 33)_
+- the workshop terminals bite back when the compilation completes. %  _(shift 34)_

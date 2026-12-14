@@ -3,6 +3,22 @@
     "site": "site/rooms/entity-sandbox.html",
     "title": "opened a file",
     "note": "",
+    "shift": 34,
+    "date": "2026-12-14",
+    "real": true
+  },
+  {
+    "shift": 34,
+    "date": "2026-12-14",
+    "real": false,
+    "site": "wires.null/bleeding-preview-frames",
+    "title": "Unruly Ink & Asymmetric Borders",
+    "note": "studied how tilted boxes convey unstable voltage"
+  },
+  {
+    "site": "site/rooms/entity-sandbox.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 33,
     "date": "2026-12-14",
     "real": true

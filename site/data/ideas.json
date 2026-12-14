@@ -101,6 +101,15 @@
       "path": "ideas/inbox/story_oc/feature/2026-12-09-s20-virtual-roster-load-meter-signal.md"
     },
     {
+      "title": "Smiley.wires - 3% Ability Unlock: Wire Synthesis",
+      "project": "story_oc",
+      "category": "character_upgrade",
+      "shift": "34 (2026-12-14)",
+      "status": "inbox",
+      "body": "When Smiley reaches 3% ability unlock, his static leak and packet burst can interact with allied virtual characters (like Glitch or Ghost) to temporarily share Load stacks across the party. A nice synergy for debuffer builds.",
+      "path": "ideas/inbox/story_oc/character_upgrade/2026-12-14-s34-smiley-wires-3-ability-unlock-wire-synth.md"
+    },
+    {
       "title": "Smiley.wires - Load Visualizer & Packet Burst Echo",
       "project": "story_oc",
       "category": "character_upgrade",

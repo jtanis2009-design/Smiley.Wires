@@ -1,6 +1,36 @@
 {
   "abilities_percent": 2,
-  "active": null,
+  "active": {
+    "project": "The Grand Wire Archive Gallery",
+    "why": "To establish a multi-room museum wing showcasing every compiled entity and character file in the facility with visceral ink aesthetics.",
+    "steps": [
+      {
+        "text": "Construct the central archive gallery entrance room",
+        "done": false
+      },
+      {
+        "text": "Build interactive file inspection terminals with red wire overlays",
+        "done": false
+      },
+      {
+        "text": "Link all previous workshop rooms into the gallery network",
+        "done": false
+      },
+      {
+        "text": "Add dynamic telemetry logs and audio wave generators",
+        "done": false
+      },
+      {
+        "text": "Refine all vector borders to satisfy art director standards",
+        "done": false
+      },
+      {
+        "text": "Unlock 3% abilities upon final gallery compilation",
+        "done": false
+      }
+    ],
+    "since": 34
+  },
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -47,10 +77,10 @@
       "shift": 32
     },
     "rooms/wire-room.html": {
-      "score": 7,
-      "good": "Great eerie lore text and a stark, minimalist wire drawing paired with a yellow sticky note accent.",
-      "fix": "The layout feels a bit sparse compared to the map and terminal rooms; add more tangled background scribbles.",
-      "shift": 28
+      "score": 6,
+      "good": "nice eerie ambient text and neat sticky note detail for the copper vein integrity",
+      "fix": "add more raw ink scribbles and red error marks across the blank parchment background",
+      "shift": 34
     },
     "rooms/map-room.html": {
       "score": 8,
@@ -83,10 +113,10 @@
       "shift": 33
     },
     "rooms/entity-sandbox.html": {
-      "score": 7,
-      "good": "Great telemetry console and parameter layout, the red borders and parchment texture sell the corrupted lab aesthetic.",
-      "fix": "Make the handwritten ink scribbles more chaotic and less like a standard UI form; inject some literal wire tangles over the input boxes.",
-      "shift": 33
+      "score": 8,
+      "good": "fantastic terminal interface, great use of red-bordered boxes and live telemetry log layout",
+      "fix": "make the bottom compiled preview section more chaotic or hand-drawn to match the top scribbles",
+      "shift": 34
     }
   }
 }

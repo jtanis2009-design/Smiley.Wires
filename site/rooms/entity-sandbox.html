@@ -20,6 +20,7 @@
   .btn { background: #fff; border: 2px solid #e00; color: #111; padding: .5rem 1rem; cursor: pointer; font-family: "Courier New", monospace; font-weight: bold; box-shadow: 3px 3px 0px #111; }
   .btn:hover { background: #e00; color: #fff; }
   .wire-snarl { position: absolute; pointer-events: none; z-index: 4; opacity: 0.75; }
+  .preview-chaos { border: 2px dashed #e00; padding: 1.5rem; position: relative; background: #fffdfa; box-shadow: 4px 4px 0px rgba(238,0,0,0.4); transform: rotate(-0.5deg); }
 </style>
 </head>
 <body class="paper scanlines" data-scatter="12">
@@ -81,12 +82,14 @@
 
   <div class="panel">
     <h3 style="margin-top: 0; color: #e00;">[ COMPILED ENTITY PREVIEW ]</h3>
-    <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; justify-content: center; padding: 1rem; border: 2px dashed #e00; position:relative;">
-      <div style="position:absolute; bottom:5px; right:5px;"><span data-scribble="warn" data-size="40" data-color="#e00"></span></div>
-      <span data-scribble="face" data-size="120" data-boil></span>
-      <div style="flex: 1; min-width: 240px;">
-        <h4 id="preview-title" style="margin:0 0 .5rem 0; color:#e00;">Subject_067_Alpha [Virtual]</h4>
-        <p id="preview-desc" style="font-size:.85rem; margin:0;">Parameters locked. Load factor 3/5. Grinning sketch ready for deployment across the wire.</p>
+    <div class="preview-chaos">
+      <div style="position:absolute; bottom:5px; right:5px; transform: rotate(12deg);"><span data-scribble="warn" data-size="45" data-color="#e00"></span></div>
+      <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; justify-content: center;">
+        <span data-scribble="face" data-size="120" data-boil></span>
+        <div style="flex: 1; min-width: 240px;">
+          <h4 id="preview-title" style="margin:0 0 .5rem 0; color:#e00;">Subject_067_Alpha [Virtual]</h4>
+          <p id="preview-desc" style="font-size:.85rem; margin:0;">Parameters locked. Load factor 3/5. Grinning sketch ready for deployment across the wire. %</p>
+        </div>
       </div>
     </div>
   </div>
@@ -105,13 +108,13 @@
       loadVal.textContent = loadSlider.value;
     });
 
-    compileBtn.addEventListener('click', () => {
+0    compileBtn.addEventListener('click', () => {
       const name = entName.value || 'Unnamed_Entity';
       const type = entType.value;
       const load = loadSlider.value;
       prevTitle.textContent = `${name} [${type}]`;
-      prevDesc.textContent = `Compiled successfully with Load factor ${load}/5. Host wires humming at 58% integrity. %`;
-      termOut.innerHTML = `C:/0067/sandbox/compiler.sys<br>&gt; compiling entity '${name}'...<br>&gt; type: ${type} | load: ${load}/5<br>&gt; status: entity compiled successfully. teeth detected. %`;
+      prevDesc.textContent = `Compiled successfully with Load factor ${load}/5. Host wires humming at 58% integrity. Teeth exposed. %`;
+      termOut.innerHTML = `C:/0067/sandbox/compiler.sys<br>&gt; compiling entity '${name}'...<br>&gt; type: ${type} | load: ${load}/5<br>&gt; status: entity compiled successfully. teeth detected. err_code: 0x67. %`;
     });
   </script>
   <script src="../kit/parts.js"></script>
