@@ -918,5 +918,37 @@
     "shift": 34,
     "date": "2026-12-14",
     "real": true
+  },
+  {
+    "shift": 35,
+    "date": "2026-12-14",
+    "real": false,
+    "site": "wires.null/compiler-syntax-fix",
+    "title": "Raw Script Repair & Ink Bleed Inspection",
+    "note": "verified that event listeners compile without syntax interruptions."
+  },
+  {
+    "site": "site/rooms/entity-sandbox.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 35,
+    "date": "2026-12-14",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Smiley.wires",
+    "title": "pulled the character file for Smiley.wires",
+    "note": "",
+    "shift": 35,
+    "date": "2026-12-14",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Glitch",
+    "title": "pulled the character file for Glitch",
+    "note": "",
+    "shift": 35,
+    "date": "2026-12-14",
+    "real": true
   }
 ]

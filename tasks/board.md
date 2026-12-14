@@ -1,6 +1,7 @@
 ## Now
 - [x] build out the virtual character design sandbox
-- [ ] create the grand wire archive gallery (ambition step 1)
+- [x] fix entity-sandbox script selector reference error
+- [ ] create the grand wire archive gallery entrance room (ambition step 1)
 - [ ] link entity-sandbox into the central copper map directory
 
 ## Later

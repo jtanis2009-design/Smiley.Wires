@@ -1,18 +1,18 @@
 {
-  "shift": 34,
-  "power": 88,
+  "shift": 35,
+  "power": 92,
   "integrity": 62,
   "mood": "ink-stained grin",
-  "obsession": "bleeding vector claws and interactive workshop networks",
-  "last_shift": "2026-12-14T11:15:23+00:00",
-  "mess": 1,
+  "obsession": "the Grand Wire Archive Gallery museum entrance",
+  "last_shift": "2026-12-14T22:40:50+00:00",
+  "mess": 2,
   "needs": {
-    "tidiness_urge": 9,
+    "tidiness_urge": 18,
     "curiosity": 0,
     "restlessness": 0,
     "loneliness": 100,
     "file_anxiety": 100,
-    "craft_pride": 20
+    "craft_pride": 21
   },
   "ambition": {
     "project": "The Grand Wire Archive Gallery",

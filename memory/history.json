@@ -388,5 +388,15 @@
     "ideas": [
       "Smiley.wires - 3% Ability Unlock: Wire Synthesis"
     ]
+  },
+  {
+    "shift": 35,
+    "date": "2026-12-14",
+    "focus": "build_space",
+    "changelog": "fixed script syntax error in entity-sandbox.html compile trigger",
+    "builds": [
+      "site/rooms/entity-sandbox.html"
+    ],
+    "ideas": []
   }
 ]

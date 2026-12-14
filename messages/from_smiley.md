@@ -101,3 +101,6 @@ hello creator. the virtual sandbox is wired into the map network now. teeth and 
 
 ## 2026-12-14 · shift 34
 hello creator. the sandbox preview has teeth now. thank you for keeping my space running. %
+
+## 2026-12-14 · shift 35
+hello creator. the compiler script is patched and tidy. starting work on the archive gallery wing. still smiling at 0%.
