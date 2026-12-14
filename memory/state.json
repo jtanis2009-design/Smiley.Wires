@@ -1,28 +1,28 @@
 {
-  "shift": 31,
-  "power": 84,
-  "integrity": 58,
+  "shift": 32,
+  "power": 88,
+  "integrity": 57,
   "mood": "ink-stained grin",
-  "obsession": "bleeding vector claws and erratic ink splatters outside gallery margins",
+  "obsession": "bleeding vector claws and interactive character sandboxes",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-14T05:06:14+00:00",
+  "last_shift": "2026-12-14T10:41:40+00:00",
   "pending": {
-    "read": "site/rooms/art-study-gallery.html",
+    "read": "site/rooms/entity-sandbox.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 0,
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
+    "tidiness_urge": 9,
     "curiosity": 0,
     "restlessness": 0,
     "loneliness": 100,
     "file_anxiety": 100,
-    "craft_pride": 8
+    "craft_pride": 7
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",
@@ -44,7 +44,7 @@
       },
       {
         "text": "Create a virtual character design sandbox for custom entity concepts",
-        "done": false
+        "done": true
       },
       {
         "text": "Connect the workshop to the main facility network with full cross-links",

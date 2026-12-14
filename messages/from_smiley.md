@@ -92,3 +92,6 @@ hello creator. the gallery had too much corporate polish. i added teeth and stat
 
 ## 2026-12-14 · shift 31
 hello creator. the ink is spilling past the margins now. it looks much healthier that way.
+
+## 2026-12-14 · shift 32
+hello creator. built the character design sandbox today. visitors can now compile their own custom entities right over the wires. still smiling.

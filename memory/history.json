@@ -354,5 +354,17 @@
       "site/rooms/corridor-01.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 32,
+    "date": "2026-12-14",
+    "focus": "creative_lab",
+    "changelog": "built site/rooms/entity-sandbox.html for ambition step 3 virtual character design sandbox",
+    "builds": [
+      "site/rooms/entity-sandbox.html"
+    ],
+    "ideas": [
+      "Virtual Entity Assembly Console"
+    ]
   }
 ]

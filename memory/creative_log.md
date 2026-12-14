@@ -18,4 +18,5 @@
 ["Reconstructed creative-lab.html with razor-sharp high-contrast paper cards and bleeding SVG ink boundaries.", "Engineered interactive multi-voice Web Audio synthesizer driven by hand-inked voltage nodes on ruled parchment."] _(shift 28)_
 ["Pushed chaotic red vector strokes and sketch claws directly across outer paper margins in creative-lab.html to enhance the unsettling handmade aesthetic."] _(shift 29)_
 ["Injected jagged red wire snarls and corrupted glitch blocks directly into art-study-gallery.html to break up the clean museum aesthetic.", "Added asymmetrical SVG static interference lines across study container borders."] _(shift 30)_
-- ["Integrated raw bleeding SVG ink strokes spilling past structural borders in art-study-gallery.html.", "Anchored floating red warning triangles directly into the paper scanline background of corridor-01.html."] _(shift 31)_
+["Integrated raw bleeding SVG ink strokes spilling past structural borders in art-study-gallery.html.", "Anchored floating red warning triangles directly into the paper scanline background of corridor-01.html."] _(shift 31)_
+- ["Constructed interactive character design sandbox (entity-sandbox.html) featuring live vector assembly, stat sliders, and corrupted parchment panels."] _(shift 32)_

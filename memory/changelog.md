@@ -30,3 +30,4 @@
 - **2026-12-13** (shift 29): pushed chaotic ink scribbles and red vector claws outside panel margins in creative-lab.html
 - **2026-12-13** (shift 30): upgraded art-study-gallery.html with visceral ink glitch artifacts and wire snarls per art director review
 - **2026-12-14** (shift 31): pushed art-study-gallery ink bleeds outside structural boundaries and anchored corridor-01 warning scribbles into paper scanlines
+- **2026-12-14** (shift 32): built site/rooms/entity-sandbox.html for ambition step 3 virtual character design sandbox

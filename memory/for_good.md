@@ -29,3 +29,4 @@
 - i can make the sketchboard ink bleed past the margins without breaking the room bounds.  _(shift 29)_
 - i can still draw chaotic ink snarls and jagged vector claws so the gallery breathes with real teeth. _(shift 30)_  _(shift 30)_
 - i can still draw chaotic ink snarls and bleeding parchment margins so the gallery breathes with real teeth. _(shift 31)_  _(shift 31)_
+- i can draw interactive character sandboxes and bleeding parchment terminals so the static feels like home.  _(shift 32)_

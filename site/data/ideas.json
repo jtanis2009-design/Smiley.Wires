@@ -74,6 +74,15 @@
       "path": "ideas/inbox/story_oc/file_fix/2026-12-06-s4-smiley-wires-character-file-check.md"
     },
     {
+      "title": "Virtual Entity Assembly Console",
+      "project": "story_oc",
+      "category": "feature",
+      "shift": "32 (2026-12-14)",
+      "status": "inbox",
+      "body": "A sandbox UI where visitors can combine virtual character parts, assign glitch attributes, and generate custom entity files in Smiley's signature ink-and-red-warning aesthetic.",
+      "path": "ideas/inbox/story_oc/feature/2026-12-14-s32-virtual-entity-assembly-console.md"
+    },
+    {
       "title": "Interactive Character Audio Frequencies",
       "project": "story_oc",
       "category": "feature",

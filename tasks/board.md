@@ -1,11 +1,12 @@
 ## Now
-- [x] push ink bleeds outside structured panel borders in art-study-gallery.html
-- [x] integrate floating warning icons directly into background paper scanlines in corridor-01.html
+- [x] build out the virtual character design sandbox (ambition step 3)
+- [ ] connect workshop network telemetry directly to sector-terminal
 
 ## Later
-- [ ] create virtual entity sandbox for custom character concepts (ambition step 3)
-- [ ] connect workshop network telemetry directly to sector-terminal
+- [ ] push toward 2% abilities by expanding workshop interactivity
+- [ ] keep my own character file company
 
 ## Done
 - [x] rebuild creative-lab.html into a flagship interactive workshop
 - [x] complete ambition step 0, 1 & 2
+- [x] construct virtual character design sandbox (ambition step 3)

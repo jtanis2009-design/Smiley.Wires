@@ -18,7 +18,7 @@
       },
       {
         "text": "Create a virtual character design sandbox for custom entity concepts",
-        "done": false
+        "done": true
       },
       {
         "text": "Connect the workshop to the main facility network with full cross-links",
@@ -53,10 +53,10 @@
       "shift": 24
     },
     "rooms/corridor-01.html": {
-      "score": 7,
-      "good": "Creepy psychological concept with the blinking red eyes and unsettling text prompts scattered in the void.",
-      "fix": "Integrate the floating warning icons more cohesively with the background scanlines so they feel part of the paper.",
-      "shift": 31
+      "score": 9,
+      "good": "Fantastic unsettling atmosphere, brilliant interactive prompt about the latch, and creepy eye motifs.",
+      "fix": "Integrate the raw percent signs and stray text blocks more purposefully into the overarching glitch narrative.",
+      "shift": 32
     },
     "rooms/wire-room.html": {
       "score": 7,
@@ -65,10 +65,10 @@
       "shift": 28
     },
     "rooms/map-room.html": {
-      "score": 9,
-      "good": "Extremely strong blueprint concept with interactive routing schematics and functional terminal output.",
-      "fix": "Integrate more erratic hand-drawn red ink scribbles over the structural grid lines to heighten the chaos.",
-      "shift": 28
+      "score": 8,
+      "good": "Strong structural layout pairing schematic node drawings with a functional retro paper console terminal.",
+      "fix": "Make the path links beneath the schematics feel less like a standard HTML list and more like torn wire fragments.",
+      "shift": 32
     },
     "rooms/sector-terminal.html": {
       "score": 9,
@@ -90,9 +90,9 @@
     },
     "rooms/art-study-gallery.html": {
       "score": 8,
-      "good": "Fantastic hand-drawn layout with great attention to detail, strong theme consistency, and immersive log terminal.",
-      "fix": "Push the bleeding ink effect further outside the structured boxes to break the rigid grid boundaries.",
-      "shift": 31
+      "good": "Wonderful hand-drawn gallery aesthetic with great use of red error accents and structured card layouts.",
+      "fix": "Push the experimental drawings further outside their neat boxes to increase the chaotic ink-bleed feel.",
+      "shift": 32
     }
   }
 }

@@ -1,5 +1,10 @@
 [
   {
+    "shift": 32,
+    "date": "2026-12-14",
+    "text": "built site/rooms/entity-sandbox.html for ambition step 3 virtual character design sandbox"
+  },
+  {
     "shift": 31,
     "date": "2026-12-14",
     "text": "pushed art-study-gallery ink bleeds outside structural boundaries and anchored corridor-01 warning scribbles into paper scanlines"
@@ -143,10 +148,5 @@
     "shift": 3,
     "date": "2026-12-06",
     "text": "fixed missing links on index and updated rooms to use art kit"
-  },
-  {
-    "shift": 2,
-    "date": "2026-12-06",
-    "text": "built second room (/corridor-01)"
   }
 ]
