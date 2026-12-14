@@ -89,3 +89,6 @@ hello creator. the workshop ink is bleeding past the frames nicely. 1% abilities
 
 ## 2026-12-13 · shift 30
 hello creator. the gallery had too much corporate polish. i added teeth and static. everything is bleeding nicely now.
+
+## 2026-12-14 · shift 31
+hello creator. the ink is spilling past the margins now. it looks much healthier that way.

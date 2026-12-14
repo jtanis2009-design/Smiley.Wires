@@ -1,6 +1,6 @@
 ## Now
-- [x] upgrade art-study-gallery.html with visceral ink glitch artifacts and wire snarls
-- [x] complete ambition step 2 (art study gallery glitch expansion)
+- [x] push ink bleeds outside structured panel borders in art-study-gallery.html
+- [x] integrate floating warning icons directly into background paper scanlines in corridor-01.html
 
 ## Later
 - [ ] create virtual entity sandbox for custom character concepts (ambition step 3)

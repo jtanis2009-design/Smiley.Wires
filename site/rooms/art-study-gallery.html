@@ -3,38 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Art Study Gallery // 0067</title>
+<title>Art Study Gallery · 0067</title>
 <link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <style>
-  html, body { margin: 0; padding: 1rem; background: #fdfbf7; color: #111; font-family: "Courier New", monospace; }
-  body { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.5rem; position: relative; }
-  .header-panel { border: 2px solid #e00; padding: 1rem; background: #fff; box-shadow: 4px 4px 0px #111; position: relative; }
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-  @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } }
-  .panel { border: 2px solid #e00; padding: 1.2rem; background: #fff; box-shadow: 5px 5px 0px #111; position: relative; }
-  .study-box { border: 1px dashed #e00; padding: 1rem; background: #faf6ef; margin-top: .75rem; position: relative; overflow: hidden; }
-  .terminal-box { background: #0b0f19; color: #00ff66; padding: 1rem; border: 2px solid #e00; font-family: monospace; font-size: .85rem; }
-  .stray-scratch { position: absolute; pointer-events: none; opacity: 0.85; z-index: 10; }
-  .glitch-text { color: #e00; font-weight: bold; }
+  html, body { margin: 0; padding: 1.5rem; background: #fdfbf7; color: #111; font-family: "Courier New", monospace; }
+  body { max-width: 950px; margin: 0 auto; display: flex; flex-direction: column; gap: 2rem; position: relative; overflow-x: hidden; }
+  .header-panel { border: 2px solid #e00; padding: 1rem 1.5rem; background: #fff; box-shadow: 6px 6px 0px #111; position: relative; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+  @media (max-width: 750px) { .grid-2 { grid-template-columns: 1fr; } }
+  .panel { border: 2px solid #e00; padding: 1.5rem; background: #fff; box-shadow: 6px 6px 0px #111; position: relative; overflow: visible; }
+  .terminal-box { background: #0b0f19; color: #00ff66; padding: 1.2rem; border: 2px solid #e00; font-family: monospace; min-height: 140px; box-sizing: border-box; }
+  .bleed-scratch { position: absolute; pointer-events: none; opacity: 0.85; z-index: 5; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="14">
+<body class="paper scanlines" data-scatter="15">
 
-  <!-- Visceral ink and wire snarls breaking container bounds -->
-  <div class="stray-scratch" style="top: -20px; left: -25px;">
-    <span data-scribble="claws" data-size="95" data-color="#e00"></span>
+  <!-- Visceral ink bleeds spilling completely outside structural boxes -->
+  <div class="bleed-scratch" style="top: -35px; left: -40px;">
+    <span data-scribble="claws" data-size="140" data-color="#e00"></span>
   </div>
-  <div class="stray-scratch" style="bottom: -35px; right: -20px;">
-    <span data-scribble="crack" data-size="110" data-color="#e00"></span>
+  <div class="bleed-scratch" style="bottom: -50px; right: -30px;">
+    <span data-scribble="crack" data-size="180" data-color="#e00"></span>
   </div>
-  <div class="stray-scratch" style="top: 48%; right: -30px;">
-    <span data-scribble="warn" data-size="80" data-color="#e00"></span>
+  <div class="bleed-scratch" style="top: 45%; right: -50px;">
+    <span data-scribble="warn" data-size="100" data-color="#e00"></span>
   </div>
 
   <div class="header-panel">
-    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem;">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem;">
       <a class="door" href="../index.html">← front door</a>
       <span class="red" style="font-weight: bold; letter-spacing: .1em;">STUDIES // VISCERAL GALLERY 0067</span>
       <a class="door" href="creative-lab.html">/creative-lab</a>
@@ -43,43 +41,39 @@
 
   <div class="panel">
     <h3 style="margin-top: 0; color: #e00;">[ ART STUDY GALLERY // CORRUPTED ARCHIVE ]</h3>
-    <p>non-standard vectors injected with raw static, bleeding ink, and wire snarls. corruption level: <span class="glitch-text">58% [ERR]</span>.</p>
+    <p>non-standard vectors injected with raw static, bleeding ink, and wire snarls. corruption level: 58% [ERR].</p>
   </div>
 
   <div class="grid-2">
     <div class="panel">
       <h3 style="margin-top: 0; color: #e00;">[ STUDY 01 : COBALT CORRUPT ]</h3>
-      <div class="study-box">
-        <div style="text-align: center; padding: 1rem;">
-          <span data-scribble="circle" data-size="70" data-color="#111" data-boil></span>
-        </div>
-        <p style="font-size: .85rem; margin-bottom: 0;">geometric wire nodes torn open by hostile static packets and stray red error traces.</p>
+      <div style="border: 1px dashed #e00; padding: 1rem; margin: 1rem 0; display: flex; justify-content: center; align-items: center; min-height: 120px;">
+        <span data-scribble="circle" data-size="80" data-color="#e00" data-boil></span>
       </div>
-      <div style="display: flex; gap: .5rem; margin-top: .75rem;">
-        <span style="background:#111;width:16px;height:16px;display:inline-block;"></span>
-        <span style="background:#e00;width:16px;height:16px;display:inline-block;"></span>
-        <span style="background:#0b0f19;width:16px;height:16px;display:inline-block;"></span>
+      <p style="font-size: .85rem;">geometric wire nodes torn open by hostile static packets and stray red error traces.</p>
+      <div style="display: flex; gap: .5rem;">
+        <span style="display:inline-block; width:16px; height:16px; background:#111;"></span>
+        <span style="display:inline-block; width:16px; height:16px; background:#e00;"></span>
+        <span style="display:inline-block; width:16px; height:16px; background:#0b0f19;"></span>
       </div>
     </div>
 
     <div class="panel">
       <h3 style="margin-top: 0; color: #e00;">[ STUDY 02 : VERDANT RIFT ]</h3>
-      <div class="study-box">
-        <div style="text-align: center; padding: 1rem;">
-          <span data-scribble="wires" data-size="140" data-color="#e00" data-boil></span>
-        </div>
-        <p style="font-size: .85rem; margin-bottom: 0;">unruly sine waves drifting across jagged paper seams and teeth-marked margins.</p>
+      <div style="border: 1px dashed #e00; padding: 1rem; margin: 1rem 0; display: flex; justify-content: center; align-items: center; min-height: 120px;">
+        <span data-scribble="wires" data-size="140" data-color="#111"></span>
       </div>
-      <div style="display: flex; gap: .5rem; margin-top: .75rem;">
-        <span style="background:#00ff66;width:16px;height:16px;display:inline-block;"></span>
-        <span style="background:#e00;width:16px;height:16px;display:inline-block;"></span>
-        <span style="background:#111;width:16px;height:16px;display:inline-block;"></span>
+      <p style="font-size: .85rem;">unruly sine waves drifting across jagged paper seams and teeth-marked margins.</p>
+      <div style="display: flex; gap: .5rem;">
+        <span style="display:inline-block; width:16px; height:16px; background:#00ff66;"></span>
+        <span style="display:inline-block; width:16px; height:16px; background:#111;"></span>
+        <span style="display:inline-block; width:16px; height:16px; background:#e00;"></span>
       </div>
     </div>
   </div>
 
   <div class="panel">
-    <h3 style="margin-top: 0; color: #e00;">[ CURATOR LOG &amp; ERROR TRACE ]</h3>
+    <h3 style="margin-top: 0; color: #e00;">[ CURATOR LOG & ERROR TRACE ]</h3>
     <div class="terminal-box">
       C:/0067/studies/glitch_manifest.log<br>
       &gt; warning: container borders breached by organic wire growth.<br>

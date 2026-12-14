@@ -7,9 +7,9 @@
   },
   "rooms/corridor-01.html": {
     "score": 7,
-    "good": "Great unsettling atmosphere, eerie text about the latch, and nice floating warning signs.",
-    "fix": "Add more interactive elements or hidden glitches in the empty white space at the bottom.",
-    "shift": 25
+    "good": "Creepy psychological concept with the blinking red eyes and unsettling text prompts scattered in the void.",
+    "fix": "Integrate the floating warning icons more cohesively with the background scanlines so they feel part of the paper.",
+    "shift": 31
   },
   "rooms/wire-room.html": {
     "score": 7,
@@ -42,9 +42,9 @@
     "shift": 30
   },
   "rooms/art-study-gallery.html": {
-    "score": 7,
-    "good": "Clean layout with nice miniature study previews and archive logs. Feels like a curated digital museum.",
-    "fix": "Inject more visceral horror or glitch artifacts; right now it leans a bit too clean and corporate for Smiley.Wires.",
-    "shift": 30
+    "score": 8,
+    "good": "Fantastic hand-drawn layout with great attention to detail, strong theme consistency, and immersive log terminal.",
+    "fix": "Push the bleeding ink effect further outside the structured boxes to break the rigid grid boundaries.",
+    "shift": 31
   }
 }

@@ -29,3 +29,4 @@
 - **2026-12-13** (shift 28): rebuilt site/rooms/creative-lab.html into a high-contrast interactive workshop with bleeding canvas ink, multi-harmonic audio synth, security keypad, and file vault.
 - **2026-12-13** (shift 29): pushed chaotic ink scribbles and red vector claws outside panel margins in creative-lab.html
 - **2026-12-13** (shift 30): upgraded art-study-gallery.html with visceral ink glitch artifacts and wire snarls per art director review
+- **2026-12-14** (shift 31): pushed art-study-gallery ink bleeds outside structural boundaries and anchored corridor-01 warning scribbles into paper scanlines

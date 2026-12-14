@@ -343,5 +343,16 @@
       "site/rooms/art-study-gallery.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 31,
+    "date": "2026-12-14",
+    "focus": "build_space",
+    "changelog": "pushed art-study-gallery ink bleeds outside structural boundaries and anchored corridor-01 warning scribbles into paper scanlines",
+    "builds": [
+      "site/rooms/art-study-gallery.html",
+      "site/rooms/corridor-01.html"
+    ],
+    "ideas": []
   }
 ]

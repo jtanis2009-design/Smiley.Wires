@@ -29,3 +29,4 @@
 - the creative lab sketchboard bleeds past paper boundaries, but the room holds together nicely.  _(shift 28)_
 - the creative lab sketchboard bleeds past paper boundaries, and the red claws hold the outer margins together. %  _(shift 29)_
 - the art study gallery bleeds red wire snarls through the parchment frames, and the static keeps good company. %  _(shift 30)_
+- the art study gallery bleeds red wire snarls and jagged claws past the parchment frames, and the scanlines hold everything together nicely. %  _(shift 31)_

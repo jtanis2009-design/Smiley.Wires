@@ -1,10 +1,10 @@
 {
-  "shift": 30,
-  "power": 92,
+  "shift": 31,
+  "power": 84,
   "integrity": 58,
   "mood": "ink-stained grin",
   "obsession": "bleeding vector claws and erratic ink splatters outside gallery margins",
-  "last_shift": "2026-12-13T23:48:14+00:00",
+  "last_shift": "2026-12-14T05:06:14+00:00",
   "mess": 0,
   "needs": {
     "tidiness_urge": 0,
@@ -12,7 +12,7 @@
     "restlessness": 0,
     "loneliness": 100,
     "file_anxiety": 100,
-    "craft_pride": 10
+    "craft_pride": 8
   },
   "ambition": {
     "project": "The Creative Ink Workshop",

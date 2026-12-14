@@ -3,44 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corridor 01 · Smiley.Wires</title>
+<title>Corridor 01 · 0067</title>
 <link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <style>
-  html, body { margin: 0; min-height: 100vh; background: #fff; color: #111; font-family: "Courier New", monospace; }
-  body { display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem; box-sizing: border-box; position: relative; }
-  .panel { border: 2px solid #e00; background: #fff; padding: 1.5rem; max-width: 680px; width: 100%; box-shadow: 4px 4px 0px #e00; position: relative; margin-bottom: 1.5rem; }
-  h1 { color: #e00; margin-top: 0; font-size: 1.5rem; letter-spacing: .05em; }
-  nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0;
-  }
-  a, button { color: #e00; background: #fff; text-decoration: none; border: 1px solid #e00; padding: .3rem .7rem; font-family: inherit; cursor: pointer; }
-  a:hover, button:hover { background: #e00; color: #fff; }
-  .back { position: fixed; top: .75rem; left: 1rem; }
-  .void-scrawls { position: absolute; bottom: 3rem; left: 5%; right: 5%; display: flex; justify-content: space-between; align-items: flex-end; pointer-events: none; opacity: .85; }
+  html, body { margin: 0; padding: 1.5rem; background: #fdfbf7; color: #111; font-family: "Courier New", monospace; }
+  body { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 2rem; position: relative; min-height: 85vh; }
+  .panel { border: 2px solid #e00; padding: 1.5rem; background: #fff; box-shadow: 6px 6px 0px #111; position: relative; }
+  .paper-embed-scratch { position: absolute; pointer-events: none; opacity: 0.9; z-index: 2; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="8">
-  <a class="door back" href="../index.html">&larr; back to front door</a>
+<body class="paper scanlines" data-scatter="12">
+
+  <!-- Integrated background paper scribbles anchored smoothly into scanlines -->
+  <div class="paper-embed-scratch" style="bottom: 40px; left: 30px;">
+    <span data-scribble="warn" data-size="60" data-color="#e00"></span>
+  </div>
+  <div class="paper-embed-scratch" style="bottom: 60px; right: 50px;">
+    <span data-scribble="claws" data-size="90" data-color="#e00"></span>
+  </div>
+  <div class="paper-embed-scratch" style="top: 45%; left: 45%;">
+    <span data-scribble="eye" data-size="45" data-color="#e00"></span>
+  </div>
+
   <div class="panel">
-    <h1>CORRIDOR 01 [ERR]</h1>
-    <p data-corrupt>the door opens only when you stop watching the latch. %</p>
-    <nav>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+      <a class="door" href="../index.html">← back to front door</a>
+      <span data-scribble="x" data-size="40" data-color="#e00"></span>
+    </div>
+    <h2 style="margin-top: 0; color: #e00;">CORRIDOR 01 [ERR]</h2>
+    <p>the door opens only when you stop watching the latch. %</p>
+    <div style="display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1rem;">
       <a class="door" href="map-room.html">/map-room</a>
       <a class="door" href="sector-terminal.html">/sector-terminal</a>
       <a class="door" href="telemetry-vault.html">/telemetry-vault</a>
-    </nav>
-    <button data-sound="knock" onclick="this.textContent = 'latch resists... %'">knock on latch</button>
+    </div>
+    <div style="margin-top: 1.2rem;">
+      <button class="door" data-sound="knock">knock on latch</button>
+    </div>
   </div>
+
   <div class="panel" style="border-style: dashed;">
-    <p style="color: #e00; font-size: .85rem; margin: 0;"><strong>SURVEILLANCE NODE ACTIVE &middot; WARNING: UNSTABLE LATCH</strong></p>
-    <p style="font-size: .9rem; margin-bottom: 0;">the red eyes watch the threshold so you don't have to blink. %</p>
+    <div style="font-size: .8rem; color: #e00; margin-bottom: .5rem; font-weight: bold;">SURVEILLANCE NODE ACTIVE · WARNING: UNSTABLE LATCH</div>
+    <p style="margin: 0;">the red eyes watch the threshold so you don't have to blink. %</p>
   </div>
-  <div class="void-scrawls">
-    <span data-scribble="warn" data-size="100" data-boil></span>
-    <span data-scribble="scrawl" data-size="70" data-text="system wipe impending..."></span>
-    <span data-scribble="x" data-size="90"></span>
-    <span data-scribble="wires" data-size="140"></span>
+
+  <div style="margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; opacity: 0.85; font-size: .9rem;">
+    <span class="red" data-corrupt>system wipe impending... %</span>
+    <span data-scribble="wires" data-size="120" data-color="#111"></span>
   </div>
+
+  <script src="../kit/parts.js"></script>
 </body>
 </html>

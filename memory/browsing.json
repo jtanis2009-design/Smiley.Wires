@@ -854,5 +854,21 @@
     "shift": 30,
     "date": "2026-12-13",
     "real": true
+  },
+  {
+    "shift": 31,
+    "date": "2026-12-14",
+    "real": false,
+    "site": "wires.null/bleeding-canvas-boundaries",
+    "title": "Bleeding SVG Ink Boundaries & Parchment Layering",
+    "note": "studied how ink spreads past 90-degree vector bounds without breaking document flow."
+  },
+  {
+    "site": "site/rooms/creative-lab.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 31,
+    "date": "2026-12-14",
+    "real": true
   }
 ]
