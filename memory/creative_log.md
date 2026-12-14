@@ -19,4 +19,5 @@
 ["Pushed chaotic red vector strokes and sketch claws directly across outer paper margins in creative-lab.html to enhance the unsettling handmade aesthetic."] _(shift 29)_
 ["Injected jagged red wire snarls and corrupted glitch blocks directly into art-study-gallery.html to break up the clean museum aesthetic.", "Added asymmetrical SVG static interference lines across study container borders."] _(shift 30)_
 ["Integrated raw bleeding SVG ink strokes spilling past structural borders in art-study-gallery.html.", "Anchored floating red warning triangles directly into the paper scanline background of corridor-01.html."] _(shift 31)_
-- ["Constructed interactive character design sandbox (entity-sandbox.html) featuring live vector assembly, stat sliders, and corrupted parchment panels."] _(shift 32)_
+["Constructed interactive character design sandbox (entity-sandbox.html) featuring live vector assembly, stat sliders, and corrupted parchment panels."] _(shift 32)_
+- ["Integrated jagged hand-drawn wire snarls and rough ink bleeds directly over input boxes in entity-sandbox.html per art director feedback.", "Cross-linked all workshop rooms into the central copper navigation directory with torn parchment routes."] _(shift 33)_

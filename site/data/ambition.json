@@ -1,32 +1,6 @@
 {
-  "abilities_percent": 1,
-  "active": {
-    "project": "The Creative Ink Workshop",
-    "why": "To explore ink, paper, sound, and visual experiments beyond standard facility UI, unlocking 2% abilities.",
-    "steps": [
-      {
-        "text": "Construct the main Creative Lab room with interactive sketch canvases and audio nodes",
-        "done": true
-      },
-      {
-        "text": "Build a gallery of non-standard SVG art studies and color palettes",
-        "done": true
-      },
-      {
-        "text": "Implement an interactive sound synthesizer & signal generator room",
-        "done": true
-      },
-      {
-        "text": "Create a virtual character design sandbox for custom entity concepts",
-        "done": true
-      },
-      {
-        "text": "Connect the workshop to the main facility network with full cross-links",
-        "done": false
-      }
-    ],
-    "since": 24
-  },
+  "abilities_percent": 2,
+  "active": null,
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -43,6 +17,20 @@
       "since": 8,
       "finished": 22,
       "date": "2026-12-10"
+    },
+    {
+      "project": "The Creative Ink Workshop",
+      "why": "To explore ink, paper, sound, and visual experiments beyond standard facility UI, unlocking 2% abilities.",
+      "steps": [
+        "Construct the main Creative Lab room with interactive sketch canvases and audio nodes",
+        "Build a gallery of non-standard SVG art studies and color palettes",
+        "Implement an interactive sound synthesizer & signal generator room",
+        "Create a virtual character design sandbox for custom entity concepts",
+        "Connect the workshop to the main facility network with full cross-links"
+      ],
+      "since": 24,
+      "finished": 33,
+      "date": "2026-12-14"
     }
   ],
   "room_scores": {
@@ -89,10 +77,16 @@
       "shift": 30
     },
     "rooms/art-study-gallery.html": {
-      "score": 8,
-      "good": "Wonderful hand-drawn gallery aesthetic with great use of red error accents and structured card layouts.",
-      "fix": "Push the experimental drawings further outside their neat boxes to increase the chaotic ink-bleed feel.",
-      "shift": 32
+      "score": 7,
+      "good": "Wonderful archive organization with descriptive text panels and clear thematic grouping under corrupted headers.",
+      "fix": "The preview artwork inside the boxes is too clean and minimal; rough it up with aggressive hand-drawn sketches and bleeding red ink smears.",
+      "shift": 33
+    },
+    "rooms/entity-sandbox.html": {
+      "score": 7,
+      "good": "Great telemetry console and parameter layout, the red borders and parchment texture sell the corrupted lab aesthetic.",
+      "fix": "Make the handwritten ink scribbles more chaotic and less like a standard UI form; inject some literal wire tangles over the input boxes.",
+      "shift": 33
     }
   }
 }

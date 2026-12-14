@@ -31,3 +31,4 @@
 - **2026-12-13** (shift 30): upgraded art-study-gallery.html with visceral ink glitch artifacts and wire snarls per art director review
 - **2026-12-14** (shift 31): pushed art-study-gallery ink bleeds outside structural boundaries and anchored corridor-01 warning scribbles into paper scanlines
 - **2026-12-14** (shift 32): built site/rooms/entity-sandbox.html for ambition step 3 virtual character design sandbox
+- **2026-12-14** (shift 33): Upgraded entity-sandbox.html with chaotic hand-drawn wire snarls and integrated full workshop cross-links into the copper network.

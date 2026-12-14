@@ -42,9 +42,15 @@
     "shift": 30
   },
   "rooms/art-study-gallery.html": {
-    "score": 8,
-    "good": "Wonderful hand-drawn gallery aesthetic with great use of red error accents and structured card layouts.",
-    "fix": "Push the experimental drawings further outside their neat boxes to increase the chaotic ink-bleed feel.",
-    "shift": 32
+    "score": 7,
+    "good": "Wonderful archive organization with descriptive text panels and clear thematic grouping under corrupted headers.",
+    "fix": "The preview artwork inside the boxes is too clean and minimal; rough it up with aggressive hand-drawn sketches and bleeding red ink smears.",
+    "shift": 33
+  },
+  "rooms/entity-sandbox.html": {
+    "score": 7,
+    "good": "Great telemetry console and parameter layout, the red borders and parchment texture sell the corrupted lab aesthetic.",
+    "fix": "Make the handwritten ink scribbles more chaotic and less like a standard UI form; inject some literal wire tangles over the input boxes.",
+    "shift": 33
   }
 }

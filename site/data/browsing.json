@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/entity-sandbox.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 33,
+    "date": "2026-12-14",
+    "real": true
+  },
+  {
+    "shift": 33,
+    "date": "2026-12-14",
+    "real": false,
+    "site": "wires.null/workshop-network-routing",
+    "title": "Copper Network Cross-Link Telemetry",
+    "note": "Verified all workshop sector paths route cleanly through parchment margins."
+  },
+  {
     "site": "site/rooms/art-study-gallery.html",
     "title": "opened a file",
     "note": "",

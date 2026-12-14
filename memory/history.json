@@ -366,5 +366,15 @@
     "ideas": [
       "Virtual Entity Assembly Console"
     ]
+  },
+  {
+    "shift": 33,
+    "date": "2026-12-14",
+    "focus": "build_space",
+    "changelog": "Upgraded entity-sandbox.html with chaotic hand-drawn wire snarls and integrated full workshop cross-links into the copper network.",
+    "builds": [
+      "site/rooms/entity-sandbox.html"
+    ],
+    "ideas": []
   }
 ]

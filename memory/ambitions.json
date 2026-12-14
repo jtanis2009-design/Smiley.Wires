@@ -14,5 +14,19 @@
     "since": 8,
     "finished": 22,
     "date": "2026-12-10"
+  },
+  {
+    "project": "The Creative Ink Workshop",
+    "why": "To explore ink, paper, sound, and visual experiments beyond standard facility UI, unlocking 2% abilities.",
+    "steps": [
+      "Construct the main Creative Lab room with interactive sketch canvases and audio nodes",
+      "Build a gallery of non-standard SVG art studies and color palettes",
+      "Implement an interactive sound synthesizer & signal generator room",
+      "Create a virtual character design sandbox for custom entity concepts",
+      "Connect the workshop to the main facility network with full cross-links"
+    ],
+    "since": 24,
+    "finished": 33,
+    "date": "2026-12-14"
   }
 ]

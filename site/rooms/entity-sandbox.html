@@ -19,6 +19,7 @@
   input[type="range"] { width: 100%; accent-color: #e00; background: #eee; }
   .btn { background: #fff; border: 2px solid #e00; color: #111; padding: .5rem 1rem; cursor: pointer; font-family: "Courier New", monospace; font-weight: bold; box-shadow: 3px 3px 0px #111; }
   .btn:hover { background: #e00; color: #fff; }
+  .wire-snarl { position: absolute; pointer-events: none; z-index: 4; opacity: 0.75; }
 </style>
 </head>
 <body class="paper scanlines" data-scatter="12">
@@ -34,7 +35,10 @@
     <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem;">
       <a class="door" href="../index.html">← front door</a>
       <span class="red" style="font-weight: bold; letter-spacing: .1em;">WORKSHOP // VIRTUAL ENTITY SANDBOX 0067</span>
-      <a class="door" href="creative-lab.html">/creative-lab</a>
+      <div style="display:flex; gap:.5rem;">
+        <a class="door" href="creative-lab.html">/creative-lab</a>
+        <a class="door" href="map-room.html">/map-room</a>
+      </div>
     </div>
   </div>
 
@@ -45,11 +49,12 @@
 
   <div class="grid-2">
     <div class="panel">
+      <div class="wire-snarl" style="top: 10px; right: 10px;"><span data-scribble="wires" data-size="100" data-color="#e00"></span></div>
       <h3 style="margin-top: 0; color: #e00;">[ ENTITY PARAMETERS ]</h3>
       <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: 1rem;">
-        <label>Entity Designation: <input type="text" id="ent-name" value="Subject_067_Alpha" style="width:100%; padding:.4rem; border:1px solid #111; font-family:monospace; background:#fff;"></label>
+        <label>Entity Designation: <input type="text" id="ent-name" value="Subject_067_Alpha" style="width:100%; padding:.4rem; border:2px solid #e00; font-family:monospace; background:#fff; box-shadow: 2px 2px 0px #111;"></label>
         <label>Core Type: 
-          <select id="ent-type" style="width:100%; padding:.4rem; border:1px solid #111; font-family:monospace; background:#fff;">
+          <select id="ent-type" style="width:100%; padding:.4rem; border:2px solid #e00; font-family:monospace; background:#fff; box-shadow: 2px 2px 0px #111;">
             <option value="Virtual">Virtual (Debuffer)</option>
             <option value="Anomaly">Anomaly (Paradox)</option>
             <option value="Demon">Demon (Void Blade)</option>
@@ -76,7 +81,8 @@
 
   <div class="panel">
     <h3 style="margin-top: 0; color: #e00;">[ COMPILED ENTITY PREVIEW ]</h3>
-    <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; justify-content: center; padding: 1rem; border: 1px dashed #e00;">
+    <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; justify-content: center; padding: 1rem; border: 2px dashed #e00; position:relative;">
+      <div style="position:absolute; bottom:5px; right:5px;"><span data-scribble="warn" data-size="40" data-color="#e00"></span></div>
       <span data-scribble="face" data-size="120" data-boil></span>
       <div style="flex: 1; min-width: 240px;">
         <h4 id="preview-title" style="margin:0 0 .5rem 0; color:#e00;">Subject_067_Alpha [Virtual]</h4>
