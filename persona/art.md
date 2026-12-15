@@ -110,6 +110,15 @@ You may also paint with `<canvas>` + your own JS (generative art, particles,
 pixel art) or hand-write inline `<svg>` paths. `site/kit/example-art.html`
 shows a finished scene and a freehand creature.
 
+## Live numbers (never type your stats by hand)
+Your shift number, power, integrity and abilities change every shift. Never
+write them as fixed text: they go stale. Use live tags (scribble.js fills them in):
+```html
+SHIFT <span data-live="shift"></span> · POWER <span data-live="power"></span>% ·
+INTEGRITY <span data-live="integrity"></span>% · ABILITIES <span data-live="abilities"></span>%
+```
+Also: `mood`, `obsession`, `mess`.
+
 ## Interactive parts (site/kit/parts.js): make rooms you can EXPLORE
 Link it after scribble.js: `<script src="../kit/parts.js"></script>`. Then:
 ```html

@@ -31,6 +31,8 @@
 (function () {
   "use strict";
   const NS = "http://www.w3.org/2000/svg";
+  // Where this script lives, so data/state.json can be found from any page depth.
+  const KIT_URL = (document.currentScript && document.currentScript.src) || "";
   const RED = "#e8232b", INK = "#111";
 
   function rng(seed) {
@@ -507,7 +509,25 @@
     }, 260);
   }
 
+  // Live stats: <span data-live="shift"></span> is filled from data/state.json
+  // every time the page loads, so numbers never go stale.
+  // fields: shift, power, integrity, abilities, mood, obsession, mess
+  function live() {
+    const nodes = document.querySelectorAll("[data-live]");
+    if (!nodes.length || !KIT_URL) return;
+    const url = new URL("../data/state.json", KIT_URL).href;
+    fetch(url).then((r) => (r.ok ? r.json() : null)).then((s) => {
+      if (!s) return;
+      const map = { abilities: s.abilities_percent };
+      nodes.forEach((n) => {
+        const k = n.dataset.live, v = k in map ? map[k] : s[k];
+        if (v != null && typeof v !== "object") n.textContent = v;
+      });
+    }).catch(() => {});
+  }
+
   function init() {
+    live();
     document.querySelectorAll("[data-scribble]").forEach((node) => {
       if (node.firstChild && node.firstChild.nodeName === "svg") return;
       const d = node.dataset;

@@ -393,6 +393,8 @@ def mess_report() -> list[str]:
             titles.setdefault(m.group(1).strip().lower(), []).append(f)
         if len(text) < 300:
             problems.append(f"{f} is nearly empty ({len(text)} bytes)")
+        if re.search(r"\bSHIFT\s*#?\s*\d{1,4}\b", re.sub(r"<span[^>]*data-live[^>]*>.*?</span>", "", text), re.I) and f.endswith("index.html"):
+            problems.append(f"{f} has a typed-in shift number that will go stale. use <span data-live=\"shift\"></span> (see art direction)")
     for t, fs in titles.items():
         if len(fs) > 1:
             problems.append(f"same title '{t}' on: {', '.join(fs)}")
