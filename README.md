@@ -40,7 +40,7 @@ Alternatives that work the same way (set the two variables in step 3):
 
 | Provider | `SMILEY_API_BASE` | `SMILEY_MODEL` example |
 |---|---|---|
-| Google Gemini (default) | *(leave empty)* | `gemini-3.5-flash-lite` |
+| Google Gemini (default) | *(leave empty)* | `gemini-3.5-flash` (cheaper: `gemini-3.5-flash-lite`) |
 | Groq (free tier) | `https://api.groq.com/openai/v1` | `llama-3.3-70b-versatile` |
 | OpenRouter | `https://openrouter.ai/api/v1` | any model they list |
 | Anthropic API (separate, pay-as-you-go billing) | `https://api.anthropic.com/v1` | a Claude model name |
@@ -75,6 +75,7 @@ From then on he wakes 10 times a day by himself (edit the `cron` line in
 |---|---|
 | `/` and `/rooms/…` | his world, built by him |
 | `/ideas.html` | every idea, in tabs per project (Story-Oc, FAL-125, Clash, Uquna, Smiley) and type (new characters, character upgrades, new abilities, lore, features, …) |
+| `/gallery.html` | every artwork he finishes (`site/rooms/art-*.html`), hung automatically with a thumbnail, newest first |
 | `/notebook.html` | his notebook pages (with doodles), browser history (fictional sites plus his real research), his own roadmap, and abilities he developed |
 | `/diagnostics.html` | power, integrity, needs, mess count, changelog, journal |
 | `/chat.html` | live chat with him (setup: [`chat/README.md`](chat/README.md)) |
@@ -100,6 +101,16 @@ Smiley can request up to two public-web searches during a shift. The results are
   alternating between a big room and a big artwork (a full illustration made with the
   scene/freehand tools in `site/kit/scribble.js`), using the
   stronger `gemini-3.5-flash` model (override with variable `SMILEY_BIG_MODEL`).
+- **Look and fix**: on big shifts, after building he screenshots what he just made,
+  gets the art director's notes, and has one free pass to fix it before the shift ends.
+- **Resting rooms**: a room he rebuilt in 2 of his last 3 shifts "rests" (rebuilds are
+  refused unless it's broken), and he's warned when his creative log is all cosmetic
+  polish, so he moves on to new things.
+- **Weekly reflection**: once a week a shift is spent looking back (scores, loops,
+  lessons, next week's directions). It's saved in `memory/reflections.md` and his
+  latest reflection is part of every shift's memory.
+- **Bigger rooms**: files up to 150KB, rooms can be folders with their own CSS/JS,
+  and big shifts may build up to 6 files.
 - **Art director**: each shift a critic scores the screenshots of his rooms (1-10)
   with specific fixes. Low scores raise his *craft pride* need, so he redoes weak rooms.
 - **Interactive parts** (`site/kit/parts.js`): terminals, doors, hidden secrets, fake

@@ -580,10 +580,11 @@ def big_build_prompt(state: dict) -> str:
             "- 15-40+ drawn elements, many drawn freehand by you, at least 700px wide\n"
             "- give it a title, a short caption in your voice, and a line in your creative log\n"
             "- optional: make it alive (boil, a hover detail, a hidden thing to click, a day/night toggle)\n"
-            "- put it on its own page in site/rooms/ (e.g. site/rooms/art-<name>.html, using the art kit, with a door back) "
-            "and hang it in your gallery room (link it there)\n"
+            "- put it on its own page: site/rooms/art-<name>.html (art kit, a door back, a <title> and a "
+            "<meta name=\"description\"> caption). It is hung in /gallery.html automatically; you may also link it from a room where it belongs\n"
+            "- after you build it, you will SEE a screenshot and the art director's notes, and get one pass to fix it\n"
             + (f"If your ambition's next step is art, this can be it: \"{step}\".\n" if step else "")
-            + "Ideas and notebook can be short this shift. Builds: the artwork page + the gallery update."
+            + "Ideas and notebook can be short this shift. Builds: the artwork page (plus a link from a room if it fits)."
         )
     return (
         "## !!! BIG BUILD SHIFT !!!\n"
@@ -594,7 +595,8 @@ def big_build_prompt(state: dict) -> str:
         "- real illustrations, not lone kit symbols: at least one composed scene (data-scene or your freehand pen) that shows the place\n"
         "- lots of writing in your voice, secrets that reward exploring\n"
         "- links to and from neighbouring rooms, maybe a code that opens something elsewhere\n"
-        "- 15-50KB of hand-made HTML/CSS/JS is normal for a big build\n"
+        "- 15-100KB of hand-made HTML/CSS/JS is normal for a big build; it can be a folder (index.html + style.css + script.js)\n"
+        "- after you build it, you will SEE screenshots and the art director's notes, and get one pass to fix it\n"
         + (f"Good candidate: your ambition's next step: \"{step}\".\n" if step else "")
         + "Ideas and notebook can be short this shift. Builds: 1 room (plus small fixes elsewhere if needed)."
     )
@@ -726,3 +728,135 @@ def publish_ambition(state: dict) -> None:
         "finished": _load("memory/ambitions.json", []),
         "room_scores": _load("memory/room_scores.json", {}),
     })
+
+
+# =============================================================================
+# Polish-loop breaker: rooms he keeps re-polishing get a rest
+# =============================================================================
+REST_WINDOW = 3          # look at his last 3 shifts
+REST_AFTER = 2           # rebuilt in 2 of them -> the room rests
+POLISH_WORDS = ("border", "bleed", "jitter", "stroke", "padding", "margin", "splatter", "container",
+                "scribble", "snarl", "jagged", "asymmetric", "flex", "spacing", "clipping", "align")
+
+
+def resting_rooms(history: list[dict]) -> list[str]:
+    """Rooms rebuilt in REST_AFTER of the last REST_WINDOW shifts. The front door,
+    map and gallery rooms never rest (he needs them to link new things)."""
+    counts: dict[str, int] = {}
+    for h in history[-REST_WINDOW:]:
+        for b in set(h.get("builds", [])):
+            counts[b] = counts.get(b, 0) + 1
+    return sorted(f for f, n in counts.items()
+                  if n >= REST_AFTER and f.startswith("site/rooms/") and not re.search(r"map|gallery", f))
+
+
+def polish_warning() -> str:
+    """Warn when his creative log is mostly cosmetic polishing."""
+    lines = [l for l in _read("memory/creative_log.md").splitlines() if l.strip() and not l.startswith("#")][-8:]
+    if len(lines) < 5:
+        return ""
+    polish = [l for l in lines if sum(w in l.lower() for w in POLISH_WORDS) >= 2]
+    if len(polish) < 5:
+        return ""
+    return (f"{len(polish)} of your last {len(lines)} creative log entries were cosmetic polish (borders, ink bleeds, "
+            "strokes, spacing). that work is DONE. the next creative work must be something NEW: a new room, a new "
+            "artwork, a game, a story, a toy. not another pass of scribbles over an old room.")
+
+
+# =============================================================================
+# Weekly reflection
+# =============================================================================
+REFLECT_EVERY_DAYS = 7
+
+
+def is_reflection_shift(state: dict, today: str) -> bool:
+    if os.environ.get("SMILEY_FORCE_REFLECT") == "1":
+        return True
+    last = state.get("last_reflection")
+    if not last:
+        return state.get("shift", 0) >= 20   # needs some history to reflect on
+    try:
+        import datetime as _dt
+        return (_dt.date.fromisoformat(today) - _dt.date.fromisoformat(last)).days >= REFLECT_EVERY_DAYS
+    except ValueError:
+        return True
+
+
+def reflection_prompt(history: list[dict]) -> str:
+    scores = _load("memory/room_scores.json", {})
+    finished = _load("memory/ambitions.json", [])
+    return (
+        "## !!! WEEKLY REFLECTION SHIFT !!!\n"
+        "Once a week you stop and look back at everything. Building is optional this shift; thinking is the job.\n"
+        "Fill the \"reflection\" field (markdown, 10-30 lines) with:\n"
+        "- **What worked**: your best rooms/art and WHY they worked (use the scores)\n"
+        "- **What didn't**: weak rooms, loops you got stuck in, things you keep repeating\n"
+        "- **What I learned**: 3-6 lessons about your craft you want to keep forever\n"
+        "- **Next week**: 3 NEW directions (not polishing old rooms): subjects, rooms, art, games, stories\n"
+        "Also rewrite your roadmap if your plans changed.\n\n"
+        "### Your last " + str(len(history[-60:])) + " shifts\n"
+        + "\n".join(f"- shift {h.get('shift')} ({h.get('focus')}): {h.get('changelog')}" for h in history[-60:])
+        + "\n\n### Every room score\n"
+        + ("\n".join(f"- {k}: {v['score']}/10" for k, v in sorted(scores.items(), key=lambda kv: -kv[1]['score'])) or "(none)")
+        + "\n\n### Ambitions you finished\n"
+        + ("\n".join(f"- {a.get('project')}" for a in finished if isinstance(a, dict)) or "(none yet)")
+    )
+
+
+def save_reflection(text: str, shift: int, date: str) -> bool:
+    text = (text or "").strip()
+    if len(text) < 40:
+        return False
+    old = _read("memory/reflections.md", "# Weekly reflections\n").rstrip()
+    _write("memory/reflections.md", old + f"\n\n## Week of {date} (shift {shift})\n\n{text[:6000]}\n")
+    return True
+
+
+def latest_reflection() -> str:
+    text = _read("memory/reflections.md")
+    parts = text.split("\n## Week of ")
+    return ("## Week of " + parts[-1]).strip()[:4000] if len(parts) > 1 else ""
+
+
+# =============================================================================
+# Auto gallery: every artwork page, with thumbnails (site/gallery.html)
+# =============================================================================
+def is_art_page(rel: str) -> bool:
+    name = Path(rel).name
+    return rel.startswith("site/rooms/") and name.startswith("art-") and name.endswith(".html") and "gallery" not in name
+
+
+def _meta(html: str, pattern: str) -> str:
+    m = re.search(pattern, html, re.I | re.S)
+    return re.sub(r"<[^>]+>|\s+", " ", m.group(1)).strip() if m else ""
+
+
+def publish_gallery(shift: int) -> None:
+    scores = _load("memory/room_scores.json", {})
+    old = {g["page"]: g for g in _load("site/data/gallery.json", []) if isinstance(g, dict)}
+    items = []
+    for f in sorted((ROOT / "site/rooms").rglob("art-*.html")) if (ROOT / "site/rooms").exists() else []:
+        rel = f.relative_to(ROOT).as_posix()
+        if not is_art_page(rel):
+            continue
+        html = f.read_text(encoding="utf-8", errors="replace")
+        page = rel.removeprefix("site/")
+        thumb = "data/thumbs/" + f.stem + ".jpg"
+        items.append({
+            "page": page,
+            "title": _meta(html, r"<title>(.*?)</title>")[:120] or f.stem,
+            "caption": (_meta(html, r'<meta\s+name=["\']description["\']\s+content=["\'](.*?)["\']')
+                        or _meta(html, r"<figcaption[^>]*>(.*?)</figcaption>"))[:300],
+            "score": (scores.get(page) or {}).get("score"),
+            "thumb": thumb if (ROOT / "site" / thumb).is_file() else None,
+            "since": (old.get(page) or {}).get("since", shift),
+        })
+    items.sort(key=lambda g: -g["since"])
+    _dump("site/data/gallery.json", items)
+    # remove thumbnails of artworks that no longer exist
+    tdir = ROOT / "site/data/thumbs"
+    if tdir.exists():
+        keep = {Path(g["page"]).stem + ".jpg" for g in items}
+        for t in tdir.glob("*.jpg"):
+            if t.name not in keep:
+                t.unlink()

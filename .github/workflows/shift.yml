@@ -18,7 +18,7 @@ jobs:
   shift:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30   # big shifts build, look at the result, then fix it
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

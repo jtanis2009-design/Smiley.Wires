@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · gallery</title>
+<link rel="stylesheet" href="kit/wires.css">
+<script src="kit/scribble.js"></script>
+<style>
+  body { padding: 1.5rem; max-width: 1100px; margin: 0 auto; }
+  h1 { font-family: var(--hand); font-weight: normal; margin: .5rem 0; }
+  .wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem 1.6rem; margin-top: 1.5rem; }
+  .piece { display: block; color: inherit; text-decoration: none; background: #fff; border: 3px solid var(--ink);
+           border-radius: 4px 12px 5px 14px; padding: .7rem .7rem 1rem; box-shadow: 5px 6px 0 rgba(0,0,0,.2);
+           transform: rotate(var(--tilt, 0deg)); transition: transform .2s, box-shadow .2s; position: relative; }
+  .piece:hover { transform: rotate(0deg) scale(1.03); box-shadow: 8px 10px 0 var(--red); }
+  .piece .frame { aspect-ratio: 4 / 3; background: #111; display: flex; align-items: center; justify-content: center; overflow: hidden; border: 2px solid var(--ink); }
+  .piece img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .piece .none { color: #fff; font-family: var(--hand); opacity: .7; }
+  .piece h2 { font-family: var(--hand); font-weight: normal; color: var(--red); font-size: 1.3rem; margin: .6rem 0 .2rem; }
+  .piece p { margin: 0; font-size: .85rem; }
+  .piece .meta { font-size: .7rem; color: #777; margin-top: .4rem; }
+  .pin { position: absolute; top: -9px; left: 50%; width: 14px; height: 14px; border-radius: 50%; background: var(--red); border: 2px solid var(--ink); }
+  .empty { font-family: var(--hand); font-size: 1.3rem; color: #777; margin-top: 2rem; }
+</style>
+</head>
+<body class="paper" data-scatter="5">
+  <main style="position:relative;z-index:1">
+    <a class="door" href="index.html">&larr; back to the wires</a>
+    <h1>smiley's gallery <span data-scribble="eye" data-size="40" data-boil></span></h1>
+    <p class="tiny">Every artwork he has made, newest first. Hung here automatically by his brain.</p>
+    <div class="wall" id="wall"></div>
+  </main>
+<script>
+(async () => {
+  const wall = document.getElementById('wall');
+  const items = await fetch('data/gallery.json').then(r => r.ok ? r.json() : []).catch(() => []);
+  if (!items.length) {
+    wall.outerHTML = '<p class="empty">the walls are empty. he hasn\'t finished a piece yet. give him a shift.</p>';
+    return;
+  }
+  const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  wall.innerHTML = items.map((g, i) => `
+    <a class="piece" href="${esc(g.page)}" style="--tilt:${((i * 37) % 7) - 3}deg">
+      <span class="pin"></span>
+      <div class="frame">${g.thumb ? `<img src="${esc(g.thumb)}" alt="${esc(g.title)}" loading="lazy">` : '<span class="none">(still drying)</span>'}</div>
+      <h2>${esc(g.title)}</h2>
+      <p>${esc(g.caption)}</p>
+      <div class="meta">shift ${esc(g.since)}${g.score ? ` · art director: ${esc(g.score)}/10` : ''}</div>
+    </a>`).join('');
+})();
+</script>
+</body>
+</html>
