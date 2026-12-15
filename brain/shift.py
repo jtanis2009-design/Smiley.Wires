@@ -829,7 +829,7 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         + (f"\n**NEW ABILITY:** {report['ability']}\n" if report.get("ability") else "")
         + (f"\n**improved for the creator:** {', '.join(report['revised'])}\n" if report.get("revised") else "")
         + (f"\n**ambition:** {report['ambition']}\n" if report.get("ambition") else "")
-        + ("\n**this was a BIG BUILD shift.**\n" if state.get("_big") else "")
+        + (f"\n**this was a BIG {'ART' if X.big_build_kind(state) == 'art' else 'BUILD'} shift.**\n" if state.get("_big") else "")
         + (f"\n**the system refused:**\n{rejected_txt}\n" if rejected_txt else "")
     )
     write(f"memory/journal/{today}-shift-{shift_no:04d}.md", journal)

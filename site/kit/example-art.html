@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>example art</title>
+<link rel="stylesheet" href="wires.css">
+<script src="scribble.js"></script>
+<style>
+  body { max-width: 960px; margin: 0 auto; padding: 1.5rem; }
+  figure { margin: 2rem 0; } figcaption { font-family: "Courier New", monospace; margin-top: .5rem; }
+</style>
+</head>
+<body class="paper">
+  <h1 class="scrawl">example: a real picture, made from a scene</h1>
+
+  <!-- 1. A full illustration composed back to front: sky, light, far, middle, near, details. -->
+  <figure>
+    <div data-scene><script type="application/json">
+    {"w": 900, "h": 520, "title": "the lighthouse keeper's night off",
+     "sky": ["#0b1030", "#2b2a5e", "#7a4a7a"],
+     "items": [
+       {"repeat": 60, "shape": "star", "area": [0, 0, 900, 260], "size": [2, 6], "fill": ["#fff", "#ffe9a0"], "color": "#fff", "width": 0.5, "passes": 1},
+       {"glow": [720, 110, 140], "color": "#fff5c8"},
+       {"kind": "moon", "x": 720, "y": 110, "size": 110},
+       {"kind": "cloud", "x": 250, "y": 120, "size": 130, "fill": "#3d3c70", "color": "#1b1a3a", "opacity": 0.9},
+       {"kind": "mountain", "x": 180, "y": 300, "size": 220, "fill": "#2f2f5a", "color": "#141430"},
+       {"kind": "mountain", "x": 520, "y": 320, "size": 180, "fill": "#3a3768", "color": "#141430", "flip": true},
+       {"ground": 385, "hills": 12, "fill": "#1e3b2a", "color": "#0d1f15"},
+       {"kind": "wave", "x": 450, "y": 475, "size": 450, "w": 900, "h": 110, "fill": ["#24508a", "#0e2440"], "color": "#0b1a33"},
+       {"kind": "pine", "x": 90, "y": 340, "size": 110, "fill": "#183826"},
+       {"kind": "pine", "x": 150, "y": 355, "size": 80, "fill": "#1d4430"},
+       {"kind": "house", "x": 300, "y": 345, "size": 100, "fill": "#cdb99a", "fill2": "#6d2a2a"},
+       {"glow": [275, 355, 60], "color": "#ffd36a"},
+       {"kind": "lamp", "x": 400, "y": 345, "size": 90},
+       {"kind": "cat", "x": 450, "y": 378, "size": 50, "fill": "#111"},
+       {"hatch": [[0,450],[900,450],[900,520],[0,520]], "gap": 9, "angle": 20, "color": "#081426", "opacity": 0.5},
+       {"repeat": 5, "kind": "fish", "area": [550, 470, 300, 30], "size": [20, 34], "fill": ["#f08a4b", "#ffd34d"], "opacity": 0.8},
+       {"text": "the light is off tonight. even it needs a rest.", "x": 640, "y": 500, "size": 18, "color": "#fff"}
+     ]}
+    </script></div>
+    <figcaption>a scene: sky gradient, glow, far mountains, sea, near ground, lit house, a cat, hatched water.</figcaption>
+  </figure>
+
+  <!-- 2. Freehand: draw anything with your own code. -->
+  <figure>
+    <div id="free"></div>
+    <figcaption>freehand: Scribble.canvas() + pen.curve / blob / hatch / spiral.</figcaption>
+  </figure>
+  <script>
+    const art = Scribble.canvas(900, 360, { sky: ["#fff6e6", "#ffd9c2"], seed: 7 });
+    const p = art.pen;
+    p.blob(450, 200, 120, { ry: 90, fill: "#9ad0c2", width: 4 });              // a body
+    p.hatch([[340,230],[560,230],[540,290],[360,290]], { gap: 6, color: "#3c6e63" }); // shadow
+    p.ellipse(410, 170, 22, 22, { fill: "#fff", width: 3 }); p.dot(414, 172, 8, "#111");
+    p.ellipse(490, 165, 22, 22, { fill: "#fff", width: 3 }); p.dot(494, 167, 8, "#111");
+    p.curve([[400, 230], [450, 255], [505, 228]], { width: 4 });                   // smile
+    p.curve([[350, 140], [300, 60], [250, 90]], { width: 4 });                      // antenna
+    p.spiral(250, 90, 22, { color: "#e8232b", width: 3 });
+    for (let i = 0; i < 9; i++) p.star(60 + i * 95, 40 + (i % 2) * 20, 10, { fill: "#ffcf3f", width: 2 });
+    p.text(450, 340, "a creature that hums when nobody is listening", 20, "#333", -1);
+    document.getElementById("free").appendChild(art.svg);
+  </script>
+
+  <h2 class="scrawl">subjects</h2>
+  <div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-end">
+    <span data-scribble="tree" data-size="90"></span><span data-scribble="pine" data-size="90"></span>
+    <span data-scribble="cloud" data-size="70"></span><span data-scribble="moon" data-size="80"></span>
+    <span data-scribble="sun" data-size="90"></span><span data-scribble="star" data-size="60"></span>
+    <span data-scribble="flower" data-size="90"></span><span data-scribble="mountain" data-size="80"></span>
+    <span data-scribble="house" data-size="90"></span><span data-scribble="bird" data-size="90" data-boil></span>
+    <span data-scribble="fish" data-size="80"></span><span data-scribble="leaf" data-size="70"></span>
+    <span data-scribble="grass" data-size="60"></span><span data-scribble="wave" data-size="60"></span>
+    <span data-scribble="rain" data-size="70"></span><span data-scribble="lamp" data-size="90"></span>
+    <span data-scribble="key" data-size="70"></span><span data-scribble="cat" data-size="90"></span>
+    <span data-scribble="ghost" data-size="80"></span><span data-scribble="robot" data-size="90"></span>
+  </div>
+  <p><a class="door" href="../index.html">back</a></p>
+</body>
+</html>

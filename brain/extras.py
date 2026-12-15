@@ -545,7 +545,7 @@ def apply_revisions(state: dict, revisions, shift: int, date: str) -> list[str]:
 # =============================================================================
 # Big builds, art-director critic, craft pride, ambition
 # =============================================================================
-BIG_EVERY = 4                     # every 4th shift is a big build
+BIG_EVERY = 2                     # every 2nd shift is a big build (10 shifts a day -> 5 big jobs a day)
 BIG_MODEL = "gemini-3.5-flash"    # stronger model for big builds (override: SMILEY_BIG_MODEL)
 
 
@@ -556,16 +556,43 @@ def is_big_build(state: dict) -> bool:
     return (state["shift"] + 1) % BIG_EVERY == 0 or bool(amb.get("big_next"))
 
 
+def big_build_kind(state: dict) -> str:
+    """Big builds alternate between a big ROOM and a big ARTWORK."""
+    forced = (os.environ.get("SMILEY_BIG_KIND") or "").strip().lower()
+    if forced in ("room", "art"):
+        return forced
+    return "art" if ((state["shift"] + 1) // BIG_EVERY) % 2 else "room"
+
+
 def big_build_prompt(state: dict) -> str:
     amb = state.get("ambition") or {}
     step = next((s["text"] for s in amb.get("steps", []) if not s.get("done")), None)
+    if big_build_kind(state) == "art":
+        return (
+            "## !!! BIG ART SHIFT !!!\n"
+            "This shift you make ONE real artwork: a finished illustration, not a symbol in a box. "
+            "Use your artist's vision (see art direction): scenes, subjects, freehand pen, canvas, or hand-written SVG.\n"
+            "- pick a subject and a moment that you have NOT drawn before (check your creative history). "
+            "It doesn't have to be the facility: landscapes, creatures, portraits of other characters, a comic strip, "
+            "a poster, a still life, a dream, a map, pixel art...\n"
+            "- compose it in depth: background, middle ground, foreground subject, small hidden details\n"
+            "- a light source and shadow (glow + hatching), a deliberate palette of 3-6 colours\n"
+            "- 15-40+ drawn elements, many drawn freehand by you, at least 700px wide\n"
+            "- give it a title, a short caption in your voice, and a line in your creative log\n"
+            "- optional: make it alive (boil, a hover detail, a hidden thing to click, a day/night toggle)\n"
+            "- put it on its own page in site/rooms/ (e.g. site/rooms/art-<name>.html, using the art kit, with a door back) "
+            "and hang it in your gallery room (link it there)\n"
+            + (f"If your ambition's next step is art, this can be it: \"{step}\".\n" if step else "")
+            + "Ideas and notebook can be short this shift. Builds: the artwork page + the gallery update."
+        )
     return (
         "## !!! BIG BUILD SHIFT !!!\n"
         "This shift you put EVERYTHING into ONE room (new, or a full rebuild of a weak one). This is your craft. "
         "Make it the best thing in your space:\n"
         "- a clear concept and atmosphere (a place with a story, not a page with a title)\n"
         "- at least 3 interactive parts (terminal with many commands, doors, hidden secrets, files, keypad, eye, lights, sounds)\n"
-        "- your scribble art and layout composed with care, lots of writing in your voice, secrets that reward exploring\n"
+        "- real illustrations, not lone kit symbols: at least one composed scene (data-scene or your freehand pen) that shows the place\n"
+        "- lots of writing in your voice, secrets that reward exploring\n"
         "- links to and from neighbouring rooms, maybe a code that opens something elsewhere\n"
         "- 15-50KB of hand-made HTML/CSS/JS is normal for a big build\n"
         + (f"Good candidate: your ambition's next step: \"{step}\".\n" if step else "")
@@ -578,6 +605,9 @@ CRITIC_SYSTEM = """You are the art director of a creepy, glitchy, hand-drawn web
 honestly and specifically, like a demanding but encouraging teacher. Score 1-10:
 1-3 broken/empty/unreadable, 4-5 basic (title + text + a drawing), 6-7 good (atmosphere, layout, some interaction visible),
 8-9 impressive (strong concept, rich composition, clearly explorable), 10 masterpiece.
+Judge the ART like an illustration teacher: a single stock symbol (circle, wires, warning sign, eye) alone in a box is NOT
+an artwork and caps the page at 4. Reward real pictures: a subject, depth (background/middle/foreground), light and shadow,
+a deliberate palette, many hand-drawn elements, details worth discovering. In "fix", name what to draw, not just CSS tweaks.
 Reply with ONE JSON object: {"rooms": [{"page": "...", "score": 1-10, "good": "what works (short)", "fix": "the most important improvements (specific)"}]}"""
 
 

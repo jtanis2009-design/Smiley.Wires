@@ -11,7 +11,22 @@
    Other helpers:
      <body data-scatter="12">  sprinkles 12 random red marks (eyes, %, warnings)
      <p data-corrupt>text</p>  letters sometimes glitch into % ! 0 █
-     Scribble.draw("eye", {size: 80})  returns an <svg> to place yourself      */
+     Scribble.draw("eye", {size: 80})  returns an <svg> to place yourself
+
+   SUBJECTS (for real pictures, not just symbols):
+     tree, pine, cloud, moon, sun, star, flower, mountain, house, bird, fish,
+     leaf, grass, wave, rain, lamp, key, cat, ghost, robot
+     data-fill="#7bc96f" colours the inside, data-color the ink.
+
+   SCENES: compose a whole illustration from layers (see persona/art.md):
+     <div data-scene><script type="application/json">{"w":800,"h":500,
+       "sky":["#0b1030","#40306a"], "items":[ ... ]}</script></div>
+
+   FREEHAND: draw anything yourself with the hand-drawn pen:
+     const art = Scribble.canvas(600, 400, {sky: ["#fde", "#9cf"]});
+     art.pen.curve([[20,300],[200,220],[400,320],[580,240]], {color:"#222", width:4});
+     art.pen.blob(300, 200, 60, {fill:"#f8c"}); art.pen.hatch(pts, {gap:6});
+     someDiv.appendChild(art.svg);                                              */
 (function () {
   "use strict";
   const NS = "http://www.w3.org/2000/svg";
@@ -78,8 +93,75 @@
       }, svg);
       t.textContent = str;
     }
-    return { path, line, ellipse, dot, text, j, r };
+    // Smooth hand-drawn curve through points (Catmull-Rom).
+    function curve(points, opts) {
+      opts = opts || {};
+      const P = opts.close ? points.concat(points.slice(0, 3)) : [points[0]].concat(points, [points[points.length - 1]]);
+      const out = [];
+      for (let i = 1; i < P.length - 2; i++) {
+        const [p0, p1, p2, p3] = [P[i - 1], P[i], P[i + 1], P[i + 2]];
+        for (let s = 0; s < 1; s += 0.125) {
+          const s2 = s * s, s3 = s2 * s;
+          out.push([0, 1].map((k) => 0.5 * ((2 * p1[k]) + (-p0[k] + p2[k]) * s + (2 * p0[k] - 5 * p1[k] + 4 * p2[k] - p3[k]) * s2 + (-p0[k] + 3 * p1[k] - 3 * p2[k] + p3[k]) * s3)));
+        }
+      }
+      if (!opts.close) out.push(points[points.length - 1]);
+      path(out, Object.assign({ wobble: 0.9 }, opts, { close: !!opts.close }));
+    }
+    function poly(points, opts) { path(points, Object.assign({}, opts, { close: true })); }
+    function rect(x, y, w, h, opts) { poly([[x, y], [x + w, y], [x + w, y + h], [x, y + h]], opts); }
+    // Irregular organic closed shape (bushes, clouds, puddles, creatures).
+    function blob(cx, cy, rad, opts) {
+      opts = opts || {};
+      const n = opts.lumps || 9, pts = [], ry = opts.ry || rad, irr = opts.irregular == null ? 0.25 : opts.irregular;
+      for (let i = 0; i < n; i++) {
+        const a = (i / n) * Math.PI * 2, k = 1 + (r() - 0.5) * 2 * irr;
+        pts.push([cx + Math.cos(a) * rad * k, cy + Math.sin(a) * ry * k]);
+      }
+      curve(pts, Object.assign({}, opts, { close: true }));
+    }
+    function spiral(cx, cy, rad, opts) {
+      opts = opts || {};
+      const turns = opts.turns || 3, pts = [];
+      for (let a = 0; a < turns * Math.PI * 2; a += 0.2) pts.push([cx + Math.cos(a) * rad * a / (turns * Math.PI * 2), cy + Math.sin(a) * rad * a / (turns * Math.PI * 2)]);
+      path(pts, Object.assign({ wobble: 0.6 }, opts));
+    }
+    function star(cx, cy, rad, opts) {
+      opts = opts || {};
+      const n = opts.points || 5, inner = opts.inner || 0.45, pts = [];
+      for (let i = 0; i < n * 2; i++) {
+        const a = (i / (n * 2)) * Math.PI * 2 - Math.PI / 2, rr = i % 2 ? rad * inner : rad;
+        pts.push([cx + Math.cos(a) * rr, cy + Math.sin(a) * rr]);
+      }
+      poly(pts, opts);
+    }
+    function arc(cx, cy, rad, a0, a1, opts) {
+      const pts = [];
+      for (let a = a0; a <= a1 + 1e-6; a += (a1 - a0) / 20) pts.push([cx + Math.cos(a) * rad, cy + Math.sin(a) * rad]);
+      path(pts, opts);
+    }
+    // Pen-and-ink hatching inside any shape (shading, shadows, texture).
+    function hatch(points, opts) {
+      opts = opts || {};
+      const id = "h" + (++uid) + Math.floor(r() * 1e6);
+      const parent = svg;
+      const cp = el("clipPath", { id }, parent);
+      el("polygon", { points: points.map((p) => p.join(",")).join(" ") }, cp);
+      const g = el("g", { "clip-path": `url(#${id})`, opacity: opts.opacity == null ? 0.8 : opts.opacity }, parent);
+      const xs = points.map((p) => p[0]), ys = points.map((p) => p[1]);
+      const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+      const ang = ((opts.angle == null ? 45 : opts.angle) * Math.PI) / 180, gap = opts.gap || 7;
+      const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, R = Math.hypot(x1 - x0, y1 - y0) / 2 + 4;
+      const sub = Pen(g, r, opts.color || color, opts.width || Math.max(1, width * 0.45));
+      for (let d = -R; d <= R; d += gap) {
+        const ox = Math.cos(ang + Math.PI / 2) * d, oy = Math.sin(ang + Math.PI / 2) * d;
+        sub.line(cx + ox - Math.cos(ang) * R, cy + oy - Math.sin(ang) * R, cx + ox + Math.cos(ang) * R, cy + oy + Math.sin(ang) * R, { passes: 1, wobble: 0.7 });
+        if (opts.cross) sub.line(cx - oy - Math.cos(ang + Math.PI / 2) * R, cy + ox - Math.sin(ang + Math.PI / 2) * R, cx - oy + Math.cos(ang + Math.PI / 2) * R, cy + ox + Math.sin(ang + Math.PI / 2) * R, { passes: 1, wobble: 0.7 });
+      }
+    }
+    return { path, line, ellipse, dot, text, curve, poly, rect, blob, spiral, star, arc, hatch, j, r, svg };
   }
+  let uid = 0;
 
   const KINDS = {
     face(pen, s) {
@@ -160,20 +242,139 @@
       pen.text(w / 2, h * 0.7, o.text || "FATAL ERROR", h * 0.55, o.color || RED);
     },
     circle(pen, s) { pen.ellipse(s / 2, s / 2, s * 0.42, s * 0.4, { color: RED, width: s / 25 }); },
+
+    // ---- subjects: things from the world, for real pictures ----
+    tree(pen, s, o) {
+      const w = s / 40;
+      pen.poly([[s * 0.45, s], [s * 0.47, s * 0.55], [s * 0.53, s * 0.55], [s * 0.56, s]], { fill: o.fill2 || "#6b4a2f", width: w });
+      [[0.5, 0.36, 0.3], [0.3, 0.45, 0.2], [0.7, 0.45, 0.21], [0.5, 0.2, 0.22]].forEach(([x, y, rr]) =>
+        pen.blob(s * x, s * y, s * rr, { fill: o.fill || "#5fae5a", width: w, lumps: 8 }));
+    },
+    pine(pen, s, o) {
+      const w = s / 40;
+      pen.rect(s * 0.46, s * 0.82, s * 0.08, s * 0.18, { fill: o.fill2 || "#5a3c25", width: w });
+      [0.05, 0.28, 0.5].forEach((y, i) => pen.poly([[s / 2, s * y], [s * (0.72 + i * 0.07), s * (y + 0.34)], [s * (0.28 - i * 0.07), s * (y + 0.34)]], { fill: o.fill || "#2f6b4a", width: w }));
+    },
+    cloud(pen, s, o) {
+      const w = o.width || s * 1.6, h = o.height || s * 0.7;
+      [[0.3, 0.6, 0.22], [0.5, 0.45, 0.28], [0.72, 0.6, 0.2]].forEach(([x, y, rr]) =>
+        pen.blob(w * x, h * y, h * rr * 1.25, { fill: o.fill || "#fff", width: s / 60, irregular: 0.12 }));
+    },
+    moon(pen, s, o) {
+      pen.ellipse(s / 2, s / 2, s * 0.4, s * 0.4, { fill: o.fill || "#f4efd6", width: s / 50 });
+      for (let i = 0; i < 4; i++) pen.ellipse(s * (0.28 + pen.r() * 0.44), s * (0.28 + pen.r() * 0.44), s * 0.05, s * 0.05, { width: s / 120, passes: 1, color: "#888" });
+    },
+    sun(pen, s, o) {
+      const c = s / 2;
+      for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; pen.line(c + Math.cos(a) * s * 0.3, c + Math.sin(a) * s * 0.3, c + Math.cos(a) * s * 0.47, c + Math.sin(a) * s * 0.47, { color: o.color || "#e8a01b", width: s / 40 }); }
+      pen.ellipse(c, c, s * 0.24, s * 0.24, { fill: o.fill || "#ffd34d", color: o.color || "#e8a01b", width: s / 40 });
+    },
+    star(pen, s, o) { pen.star(s / 2, s / 2, s * 0.45, { fill: o.fill || "#ffe680", width: s / 40 }); },
+    flower(pen, s, o) {
+      pen.curve([[s / 2, s], [s * 0.47, s * 0.75], [s / 2, s * 0.4]], { color: "#3f7d3a", width: s / 35 });
+      pen.blob(s * 0.38, s * 0.75, s * 0.08, { ry: s * 0.04, fill: "#6cbf5f", width: s / 60 });
+      for (let i = 0; i < 6; i++) { const a = (i / 6) * Math.PI * 2; pen.blob(s / 2 + Math.cos(a) * s * 0.14, s * 0.3 + Math.sin(a) * s * 0.14, s * 0.1, { fill: o.fill || "#f27ca8", width: s / 60, irregular: 0.1 }); }
+      pen.ellipse(s / 2, s * 0.3, s * 0.08, s * 0.08, { fill: "#ffcf3f", width: s / 60 });
+    },
+    mountain(pen, s, o) {
+      const w = o.width || s * 1.6, h = o.height || s;
+      pen.poly([[0, h], [w * 0.35, h * 0.12], [w * 0.55, h * 0.45], [w * 0.7, h * 0.3], [w, h]], { fill: o.fill || "#7d8aa3", width: s / 50 });
+      pen.poly([[w * 0.27, h * 0.33], [w * 0.35, h * 0.12], [w * 0.43, h * 0.33], [w * 0.38, h * 0.28], [w * 0.33, h * 0.35]], { fill: "#fff", width: s / 90, passes: 1 });
+      pen.hatch([[w * 0.35, h * 0.12], [w * 0.55, h * 0.45], [w * 0.5, h], [w * 0.35, h]], { gap: s / 22, angle: 60, opacity: 0.35 });
+    },
+    house(pen, s, o) {
+      const w = s / 45;
+      pen.rect(s * 0.18, s * 0.45, s * 0.64, s * 0.5, { fill: o.fill || "#f2e6cf", width: w });
+      pen.poly([[s * 0.1, s * 0.47], [s / 2, s * 0.12], [s * 0.9, s * 0.47]], { fill: o.fill2 || "#b5473a", width: w });
+      pen.rect(s * 0.44, s * 0.68, s * 0.14, s * 0.27, { fill: "#6b4a2f", width: w });
+      pen.rect(s * 0.25, s * 0.55, s * 0.13, s * 0.12, { fill: o.light || "#ffe27a", width: w });
+      pen.rect(s * 0.64, s * 0.55, s * 0.13, s * 0.12, { fill: o.light || "#ffe27a", width: w });
+    },
+    bird(pen, s, o) {
+      pen.blob(s * 0.48, s * 0.55, s * 0.26, { ry: s * 0.18, fill: o.fill || "#5aa9e6", width: s / 40, irregular: 0.08 });
+      pen.ellipse(s * 0.72, s * 0.38, s * 0.13, s * 0.13, { fill: o.fill || "#5aa9e6", width: s / 40 });
+      pen.poly([[s * 0.84, s * 0.36], [s * 0.97, s * 0.4], [s * 0.84, s * 0.44]], { fill: "#f2a33a", width: s / 60 });
+      pen.dot(s * 0.75, s * 0.35, s / 40, INK);
+      pen.curve([[s * 0.3, s * 0.5], [s * 0.45, s * 0.38], [s * 0.6, s * 0.52]], { width: s / 50 });
+      pen.poly([[s * 0.24, s * 0.52], [s * 0.04, s * 0.42], [s * 0.1, s * 0.6]], { fill: o.fill || "#5aa9e6", width: s / 50 });
+      pen.line(s * 0.45, s * 0.72, s * 0.43, s * 0.9, { width: s / 70 }); pen.line(s * 0.55, s * 0.72, s * 0.56, s * 0.9, { width: s / 70 });
+    },
+    fish(pen, s, o) {
+      pen.curve([[s * 0.15, s / 2], [s * 0.45, s * 0.28], [s * 0.78, s / 2], [s * 0.45, s * 0.72]], { close: true, fill: o.fill || "#f08a4b", width: s / 45 });
+      pen.poly([[s * 0.76, s / 2], [s * 0.96, s * 0.32], [s * 0.96, s * 0.68]], { fill: o.fill || "#f08a4b", width: s / 45 });
+      pen.dot(s * 0.3, s * 0.46, s / 30, INK);
+      pen.curve([[s * 0.42, s * 0.36], [s * 0.38, s / 2], [s * 0.42, s * 0.64]], { width: s / 80, passes: 1 });
+    },
+    leaf(pen, s, o) {
+      pen.curve([[s * 0.1, s * 0.9], [s * 0.3, s * 0.3], [s * 0.9, s * 0.1], [s * 0.7, s * 0.7]], { close: true, fill: o.fill || "#7bc96f", width: s / 40 });
+      pen.line(s * 0.1, s * 0.9, s * 0.75, s * 0.25, { width: s / 70, passes: 1 });
+    },
+    grass(pen, s, o) {
+      const w = o.width || s * 2, h = o.height || s * 0.5;
+      for (let x = 0; x < w; x += s / 14) pen.curve([[x, h], [x + pen.j(4), h * 0.5], [x + pen.j(10), h * (0.05 + pen.r() * 0.3)]], { color: o.color || "#3f7d3a", width: s / 70, passes: 1 });
+    },
+    wave(pen, s, o) {
+      const w = o.width || s * 2, h = o.height || s * 0.5;
+      const pts = [[0, h]];
+      for (let x = 0; x <= w; x += w / 30) pts.push([x, h * 0.4 + Math.sin(x / w * Math.PI * 6) * h * 0.2]);
+      pts.push([w, h]);
+      pen.poly(pts, { fill: o.fill || "#3d7fc1", color: o.color || "#1d4f80", width: s / 60 });
+    },
+    rain(pen, s, o) {
+      const w = o.width || s, h = o.height || s;
+      for (let i = 0; i < 40; i++) { const x = pen.r() * w, y = pen.r() * h; pen.line(x, y, x - s * 0.03, y + s * 0.09, { color: o.color || "#6fa8dc", width: s / 120, passes: 1 }); }
+    },
+    lamp(pen, s, o) {
+      const g = el("radialGradient", { id: "lg" + (++uid) }, pen.svg);
+      el("stop", { offset: "0", "stop-color": o.light || "#ffe9a0", "stop-opacity": 0.8 }, g);
+      el("stop", { offset: "1", "stop-color": o.light || "#ffe9a0", "stop-opacity": 0 }, g);
+      el("circle", { cx: s / 2, cy: s * 0.2, r: s * 0.35, fill: `url(#lg${uid})` }, pen.svg);
+      pen.line(s / 2, s * 0.25, s / 2, s, { width: s / 35 });
+      pen.poly([[s * 0.4, s * 0.12], [s * 0.6, s * 0.12], [s * 0.56, s * 0.26], [s * 0.44, s * 0.26]], { fill: o.light || "#ffe27a", width: s / 50 });
+    },
+    key(pen, s, o) {
+      pen.ellipse(s * 0.25, s / 2, s * 0.16, s * 0.16, { fill: o.fill || "#e0b84a", width: s / 35 });
+      pen.line(s * 0.4, s / 2, s * 0.92, s / 2, { width: s / 25 });
+      pen.line(s * 0.78, s / 2, s * 0.78, s * 0.64, { width: s / 30 }); pen.line(s * 0.88, s / 2, s * 0.88, s * 0.6, { width: s / 30 });
+    },
+    cat(pen, s, o) {
+      const f = o.fill || "#444";
+      pen.blob(s * 0.5, s * 0.68, s * 0.27, { ry: s * 0.24, fill: f, width: s / 45, irregular: 0.08 });
+      pen.ellipse(s * 0.5, s * 0.35, s * 0.2, s * 0.18, { fill: f, width: s / 45 });
+      pen.poly([[s * 0.33, s * 0.28], [s * 0.35, s * 0.08], [s * 0.45, s * 0.2]], { fill: f, width: s / 50 });
+      pen.poly([[s * 0.67, s * 0.28], [s * 0.65, s * 0.08], [s * 0.55, s * 0.2]], { fill: f, width: s / 50 });
+      pen.dot(s * 0.43, s * 0.34, s / 30, o.eyes || "#ffd34d"); pen.dot(s * 0.57, s * 0.34, s / 30, o.eyes || "#ffd34d");
+      pen.curve([[s * 0.75, s * 0.8], [s * 0.92, s * 0.7], [s * 0.88, s * 0.45]], { color: f, width: s / 25 });
+    },
+    ghost(pen, s, o) {
+      pen.path([[s * 0.2, s * 0.9], [s * 0.2, s * 0.4], [s * 0.3, s * 0.15], [s / 2, s * 0.08], [s * 0.7, s * 0.15], [s * 0.8, s * 0.4], [s * 0.8, s * 0.9], [s * 0.7, s * 0.8], [s * 0.6, s * 0.92], [s / 2, s * 0.8], [s * 0.4, s * 0.92], [s * 0.3, s * 0.8]], { close: true, fill: o.fill || "#fff", width: s / 40 });
+      pen.ellipse(s * 0.4, s * 0.38, s * 0.05, s * 0.08, { fill: INK, width: 1 }); pen.ellipse(s * 0.6, s * 0.38, s * 0.05, s * 0.08, { fill: INK, width: 1 });
+    },
+    robot(pen, s, o) {
+      const f = o.fill || "#b8c2cc", w = s / 45;
+      pen.line(s / 2, s * 0.05, s / 2, s * 0.15, { width: w }); pen.dot(s / 2, s * 0.05, s / 30, RED);
+      pen.rect(s * 0.3, s * 0.15, s * 0.4, s * 0.28, { fill: f, width: w });
+      pen.ellipse(s * 0.41, s * 0.28, s * 0.05, s * 0.05, { fill: "#fff", width: w / 2 }); pen.ellipse(s * 0.59, s * 0.28, s * 0.05, s * 0.05, { fill: "#fff", width: w / 2 });
+      pen.rect(s * 0.25, s * 0.47, s * 0.5, s * 0.33, { fill: f, width: w });
+      pen.line(s * 0.25, s * 0.52, s * 0.1, s * 0.7, { width: w }); pen.line(s * 0.75, s * 0.52, s * 0.9, s * 0.7, { width: w });
+      pen.line(s * 0.38, s * 0.8, s * 0.38, s * 0.97, { width: w }); pen.line(s * 0.62, s * 0.8, s * 0.62, s * 0.97, { width: w });
+    },
   };
+  // Subjects that are wider than tall by default.
+  const WIDE = { wires: [1, 0.4], crack: [1, 0.3], redact: [1, 0.35], scrawl: [3, 1], cloud: [1.6, 0.7], mountain: [1.6, 1], grass: [2, 0.5], wave: [2, 0.5] };
 
   function draw(kind, opts) {
     opts = opts || {};
     const s = +opts.size || 120;
-    const w = +opts.width || (["wires", "crack", "redact", "scrawl"].includes(kind) ? (kind === "scrawl" ? s * 3 : s) : s);
-    const h = +opts.height || ({ wires: s * 0.4, crack: s * 0.3, redact: s * 0.35, scrawl: s }[kind] || s);
-    const svg = el("svg", { viewBox: `0 0 ${w} ${h}`, width: w, height: h, role: "img", "aria-label": kind });
+    const ratio = WIDE[kind] || [1, 1];
+    const w = +opts.width || s * ratio[0];
+    const h = +opts.height || s * ratio[1];
+    const svg = opts.into || el("svg", { viewBox: `0 0 ${w} ${h}`, width: w, height: h, role: "img", "aria-label": kind });
     const fn = KINDS[kind] || KINDS.x;
     const render = (seed) => {
       while (svg.firstChild) svg.removeChild(svg.firstChild);
       const pen = Pen(svg, rng(seed), opts.color || INK, s / 40);
-      pen.svg = svg;
-      fn(pen, s, { width: w, height: h, text: opts.text, color: opts.color });
+      fn(pen, s, { width: w, height: h, text: opts.text, color: opts.color, fill: opts.fill, fill2: opts.fill2, light: opts.light, eyes: opts.eyes });
     };
     const base = +opts.seed || Math.floor(Math.random() * 1e6);
     render(base);
@@ -181,6 +382,101 @@
       let f = 0;
       setInterval(() => render(base + (++f % 3)), 140); // classic 3-frame "boil"
     }
+    return svg;
+  }
+
+  // A blank hand-drawn picture to draw on freely: {svg, pen, w, h}.
+  function canvas(w, h, opts) {
+    opts = opts || {};
+    const svg = el("svg", { viewBox: `0 0 ${w} ${h}`, width: "100%", role: "img", "aria-label": opts.label || "drawing", style: `max-width:${w}px;height:auto;display:block` });
+    if (opts.sky) background(svg, w, h, opts.sky);
+    return { svg, w, h, pen: Pen(svg, rng(+opts.seed || Math.floor(Math.random() * 1e6)), opts.color || INK, opts.width || 3) };
+  }
+
+  function gradient(svg, colors, vertical, radial) {
+    let defs = svg.querySelector("defs") || el("defs", {}, null);
+    if (!defs.parentNode) svg.insertBefore(defs, svg.firstChild);
+    const id = "g" + (++uid);
+    const g = el(radial ? "radialGradient" : "linearGradient", radial ? { id } : { id, x1: 0, y1: 0, x2: vertical === false ? 1 : 0, y2: vertical === false ? 0 : 1 }, defs);
+    colors.forEach((c, i) => {
+      const [col, op] = Array.isArray(c) ? c : [c, 1];
+      el("stop", { offset: colors.length > 1 ? i / (colors.length - 1) : 0, "stop-color": col, "stop-opacity": op }, g);
+    });
+    return `url(#${id})`;
+  }
+
+  function background(svg, w, h, sky) {
+    const fill = Array.isArray(sky) ? gradient(svg, sky) : sky;
+    el("rect", { x: 0, y: 0, width: w, height: h, fill }, svg);
+  }
+
+  // Compose a full illustration from a JSON description. Items are drawn in
+  // order, back to front. See persona/art.md for the item types.
+  function scene(spec, seed) {
+    const W = +spec.w || 800, H = +spec.h || 500;
+    const art = canvas(W, H, { sky: spec.sky || spec.bg, seed, label: spec.title || "scene" });
+    const svg = art.svg, base = seed || +spec.seed || Math.floor(Math.random() * 1e6);
+    let n = 0;
+    const R = rng(base + 99);
+    const pick = (v) => Array.isArray(v) && v.length === 2 && typeof v[0] === "number" ? v[0] + R() * (v[1] - v[0]) : v;
+    const pickCol = (v) => Array.isArray(v) ? v[Math.floor(R() * v.length)] : v;
+    function item(it, parent) {
+      parent = parent || svg;
+      n++;
+      const g = el("g", { opacity: it.opacity == null ? 1 : it.opacity }, parent);
+      if (it.blur) {
+        const fid = "f" + (++uid);
+        const f = el("filter", { id: fid }, svg.querySelector("defs") || svg.insertBefore(el("defs", {}, null), svg.firstChild));
+        el("feGaussianBlur", { stdDeviation: it.blur }, f);
+        g.setAttribute("filter", `url(#${fid})`);
+      }
+      const pen = Pen(g, rng(base + n * 31), it.color || INK, it.width || 3);
+      const style = { color: it.color, fill: it.fill && Array.isArray(it.fill) ? gradient(svg, it.fill) : it.fill, width: it.width, passes: it.passes, wobble: it.wobble };
+      if (it.repeat) {   // scatter many copies: {"repeat":30,"kind":"star","area":[x,y,w,h],"size":[6,14]}
+        const [ax, ay, aw, ah] = it.area || [0, 0, W, H];
+        for (let i = 0; i < it.repeat; i++) item(Object.assign({}, it, { repeat: 0, x: ax + R() * aw, y: ay + R() * ah, size: pick(it.size || 20), fill: pickCol(it.fill), color: pickCol(it.color), rot: it.rot != null ? pick(it.rot) : 0 }), parent);
+        return;
+      }
+      if (it.glow) {     // soft light: {"glow":[x,y,r],"color":"#ffd"}
+        const [x, y, r] = it.glow;
+        el("circle", { cx: x, cy: y, r, fill: gradient(svg, [[it.color || "#fff8c0", 0.85], [it.color || "#fff8c0", 0]], true, true) }, g);
+        return;
+      }
+      if (it.ground != null) {   // rolling ground: {"ground":380,"hills":30,"fill":"#4a7"}
+        const pts = [[0, H]], amp = it.hills || 0, ph = R() * 6;
+        for (let x = 0; x <= W; x += W / 40) pts.push([x, it.ground + Math.sin(x / W * Math.PI * (it.waves || 2) + ph) * amp + Math.sin(x / W * 13 + ph) * amp * 0.15]);
+        pts.push([W, H]);
+        pen.path(pts, Object.assign({ wobble: 1 }, style, { close: true, fill: style.fill || "#5d9b57" }));
+        return;
+      }
+      if (it.text != null) {
+        pen.text(it.x || W / 2, it.y || H / 2, it.text, it.size || 24, it.color || INK, it.rot || 0);
+        return;
+      }
+      if (it.path) { (it.smooth ? pen.curve : pen.path)(it.path, Object.assign({}, style, { close: !!it.close })); return; }
+      if (it.shape) {    // {"shape":"blob|ellipse|rect|star|spiral|line|arc", ...}
+        const sh = it.shape, x = it.x || 0, y = it.y || 0, r = it.r || it.size || 30;
+        if (sh === "blob") pen.blob(x, y, r, Object.assign({}, style, { ry: it.ry, lumps: it.lumps, irregular: it.irregular }));
+        else if (sh === "ellipse") pen.ellipse(x, y, r, it.ry || r, style);
+        else if (sh === "rect") pen.rect(x, y, it.w || r, it.h || r, style);
+        else if (sh === "star") pen.star(x, y, r, Object.assign({}, style, { points: it.points }));
+        else if (sh === "spiral") pen.spiral(x, y, r, Object.assign({}, style, { turns: it.turns }));
+        else if (sh === "line") pen.line(x, y, it.x2, it.y2, style);
+        else if (sh === "arc") pen.arc(x, y, r, it.a0 || 0, it.a1 || Math.PI, style);
+        return;
+      }
+      if (it.hatch) { pen.hatch(it.hatch, { gap: it.gap, angle: it.angle, cross: it.cross, color: it.color, opacity: it.opacity, width: it.width }); return; }
+      if (it.group) { it.group.forEach((c) => item(c, g)); if (it.x || it.y || it.rot || it.scale) g.setAttribute("transform", `translate(${it.x || 0} ${it.y || 0}) rotate(${it.rot || 0}) scale(${it.scale || 1})`); return; }
+      if (it.kind) {     // a subject from the kit, centred on x,y
+        const s = +it.size || 80, ratio = WIDE[it.kind] || [1, 1];
+        const w = +it.w || s * ratio[0], h = +it.h || s * ratio[1];
+        const inner = el("g", {}, g);
+        g.setAttribute("transform", `translate(${(it.x || 0) - w / 2} ${(it.y || 0) - h / 2}) rotate(${it.rot || 0} ${w / 2} ${h / 2})${it.flip ? ` translate(${w} 0) scale(-1 1)` : ""}`);
+        draw(it.kind, { into: inner, size: s, width: w, height: h, color: it.color, fill: style.fill, fill2: it.fill2, light: it.light, eyes: it.eyes, text: it.label, seed: base + n * 7, boil: it.boil ? true : null });
+      }
+    }
+    (spec.items || []).forEach((it) => item(it));
+    if (spec.frame !== false) art.pen.rect(3, 3, W - 6, H - 6, { width: 4, color: spec.frameColor || INK });
     return svg;
   }
 
@@ -216,15 +512,23 @@
       const d = node.dataset;
       node.appendChild(draw(d.scribble, {
         size: d.size, width: d.width, height: d.height, color: d.color, seed: d.seed,
-        text: d.text, boil: "boil" in d ? true : null,
+        text: d.text, fill: d.fill, fill2: d.fill2, light: d.light, eyes: d.eyes, boil: "boil" in d ? true : null,
       }));
+    });
+    document.querySelectorAll("[data-scene]").forEach((node) => {
+      if (node.querySelector("svg")) return;
+      try {
+        const src = node.querySelector('script[type="application/json"]');
+        const spec = JSON.parse(src ? src.textContent : node.dataset.scene);
+        node.appendChild(scene(spec));
+      } catch (e) { node.textContent = "[scene failed to draw: " + e.message + "]"; }
     });
     const n = document.body && document.body.dataset.scatter;
     if (n) scatter(+n || 10);
     document.querySelectorAll("[data-corrupt]").forEach(corrupt);
   }
 
-  window.Scribble = { draw, scatter, corrupt, init };
+  window.Scribble = { draw, scatter, corrupt, init, scene, canvas, gradient, kinds: Object.keys(KINDS) };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();
