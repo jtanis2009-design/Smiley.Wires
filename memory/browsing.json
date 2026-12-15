@@ -1238,5 +1238,21 @@
     "shift": 43,
     "date": "2026-12-15",
     "real": true
+  },
+  {
+    "shift": 44,
+    "date": "2026-12-15",
+    "real": false,
+    "site": "wires.null/iron-vault-perspective-drawing",
+    "title": "Drawing Heavy Iron Doors in Ink & SVG",
+    "note": "Cross-hatching along the 45-degree angled wall polygons creates believable hallway depth."
+  },
+  {
+    "site": "site/rooms/wire-room.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 44,
+    "date": "2026-12-15",
+    "real": true
   }
 ]

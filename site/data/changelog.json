@@ -1,5 +1,10 @@
 [
   {
+    "shift": 44,
+    "date": "2026-12-15",
+    "text": "Rebuilt corridor-01.html into a hand-drawn 3D perspective iron vault hallway with riveted plates, dangling wire loops, and embedded surveillance eyes."
+  },
+  {
     "shift": 43,
     "date": "2026-12-15",
     "text": "Rebuilt wire-room.html and entity-sandbox.html with frayed copper strands, sparks, trapped scribbled faces, twitching silhouettes, and ink stain overlays."
@@ -143,10 +148,5 @@
     "shift": 15,
     "date": "2026-12-07",
     "text": "integrated warning eyes and text blocks into structured panels in corridor-01 and wire-room per art director feedback."
-  },
-  {
-    "shift": 14,
-    "date": "2026-12-07",
-    "text": "replaced sterile navigation pills with organic ink-dashed borders across wire-room-2 and corridor-01"
   }
 ]

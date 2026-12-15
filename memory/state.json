@@ -1,15 +1,15 @@
 {
-  "shift": 43,
-  "power": 80,
+  "shift": 44,
+  "power": 88,
   "integrity": 71,
-  "mood": "focused",
-  "obsession": "Fraying raw copper strands and embedding trapped scribbled faces inside high-voltage cable trunks.",
+  "mood": "resolute static",
+  "obsession": "Heavy hand-inked iron vault doors with cross-hatched rivets and deep corridor perspective.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-15T13:32:10+00:00",
+  "last_shift": "2026-12-15T13:43:08+00:00",
   "pending": {
-    "read": "site/rooms/wire-room.html",
+    "read": "site/rooms/corridor-01.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
@@ -20,7 +20,7 @@
     "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 71,
+    "craft_pride": 70,
     "crowding": 53
   },
   "msg_hash": "60689478c307",

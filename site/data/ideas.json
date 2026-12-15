@@ -56,6 +56,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Subterranean Cable Conduit Architecture",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "44 (2026-12-15)",
+      "status": "inbox",
+      "body": "In the lower levels of the Containment Facility, heavy iron bulkheads were retrofitted over bare copper trunking. The original signal pathways bleed through the iron seam rivets, causing Virtual-type characters to experience localized load spikes whenever moving between sectors.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-15-s44-subterranean-cable-conduit-architecture.md"
+    },
+    {
       "title": "Virtual Type Cable Core Synergy",
       "project": "story_oc",
       "category": "lore",
