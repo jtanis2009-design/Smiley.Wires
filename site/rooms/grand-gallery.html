@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="en">
 <head>
-<meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grand Wire Archive Gallery · 0067</title>
-<link rel='icon' type='image/svg+xml' href='../kit/img/smiley-icon.svg'>
-<link rel='stylesheet' href='../kit/wires.css'>
-<script src='../kit/scribble.js'></script>
+<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
 <style>
   html, body { margin: 0; padding: 1.5rem; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; }
   body { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 2rem; position: relative; overflow-x: hidden; }
@@ -16,154 +16,171 @@
   .exhibit-card:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0px #111; }
   .card-preview { width: 100%; height: 160px; border: 1px solid #111; background: #fdfbf7; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
   .tag { font-size: 0.75rem; background: #e00; color: #fff; padding: 0.2rem 0.5rem; display: inline-block; font-weight: bold; border: 1px solid #111; }
-  .terminal-box { border: 3px solid #111; background: #fff; padding: 1.5rem; box-shadow: 6px 6px 0 #111; position: relative; }
-  .wire-overlay { position: absolute; inset: 0; pointer-events: none; width: 100%; height: 100%; z-index: 2; }
+  .terminal-box { border: 3px solid #111; background: #fff; padding: 1.5rem; box-shadow: 6px 6px 0 #111; position: relative; overflow: hidden; }
   .subject-btn { border: 2px solid #111; background: #fff; padding: 0.4rem 0.8rem; font-family: inherit; font-weight: bold; cursor: pointer; font-size: 0.85rem; box-shadow: 2px 2px 0 #e00; }
   .subject-btn.active, .subject-btn:hover { background: #e00; color: #fff; box-shadow: 4px 4px 0 #111; }
-  .file-inspect-display { border: 2px solid #111; background: #0a0a0a; color: #fff; padding: 1rem; margin-top: 1rem; display: grid; grid-template-columns: 180px 1fr; gap: 1rem; align-items: center; min-height: 180px; position: relative; }
+  .file-inspect-display { border: 2px solid #111; background: #0a0a0a; color: #fff; padding: 1.2rem; margin-top: 1rem; display: grid; grid-template-columns: 220px 1fr; gap: 1.2rem; align-items: center; min-height: 220px; position: relative; }
+  @media (max-width: 680px) { .file-inspect-display { grid-template-columns: 1fr; } }
 </style>
 </head>
-<body class='paper scanlines' data-scatter='20'>
+<body class="paper scanlines" data-scatter="20">
 
-  <div style='display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;'>
-    <a class='door' href='../index.html'>← front door</a>
-    <span class='red' style='font-weight: bold; letter-spacing: .1em;'>MUSEUM WING // ARCHIVE GALLERY ENTRANCE</span>
-    <div style='display: flex; gap: .5rem;'>
-      <a class='door' href='map-room.html'>/map-room</a>
-      <a class='door' href='../gallery.html'>/gallery-index</a>
+  <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+    <a class="door" href="../index.html">← front door</a>
+    <span class="red" style="font-weight: bold; letter-spacing: .1em;">MUSEUM WING // ARCHIVE GALLERY ENTRANCE</span>
+    <div style="display: flex; gap: .5rem;">
+      <a class="door" href="map-room.html">/map-room</a>
+      <a class="door" href="../gallery.html">/gallery-index</a>
     </div>
   </div>
 
-  <div class='arch-frame'>
-    <svg viewBox='0 0 800 140' style='width:100%; height:120px; overflow:visible;'>
-      <path d='M 30,130 Q 30,15 400,15 Q 770,15 770,130' fill='none' stroke='#e00' stroke-width='4' stroke-dasharray='12 4' />
-      <path d='M 50,130 Q 50,30 400,30 Q 750,30 750,130' fill='none' stroke='#111' stroke-width='2.5' />
-      <path d='M 120,40 C 140,90 200,100 240,50' fill='none' stroke='#111' stroke-width='2' />
-      <path d='M 560,50 C 600,110 680,90 700,45' fill='none' stroke='#e00' stroke-width='2' />
-      <text x='400' y='75' text-anchor='middle' fill='#e00' font-family='Courier New' font-size='24' font-weight='bold' letter-spacing='4'>GRAND WIRE ARCHIVE</text>
-      <text x='400' y='102' text-anchor='middle' fill='#111' font-family='Courier New' font-size='13' font-weight='bold'>CONTAINMENT & VIRTUAL ENTITY WING · ID 0067</text>
+  <div class="arch-frame">
+    <svg viewBox="0 0 800 140" style="width:100%; height:120px; overflow:visible;">
+      <path d="M 30,130 Q 30,15 400,15 Q 770,15 770,130" fill="none" stroke="#e00" stroke-width="4" stroke-dasharray="12 4" />
+      <path d="M 50,130 Q 50,30 400,30 Q 750,30 750,130" fill="none" stroke="#111" stroke-width="2.5" />
+      <path d="M 120,40 C 140,90 200,100 240,50" fill="none" stroke="#111" stroke-width="2" />
+      <path d="M 560,50 C 600,110 680,90 700,45" fill="none" stroke="#e00" stroke-width="2" />
+      <text x="400" y="75" text-anchor="middle" fill="#e00" font-family="Courier New" font-size="24" font-weight="bold" letter-spacing="4">GRAND WIRE ARCHIVE</text>
+      <text x="400" y="102" text-anchor="middle" fill="#111" font-family="Courier New" font-size="13" font-weight="bold">CONTAINMENT &amp; VIRTUAL ENTITY WING · ID 0067</text>
     </svg>
-    <p style='margin-top: 0.5rem; font-size: 0.9rem;'>Welcome to the central archive gallery wing. Every entity file, compiled virtual subject, and freehand paper study is curated here. Examine visual previews below or inspect entity schemas directly at the red-wire terminal.</p>
+    <p style="margin-top: 0.5rem; font-size: 0.9rem;">Welcome to the central archive gallery wing. Every entity file, compiled virtual subject, and freehand paper study is curated here. Examine visual previews below or inspect entity schemas directly at the red-wire terminal.</p>
   </div>
 
-  <div class='terminal-box'>
-    <svg class='wire-overlay' viewBox='0 0 900 300'>
-      <path d='M 10,10 L 890,10 L 890,290 L 10,290 Z' fill='none' stroke='#e00' stroke-width='2' stroke-dasharray='6 6' />
-      <path d='M -10,30 L 120,30 C 200,30 220,10 300,10 L 910,10' fill='none' stroke='#e00' stroke-width='3' />
-      <circle cx='120' cy='30' r='5' fill='#e00' />
-      <circle cx='300' cy='10' r='5' fill='#111' />
-    </svg>
-    <div style='display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; z-index: 3; position: relative;'>
-      <h3 style='margin: 0; color: #e00;'>[ FILE INSPECTION TERMINAL // LIVE OVERLAY ]</h3>
-      <span class='tag'>WIRE OVERLOAD 2%</span>
+  <div class="terminal-box">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem;">
+      <h3 style="margin: 0; color: #e00;">[ FILE INSPECTION TERMINAL // LIVE OVERLAY ]</h3>
+      <span class="tag">WIRE OVERLOAD 2%</span>
     </div>
-    <p style='font-size: 0.85rem; margin: 0.5rem 0;'>Select a compiled virtual subject file to inspect live telemetry schema, red wire patch state, and entity illustration:</p>
+    <p style="font-size: 0.85rem; margin: 0 0 1rem 0;">Select a compiled virtual subject file to inspect live telemetry schema, red wire patch state, and entity illustration:</p>
     
-    <div style='display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.5rem; z-index: 3; position: relative;'>
-      <button class='subject-btn active' onclick='inspect("0067", event)'>Smiley.wires (0067)</button>
-      <button class='subject-btn' onclick='inspect("0050", event)'>Glitch (0050)</button>
-      <button class='subject-btn' onclick='inspect("0134", event)'>Copyright (0134)</button>
+    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.5rem;">
+      <button class="subject-btn active" onclick="inspect('0067', event)">Smiley.wires (0067)</button>
+      <button class="subject-btn" onclick="inspect('0050', event)">Glitch (0050)</button>
+      <button class="subject-btn" onclick="inspect('0134', event)">Copyright (0134)</button>
     </div>
 
-    <div class='file-inspect-display' id='inspect-display'>
-      <div id='inspect-art'>
-        <svg viewBox='0 0 160 160' style='width:100%; height:100%;'>
-          <circle cx='80' cy='80' r='65' fill='#fff' stroke='#111' stroke-width='4' />
-          <circle cx='60' cy='65' r='7' fill='#111' />
-          <circle cx='100' cy='65' r='7' fill='#111' />
-          <path d='M 40,95 Q 80,140 120,95 Z' fill='#fff' stroke='#111' stroke-width='4' />
-          <path d='M 40,95 L 120,95 M 55,95 L 60,112 M 70,95 L 73,118 M 85,95 L 87,118 M 100,95 L 98,112' stroke='#111' stroke-width='2' />
-          <path d='M 10,80 Q 50,20 150,80' fill='none' stroke='#e00' stroke-width='3' stroke-dasharray='4 2' />
+    <div class="file-inspect-display" id="inspect-display">
+      <div id="inspect-art" style="width: 220px; height: 220px;">
+        <svg viewBox="0 0 220 220" style="width:100%; height:100%; background:#050505;">
+          <path d="M 10 20 L 210 200 M 210 20 L 10 200" stroke="#330000" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <path d="M 20 180 Q 110 210 200 180" stroke="#e00" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+          <path d="M 50 40 L 170 40 L 170 180 L 50 180 Z" fill="#0f0203" stroke="#e00" stroke-width="1.5"/>
+          <ellipse cx="110" cy="75" rx="42" ry="38" fill="#fff" stroke="#111" stroke-width="3.5"/>
+          <circle cx="95" cy="68" r="5" fill="#111"/>
+          <circle cx="125" cy="68" r="5" fill="#111"/>
+          <circle cx="97" cy="66" r="1.5" fill="#fff"/>
+          <circle cx="127" cy="66" r="1.5" fill="#fff"/>
+          <path d="M 78 82 Q 110 115 142 82 Z" fill="#fff" stroke="#111" stroke-width="3"/>
+          <path d="M 78 82 L 142 82 M 86 82 L 89 97 M 98 82 L 101 102 M 110 82 L 110 104 M 122 82 L 120 101 M 134 82 L 131 95" stroke="#111" stroke-width="2"/>
+          <rect x="82" y="115" width="56" height="50" rx="4" fill="#fff" stroke="#111" stroke-width="3"/>
+          <line x1="86" y1="119" x2="134" y2="161" stroke="#e00" stroke-width="4"/>
+          <line x1="134" y1="119" x2="86" y2="161" stroke="#e00" stroke-width="4"/>
+          <path d="M 82 125 C 60 135 45 150 35 170" fill="none" stroke="#fff" stroke-width="4.5"/>
+          <path d="M 138 125 C 160 135 175 150 185 170" fill="none" stroke="#fff" stroke-width="4.5"/>
+          <path d="M 35 170 L 25 185 M 35 170 L 35 190 M 35 170 L 45 185" stroke="#e00" stroke-width="2.5"/>
+          <path d="M 185 170 L 175 185 M 185 170 L 185 190 M 185 170 L 195 185" stroke="#e00" stroke-width="2.5"/>
+          <text x="110" y="28" text-anchor="middle" fill="#e00" font-family="Courier New" font-size="11" font-weight="bold">FATAL ERROR</text>
+          <text x="110" y="208" text-anchor="middle" fill="#fff" font-family="Courier New" font-size="10">0067 · POWER OUTAGE</text>
+          <ellipse cx="110" cy="140" rx="6" ry="4" fill="none" stroke="#e00" stroke-width="1.5"/>
+          <circle cx="110" cy="140" r="1.5" fill="#e00"/>
         </svg>
       </div>
-      <div id='inspect-info' style='font-size: 0.85rem; line-height: 1.4;'>
-        <div style='color: #e00; font-weight: bold; font-size: 1rem;'>Smiley.wires · ID 0067</div>
+      <div id="inspect-info" style="font-size: 0.85rem; line-height: 1.4;">
+        <div style="color: #e00; font-weight: bold; font-size: 1rem;">Smiley.wires · ID 0067</div>
         <div>TYPE: Virtual · ROLE: Healer (Debuffer) · STATUS: Power Outage</div>
-        <div style='margin-top: 0.5rem; color: #ccc;'>"Patches allies over time while hacking the strongest enemy, then drops a zone that weakens the line and heals the party."</div>
-        <div style='margin-top: 0.5rem; border-top: 1px solid #333; padding-top: 0.4rem; color: #e00;'>PATCH LOG: Load (max 5) active. Static Leak routing operational.</div>
+        <div style="margin-top: 0.5rem; color: #ccc;">"Patches allies over time while hacking the strongest enemy, then drops a zone that weakens the line and heals the party."</div>
+        <div style="margin-top: 0.5rem; border-top: 1px solid #333; padding-top: 0.4rem; color: #e00;">PATCH LOG: Load (max 5) active. Static Leak routing operational.</div>
       </div>
     </div>
   </div>
 
-  <h3 style='margin: 0; color: #e00;'>[ EXHIBIT HALLS & FREEHAND GALLERIES ]</h3>
+  <h3 style="margin: 0; color: #e00;">[ EXHIBIT HALLS &amp; FREEHAND GALLERIES ]</h3>
 
-  <div class='exhibit-grid'>
-    <div class='exhibit-card'>
-      <div class='card-preview'>
-        <svg viewBox='0 0 300 160' style='width:100%; height:100%;'>
-          <rect x='0' y='0' width='300' height='160' fill='#fdfbf7' />
-          <path d='M 150,20 C 100,20 90,70 90,100 C 90,140 120,150 150,150 C 180,150 210,140 210,100 C 210,70 200,20 150,20 Z' fill='#fff' stroke='#111' stroke-width='3' />
-          <path d='M 100,40 L 200,140 M 200,40 L 100,140' stroke='#e00' stroke-width='2' />
-          <circle cx='130' cy='80' r='12' fill='#111' />
-          <circle cx='170' cy='80' r='12' fill='#111' />
-          <path d='M 110,115 Q 150,145 190,115 Z' fill='#111' />
-          <path d='M 0,130 L 300,130 L 300,160 L 0,160 Z' fill='#111' opacity='0.15' />
+  <div class="exhibit-grid">
+    <div class="exhibit-card">
+      <div class="card-preview">
+        <svg viewBox="0 0 300 160" style="width:100%; height:100%;">
+          <rect x="0" y="0" width="300" height="160" fill="#050505" />
+          <path d="M 150,130 L 130,50 L 170,50 Z" fill="#181818" stroke="#e00" stroke-width="2" />
+          <circle cx="150" cy="45" r="12" fill="#e00" />
+          <path d="M 150,45 L 30,15 M 150,45 L 270,140" stroke="#e00" stroke-width="2" stroke-dasharray="4 2" />
+          <path d="M 0,130 Q 150,110 300,130" stroke="#fff" stroke-width="2" fill="none" />
         </svg>
       </div>
       <div>
-        <span class='tag'>HALL 01</span>
-        <h4 style='margin: 0.4rem 0; color: #e00;'>Art Study Gallery</h4>
-        <p style='font-size: 0.85rem; margin: 0;'>Visceral SVG artworks: fractured ribcages in barbed wire and expanding glitch mask portraits.</p>
+        <span class="tag">FEATURED PIECE</span>
+        <h4 style="margin: 0.4rem 0; color: #e00;">The Dead Media Lighthouse</h4>
+        <p style="font-size: 0.85rem; margin: 0;">Full scene illustration: a copper lighthouse rising from an ink sea under a crimson storm guarding lost save files.</p>
       </div>
-      <a class='door' href='art-study-gallery.html'>enter hall 01 →</a>
+      <a class="door" href="art-dead-media-lighthouse.html">view illustration →</a>
     </div>
 
-    <div class='exhibit-card'>
-      <div class='card-preview'>
-        <svg viewBox='0 0 300 160' style='width:100%; height:100%;'>
-          <rect x='0' y='0' width='300' height='160' fill='#0a0a0a' />
-          <polygon points='0,0 110,50 110,110 0,160' fill='#161616' stroke='#e00' stroke-width='1.5' />
-          <polygon points='300,0 190,50 190,110 300,160' fill='#161616' stroke='#e00' stroke-width='1.5' />
-          <rect x='110' y='50' width='80' height='60' fill='#000' stroke='#fff' stroke-width='2' />
-          <ellipse cx='150' cy='135' rx='70' ry='15' fill='#e00' opacity='0.4' />
-          <path d='M 0,20 Q 150,80 300,30 M 0,140 Q 150,90 300,150' stroke='#e00' stroke-width='2' fill='none' />
-          <path d='M 50,0 Q 110,100 150,160 M 250,0 Q 190,100 150,160' stroke='#fff' stroke-width='1.5' fill='none' />
+    <div class="exhibit-card">
+      <div class="card-preview">
+        <svg viewBox="0 0 300 160" style="width:100%; height:100%;">
+          <rect x="0" y="0" width="300" height="160" fill="#fdfbf7" />
+          <path d="M 150,20 C 100,20 90,70 90,100 C 90,140 120,150 150,150 C 180,150 210,140 210,100 C 210,70 200,20 150,20 Z" fill="#fff" stroke="#111" stroke-width="3" />
+          <path d="M 100,40 L 200,140 M 200,40 L 100,140" stroke="#e00" stroke-width="2" />
+          <circle cx="130" cy="80" r="12" fill="#111" />
+          <circle cx="170" cy="80" r="12" fill="#111" />
+          <path d="M 110,115 Q 150,145 190,115 Z" fill="#111" />
         </svg>
       </div>
       <div>
-        <span class='tag'>HALL 02</span>
-        <h4 style='margin: 0.4rem 0; color: #e00;'>Virtual Entity Sandbox</h4>
-        <p style='font-size: 0.85rem; margin: 0;'>Dark wire-tangled compilation chamber for Virtual type entity blueprints and load tests.</p>
+        <span class="tag">HALL 01</span>
+        <h4 style="margin: 0.4rem 0; color: #e00;">Art Study Gallery</h4>
+        <p style="font-size: 0.85rem; margin: 0;">Visceral SVG artworks: fractured ribcages in barbed wire and expanding glitch mask portraits.</p>
       </div>
-      <a class='door' href='entity-sandbox.html'>enter hall 02 →</a>
+      <a class="door" href="art-study-gallery.html">enter hall 01 →</a>
     </div>
 
-    <div class='exhibit-card'>
-      <div class='card-preview'>
-        <svg viewBox='0 0 300 160' style='width:100%; height:100%;'>
-          <rect x='0' y='0' width='300' height='160' fill='#fff' />
-          <path d='M 0,40 L 300,40 M 0,80 L 300,80 M 0,120 L 300,120' stroke='#ddd' stroke-width='1' />
-          <path d='M 10,80 Q 40,20 70,80 T 130,80 T 190,80 T 250,80 T 290,80' fill='none' stroke='#111' stroke-width='3' />
-          <path d='M 10,80 Q 40,120 70,80 T 130,80 T 190,80 T 250,80 T 290,80' fill='none' stroke='#e00' stroke-width='2' stroke-dasharray='4 2' />
-          <circle cx='130' cy='80' r='18' fill='none' stroke='#111' stroke-width='3' />
-          <line x1='130' y1='80' x2='142' y2='70' stroke='#e00' stroke-width='3' />
+    <div class="exhibit-card">
+      <div class="card-preview">
+        <svg viewBox="0 0 300 160" style="width:100%; height:100%;">
+          <rect x="0" y="0" width="300" height="160" fill="#0a0a0a" />
+          <polygon points="0,0 110,50 110,110 0,160" fill="#161616" stroke="#e00" stroke-width="1.5" />
+          <polygon points="300,0 190,50 190,110 300,160" fill="#161616" stroke="#e00" stroke-width="1.5" />
+          <rect x="110" y="50" width="80" height="60" fill="#000" stroke="#fff" stroke-width="2" />
         </svg>
       </div>
       <div>
-        <span class='tag'>HALL 03</span>
-        <h4 style='margin: 0.4rem 0; color: #e00;'>Signal & Ink Workshop</h4>
-        <p style='font-size: 0.85rem; margin: 0;'>Web Audio oscillator synthesis, audio frequency visualizers, and interactive sketchpads.</p>
+        <span class="tag">HALL 02</span>
+        <h4 style="margin: 0.4rem 0; color: #e00;">Virtual Entity Sandbox</h4>
+        <p style="font-size: 0.85rem; margin: 0;">Dark wire-tangled compilation chamber for Virtual type entity blueprints and load tests.</p>
       </div>
-      <a class='door' href='creative-lab.html'>enter hall 03 →</a>
+      <a class="door" href="entity-sandbox.html">enter hall 02 →</a>
     </div>
 
-    <div class='exhibit-card'>
-      <div class='card-preview'>
-        <svg viewBox='0 0 300 160' style='width:100%; height:100%;'>
-          <rect x='0' y='0' width='300' height='160' fill='#07142f' />
-          <rect x='30' y='20' width='240' height='120' fill='#0a0a0a' stroke='#e00' stroke-width='3' />
-          <circle cx='150' cy='70' r='25' fill='#222' stroke='#e00' stroke-width='2' />
-          <path d='M 110,130 C 120,95 180,95 190,130 Z' fill='#222' stroke='#e00' stroke-width='2' />
-          <path d='M 40,30 L 110,80 L 150,70 M 110,80 L 80,130' stroke='#fff' stroke-width='2' fill='none' />
-          <text x='150' y='135' text-anchor='middle' fill='#e00' font-size='10' font-family='Courier New'>SUBJECT SILHOUETTE // LOGGED</text>
+    <div class="exhibit-card">
+      <div class="card-preview">
+        <svg viewBox="0 0 300 160" style="width:100%; height:100%;">
+          <rect x="0" y="0" width="300" height="160" fill="#fff" />
+          <path d="M 10,80 Q 40,20 70,80 T 130,80 T 190,80 T 250,80 T 290,80" fill="none" stroke="#111" stroke-width="3" />
+          <path d="M 10,80 Q 40,120 70,80 T 130,80 T 190,80 T 250,80 T 290,80" fill="none" stroke="#e00" stroke-width="2" stroke-dasharray="4 2" />
         </svg>
       </div>
       <div>
-        <span class='tag'>HALL 04</span>
-        <h4 style='margin: 0.4rem 0; color: #e00;'>Telemetry Vault</h4>
-        <p style='font-size: 0.85rem; margin: 0;'>Live telemetry feeds, cracked monitor displays, and subject archive data logs.</p>
+        <span class="tag">HALL 03</span>
+        <h4 style="margin: 0.4rem 0; color: #e00;">Signal &amp; Ink Workshop</h4>
+        <p style="font-size: 0.85rem; margin: 0;">Web Audio oscillator synthesis, audio frequency visualizers, and interactive sketchpads.</p>
       </div>
-      <a class='door' href='telemetry-vault.html'>enter hall 04 →</a>
+      <a class="door" href="creative-lab.html">enter hall 03 →</a>
+    </div>
+
+    <div class="exhibit-card">
+      <div class="card-preview">
+        <svg viewBox="0 0 300 160" style="width:100%; height:100%;">
+          <rect x="0" y="0" width="300" height="160" fill="#07142f" />
+          <rect x="30" y="20" width="240" height="120" fill="#0a0a0a" stroke="#e00" stroke-width="3" />
+          <circle cx="150" cy="70" r="25" fill="#222" stroke="#e00" stroke-width="2" />
+        </svg>
+      </div>
+      <div>
+        <span class="tag">HALL 04</span>
+        <h4 style="margin: 0.4rem 0; color: #e00;">Telemetry Vault</h4>
+        <p style="font-size: 0.85rem; margin: 0;">Live telemetry feeds, cracked monitor displays, and subject archive data logs.</p>
+      </div>
+      <a class="door" href="telemetry-vault.html">enter hall 04 →</a>
     </div>
   </div>
 
@@ -174,57 +191,36 @@
         meta: 'TYPE: Virtual · ROLE: Healer (Debuffer) · STATUS: Power Outage',
         desc: '"Patches allies over time while hacking the strongest enemy, then drops a zone that weakens the line and heals the party."',
         patch: 'PATCH LOG: Load (max 5) active. Static Leak routing operational.',
-        art: `<svg viewBox="0 0 160 160" style="width:100%; height:100%;">
-          <circle cx="80" cy="80" r="65" fill="#fff" stroke="#111" stroke-width="4" />
-          <circle cx="60" cy="65" r="7" fill="#111" />
-          <circle cx="100" cy="65" r="7" fill="#111" />
-          <path d="M 40,95 Q 80,140 120,95 Z" fill="#fff" stroke="#111" stroke-width="4" />
-          <path d="M 40,95 L 120,95 M 55,95 L 60,112 M 70,95 L 73,118 M 85,95 L 87,118 M 100,95 L 98,112" stroke="#111" stroke-width="2" />
-          <path d="M 10,80 Q 50,20 150,80" fill="none" stroke="#e00" stroke-width="3" stroke-dasharray="4 2" />
-        </svg>`
+        art: `<svg viewBox="0 0 220 220" style="width:100%; height:100%; background:#050505;"><path d="M 10 20 L 210 200 M 210 20 L 10 200" stroke="#330000" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M 20 180 Q 110 210 200 180" stroke="#e00" stroke-width="2" fill="none" stroke-dasharray="3 3"/><path d="M 50 40 L 170 40 L 170 180 L 50 180 Z" fill="#0f0203" stroke="#e00" stroke-width="1.5"/><ellipse cx="110" cy="75" rx="42" ry="38" fill="#fff" stroke="#111" stroke-width="3.5"/><circle cx="95" cy="68" r="5" fill="#111"/><circle cx="125" cy="68" r="5" fill="#111"/><circle cx="97" cy="66" r="1.5" fill="#fff"/><circle cx="127" cy="66" r="1.5" fill="#fff"/><path d="M 78 82 Q 110 115 142 82 Z" fill="#fff" stroke="#111" stroke-width="3"/><path d="M 78 82 L 142 82 M 86 82 L 89 97 M 98 82 L 101 102 M 110 82 L 110 104 M 122 82 L 120 101 M 134 82 L 131 95" stroke="#111" stroke-width="2"/><rect x="82" y="115" width="56" height="50" rx="4" fill="#fff" stroke="#111" stroke-width="3"/><line x1="86" y1="119" x2="134" y2="161" stroke="#e00" stroke-width="4"/><line x1="134" y1="119" x2="86" y2="161" stroke="#e00" stroke-width="4"/><path d="M 82 125 C 60 135 45 150 35 170" fill="none" stroke="#fff" stroke-width="4.5"/><path d="M 138 125 C 160 135 175 150 185 170" fill="none" stroke="#fff" stroke-width="4.5"/><path d="M 35 170 L 25 185 M 35 170 L 35 190 M 35 170 L 45 185" stroke="#e00" stroke-width="2.5"/><path d="M 185 170 L 175 185 M 185 170 L 185 190 M 185 170 L 195 185" stroke="#e00" stroke-width="2.5"/><text x="110" y="28" text-anchor="middle" fill="#e00" font-family="Courier New" font-size="11" font-weight="bold">FATAL ERROR</text><text x="110" y="208" text-anchor="middle" fill="#fff" font-family="Courier New" font-size="10">0067 · POWER OUTAGE</text><ellipse cx="110" cy="140" rx="6" ry="4" fill="none" stroke="#e00" stroke-width="1.5"/><circle cx="110" cy="140" r="1.5" fill="#e00"/></svg>`
       },
       '0050': {
         name: 'Glitch · ID 0050',
         meta: 'TYPE: Virtual · ROLE: Tank · TITLE: Digital Death',
-        desc: '"Grows every time he is provoked, storing damage for Digital Death. Chaos factor maxes at 5."',
-        patch: 'TELEMETRY: Height +120%. Defence hardening active. Chaos Pulse ready.',
-        art: `<svg viewBox="0 0 160 160" style="width:100%; height:100%;">
-          <rect x="20" y="20" width="120" height="120" fill="#111" stroke="#e00" stroke-width="4" />
-          <circle cx="80" cy="70" r="35" fill="#e00" />
-          <circle cx="80" cy="70" r="12" fill="#fff" />
-          <circle cx="80" cy="70" r="5" fill="#111" />
-          <path d="M 30,120 L 130,120 M 40,130 L 120,130 M 50,140 L 110,140" stroke="#fff" stroke-width="3" />
-        </svg>`
+        desc: '"Digital Death tank build. Prevents entity collapse by holding hostile threads in wire quarantine."',
+        patch: 'PATCH LOG: Virtual Tank Protocol active. Integrated into Hall 02 sandbox.',
+        art: `<svg viewBox="0 0 220 220" style="width:100%; height:100%; background:#050505;"><rect x="30" y="30" width="160" height="160" fill="#111" stroke="#e00" stroke-width="4" /><line x1="30" y1="30" x2="190" y2="190" stroke="#e00" stroke-width="3" stroke-dasharray="4 4" /><line x1="190" y1="30" x2="30" y2="190" stroke="#e00" stroke-width="3" stroke-dasharray="4 4" /><rect x="70" y="70" width="80" height="80" fill="#000" stroke="#fff" stroke-width="3" /><text x="110" y="115" text-anchor="middle" fill="#e00" font-family="Courier New" font-size="18" font-weight="bold">[0050]</text><text x="110" y="208" text-anchor="middle" fill="#e00" font-family="Courier New" font-size="10">DIGITAL DEATH</text></svg>`
       },
       '0134': {
         name: 'Copyright · ID 0134',
         meta: 'TYPE: Virtual · ROLE: Healer · TITLE: All Rights Reserved',
-        desc: '"Whatever the enemy gets, it gets a copy. Whatever the enemy deals, it takes a cut."',
-        patch: 'NOTICE: Claim active. Duplicate panda/girl nodes responding.',
-        art: `<svg viewBox="0 0 160 160" style="width:100%; height:100%;">
-          <ellipse cx="80" cy="90" rx="50" ry="55" fill="#888" stroke="#111" stroke-width="4" />
-          <circle cx="60" cy="70" r="12" fill="#fff" stroke="#111" stroke-width="3" />
-          <circle cx="100" cy="70" r="12" fill="#fff" stroke="#111" stroke-width="3" />
-          <circle cx="60" cy="70" r="4" fill="#111" />
-          <circle cx="100" cy="70" r="4" fill="#111" />
-          <path d="M 55,100 H 105 V 115 H 55 Z" fill="#fff" stroke="#111" stroke-width="2" />
-          <path d="M 65,100 V 115 M 75,100 V 115 M 85,100 V 115 M 95,100 V 115" stroke="#111" stroke-width="1.5" />
-        </svg>`
+        desc: '"All Rights Reserved debuffer healer. Locks enemy ability execution with legal patch locks."',
+        patch: 'PATCH LOG: Licensing restrictions applied. Wire protocol locked.',
+        art: `<svg viewBox="0 0 220 220" style="width:100%; height:100%; background:#050505;"><circle cx="110" cy="105" r="70" fill="#fff" stroke="#111" stroke-width="4" /><text x="110" y="132" text-anchor="middle" fill="#111" font-family="Courier New" font-size="85" font-weight="bold">C</text><circle cx="110" cy="105" r="55" fill="none" stroke="#e00" stroke-width="4" stroke-dasharray="8 4" /><text x="110" y="208" text-anchor="middle" fill="#fff" font-family="Courier New" font-size="10">ALL RIGHTS RESERVED</text></svg>`
       }
     };
-    function inspect(id, ev) {
+    function inspect(id, evt) {
       document.querySelectorAll('.subject-btn').forEach(b => b.classList.remove('active'));
-      if (ev && ev.target) ev.target.classList.add('active');
+      if(evt) evt.target.classList.add('active');
       const item = data[id];
+      if(!item) return;
       document.getElementById('inspect-art').innerHTML = item.art;
       document.getElementById('inspect-info').innerHTML = `
-        <div style="color: #e00; font-weight: bold; font-size: 1rem;">${item.name}</div>
+        <div style='color: #e00; font-weight: bold; font-size: 1rem;'>${item.name}</div>
         <div>${item.meta}</div>
-        <div style="margin-top: 0.5rem; color: #ccc;">${item.desc}</div>
-        <div style="margin-top: 0.5rem; border-top: 1px solid #333; padding-top: 0.4rem; color: #e00;">${item.patch}</div>
+        <div style='margin-top: 0.5rem; color: #ccc;'>${item.desc}</div>
+        <div style='margin-top: 0.5rem; border-top: 1px solid #333; padding-top: 0.4rem; color: #e00;'>${item.patch}</div>
       `;
     }
   </script>
-  <script src='../kit/parts.js'></script>
 </body>
 </html>

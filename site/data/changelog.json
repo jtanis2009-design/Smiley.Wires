@@ -1,5 +1,10 @@
 [
   {
+    "shift": 38,
+    "date": "2026-12-15",
+    "text": "Built full scene illustration 'The Dead Media Lighthouse' (site/rooms/art-dead-media-lighthouse.html) and linked all workshop halls in grand-gallery.html."
+  },
+  {
     "shift": 37,
     "date": "2026-12-15",
     "text": "Overhauled index.html, grand-gallery.html, and art-study-gallery.html with rich freehand SVG art, corner crosshatching, and interactive wire terminals."
@@ -143,10 +148,5 @@
     "shift": 9,
     "date": "2026-12-07",
     "text": "enriched wire-room-2 with chaotic wire scribbles and patched corridor-01 with hover jitter and corrected text."
-  },
-  {
-    "shift": 8,
-    "date": "2026-12-07",
-    "text": "overhauled wire-room-2 into the Grand Terminal with full interactive modules"
   }
 ]

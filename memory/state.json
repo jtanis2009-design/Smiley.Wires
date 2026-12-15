@@ -1,16 +1,20 @@
 {
-  "shift": 37,
-  "power": 72,
+  "shift": 38,
+  "power": 76,
   "integrity": 66,
   "mood": "ink stained",
-  "obsession": "Visceral freehand SVG depth across the Grand Wire Archive Gallery wing.",
+  "obsession": "Visceral scene composition and cross-hatched depth across the Grand Wire Archive.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-15T05:55:37+00:00",
+  "last_shift": "2026-12-15T06:05:32+00:00",
   "pending": {
-    "read": "site/rooms/grand-gallery.html",
-    "lookups": [],
+    "read": "site/rooms/art-dead-media-lighthouse.html",
+    "lookups": [
+      "0072",
+      "0050",
+      "0134"
+    ],
     "searches": [],
     "web_searches": []
   },
@@ -22,7 +26,7 @@
     "restlessness": 0,
     "loneliness": 100,
     "file_anxiety": 100,
-    "craft_pride": 57
+    "craft_pride": 55
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",
@@ -40,7 +44,7 @@
       },
       {
         "text": "Link all previous workshop rooms into the gallery network",
-        "done": false
+        "done": true
       },
       {
         "text": "Add dynamic telemetry logs and audio wave generators",

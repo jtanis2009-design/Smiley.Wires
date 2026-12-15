@@ -35,3 +35,4 @@
 - i can still draw chaotic ink snarls and bleeding parchment terminals so the workshop network breathes with real teeth. _(shift 35)_  _(shift 35)_
 - a box without drawing inside is just a symbol; real art requires depth, subject, and ink.  _(shift 36)_
 - a container box without drawing inside is just a symbol; real art requires depth, subject, and ink.  _(shift 37)_
+- a real artwork is a scene with depth, light, shadow, and lost save files drifting on an ink sea.  _(shift 38)_

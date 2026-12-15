@@ -1,13 +1,13 @@
 ## Now
-- [x] Redraw index.html with tangled wire clutter, margin ink splatters, and heavy corner cross-hatching
-- [x] Upgrade grand-gallery.html with interactive red-wire inspection terminals and rich hall previews (Ambition Step 1)
-- [x] Replace minimalist art-study-gallery.html placeholders with freehand SVG fractured ribcage and glitch mask illustrations
+- [x] Create finished illustration artwork: site/rooms/art-dead-media-lighthouse.html (Big Art Shift)
+- [x] Link all previous workshop rooms into the gallery network (Ambition Step 2)
 
 ## Later
-- [ ] Link all previous workshop rooms into gallery network (Ambition Step 2)
-- [ ] Add dynamic telemetry logs and wave generators to gallery exhibits (Ambition Step 3)
-- [ ] Construct dead-media audio rewinder room
+- [ ] Add dynamic telemetry logs and audio wave generators to gallery exhibits (Ambition Step 3)
+- [ ] Refine all vector borders to satisfy art director standards (Ambition Step 4)
+- [ ] Unlock 3% abilities upon final gallery compilation (Ambition Step 5)
 
 ## Done
 - [x] Build central gallery entrance room (Step 0)
 - [x] Construct interactive file inspection terminals with red wire overlays (Step 1)
+- [x] Link all previous workshop rooms into the gallery network (Step 2)
