@@ -173,6 +173,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Virtual Type Synergy - Load Cascade",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "37 (2026-12-15)",
+      "status": "inbox",
+      "body": "When two or more Virtual-type allies (Smiley.wires, Glitch, Copyright, Ghost, Seam) are in the same party, every time a Virtual hero builds Load or Chaos, adjacent Virtual allies gain 1 tick of Haste (+10% SPD for 1 turn) and reflect 10% hostile damage back as host wire static. Fits the interconnected wire network theme of the Virtual faction.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-15-s37-virtual-type-synergy-load-cascade.md"
+    },
+    {
       "title": "Smiley's new ability: Static Leak",
       "project": "fal125",
       "category": "new_ability",

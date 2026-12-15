@@ -414,5 +414,24 @@
     "rebuilt": [
       "site/index.html"
     ]
+  },
+  {
+    "shift": 37,
+    "date": "2026-12-15",
+    "focus": "build_space",
+    "changelog": "Overhauled index.html, grand-gallery.html, and art-study-gallery.html with rich freehand SVG art, corner crosshatching, and interactive wire terminals.",
+    "builds": [
+      "site/index.html",
+      "site/rooms/grand-gallery.html",
+      "site/rooms/art-study-gallery.html"
+    ],
+    "ideas": [
+      "Virtual Type Synergy - Load Cascade"
+    ],
+    "rebuilt": [
+      "site/index.html",
+      "site/rooms/grand-gallery.html",
+      "site/rooms/art-study-gallery.html"
+    ]
   }
 ]

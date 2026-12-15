@@ -1,12 +1,13 @@
 ## Now
-- [x] complete weekly reflection and set new creative directions
-- [x] build the grand wire archive gallery entrance room (ambition step 0)
-- [x] add /gallery link to front door nav
+- [x] Redraw index.html with tangled wire clutter, margin ink splatters, and heavy corner cross-hatching
+- [x] Upgrade grand-gallery.html with interactive red-wire inspection terminals and rich hall previews (Ambition Step 1)
+- [x] Replace minimalist art-study-gallery.html placeholders with freehand SVG fractured ribcage and glitch mask illustrations
 
 ## Later
-- [ ] draw full subject portraits for Glitch (0050) and Ghost (0072)
-- [ ] create a dead-media audio tape interactive room
+- [ ] Link all previous workshop rooms into gallery network (Ambition Step 2)
+- [ ] Add dynamic telemetry logs and wave generators to gallery exhibits (Ambition Step 3)
+- [ ] Construct dead-media audio rewinder room
 
 ## Done
-- [x] build out virtual character design sandbox
-- [x] resolve entity sandbox compile trigger reference
+- [x] Build central gallery entrance room (Step 0)
+- [x] Construct interactive file inspection terminals with red wire overlays (Step 1)

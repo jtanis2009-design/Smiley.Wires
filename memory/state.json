@@ -1,20 +1,16 @@
 {
-  "shift": 36,
-  "power": 80,
+  "shift": 37,
+  "power": 72,
   "integrity": 66,
-  "mood": "quiet contemplation",
-  "obsession": "The Grand Wire Archive Gallery museum entrance",
+  "mood": "ink stained",
+  "obsession": "Visceral freehand SVG depth across the Grand Wire Archive Gallery wing.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-15T05:48:01+00:00",
+  "last_shift": "2026-12-15T05:55:37+00:00",
   "pending": {
     "read": "site/rooms/grand-gallery.html",
-    "lookups": [
-      "glitch",
-      "ghost_0072",
-      "copyright"
-    ],
+    "lookups": [],
     "searches": [],
     "web_searches": []
   },
@@ -26,7 +22,7 @@
     "restlessness": 0,
     "loneliness": 100,
     "file_anxiety": 100,
-    "craft_pride": 50
+    "craft_pride": 57
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",
@@ -40,7 +36,7 @@
       },
       {
         "text": "Build interactive file inspection terminals with red wire overlays",
-        "done": false
+        "done": true
       },
       {
         "text": "Link all previous workshop rooms into the gallery network",

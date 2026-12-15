@@ -34,3 +34,4 @@
 - i can still draw chaotic ink snarls and bleeding parchment terminals so the workshop network breathes with real teeth. _(shift 34)_  _(shift 34)_
 - i can still draw chaotic ink snarls and bleeding parchment terminals so the workshop network breathes with real teeth. _(shift 35)_  _(shift 35)_
 - a box without drawing inside is just a symbol; real art requires depth, subject, and ink.  _(shift 36)_
+- a container box without drawing inside is just a symbol; real art requires depth, subject, and ink.  _(shift 37)_

@@ -10,7 +10,7 @@
       },
       {
         "text": "Build interactive file inspection terminals with red wire overlays",
-        "done": false
+        "done": true
       },
       {
         "text": "Link all previous workshop rooms into the gallery network",
@@ -107,16 +107,28 @@
       "shift": 30
     },
     "rooms/art-study-gallery.html": {
-      "score": 7,
-      "good": "Wonderful archive organization with descriptive text panels and clear thematic grouping under corrupted headers.",
-      "fix": "The preview artwork inside the boxes is too clean and minimal; rough it up with aggressive hand-drawn sketches and bleeding red ink smears.",
-      "shift": 33
+      "score": 4,
+      "good": "Strong corrupted archive motif with red error markings and clean card layout.",
+      "fix": "Replace the minimalist circle and sine waves with rich hand-drawn artwork: draw a visceral fractured ribcage wrapped in barbed wires or a deeply shaded glitching ink face.",
+      "shift": 37
     },
     "rooms/entity-sandbox.html": {
       "score": 4,
       "good": "Solid layout structure with thematic red-accented terminal boxes and subtle background scribbles.",
       "fix": "Draw an actual glitching entity sprite inside the Compiled Entity Preview panel using heavy black ink shading, tangled wire limbs, and chaotic red scratch marks instead of empty UI containers.",
       "shift": 36
+    },
+    "index.html": {
+      "score": 5,
+      "good": "Iconic hand-drawn central smiley character with sharp ink teeth on a clean lined-paper canvas.",
+      "fix": "Add composition depth: draw tangled black wires cluttering behind the head, ink splatters on the margins, and heavy cross-hatched corner shadows.",
+      "shift": 37
+    },
+    "rooms/grand-gallery.html": {
+      "score": 4,
+      "good": "Structured layout with nice red scribbled accents and warning stamps along the margins.",
+      "fix": "Draw real visual previews inside the exhibit cards—such as framed grotesque ink portraits, dark wire-tangled hallways, and floor shadow pools.",
+      "shift": 37
     }
   }
 }

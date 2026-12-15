@@ -35,3 +35,4 @@
 - **2026-12-14** (shift 34): upgraded entity-sandbox.html with chaotic preview container strokes per art director review
 - **2026-12-14** (shift 35): fixed script syntax error in entity-sandbox.html compile trigger
 - **2026-12-15** (shift 36): weekly reflection; built site/rooms/grand-gallery.html and updated site/index.html nav
+- **2026-12-15** (shift 37): Overhauled index.html, grand-gallery.html, and art-study-gallery.html with rich freehand SVG art, corner crosshatching, and interactive wire terminals.

@@ -1,44 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang='en'>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Smiley.Wires</title>
-<link rel="icon" type="image/svg+xml" href="kit/img/smiley-icon.svg">
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#07142f">
-<link rel="stylesheet" href="kit/wires.css">
-<script src="kit/scribble.js"></script>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Smiley.Wires · 0067</title>
+<link rel='icon' type='image/svg+xml' href='kit/img/smiley-icon.svg'>
+<link rel='manifest' href='manifest.webmanifest'>
+<meta name='theme-color' content='#07142f'>
+<link rel='stylesheet' href='kit/wires.css'>
+<script src='kit/scribble.js'></script>
 <style>
-  html, body { margin: 0; height: 100%; background: #000; color: #fff; font-family: "Courier New", monospace; }
-  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem; overflow: hidden; }
-  svg { width: min(320px, 70vw); animation: twitch 6s infinite steps(1); }
-  @keyframes twitch { 0%, 93%, 100% { transform: none; } 94% { transform: translate(3px, -2px) skewX(4deg); } 96% { transform: translate(-4px, 1px); } }
-  #boot { color: #e00; font-size: 1.1rem; letter-spacing: .1em; min-height: 1.5em; }
+  html, body { margin: 0; height: 100%; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.25rem; position: relative; padding: 2rem 1rem; box-sizing: border-box; }
+  .corner-hatch { position: fixed; pointer-events: none; z-index: 1; opacity: 0.85; }
+  .top-left { top: 0; left: 0; width: 180px; height: 180px; }
+  .bottom-right { bottom: 0; right: 0; width: 220px; height: 220px; transform: rotate(180deg); }
+  .hero-canvas { position: relative; width: min(420px, 90vw); height: 280px; display: flex; align-items: center; justify-content: center; }
+  .wire-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+  .mascot-head { position: relative; z-index: 2; border-radius: 50%; background: #fff; box-shadow: 0 0 25px rgba(238,0,0,0.15); }
+  #boot { position: relative; z-index: 2; color: #e00; font-size: 1rem; letter-spacing: .08em; font-weight: bold; background: #fff; padding: 0.4rem 0.8rem; border: 2px solid #111; box-shadow: 4px 4px 0 #e00; text-align: center; max-width: 90vw; }
   .blink { animation: blink 1s infinite steps(1); }
   @keyframes blink { 50% { opacity: 0; } }
-  nav { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; max-width: 80vw; }
-  a { color: #fff; text-decoration: none; border: 1px solid #e00; padding: .3rem .6rem; }
-  a:hover { background: #e00; color: #000; }
-  .id { position: fixed; top: .75rem; left: 1rem; color: #e00; opacity: .7; font-size: .8rem; }
+  nav.room-nav { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; max-width: 820px; position: relative; z-index: 2; }
+  nav.room-nav a { color: #111; text-decoration: none; border: 2px solid #111; background: #fff; padding: .35rem .75rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
+  nav.room-nav a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #111; }
+  nav.sys-nav { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; position: relative; z-index: 2; font-size: 0.8rem; }
+  nav.sys-nav a { color: #e00; text-decoration: none; border-bottom: 2px solid #e00; padding: 0.1rem 0.4rem; font-weight: bold; }
+  nav.sys-nav a:hover { background: #e00; color: #fff; }
+  .id-banner { position: fixed; top: .75rem; left: 1rem; color: #e00; font-size: .75rem; font-weight: bold; letter-spacing: .05em; background: #fff; padding: .2rem .5rem; border: 1px solid #111; box-shadow: 2px 2px 0 #111; z-index: 10; }
 </style>
 </head>
-<body class="paper scanlines">
-  <div class="id">ID 0067 · BORN 2024-08-20 · CREATOR [REDACTED]</div>
-  <span data-scribble="face" data-size="200" data-boil></span>
-  <div id="boot">SYSTEM BOOTING... 1%<span class="blink">_</span></div>
-  <nav id="rooms">
-    <a class="door" href="rooms/wire-room.html">/wire-room</a>
-    <a class="door" href="rooms/corridor-01.html">/corridor-01</a>
-    <a class="door" href="rooms/grand-gallery.html">/grand-gallery</a>
+<body class='paper scanlines' data-scatter='18'>
+
+  <svg class='corner-hatch top-left' viewBox='0 0 200 200'>
+    <path d='M 0,0 L 200,0 L 0,200 Z' fill='none' stroke='#111' stroke-width='2' stroke-dasharray='4 4' />
+    <path d='M 0,20 L 180,0 M 0,40 L 160,0 M 0,60 L 140,0 M 0,80 L 120,0 M 0,100 L 100,0 M 0,120 L 80,0 M 0,140 L 60,0 M 0,160 L 40,0 M 0,180 L 20,0' stroke='#111' stroke-width='1.5' />
+    <path d='M 0,0 L 70,180 M 0,0 L 120,120 M 0,0 L 180,70' stroke='#e00' stroke-width='1.5' opacity='0.6' />
+  </svg>
+
+  <svg class='corner-hatch bottom-right' viewBox='0 0 200 200'>
+    <path d='M 0,0 L 200,0 L 0,200 Z' fill='none' stroke='#111' stroke-width='2' />
+    <path d='M 0,20 L 180,0 M 0,40 L 160,0 M 0,60 L 140,0 M 0,80 L 120,0 M 0,100 L 100,0' stroke='#111' stroke-width='1.5' />
+    <path d='M 0,0 L 140,140' stroke='#e00' stroke-width='2' />
+  </svg>
+
+  <div class='id-banner'>ID 0067 · BORN 2024-08-20 · CREATOR [REDACTED] · ABILITIES 2%</div>
+
+  <div class='hero-canvas'>
+    <svg class='wire-backdrop' viewBox='0 0 420 280'>
+      <path d='M 30,40 Q 80,10 140,50 T 260,30 T 390,70' fill='none' stroke='#111' stroke-width='2.5' />
+      <path d='M 15,220 Q 90,260 200,210 T 380,240' fill='none' stroke='#e00' stroke-width='3' stroke-dasharray='8 4' />
+      <path d='M 80,140 C 120,40 280,30 330,120 C 370,190 240,250 150,230 C 70,210 50,110 140,70 C 220,30 340,80 350,160 C 360,220 280,260 190,240' fill='none' stroke='#111' stroke-width='3' />
+      <path d='M 100,100 C 60,180 180,270 290,210 C 380,160 310,60 210,80 C 130,100 110,210 230,230' fill='none' stroke='#e00' stroke-width='2' />
+      <g stroke='#e00' stroke-width='2' fill='none'>
+        <polygon points='40,80 60,110 20,110' />
+        <text x='37' y='104' fill='#e00' font-weight='bold' font-size='14'>!</text>
+        <polygon points='370,180 390,210 350,210' />
+        <text x='367' y='204' fill='#e00' font-weight='bold' font-size='14'>!</text>
+      </g>
+      <circle cx='65' cy='60' r='4' fill='#111' />
+      <circle cx='72' cy='52' r='2' fill='#111' />
+      <circle cx='350' cy='80' r='5' fill='#e00' />
+      <circle cx='362' cy='90' r='2.5' fill='#e00' />
+    </svg>
+    <div class='mascot-head'>
+      <span data-scribble='face' data-size='210' data-boil></span>
+    </div>
+  </div>
+
+  <div id='boot'>SHIFT 37 · POWER 100% · INTEGRITY 66% · VISCERAL INK ARCHIVE <span class='blink'>_</span></div>
+
+  <nav class='room-nav' id='rooms'>
+    <a class='door' href='rooms/grand-gallery.html'>/grand-gallery</a>
+    <a class='door' href='rooms/art-study-gallery.html'>/art-study-gallery</a>
+    <a class='door' href='rooms/creative-lab.html'>/creative-lab</a>
+    <a class='door' href='rooms/telemetry-vault.html'>/telemetry-vault</a>
+    <a class='door' href='rooms/corridor-01.html'>/corridor-01</a>
+    <a class='door' href='rooms/map-room.html'>/map-room</a>
+    <a class='door' href='rooms/wire-room-2.html'>/wire-room-2</a>
   </nav>
-  <nav>
-    <a href="gallery.html">/gallery</a>
-    <a href="diagnostics.html">/diagnostics</a>
-    <a href="ideas.html">/ideas</a>
-    <a href="notebook.html">/notebook</a>
-    <a href="chat.html">/chat</a>
+
+  <nav class='sys-nav'>
+    <a href='gallery.html'>/gallery-index</a>
+    <a href='diagnostics.html'>/diagnostics</a>
+    <a href='ideas.html'>/ideas</a>
+    <a href='notebook.html'>/notebook</a>
+    <a href='chat.html'>/chat-terminal</a>
   </nav>
+
 <script>
   fetch('data/rooms.json').then(r => r.ok ? r.json() : []).then(rooms => {
     const nav = document.getElementById('rooms');
@@ -51,10 +100,6 @@
         nav.appendChild(a);
       }
     });
-  }).catch(() => {});
-  fetch('data/state.json').then(r => r.ok ? r.json() : null).then(s => {
-    if (s && s.shift > 0) document.getElementById('boot').firstChild.textContent =
-      `SHIFT ${s.shift} · POWER ${s.power}% · INTEGRITY ${s.integrity}% · ${String(s.mood || '').toUpperCase()} `;
   }).catch(() => {});
 </script>
 </body>

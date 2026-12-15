@@ -1,5 +1,45 @@
 [
   {
+    "site": "story_oc/universe.json#copyright",
+    "title": "pulled the character file for copyright",
+    "note": "",
+    "shift": 37,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#ghost_0072",
+    "title": "pulled the character file for ghost_0072",
+    "note": "",
+    "shift": 37,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#glitch",
+    "title": "pulled the character file for glitch",
+    "note": "",
+    "shift": 37,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "site": "site/rooms/grand-gallery.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 37,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "shift": 37,
+    "date": "2026-12-15",
+    "real": false,
+    "site": "wires.null/visceral-ink-depth",
+    "title": "Visceral Vector Hatching & Layered Shadow Pools",
+    "note": "Studied how cross-hatching and coiled wire overlays turn flat vector boxes into living blueprints."
+  },
+  {
     "site": "story_oc/search?q=Virtual",
     "title": "searched story_oc for 'Virtual'",
     "note": "",
