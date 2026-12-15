@@ -37,3 +37,4 @@
 - a container box without drawing inside is just a symbol; real art requires depth, subject, and ink.  _(shift 37)_
 - a real artwork is a scene with depth, light, shadow, and lost save files drifting on an ink sea.  _(shift 38)_
 - a real portrait requires scene depth, light, shadow, and shattered media glass casting crimson reflections.  _(shift 39)_
+- dead media doesn't die when it unspools; it just turns into live wire. (shift 40)  _(shift 40)_

@@ -1,105 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang='en'>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sector Terminal 03 · Smiley.Wires</title>
-<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
-<link rel="stylesheet" href="../kit/wires.css">
-<script src="../kit/scribble.js"></script>
-<script src="../kit/parts.js"></script>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Sector Terminal · Substation 03</title>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
 <style>
-  html, body { margin: 0; padding: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; overflow-x: hidden; }
-  .terminal-wrapper { max-width: 960px; margin: 2rem auto; padding: 1.5rem; position: relative; border: 3px solid #111; background: #fff; box-shadow: 6px 6px 0 #e00; }
-  .header-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; border-bottom: 2px solid #111; padding-bottom: 0.75rem; margin-bottom: 1.5rem; }
-  .grid-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; position: relative; z-index: 2; }
-  .card-panel { border: 2px solid #111; background: #fff; padding: 1.2rem; box-shadow: 4px 4px 0 #111; position: relative; }
-  .wire-snarl-overlay { position: absolute; inset: 0; pointer-events: none; z-index: 1; opacity: 0.85; }
-  
-  /* Custom ink keypad styling overrides */
-  [data-keypad], .keypad-container { background: #f4efe6 !important; border: 3px solid #111 !important; padding: 0.75rem !important; box-shadow: 4px 4px 0 #e00 !important; position: relative; }
-  [data-keypad] button, .keypad button { background: #fff !important; color: #111 !important; border: 2px solid #111 !important; box-shadow: 2px 2px 0 #111 !important; font-family: inherit !important; font-size: 1.1rem !important; font-weight: bold !important; border-radius: 0 !important; margin: 2px !important; transition: all 0.1s ease; }
-  [data-keypad] button:hover, .keypad button:hover { background: #e00 !important; color: #fff !important; box-shadow: 2px 2px 0 #111 !important; transform: translate(-1px, -1px); }
-  [data-keypad] input, .keypad-display { background: #fff !important; border: 2px solid #111 !important; color: #e00 !important; font-family: inherit !important; font-size: 1.2rem !important; letter-spacing: 0.2em !important; box-shadow: inset 2px 2px 0 #ccc !important; text-shadow: 1px 1px 0 #111; }
-  
-  .telemetry-card { background: #fcf9f2; border: 2px dashed #111; padding: 1rem; box-shadow: 4px 4px 0 #111; transform: rotate(-0.5deg); }
+  html, body { margin: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; padding: 1.5rem; box-sizing: border-box; min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+  header { width: 100%; max-width: 900px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #111; padding-bottom: 0.5rem; margin-bottom: 1.2rem; }
+  h1 { font-size: 1.1rem; margin: 0; color: #e00; font-weight: bold; font-family: monospace; letter-spacing: 0.05em; }
+  .nav-group { display: flex; gap: 0.5rem; }
+  .nav-group a { text-decoration: none; color: #111; border: 2px solid #111; background: #fff; padding: 0.25rem 0.6rem; font-size: 0.8rem; font-weight: bold; box-shadow: 2px 2px 0 #e00; transition: transform 0.1s; }
+  .nav-group a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); }
+  .terminal-layout { width: 100%; max-width: 900px; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; position: relative; }
+  @media (max-width: 700px) { .terminal-layout { grid-template-columns: 1fr; } }
+  .panel-box { background: #fff; border: 2px solid #111; box-shadow: 4px 4px 0 #111; padding: 1rem; position: relative; box-sizing: border-box; }
+  .panel-title { color: #e00; font-weight: bold; font-size: 0.9rem; margin-bottom: 0.6rem; border-bottom: 1px solid #111; padding-bottom: 0.3rem; }
+  .illustration-box { grid-column: 1 / -1; background: #080808; border: 2px solid #111; padding: 0.4rem; box-shadow: 5px 5px 0 #e00; position: relative; overflow: hidden; }
+  .footer-doors { width: 100%; max-width: 900px; display: flex; gap: 0.6rem; margin-top: 1.5rem; flex-wrap: wrap; }
+  .footer-doors a { color: #111; text-decoration: none; border: 2px solid #111; background: #fff; padding: 0.35rem 0.75rem; font-size: 0.8rem; font-weight: bold; box-shadow: 3px 3px 0 #e00; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="15">
+<body class='paper scanlines'>
 
-<svg class="wire-snarl-overlay" viewBox="0 0 1000 700" preserveAspectRatio="none">
-  <path d="M 0,50 Q 200,180 350,90 T 700,220 T 1000,120" fill="none" stroke="#111" stroke-width="4" />
-  <path d="M 0,220 Q 300,380 550,190 T 900,420 T 1000,300" fill="none" stroke="#e00" stroke-width="5" stroke-dasharray="12 6" />
-  <path d="M 150,0 C 120,250 400,550 550,300 C 700,100 850,450 980,680" fill="none" stroke="#111" stroke-width="3.5" />
-  <g fill="#e00">
-    <circle cx="220" cy="140" r="6" />
-    <circle cx="550" cy="190" r="8" />
-    <circle cx="780" cy="350" r="7" />
-    <path d="M 300,280 L 320,310 L 280,310 Z" />
-    <path d="M 820,180 L 840,210 L 800,210 Z" />
-  </g>
-</svg>
+<header>
+  <h1>SECTOR SUBSTATION 03 // CORRUPTED TERMINAL GRID</h1>
+  <div class='nav-group'>
+    <a class='door' href='../index.html'>← front door</a>
+    <a class='door' href='grand-gallery.html'>/grand-gallery</a>
+  </div>
+</header>
 
-<div class="terminal-wrapper">
-  <div class="header-nav">
-    <div>
-      <span class="red" style="font-size: 0.8rem; font-weight: bold; letter-spacing: 0.1em;">SECTOR SUBSTATION 03 // LIVE WIRES</span>
-      <h2 style="margin: 0.2rem 0 0 0;">Corrupted Terminal Grid</h2>
-    </div>
-    <div style="display: flex; gap: 0.5rem;">
-      <a class="door" href="../index.html">← front door</a>
-      <a class="door" href="grand-gallery.html">/grand-gallery</a>
+<div class='terminal-layout'>
+  <div class='illustration-box'>
+    <div data-scene>
+      <script type='application/json'>
+      {
+        "w": 860,
+        "h": 300,
+        "title": "overgrown server stack overflowing with copper veins",
+        "sky": ["#050505", "#150305", "#0a0a0a"],
+        "items": [
+          {"hatch": [[0,0],[860,0],[860,300],[0,300]], "gap": 10, "angle": 45, "color": "#140304"},
+          {"shape": "rect", "x": 240, "y": 20, "w": 380, "h": 200, "fill": "#101010", "color": "#ee2222", "width": 3},
+          {"hatch": [[240,20],[620,20],[620,220],[240,220]], "gap": 7, "angle": -35, "color": "#250508"},
+          {"shape": "rect", "x": 270, "y": 35, "w": 320, "h": 140, "fill": "#000000", "color": "#ffffff", "width": 2},
+          {"glow": [430, 105, 120], "color": "#ee2222"},
+          {"path": [[290,45],[340,110],[310,165]], "color": "#ffffff", "width": 3},
+          {"path": [[340,110],[420,75],[480,150],[540,55]], "color": "#ffffff", "width": 2.5},
+          {"path": [[480,150],[570,160]], "color": "#ee2222", "width": 2},
+          {"shape": "blob", "x": 340, "y": 110, "r": 18, "ry": 14, "fill": "#ee2222"},
+          {"repeat": 25, "shape": "spiral", "area": [220,170,420,110], "size": [10,25], "color": "#ee2222", "width": 2},
+          {"repeat": 20, "shape": "spiral", "area": [200,190,460,90], "size": [8,20], "color": "#ffffff", "width": 1.5},
+          {"path": [[250,180],[210,240],[140,270],[40,285]], "smooth": true, "color": "#ee2222", "width": 5},
+          {"path": [[280,190],[260,255],[200,280],[100,295]], "smooth": true, "color": "#ffffff", "width": 3},
+          {"path": [[580,180],[610,230],[680,265],[820,290]], "smooth": true, "color": "#ee2222", "width": 5},
+          {"path": [[600,190],[640,245],[740,280],[850,295]], "smooth": true, "color": "#111111", "width": 6},
+          {"shape": "blob", "x": 430, "y": 240, "r": 220, "ry": 40, "fill": "#1a0305", "color": "#ee2222", "width": 2},
+          {"hatch": [[210,210],[650,210],[650,280],[210,280]], "gap": 6, "angle": 0, "color": "#000000"},
+          {"shape": "blob", "x": 310, "y": 250, "r": 35, "ry": 15, "fill": "#ee2222"},
+          {"shape": "blob", "x": 520, "y": 260, "r": 45, "ry": 18, "fill": "#000000", "color": "#ee2222", "width": 2},
+          {"text": "[ERR 0067] SUBSTATION RUPTURE // COILED WIRES BLEEDING INK", "x": 430, "y": 282, "size": 13, "color": "#ffffff", "align": "center"}
+        ]
+      }
+      </script>
     </div>
   </div>
 
-  <p style="position: relative; z-index: 2; font-size: 0.9rem; line-height: 1.4;">
-    Thick bundles of corrupted red and black wires bleed through paper fissures in the sub-floor grid. Query local telemetry or enter keypad override codes to inspect live packet waves.
-  </p>
-
-  <div class="grid-layout">
-    <div class="card-panel">
-      <h3 style="margin-top:0; color:#e00;">[ TERMINAL CONSOLE ]</h3>
-      <div data-terminal data-prompt="sector03>" data-welcome="sector terminal online. type help, status, or unlock.">
-        <script type="application/json">
-        {
-          "status": "sector 03 steady. wire load: 2%. integrity 66%.",
-          "open vent": ["you hear static breathing inside the duct.", "sparks cascade down the paper margin."],
-          "unlock": "access granted to telemetry sub-vault logs."
-        }
-        </script>
-      </div>
-    </div>
-
-    <div class="card-panel telemetry-card">
-      <h3 style="margin-top:0; color:#111;">[ LOCAL TELEMETRY ]</h3>
-      <p style="font-size:0.85rem;">Live Voltage Waveform:</p>
-      <div style="border:1px dashed #111; padding:0.5rem; text-align:center; background:#fff;">
-        <svg viewBox="0 0 200 60" width="100%" height="60">
-          <path d="M 0,30 Q 50,0 100,30 T 200,30" fill="none" stroke="#e00" stroke-width="3" />
-          <circle cx="100" cy="30" r="5" fill="#111" />
-        </svg>
-      </div>
-      <div style="margin-top:0.75rem; text-align:center;">
-        <span data-scribble="eye" data-size="60" data-boil></span>
-      </div>
-    </div>
-
-    <div class="card-panel">
-      <h3 style="margin-top:0; color:#e00;">[ SECURITY KEYPAD ]</h3>
-      <p style="font-size:0.8rem;">Enter security override code (0067) to unlatch substation vault:</p>
-      <div data-keypad="0067" data-unlocks="#substation-stash"></div>
-      <div id="substation-stash" hidden style="margin-top:1rem; border-top:2px solid #e00; padding-top:0.5rem;">
-        <p style="color:#e00; font-size:0.85rem; font-weight:bold;">✓ SUBSTATION UNLOCKED</p>
-        <p style="font-size:0.8rem;">Signal wave frequency logs synchronized with art-glitch-static-void gallery wing.</p>
-      </div>
+  <div class='panel-box'>
+    <div class='panel-title'>[ TERMINAL CONSOLE ]</div>
+    <div data-terminal data-prompt='sector03>' data-welcome='sector terminal online. type help, status, or unlock.'>
+      <script type='application/json'>{"status": "substation 03 status: live wires exposed. telemetry nominal.", "unlock": "keypad code 0067 validated. gallery access granted."}</script>
     </div>
   </div>
 
-  <div style="margin-top: 1.5rem; display: flex; gap: 0.5rem; flex-wrap: wrap; position: relative; z-index: 2;">
-    <a class="door" href="telemetry-vault.html">/telemetry-vault</a>
-    <a class="door" href="art-glitch-static-void.html">/art-glitch-static-void</a>
-    <a class="door" href="map-room.html">/map-room</a>
+  <div class='panel-box'>
+    <div class='panel-title'>[ SECURITY OVERRIDE KEYPAD ]</div>
+    <p style='font-size:0.8rem; margin-top:0;'>Enter override code <strong>0067</strong> to unlatch substation vault:</p>
+    <div data-keypad='0067' data-unlocks='#substation-vault'></div>
+    <div id='substation-vault' hidden style='margin-top:0.8rem; background:#fee; border:1px solid #e00; padding:0.5rem; font-size:0.8rem; font-weight:bold;'>
+      VAULT UNLATCHED: Access granted to /art-ghost-tape-rewind
+    </div>
   </div>
+</div>
+
+<div class='footer-doors'>
+  <a class='door' href='telemetry-vault.html'>/telemetry-vault</a>
+  <a class='door' href='art-glitch-static-void.html'>/art-glitch-static-void</a>
+  <a class='door' href='art-ghost-tape-rewind.html'>/art-ghost-tape-rewind</a>
+  <a class='door' href='map-room.html'>/map-room</a>
 </div>
 
 </body>

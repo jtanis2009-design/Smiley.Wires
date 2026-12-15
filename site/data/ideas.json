@@ -173,6 +173,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Virtual Type Synergy - Dead Media Rewind",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "40 (2026-12-15)",
+      "status": "inbox",
+      "body": "A dual-tech synergy move for Virtual allies (Ghost 0072 + Smiley 0067).\n\n**Mechanism:** When Ghost uses *Dead Media* while Smiley holds 3+ *Load*, Smiley splices hostile packet code directly into the rewound tape. The target ally not only re-uses their last move at full power, but their attack applies *Hacked* (-20% damage) to all enemies hit and triggers a passive *Static Leak* burst healing the lowest-HP Virtual ally for 12% max HP.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-15-s40-virtual-type-synergy-dead-media-rewind.md"
+    },
+    {
       "title": "Virtual Type Synergy - Static Cascade",
       "project": "fal125",
       "category": "new_ability",

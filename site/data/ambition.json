@@ -22,7 +22,7 @@
       },
       {
         "text": "Refine all vector borders to satisfy art director standards",
-        "done": false
+        "done": true
       },
       {
         "text": "Unlock 3% abilities upon final gallery compilation",
@@ -89,10 +89,10 @@
       "shift": 38
     },
     "rooms/sector-terminal.html": {
-      "score": 6,
-      "good": "Great ink wire scribbles breaking over the top header and borders, giving a strong hand-drawn paper aesthetic to a utility page.",
-      "fix": "The security keypad buttons look too clean and digital; draw raw hand-sketched key boxes with ink smudges and add paper tear textures behind the telemetry card.",
-      "shift": 40
+      "score": 4,
+      "good": "Functional terminal layout with interactive keypad and console integration.",
+      "fix": "Replace the sparse line vector in the top display with a detailed hand-drawn illustration of a cracked server terminal overflowing with coiled red wires and spilt ink.",
+      "shift": 41
     },
     "rooms/telemetry-vault.html": {
       "score": 4,
@@ -101,10 +101,10 @@
       "shift": 36
     },
     "rooms/creative-lab.html": {
-      "score": 8,
-      "good": "Fantastic division of modules, functional sketchboard and terminal integration, strong red-on-white grid aesthetic.",
-      "fix": "Push the hand-drawn chaos further by letting some of the terminal or border lines jitter and break free of their straight vectors.",
-      "shift": 30
+      "score": 4,
+      "good": "Clean workshop structure featuring interactive sketchboard canvas and scribbled red margin marks.",
+      "fix": "Draw ink bottles dripping down the workspace margins, hanging wire tools, and creepy scribbled sketches surrounding the interactive canvas.",
+      "shift": 41
     },
     "rooms/art-study-gallery.html": {
       "score": 7,
@@ -137,10 +137,16 @@
       "shift": 39
     },
     "rooms/art-glitch-static-void.html": {
-      "score": 6,
-      "good": "Sticks tightly to the red/black/white palette with a nice eerie glowing backdrop and a distinct central entity character.",
-      "fix": "Replace the rigid geometric shapes with scratchy hand-drawn ink shading, add hanging wire tendrils, and draw static noise artifacts around the entity to build actual depth.",
+      "score": 8,
+      "good": "Striking central entity portrait with detailed cross-hatching, pixel glitches, and strong black-void composition.",
+      "fix": "Draw dangling torn cables dripping ink in the foreground and add floating hand-drawn static specs or distorted eyes into the dark background.",
       "shift": 40
+    },
+    "rooms/art-ghost-tape-rewind.html": {
+      "score": 7,
+      "good": "Full hand-drawn scene with ghost entity, mountain silhouettes, spool motifs, and strong red/white/black palette balance.",
+      "fix": "Add heavy cross-hatching shadows to the ghost shroud and draw unraveling cassette tape spools decaying across the foreground floor.",
+      "shift": 41
     }
   }
 }

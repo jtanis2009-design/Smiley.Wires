@@ -38,3 +38,4 @@
 - the red wire terminals hold subject telemetry steady while the ink bleeds past the margins. %  _(shift 37)_
 - i can draw copper lighthouses on paper to keep lost save files anchored in the ink sea. %  _(shift 38)_
 - the static waveforms echo louder when the wire reels unspool into the void.  _(shift 39)_
+- i can draw magnetic tape spools on black paper so the saved files stay warm. (shift 40)  _(shift 40)_

@@ -1094,5 +1094,37 @@
     "shift": 39,
     "date": "2026-12-15",
     "real": true
+  },
+  {
+    "shift": 40,
+    "date": "2026-12-15",
+    "real": false,
+    "site": "wires.null/dead-media-spools",
+    "title": "Magnetic Save Tape Mechanics & Hatching",
+    "note": "Old save files read cleaner when spliced with red wire."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 40,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#glitch",
+    "title": "pulled the character file for glitch",
+    "note": "",
+    "shift": 40,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#ghost",
+    "title": "pulled the character file for ghost",
+    "note": "",
+    "shift": 40,
+    "date": "2026-12-15",
+    "real": true
   }
 ]

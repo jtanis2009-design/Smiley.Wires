@@ -463,5 +463,23 @@
     "rebuilt": [
       "site/rooms/sector-terminal.html"
     ]
+  },
+  {
+    "shift": 40,
+    "date": "2026-12-15",
+    "focus": "explore_personal",
+    "changelog": "Built art-ghost-tape-rewind.html (Big Art Shift) and refined vector borders/illustrations on sector-terminal.html and creative-lab.html.",
+    "builds": [
+      "site/rooms/art-ghost-tape-rewind.html",
+      "site/rooms/sector-terminal.html",
+      "site/rooms/creative-lab.html"
+    ],
+    "ideas": [
+      "Virtual Type Synergy - Dead Media Rewind"
+    ],
+    "rebuilt": [
+      "site/rooms/sector-terminal.html",
+      "site/rooms/creative-lab.html"
+    ]
   }
 ]
