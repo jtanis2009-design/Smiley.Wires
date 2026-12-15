@@ -511,5 +511,22 @@
     "rebuilt": [
       "site/rooms/wire-room.html"
     ]
+  },
+  {
+    "shift": 43,
+    "date": "2026-12-15",
+    "focus": "build_space",
+    "changelog": "Rebuilt wire-room.html and entity-sandbox.html with frayed copper strands, sparks, trapped scribbled faces, twitching silhouettes, and ink stain overlays.",
+    "builds": [
+      "site/rooms/wire-room.html",
+      "site/rooms/entity-sandbox.html"
+    ],
+    "ideas": [
+      "Virtual Type Synergy - Overclock Pulse"
+    ],
+    "rebuilt": [
+      "site/rooms/wire-room.html",
+      "site/rooms/entity-sandbox.html"
+    ]
   }
 ]

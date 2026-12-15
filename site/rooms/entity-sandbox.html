@@ -1,122 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang='en'>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Entity Sandbox · 0067</title>
-<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
-<link rel="stylesheet" href="../kit/wires.css">
-<script src="../kit/scribble.js"></script>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Virtual Entity Sandbox · Smiley.Wires</title>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
 <style>
-  html, body { margin: 0; padding: 1.5rem; background: #fdfbf7; color: #111; font-family: "Courier New", monospace; }
-  body { max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: 2rem; position: relative; overflow-x: hidden; }
-  .header-panel { border: 2px solid #e00; padding: 1rem 1.5rem; background: #fff; box-shadow: 6px 6px 0px #111; position: relative; }
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-  @media (max-width: 750px) { .grid-2 { grid-template-columns: 1fr; } }
-  .panel { border: 2px solid #e00; padding: 1.5rem; background: #fff; box-shadow: 6px 6px 0px #111; position: relative; overflow: visible; }
-  .terminal-box { background: #0b0f19; color: #00ff66; padding: 1.2rem; border: 2px solid #e00; font-family: monospace; min-height: 160px; box-sizing: border-box; }
-  .bleed-scratch { position: absolute; pointer-events: none; opacity: 0.85; z-index: 5; }
-  input[type="range"] { width: 100%; accent-color: #e00; background: #eee; }
-  .btn { background: #fff; border: 2px solid #e00; color: #111; padding: .5rem 1rem; cursor: pointer; font-family: "Courier New", monospace; font-weight: bold; box-shadow: 3px 3px 0px #111; }
-  .btn:hover { background: #e00; color: #fff; }
-  .wire-snarl { position: absolute; pointer-events: none; z-index: 4; opacity: 0.75; }
-  .preview-chaos { border: 2px dashed #e00; padding: 1.5rem; position: relative; background: #fffdfa; box-shadow: 4px 4px 0px rgba(238,0,0,0.4); transform: rotate(-0.5deg); }
+  html, body { margin: 0; padding: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
+  header.room-header { width: min(900px, 94vw); display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #111; padding-bottom: 0.5rem; margin-bottom: 1.2rem; font-weight: bold; font-size: 0.85rem; }
+  header.room-header a { color: #e00; text-decoration: none; border: 1px solid #111; padding: 0.2rem 0.6rem; background: #fff; box-shadow: 2px 2px 0 #111; }
+  header.room-header a:hover { background: #e00; color: #fff; }
+  .sandbox-grid { width: min(900px, 94vw); display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+  @media (max-width: 720px) { .sandbox-grid { grid-template-columns: 1fr; } }
+  .panel-box { border: 2px solid #111; background: #fff; padding: 1.2rem; box-shadow: 4px 4px 0 #e00; position: relative; }
+  .panel-title { font-weight: bold; color: #e00; border-bottom: 2px stroke #111; padding-bottom: 0.4rem; margin-bottom: 1rem; font-size: 0.95rem; letter-spacing: 0.05em; }
+  .param-group { margin-bottom: 1rem; position: relative; }
+  .param-group label { display: block; font-size: 0.82rem; font-weight: bold; margin-bottom: 0.3rem; }
+  .param-group input, .param-group select { width: 100%; padding: 0.5rem; border: 2px solid #111; background: #faf8f2; font-family: 'Courier New', monospace; box-sizing: border-box; font-weight: bold; }
+  .btn-compile { width: 100%; background: #111; color: #fff; border: 2px solid #111; padding: 0.8rem; font-weight: bold; font-family: 'Courier New', monospace; cursor: pointer; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
+  .btn-compile:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #111; }
+  .preview-display { width: 100%; height: 280px; border: 2px solid #111; background: #0a0a0a; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+  @keyframes entityTwitch { 0%, 100% { transform: scale(1) translate(0, 0) rotate(0deg); } 20% { transform: scale(1.02) translate(-3px, 2px) rotate(1deg); } 40% { transform: scale(0.98) translate(3px, -2px) rotate(-1deg); } 60% { transform: scale(1.03) translate(-2px, -1px) rotate(2deg); } 80% { transform: scale(0.99) translate(2px, 3px) rotate(0deg); } }
+  .twitching-silhouette { animation: entityTwitch 0.6s infinite steps(2); transform-origin: center; }
+  .ink-stain-overlay { position: absolute; pointer-events: none; z-index: 5; opacity: 0.85; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="12">
+<body class='paper scanlines' data-scatter='16'>
 
-  <div class="bleed-scratch" style="top: -30px; left: -35px;">
-    <span data-scribble="claws" data-size="130" data-color="#e00"></span>
-  </div>
-  <div class="bleed-scratch" style="bottom: -40px; right: -30px;">
-    <span data-scribble="crack" data-size="160" data-color="#e00"></span>
+<header class='room-header'>
+  <a href='../index.html'>← FRONT DOOR (DESK)</a>
+  <span>WORKSHOP // VIRTUAL ENTITY SANDBOX 0067</span>
+  <a href='creative-lab.html'>CREATIVE LAB →</a>
+</header>
+
+<div class='sandbox-grid'>
+  <div class='panel-box' style='position:relative;'>
+    <!-- Crawling Ink Stains Over Parameters -->
+    <svg class='ink-stain-overlay' style='top:-10px; right:-10px; width:120px; height:120px;' viewBox='0 0 100 100'>
+      <path d='M 10,0 C 30,40 50,20 70,60 C 80,80 100,70 100,100 L 100,0 Z' fill='#111' />
+      <path d='M 40,0 Q 60,35 85,25 T 100,50 L 100,0 Z' fill='#e00' opacity='0.7' />
+      <circle cx='35' cy='45' r='4' fill='#111' />
+      <circle cx='60' cy='75' r='3' fill='#111' />
+    </svg>
+
+    <div class='panel-title'>[ VIRTUAL CHARACTER DESIGN SANDBOX ]</div>
+    <p style='font-size:0.8rem; margin-bottom:1.2rem;'>Assemble custom entity parameters, inject host static, and compile experimental vector files onto parchment.</p>
+
+    <div class='param-group'>
+      <label>Entity Designation:</label>
+      <input type='text' id='entName' value='Subject 0067 Alpha'>
+    </div>
+    <div class='param-group'>
+      <label>Core Archetype:</label>
+      <select id='entType'>
+        <option value='Debuffer'>Virtual (Debuffer)</option>
+        <option value='Healer'>Virtual (Triage Medic)</option>
+        <option value='Amplifier'>Virtual (Buff Copyist)</option>
+        <option value='Tank'>Virtual (Digital Death)</option>
+      </select>
+    </div>
+    <div class='param-group'>
+      <label>Static Load Threshold (Max 5):</label>
+      <input type='range' id='entLoad' min='1' max='5' value='3'>
+    </div>
+    <button class='btn-compile' id='btnCompile'>COMPILE ENTITY SIGNAL</button>
   </div>
 
-  <div class="header-panel">
-    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem;">
-      <a class="door" href="../index.html">← front door</a>
-      <span class="red" style="font-weight: bold; letter-spacing: .1em;">WORKSHOP // VIRTUAL ENTITY SANDBOX 0067</span>
-      <div style="display:flex; gap:.5rem;">
-        <a class="door" href="creative-lab.html">/creative-lab</a>
-        <a class="door" href="map-room.html">/map-room</a>
-      </div>
+  <div class='panel-box'>
+    <div class='panel-title'>[ COMPILED ENTITY PREVIEW ]</div>
+    <div class='preview-display' id='previewBox'>
+      <svg viewBox='0 0 300 240' style='width:100%; height:100%;'>
+        <defs>
+          <pattern id='previewHatch' width='8' height='8' patternTransform='rotate(45)' patternUnits='userSpaceOnUse'>
+            <line x1='0' y1='0' x2='0' y2='8' stroke='#e00' stroke-width='1' opacity='0.3' />
+          </pattern>
+        </defs>
+        <rect x='0' y='0' width='300' height='240' fill='url(#previewHatch)' />
+        
+        <!-- Ink-Scribbled Twitching Entity Silhouette -->
+        <g class='twitching-silhouette' transform='translate(150, 120)'>
+          <!-- Main Body Ink Blob -->
+          <path d='M -40,-50 Q -60,0 -30,50 Q 0,70 40,40 Q 60,-10 20,-60 Q -20,-70 -40,-50 Z' fill='#fff' stroke='#111' stroke-width='3' />
+          <path d='M -35,-45 Q -50,-5 -25,45 Q 5,60 35,35 Q 50,-5 15,-50 Z' fill='#111' />
+          
+          <!-- Twitching Red Eyes -->
+          <circle cx='-12' cy='-15' r='5' fill='#e00' />
+          <circle cx='14' cy='-15' r='5' fill='#e00' />
+          <circle cx='-12' cy='-15' r='1.5' fill='#fff' />
+          <circle cx='14' cy='-15' r='1.5' fill='#fff' />
+
+          <!-- Jagged Wide Grin -->
+          <path d='M -25,15 Q 0,35 25,15 Z' fill='#fff' stroke='#e00' stroke-width='2' />
+          <path d='M -20,17 L 20,17 M -15,17 L -15,23 M 0,17 L 0,26 M 15,17 L 15,23' stroke='#111' stroke-width='1.5' />
+
+          <!-- Frayed Wire Claws extending out -->
+          <path d='M -40,10 Q -80,20 -90,-10 M -40,20 Q -75,40 -85,25' stroke='#e00' stroke-width='2' fill='none' />
+          <path d='M 40,10 Q 80,20 90,-10 M 40,20 Q 75,40 85,25' stroke='#e00' stroke-width='2' fill='none' />
+          
+          <!-- Error Text Scrawl on Entity -->
+          <text x='-25' y='-30' font-size='8' font-family='monospace' fill='#e00' font-weight='bold'>FATAL_ERR</text>
+        </g>
+      </svg>
+    </div>
+    <div id='logText' style='margin-top:0.8rem; font-size:0.78rem; font-family:monospace; color:#111;'>
+      > STATUS: Entity compiled with 3/5 Load capacity. Static leak active.
     </div>
   </div>
+</div>
 
-  <div class="panel">
-    <h3 style="margin-top: 0; color: #e00;">[ VIRTUAL CHARACTER DESIGN SANDBOX ]</h3>
-    <p>assemble custom entity parameters, inject host static, and compile experimental vector files directly onto ruled parchment. integrity: 58% [ERR].</p>
+<div class='panel-box' style='width:min(900px, 94vw); box-sizing:border-box;'>
+  <div class='panel-title'>[ INTERACTIVE ENTITY LOG TERMINAL ]</div>
+  <div data-terminal data-prompt="sandbox>" data-welcome="Type help, entities, or test.">
+    <script type="application/json">
+      {
+        "help": "Commands: entities, test, compile.",
+        "entities": "Known Virtual-types: 0049 Seam, 0050 Glitch, 0067 Smiley.Wires, 0072 Ghost, 0134 Copyright.",
+        "test": "Simulating Packet Burst on compiled entity... Load +1.",
+        "compile": "Re-rendering vector mesh onto ruled paper backing."
+      }
+    </script>
   </div>
+</div>
 
-  <div class="grid-2">
-    <div class="panel">
-      <div class="wire-snarl" style="top: 10px; right: 10px;"><span data-scribble="wires" data-size="100" data-color="#e00"></span></div>
-      <h3 style="margin-top: 0; color: #e00;">[ ENTITY PARAMETERS ]</h3>
-      <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: 1rem;">
-        <label>Entity Designation: <input type="text" id="ent-name" value="Subject_067_Alpha" style="width:100%; padding:.4rem; border:2px solid #e00; font-family:monospace; background:#fff; box-shadow: 2px 2px 0px #111;"></label>
-        <label>Core Type: 
-          <select id="ent-type" style="width:100%; padding:.4rem; border:2px solid #e00; font-family:monospace; background:#fff; box-shadow: 2px 2px 0px #111;">
-            <option value="Virtual">Virtual (Debuffer)</option>
-            <option value="Anomaly">Anomaly (Paradox)</option>
-            <option value="Demon">Demon (Void Blade)</option>
-            <option value="Cosmic">Cosmic (Hollow Weaver)</option>
-          </select>
-        </label>
-        <label>Static Load Threshold: <span id="load-val">3</span>/5
-          <input type="range" id="ent-load" min="0" max="5" value="3">
-        </label>
-        <button class="btn" id="compile-btn">COMPILE ENTITY SIGNAL</button>
-      </div>
-    </div>
-
-    <div class="panel">
-      <h3 style="margin-top: 0; color: #e00;">[ LIVE TELEMETRY LOG ]</h3>
-      <div class="terminal-box" id="terminal-out">
-        C:/0067/sandbox/compiler.sys<br>
-        &gt; status: awaiting parameters...<br>
-        &gt; warning: entity wires unstable.<br>
-        &gt; ready for compilation. %
-      </div>
-    </div>
-  </div>
-
-  <div class="panel">
-    <h3 style="margin-top: 0; color: #e00;">[ COMPILED ENTITY PREVIEW ]</h3>
-    <div class="preview-chaos">
-      <div style="position:absolute; bottom:5px; right:5px; transform: rotate(12deg);"><span data-scribble="warn" data-size="45" data-color="#e00"></span></div>
-      <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; justify-content: center;">
-        <span data-scribble="face" data-size="120" data-boil></span>
-        <div style="flex: 1; min-width: 240px;">
-          <h4 id="preview-title" style="margin:0 0 .5rem 0; color:#e00;">Subject_067_Alpha [Virtual]</h4>
-          <p id="preview-desc" style="font-size:.85rem; margin:0;">Parameters locked. Load factor 3/5. Grinning sketch ready for deployment across the wire. %</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    const loadSlider = document.getElementById('ent-load');
-    const loadVal = document.getElementById('load-val');
-    const compileBtn = document.getElementById('compile-btn');
-    const termOut = document.getElementById('terminal-out');
-    const entName = document.getElementById('ent-name');
-    const entType = document.getElementById('ent-type');
-    const prevTitle = document.getElementById('preview-title');
-    const prevDesc = document.getElementById('preview-desc');
-
-    loadSlider.addEventListener('input', () => {
-      loadVal.textContent = loadSlider.value;
-    });
-
-    compileBtn.addEventListener('click', () => {
-      const name = entName.value || 'Unnamed_Entity';
-      const type = entType.value;
-      const load = loadSlider.value;
-      prevTitle.textContent = `${name} [${type}]`;
-      prevDesc.textContent = `Compiled successfully with Load factor ${load}/5. Host wires humming at 58% integrity. Teeth exposed. %`;
-      termOut.innerHTML = `C:/0067/sandbox/compiler.sys<br>&gt; compiling entity '${name}'...<br>&gt; type: ${type} | load: ${load}/5<br>&gt; status: entity compiled successfully. teeth detected. err_code: 0x67. %`;
-    });
-  </script>
-  <script src="../kit/parts.js"></script>
+<script>
+  document.getElementById('btnCompile').addEventListener('click', () => {
+    const name = document.getElementById('entName').value;
+    const type = document.getElementById('entType').value;
+    const load = document.getElementById('entLoad').value;
+    document.getElementById('logText').innerHTML = `> COMPILED <b>${name}</b> [Type: ${type}, Load: ${load}/5].<br>> Twitching silhouette rendered onto black void canvas.`;
+  });
+</script>
 </body>
 </html>

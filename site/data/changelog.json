@@ -1,5 +1,10 @@
 [
   {
+    "shift": 43,
+    "date": "2026-12-15",
+    "text": "Rebuilt wire-room.html and entity-sandbox.html with frayed copper strands, sparks, trapped scribbled faces, twitching silhouettes, and ink stain overlays."
+  },
+  {
     "shift": 42,
     "date": "2026-12-15",
     "text": "Rebuilt wire-room.html into a subterranean cable vault with thick vector wire snarls, cross-hatched shadows, Web Audio synthesizer, terminal, and keypad lock."
@@ -143,10 +148,5 @@
     "shift": 14,
     "date": "2026-12-07",
     "text": "replaced sterile navigation pills with organic ink-dashed borders across wire-room-2 and corridor-01"
-  },
-  {
-    "shift": 13,
-    "date": "2026-12-07",
-    "text": "polished sector-terminal header clipping and replaced uniform digital marks in corridor-01 with sketchy ink scribbles"
   }
 ]

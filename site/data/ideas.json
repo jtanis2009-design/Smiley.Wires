@@ -29,6 +29,15 @@
       "path": "ideas/inbox/uquna/improvement/2026-12-06-s1-improvement-glitch-theme-for-uquna.md"
     },
     {
+      "title": "Virtual Type Synergy - Overclock Pulse",
+      "project": "story_oc",
+      "category": "new_ability",
+      "shift": "43 (2026-12-15)",
+      "status": "inbox",
+      "body": "When a Virtual-type healer (Smiley.wires, Seam, Ghost, Copyright) reaches maximum Load or stack capacity, their next non-ultimate skill emits an Overclock Pulse. The pulse purges 1 debuff from all Virtual allies and increases the target's ATK/HEAL effectiveness by 15% for 2 turns.",
+      "path": "ideas/inbox/story_oc/new_ability/2026-12-15-s43-virtual-type-synergy-overclock-pulse.md"
+    },
+    {
       "title": "Virtual Type Synergy - Dead Media Archive",
       "project": "story_oc",
       "category": "new_ability",

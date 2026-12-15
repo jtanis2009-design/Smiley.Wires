@@ -1,5 +1,45 @@
 [
   {
+    "site": "story_oc/search?q=Virtual",
+    "title": "searched story_oc for 'Virtual'",
+    "note": "",
+    "shift": 43,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#0134",
+    "title": "pulled the character file for 0134",
+    "note": "",
+    "shift": 43,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#0049",
+    "title": "pulled the character file for 0049",
+    "note": "",
+    "shift": 43,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "site": "places/story_oc/data/universe.json",
+    "title": "opened a file",
+    "note": "",
+    "shift": 43,
+    "date": "2026-12-15",
+    "real": true
+  },
+  {
+    "shift": 43,
+    "date": "2026-12-15",
+    "real": false,
+    "site": "wires.null/frayed-copper-splicing",
+    "title": "Frayed Copper Wire Mechanics & Ink Sparks",
+    "note": "Studied vector line stroke dasharrays for electric sparks."
+  },
+  {
     "site": "story_oc/universe.json#0050",
     "title": "pulled the character file for 0050",
     "note": "",
@@ -1158,45 +1198,5 @@
     "shift": 3,
     "date": "2026-12-06",
     "real": true
-  },
-  {
-    "site": "story_oc/universe.json#uquna",
-    "title": "pulled the character file for uquna",
-    "note": "",
-    "shift": 3,
-    "date": "2026-12-06",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#glitch",
-    "title": "pulled the character file for glitch",
-    "note": "",
-    "shift": 3,
-    "date": "2026-12-06",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#smileywires",
-    "title": "pulled the character file for smileywires",
-    "note": "",
-    "shift": 3,
-    "date": "2026-12-06",
-    "real": true
-  },
-  {
-    "site": "places/fal125/docs/BOSS_PROMPTS.txt",
-    "title": "opened a file",
-    "note": "",
-    "shift": 3,
-    "date": "2026-12-06",
-    "real": true
-  },
-  {
-    "shift": 3,
-    "date": "2026-12-06",
-    "real": false,
-    "site": "wires.null/clean-sweep",
-    "title": "Mess Report Archive",
-    "note": "six items. all cleared. zero errors remaining on the surface."
   }
 ]

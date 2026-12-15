@@ -12,10 +12,10 @@
     "shift": 32
   },
   "rooms/wire-room.html": {
-    "score": 6,
-    "good": "Great dynamic sweeping ink wire composition with solid red and black contrast and crosshatched paper textures.",
-    "fix": "Draw hand-drawn details directly onto the wires—frayed copper insulation, dripping ink blobs, scribbled warning notes, or creepy eyes peering out from behind the cable bundle.",
-    "shift": 43
+    "score": 5,
+    "good": "Clean technical layout with functional interactive terminals and consistent red/black/cream palette.",
+    "fix": "Replace the smooth vector Bézier curves with scratchy, heavy ink-drawn cable bundles dripping ink; draw a background with depth showing an eerie subterranean pipe vault.",
+    "shift": 44
   },
   "rooms/map-room.html": {
     "score": 4,
@@ -49,9 +49,9 @@
   },
   "rooms/entity-sandbox.html": {
     "score": 4,
-    "good": "Solid layout structure with thematic red-accented terminal boxes and subtle background scribbles.",
-    "fix": "Draw an actual glitching entity sprite inside the Compiled Entity Preview panel using heavy black ink shading, tangled wire limbs, and chaotic red scratch marks instead of empty UI containers.",
-    "shift": 36
+    "good": "Clear sandbox form concept and structured UI card layout.",
+    "fix": "Draw a full creepy entity portrait inside the preview window instead of a tiny cropped mouth in a black void; add ink doodles and raw sketch notes around the form controls.",
+    "shift": 44
   },
   "index.html": {
     "score": 7,

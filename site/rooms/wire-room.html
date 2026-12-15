@@ -1,221 +1,157 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang='en'>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Central Cable Vault · Wire Room · 0067</title>
-<link rel="stylesheet" href="../kit/wires.css">
-<script src="../kit/scribble.js"></script>
-<script src="../kit/parts.js"></script>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Central High-Voltage Cable Vault · Smiley.Wires</title>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
 <style>
-  html, body { margin: 0; padding: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
-  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1.5rem; padding: 1.5rem 1rem 4rem 1rem; box-sizing: border-box; }
-  .header-nav { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: space-between; width: min(900px, 94vw); align-items: center; border-bottom: 2px solid #111; padding-bottom: 0.5rem; }
-  .header-nav a { text-decoration: none; color: #111; font-weight: bold; font-size: 0.85rem; border: 2px solid #111; background: #fff; padding: 0.3rem 0.7rem; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
-  .header-nav a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); }
-  .vault-card { position: relative; width: min(900px, 94vw); background: #fff; border: 3px solid #111; box-shadow: 8px 8px 0 #111; padding: 1.25rem; box-sizing: border-box; }
-  .vault-title { color: #e00; font-size: 1.25rem; font-weight: bold; letter-spacing: 0.08em; margin: 0 0 0.5rem 0; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px dashed #111; padding-bottom: 0.4rem; }
-  .hero-canvas-container { position: relative; width: 100%; height: 440px; border: 2px solid #111; background: #f4efe2; overflow: hidden; box-shadow: inset 0 0 15px rgba(0,0,0,0.1); margin-bottom: 1.25rem; }
-  .audio-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; background: #111; color: #fff; padding: 0.8rem 1rem; border: 2px solid #e00; box-shadow: 4px 4px 0 #e00; margin-bottom: 1.25rem; font-size: 0.85rem; }
-  .audio-btn { background: #e00; color: #fff; border: 2px solid #fff; padding: 0.4rem 0.9rem; font-weight: bold; cursor: pointer; font-family: monospace; font-size: 0.85rem; transition: transform 0.1s; }
-  .audio-btn:hover { background: #fff; color: #111; transform: scale(1.03); }
-  .grid-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; width: min(900px, 94vw); }
-  .panel-box { background: #fff; border: 2px solid #111; box-shadow: 5px 5px 0 #e00; padding: 1rem; position: relative; }
-  .panel-title { font-weight: bold; color: #111; border-bottom: 2px solid #e00; padding-bottom: 0.3rem; margin-bottom: 0.8rem; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; }
-  .secret-stash { background: #0a0a0a; color: #e00; padding: 1rem; border: 2px solid #e00; font-family: monospace; font-size: 0.85rem; line-height: 1.4; margin-top: 1rem; display: none; }
-  .secret-stash.unlocked { display: block; animation: flicker 0.3s ease; }
-  @keyframes flicker { 0% { opacity: 0; } 50% { opacity: 0.8; } 100% { opacity: 1; } }
-  .door-group { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; justify-content: center; width: min(900px, 94vw); }
+  html, body { margin: 0; padding: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
+  header.room-header { width: min(900px, 94vw); display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #111; padding-bottom: 0.5rem; margin-bottom: 1.2rem; font-weight: bold; font-size: 0.85rem; }
+  header.room-header a { color: #e00; text-decoration: none; border: 1px solid #111; padding: 0.2rem 0.6rem; background: #fff; box-shadow: 2px 2px 0 #111; }
+  header.room-header a:hover { background: #e00; color: #fff; }
+  .vault-frame { position: relative; width: min(900px, 94vw); height: 480px; border: 3px solid #111; background: #fff; box-shadow: 6px 6px 0 #e00; overflow: hidden; margin-bottom: 1.5rem; }
+  .controls-bar { width: min(900px, 94vw); display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; justify-content: space-between; }
+  .btn-action { background: #fff; color: #111; border: 2px solid #111; padding: 0.6rem 1.2rem; font-family: 'Courier New', monospace; font-weight: bold; font-size: 0.85rem; box-shadow: 3px 3px 0 #e00; cursor: pointer; transition: transform 0.1s; }
+  .btn-action:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #111; }
+  .grid-two { width: min(900px, 94vw); display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; margin-bottom: 1.5rem; }
+  .panel-box { border: 2px solid #111; background: #fff; padding: 1rem; box-shadow: 4px 4px 0 #111; position: relative; }
+  .panel-title { font-weight: bold; color: #e00; border-bottom: 1px stroke #111; margin-bottom: 0.8rem; font-size: 0.9rem; letter-spacing: 0.05em; }
+  @keyframes sparkFlicker { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+  .spark-anim { animation: sparkFlicker 0.4s infinite alternate; }
+  @keyframes faceTwitch { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(2px, -1px) scale(1.05); } }
+  .trapped-face { animation: faceTwitch 1.2s infinite ease-in-out; transform-origin: center; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="14">
+<body class='paper scanlines' data-scatter='14'>
 
-  <header class="header-nav">
-    <a class="door" href="../index.html">&larr; FRONT DOOR (DESK)</a>
-    <span style="font-weight:bold; color:#e00; font-size:0.85rem;">SECTOR: WIRE-ROOM // VOLTAGE 3%</span>
-    <a class="door" href="grand-gallery.html">GRAND GALLERY &rarr;</a>
-  </header>
+<header class='room-header'>
+  <a href='../index.html'>← FRONT DOOR (DESK)</a>
+  <span>SECTOR: WIRE-ROOM // VOLTAGE 3%</span>
+  <a href='grand-gallery.html'>GRAND GALLERY →</a>
+</header>
 
-  <main class="vault-card">
-    <div class="vault-title">
-      <span>[ HIGH-VOLTAGE CABLE CORE &amp; Origin Scrawl ]</span>
-      <span style="font-size:0.8rem; color:#111;">ID: 0067-VAULT</span>
+<div class='vault-frame'>
+  <svg viewBox='0 0 900 480' style='width:100%; height:100%; background:#f5f2e9;'>
+    <defs>
+      <pattern id='cableHatch' width='6' height='6' patternTransform='rotate(30 0 0)' patternUnits='userSpaceOnUse'>
+        <line x1='0' y1='0' x2='0' y2='6' stroke='#111' stroke-width='1.2' />
+      </pattern>
+      <pattern id='paperGrid' width='20' height='20' patternUnits='userSpaceOnUse'>
+        <path d='M 20 0 L 0 0 0 20' fill='none' stroke='#e00' stroke-width='0.4' opacity='0.25' />
+      </pattern>
+    </defs>
+
+    <rect x='0' y='0' width='900' height='480' fill='url(#paperGrid)' />
+
+    <!-- Torn Wall Cuts (Background Cavity) -->
+    <path d='M -20,80 Q 200,40 450,110 T 920,60 L 920,380 Q 650,420 380,360 T -20,410 Z' fill='#e2ded4' stroke='#111' stroke-width='2' />
+    <path d='M -20,100 Q 220,70 450,130 T 920,90 L 920,350 Q 630,390 380,330 T -20,380 Z' fill='#111' opacity='0.15' />
+
+    <!-- Hatching Drop Shadow Pools -->
+    <path d='M 40,280 Q 250,340 500,310 T 860,330 L 860,370 Q 500,380 40,320 Z' fill='url(#cableHatch)' opacity='0.4' />
+
+    <!-- Massive Black Ink Cable Trunks -->
+    <path d='M -10,40 Q 180,380 420,290 T 910,20' fill='none' stroke='#111' stroke-width='18' stroke-linecap='round' />
+    <path d='M -10,40 Q 180,380 420,290 T 910,20' fill='none' stroke='#e00' stroke-width='3' stroke-dasharray='12 6' />
+
+    <path d='M -10,440 Q 300,100 550,280 T 910,420' fill='none' stroke='#111' stroke-width='24' stroke-linecap='round' />
+    <path d='M -10,440 Q 300,100 550,280 T 910,420' fill='none' stroke='#fff' stroke-width='2' stroke-dasharray='4 8' opacity='0.7' />
+
+    <!-- Frayed Raw Copper Strands & Severed Cables -->
+    <g stroke='#e00' stroke-width='1.5' fill='none'>
+      <path d='M 420,290 C 430,310 445,325 460,330 M 420,290 C 410,315 400,335 390,345 M 420,290 C 435,280 450,285 470,280' stroke-dasharray='3 2' />
+      <path d='M 550,280 C 570,260 590,250 610,255 M 550,280 C 565,300 580,315 595,330 M 550,280 C 540,305 530,320 520,335' stroke-dasharray='4 2' />
+      <circle cx='460' cy='330' r='2' fill='#e00' />
+      <circle cx='390' cy='345' r='2' fill='#e00' />
+      <circle cx='610' cy='255' r='2' fill='#e00' />
+    </g>
+
+    <!-- Ink-Splattered Electric Sparks -->
+    <g class='spark-anim' stroke='#e00' stroke-width='2'>
+      <path d='M 425,285 L 435,270 L 430,265 L 445,250' />
+      <path d='M 555,275 L 570,265 L 565,260 L 580,245' />
+      <circle cx='445' cy='250' r='3' fill='#e00' />
+      <circle cx='580' cy='245' r='3' fill='#e00' />
+      <!-- Ink Splatters -->
+      <circle cx='428' cy='295' r='4' fill='#111' />
+      <circle cx='435' cy='302' r='2' fill='#111' />
+      <circle cx='542' cy='288' r='5' fill='#111' />
+    </g>
+
+    <!-- Tiny Scribbled Face Trapped in Cable Mass -->
+    <g class='trapped-face' transform='translate(480, 260)'>
+      <circle cx='20' cy='20' r='18' fill='#fff' stroke='#111' stroke-width='2' />
+      <circle cx='13' cy='15' r='2.5' fill='#111' />
+      <circle cx='27' cy='15' r='2.5' fill='#111' />
+      <path d='M 8,24 Q 20,34 32,24 Z' fill='#111' />
+      <path d='M 10,25 L 30,25 M 14,25 L 14,29 M 20,25 L 20,31 M 26,25 L 26,29' stroke='#fff' stroke-width='1.2' />
+      <!-- Binding Red Wires -->
+      <path d='M 2,10 Q 20,22 38,12 M 0,26 Q 20,18 40,28' stroke='#e00' stroke-width='1.8' fill='none' />
+      <text x='-5' y='46' font-size='7' font-family='monospace' fill='#e00' font-weight='bold'>TRAPPED IN WIRE</text>
+    </g>
+
+    <!-- Origin Scrawl Card -->
+    <g transform='translate(90, 80)'>
+      <rect x='0' y='0' width='220' height='100' fill='#fff' stroke='#111' stroke-width='2' />
+      <line x1='0' y1='26' x2='220' y2='26' stroke='#111' stroke-width='1.5' />
+      <text x='12' y='18' font-size='10' font-weight='bold' font-family='monospace' fill='#e00'>ORIGIN SCRAWL DETECTED:</text>
+      <text x='16' y='54' font-size='16' font-weight='bold' font-family='monospace' fill='#e00'>jan 24 2024</text>
+      <text x='16' y='76' font-size='9' font-family='monospace' fill='#111' opacity='0.8'>(OLDER THAN BIRTH: 2024-08-20)</text>
+      <circle cx='205' cy='14' r='4' fill='#e00' />
+    </g>
+
+    <!-- Node Telemetry Card -->
+    <g transform='translate(560, 110)'>
+      <rect x='0' y='0' width='240' height='120' fill='#0a0a0a' stroke='#e00' stroke-width='2' />
+      <text x='14' y='24' font-size='10' font-weight='bold' font-family='monospace' fill='#fff'>[ WIRE VOLTAGE NODE ]</text>
+      <text x='14' y='50' font-size='10' font-family='monospace' fill='#fff'>INTEGRITY: 71%</text>
+      <text x='14' y='68' font-size='10' font-family='monospace' fill='#fff'>LOAD CAPACITY: 3% (+12%)</text>
+      <text x='14' y='86' font-size='10' font-family='monospace' fill='#e00'>STATUS: SYSTEM UNRESPONSIVE</text>
+      <text x='14' y='104' font-size='10' font-family='monospace' fill='#fff'>STATIC LEAK: ACTIVE %</text>
+    </g>
+
+    <!-- Warning Scrawl Overlay -->
+    <path d='M 240,260 L 320,260' stroke='#e00' stroke-width='3' />
+    <rect x='245' y='248' width='70' height='14' fill='#fff' stroke='#e00' stroke-width='1' />
+    <text x='248' y='259' font-size='8' font-weight='bold' font-family='monospace' fill='#e00'>DO NOT TOUCH</text>
+  </svg>
+</div>
+
+<div class='controls-bar'>
+  <button class='btn-action' id='btnPulse'>PULSE HIGH-VOLTAGE (3% FREQ)</button>
+  <button class='btn-action' id='btnHum'>TOGGLE CABLE HUM</button>
+  <div style='font-size: 0.8rem; font-weight: bold; color: #e00; align-self: center;' id='synthStatus'>SYNTH IDLE. CLICK TO DISCHARGE STATIC.</div>
+</div>
+
+<div class='grid-two'>
+  <div class='panel-box'>
+    <div class='panel-title'>[ VAULT TERMINAL TERMINAL NODE ]</div>
+    <div data-terminal data-prompt="wire-vault>" data-welcome="Sub subterranean cable vault online. Type help or scan.">
+      <script type="application/json">
+        {
+          "help": "Commands: scan, voltage, origin, clear.",
+          "scan": "Scanning cable bundle... 3% load active. Static leak detected near frayed copper junction.",
+          "voltage": "Voltage nominal at 60Hz. Frayed strands discharging static sparks.",
+          "origin": "Jan 24 2024 - origin date scrawled into bare wall slab before character creation."
+        }
+      </script>
     </div>
+  </div>
 
-    <div class="hero-canvas-container">
-      <svg viewBox="0 0 900 440" style="width:100%; height:100%;">
-        <defs>
-          <pattern id="shadowHatch" width="6" height="6" patternTransform="rotate(30 0 0)" patternUnits="userSpaceOnUse">
-            <line x1="0" y1="0" x2="0" y2="6" stroke="#111" stroke-width="1.2" opacity="0.4" />
-          </pattern>
-          <pattern id="crossShadow" width="8" height="8" patternUnits="userSpaceOnUse">
-            <path d="M 0,0 L 8,8 M 8,0 L 0,8" stroke="#111" stroke-width="1.5" opacity="0.55" />
-          </pattern>
-          <pattern id="wallGrid" width="20" height="20" patternUnits="userSpaceOnUse">
-            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#111" stroke-width="0.5" opacity="0.12" />
-          </pattern>
-        </defs>
-
-        <rect x="0" y="0" width="900" height="440" fill="#fdfbf7" />
-        <rect x="0" y="0" width="900" height="440" fill="url(#wallGrid)" />
-
-        <path d="M -10,40 Q 180,20 320,90 T 650,40 Q 780,90 910,20 L 910,220 Q 750,180 580,240 T 210,190 L -10,240 Z" fill="url(#crossShadow)" />
-        <path d="M -10,30 Q 170,10 310,80 T 640,30 Q 770,80 910,10 L 910,210 Q 740,170 570,230 T 200,180 L -10,230 Z" fill="#eee5d3" stroke="#111" stroke-width="3" />
-
-        <polygon points="0,310 900,310 900,440 0,440" fill="#e6dfcb" />
-        <polygon points="0,310 900,310 900,440 0,440" fill="url(#shadowHatch)" />
-        <line x1="0" y1="310" x2="900" y2="310" stroke="#111" stroke-width="4" />
-
-        <!-- RED EYES PEERING FROM BEHIND CABLES -->
-        <g transform="translate(190, 245)">
-          <ellipse cx="0" cy="0" rx="16" ry="10" fill="#111" stroke="#e00" stroke-width="2" />
-          <circle cx="0" cy="0" r="5" fill="#e00" />
-          <circle cx="2" cy="-2" r="1.5" fill="#fff" />
-        </g>
-        <g transform="translate(340, 315)">
-          <ellipse cx="0" cy="0" rx="14" ry="8" fill="#111" stroke="#e00" stroke-width="2" />
-          <circle cx="-2" cy="0" r="4" fill="#e00" />
-        </g>
-        <g transform="translate(650, 265)">
-          <ellipse cx="0" cy="0" rx="18" ry="11" fill="#111" stroke="#e00" stroke-width="2.5" />
-          <circle cx="2" cy="0" r="6" fill="#e00" />
-          <circle cx="4" cy="-2" r="2" fill="#fff" />
-        </g>
-
-        <!-- CABLE TRUNKS -->
-        <g fill="none" stroke-linecap="round">
-          <path d="M -20,380 Q 150,260 380,340 T 720,290 Q 840,340 920,360" stroke="#111" stroke-width="16" opacity="0.2" />
-          <path d="M 40,-20 Q 80,180 220,280 T 520,360 Q 780,380 920,410" stroke="#111" stroke-width="14" opacity="0.2" />
-          <path d="M -20,370 Q 150,250 380,330 T 720,280 Q 840,330 920,350" stroke="#111" stroke-width="12" />
-          <path d="M 40,-20 Q 80,170 220,270 T 520,350 Q 780,370 920,400" stroke="#111" stroke-width="10" />
-          <path d="M 880,-10 Q 740,190 580,240 T 310,360 Q 150,390 -20,340" stroke="#111" stroke-width="11" />
-          <path d="M 140,450 Q 280,310 450,340 T 780,220 Q 840,120 920,80" stroke="#111" stroke-width="8" />
-
-          <path d="M -10,360 Q 140,240 370,320 T 710,270" stroke="#e00" stroke-width="4" stroke-dasharray="14 4" />
-          <path d="M 50,-10 Q 90,160 230,260 T 530,340" stroke="#e00" stroke-width="3" />
-          <path d="M 870,-10 Q 730,180 570,230 T 300,350" stroke="#e00" stroke-width="4" />
-          <path d="M 260,280 Q 340,140 480,110 T 680,140" stroke="#e00" stroke-width="3" stroke-dasharray="6 3" />
-        </g>
-
-        <!-- FRAYED COPPER & COILS -->
-        <g stroke="#e00" stroke-width="2" fill="none">
-          <path d="M 150,295 L 142,282 M 150,295 L 158,284 M 150,295 L 148,278" />
-          <path d="M 380,330 L 375,315 M 380,330 L 388,318 M 380,330 L 392,325" />
-          <path d="M 720,280 L 712,265 M 720,280 L 728,264 M 720,280 L 722,260" />
-          <path d="M 210,275 Q 215,265 220,275 M 225,270 Q 230,260 235,270" stroke="#e00" stroke-width="2.5" />
-        </g>
-
-        <!-- DRIPPING INK DROPS -->
-        <g fill="#111">
-          <path d="M 175,302 Q 173,322 175,328 Q 177,322 175,302 Z" />
-          <circle cx="175" cy="334" r="3" fill="#111" />
-          <circle cx="175" cy="344" r="1.8" fill="#111" />
-        </g>
-        <g fill="#e00">
-          <path d="M 420,335 Q 418,355 420,362 Q 422,355 420,335 Z" />
-          <circle cx="420" cy="370" r="3.5" fill="#e00" />
-        </g>
-
-        <!-- TAPED WARNING NOTES -->
-        <g transform="translate(210, 290) rotate(-8)">
-          <rect x="-25" y="-12" width="74" height="24" fill="#fff" stroke="#111" stroke-width="2" />
-          <rect x="-18" y="-16" width="12" height="8" fill="#e00" opacity="0.6" transform="rotate(12)" />
-          <text x="-20" y="4" font-size="9" font-weight="bold" font-family="monospace" fill="#e00">DO NOT TOUCH</text>
-        </g>
-        <g transform="translate(670, 310) rotate(6)">
-          <rect x="-30" y="-14" width="86" height="26" fill="#fff" stroke="#111" stroke-width="2" />
-          <rect x="-22" y="-18" width="14" height="7" fill="#111" opacity="0.4" transform="rotate(-15)" />
-          <text x="-24" y="-2" font-size="8" font-weight="bold" font-family="monospace" fill="#111">LOAD 5 / HOTFIX</text>
-          <text x="-24" y="8" font-size="8" font-weight="bold" font-family="monospace" fill="#e00">SYSTEM WIPE %</text>
-        </g>
-
-        <!-- ORIGIN SCRAWL NODE -->
-        <g transform="translate(120, 70)">
-          <polygon points="-15,-15 285,-15 275,115 -25,105" fill="url(#crossShadow)" />
-          <polygon points="-20,-20 280,-20 270,110 -30,100" fill="#fff" stroke="#111" stroke-width="3" />
-          <path d="M -20,40 L 275,45" stroke="#e00" stroke-width="2" stroke-dasharray="4 2" />
-          <text x="0" y="15" font-size="14" font-weight="bold" font-family="monospace" fill="#111">ORIGIN SCRAWL DETECTED:</text>
-          <text x="0" y="75" font-size="18" font-weight="bold" font-family="monospace" fill="#e00" letter-spacing="0.05em">jan 24 2024</text>
-          <text x="0" y="95" font-size="10" font-family="monospace" fill="#111">(OLDER THAN BIRTH: 2024-08-20)</text>
-          <circle cx="250" cy="0" r="6" fill="#e00" />
-        </g>
-
-        <!-- TERMINAL MONITOR BOX -->
-        <g transform="translate(540, 110)">
-          <rect x="-10" y="-10" width="260" height="160" fill="url(#crossShadow)" />
-          <rect x="-15" y="-15" width="260" height="160" fill="#0d0d0d" stroke="#e00" stroke-width="4" />
-          <rect x="-5" y="-5" width="240" height="140" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 4" />
-          <text x="10" y="25" fill="#e00" font-size="13" font-weight="bold" font-family="monospace">[ WIRE VOLTAGE NODE ]</text>
-          <text x="10" y="55" fill="#fff" font-size="11" font-family="monospace">INTEGRITY: 71%</text>
-          <text x="10" y="75" fill="#fff" font-size="11" font-family="monospace">LOAD CAPACITY: 3% (+12%)</text>
-          <text x="10" y="95" fill="#e00" font-size="11" font-family="monospace">STATUS: SYSTEM UNRESPONSIVE</text>
-          <text x="10" y="120" fill="#fff" font-size="10" font-family="monospace">STATIC LEAK: ACTIVE %</text>
-        </g>
-
-        <!-- HANGING WARNING TAG -->
-        <g opacity="0.9">
-          <polygon points="450,30 475,70 425,70" fill="#fff" stroke="#e00" stroke-width="3" />
-          <text x="445" y="62" font-size="20" font-weight="bold" fill="#e00">!</text>
-          <line x1="450" y1="0" x2="450" y2="30" stroke="#111" stroke-width="2" />
-        </g>
-      </svg>
+  <div class='panel-box'>
+    <div class='panel-title'>[ SECURITY KEYPAD LOCK & ORIGIN LOG ]</div>
+    <p style='font-size:0.8rem; margin-top:0;'>Unlock containment vault door C-0067:</p>
+    <div data-keypad="2024" data-unlocks="#vaultStash"></div>
+    <div id='vaultStash' hidden style='margin-top:1rem; padding:0.8rem; border:2px stroke #e00; background:#f7f4eb;'>
+      <div style='font-weight:bold; color:#e00; font-size:0.85rem;'>[ UNLOCKED: HIGH-VOLTAGE RECOVERY LOG ]</div>
+      <p style='font-size:0.78rem; margin-bottom:0;'>"The cables don't just supply power; they anchor my body to the facility before the system wipe completes."</p>
     </div>
-
-    <div class="audio-controls">
-      <span>[ LIVE VOLTAGE SYNTHESIZER ]</span>
-      <button class="audio-btn" onclick="playStaticPulse()">PULSE HIGH-VOLTAGE (3% FREQ)</button>
-      <button class="audio-btn" onclick="playHum()">TOGGLE CABLE HUM</button>
-      <span id="audio-status" style="margin-left:auto; color:#e00;">SYNTH IDLE. CLICK TO DISCHARGE STATIC.</span>
-    </div>
-
-    <div class="grid-two">
-      <div class="panel-box">
-        <div class="panel-title">[ Vault Terminal Terminal Node ]</div>
-        <p style="font-size:0.85rem; margin-top:0;">Type commands into the cable terminal grid (try: <code style="color:#e00;">help</code>, <code style="color:#e00;">jan24</code>, <code style="color:#e00;">wires</code>, <code style="color:#e00;">virtual</code>, <code style="color:#e00;">load</code>):</p>
-        <div data-terminal data-prompt="0067/wire>" data-welcome="wire-vault v3.0 ready. type help for signal status.">
-          <script type="application/json">
-          {
-            "status": "3% power grid operational. high-voltage cables locked to wall studs.",
-            "jan24": "jan 24 2024 was written on the brick before the paper was laid. i count it every 5 shifts.",
-            "wires": "thick black trunks carry the packet load. red copper veins leak static when i grin.",
-            "virtual": "virtual type allies: 0050 Glitch, 0072 Ghost, 0049 Seam, 0134 Copyright, 0067 Smiley.wires.",
-            "load": "load 5/5 maxed: +20% damage & healing. cyberspace zone ready to drop.",
-            "open vent": ["the copper wire hums.", "a stray packet bites your thumb."]
-          }
-          </script>
-        </div>
-      </div>
-
-      <div class="panel-box">
-        <div class="panel-title">[ Security Keypad Lock &amp; Origin Log ]</div>
-        <p style="font-size:0.85rem; margin-top:0;">Enter origin scrawl year code (<code style="color:#e00;">2024</code>) or character ID (<code style="color:#e00;">0067</code>) to unlatch the high-voltage origin vault:</p>
-        
-        <div data-keypad="2024" data-unlocks="#origin-vault"></div>
-
-        <div id="origin-vault" class="secret-stash">
-          <strong style="color:#fff; text-decoration:underline;">*** ORIGIN LOG UNLATCHED ***</strong><br><br>
-          - <strong>FIRST SIGHTING:</strong> Jan 24 2024 (Scrawled on facility brick)<br>
-          - <strong>BIRTH STAMP:</strong> August 20th 2024<br>
-          - <strong>STATUS:</strong> FATAL ERROR · SYSTEM UNRESPONSIVE · SYSTEM WIPE<br>
-          - <strong>POWER INDICATOR:</strong> 3% / Power Outage<br><br>
-          <em>"i found a crack in the wall paper. light gets in. so do i. the cables keep me warm when the voltage drops."</em>
-        </div>
-      </div>
-    </div>
-
-    <div style="margin-top:1.5rem; text-align:center; font-size:0.85rem;">
-      <span>Looking for stray packets? </span>
-      <span data-hidden="[SECRET FOUND]: the red wires behind the wall cuts are connected directly to Ghost's tape deck in room /art-ghost-tape-rewind.">CLICK HERE TO PROBE WALL CUT</span>
-    </div>
-
-    <div class="door-group">
-      <a class="door" href="../index.html">/front-door</a>
-      <a class="door" href="corridor-01.html">/corridor-01</a>
-      <a class="door" href="wire-room-2.html">/wire-room-2</a>
-      <a class="door" href="sector-terminal.html">/sector-terminal</a>
-      <a class="door" href="grand-gallery.html">/grand-gallery</a>
-    </div>
-  </main>
+  </div>
+</div>
 
 <script>
   let audioCtx = null;
@@ -228,47 +164,40 @@
     }
   }
 
-  function playStaticPulse() {
+  document.getElementById('btnPulse').addEventListener('click', () => {
     initAudio();
-    const now = audioCtx.currentTime;
     const osc = audioCtx.createOscillator();
     const gain = audioCtx.createGain();
-    
     osc.type = 'sawtooth';
-    osc.frequency.setValueAtTime(110, now);
-    osc.frequency.exponentialRampToValueAtTime(880, now + 0.15);
-    osc.frequency.exponentialRampToValueAtTime(55, now + 0.4);
-
-    gain.gain.setValueAtTime(0.3, now);
-    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
-
+    osc.frequency.setValueAtTime(120, audioCtx.currentTime);
+    osc.frequency.exponentialRampToValueAtTime(40, audioCtx.currentTime + 0.3);
+    gain.gain.setValueAtTime(0.3, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.3);
     osc.connect(gain);
     gain.connect(audioCtx.destination);
-    osc.start(now);
-    osc.stop(now + 0.4);
+    osc.start();
+    osc.stop(audioCtx.currentTime + 0.3);
+    document.getElementById('synthStatus').innerText = 'HIGH-VOLTAGE STATIC DISCHARGED!';
+  });
 
-    document.getElementById('audio-status').textContent = 'PULSE DISCHARGED: 3% STATIC LEAK ACTIVE!';
-  }
-
-  function playHum() {
+  document.getElementById('btnHum').addEventListener('click', () => {
     initAudio();
-    const status = document.getElementById('audio-status');
     if (humOsc) {
       humOsc.stop();
       humOsc = null;
-      status.textContent = 'CABLE HUM DISCONNECTED.';
-      return;
+      document.getElementById('synthStatus').innerText = 'CABLE HUM STOPPED.';
+    } else {
+      humOsc = audioCtx.createOscillator();
+      humGain = audioCtx.createGain();
+      humOsc.type = 'sine';
+      humOsc.frequency.setValueAtTime(60, audioCtx.currentTime);
+      humGain.gain.setValueAtTime(0.15, audioCtx.currentTime);
+      humOsc.connect(humGain);
+      humGain.connect(audioCtx.destination);
+      humOsc.start();
+      document.getElementById('synthStatus').innerText = '60Hz CABLE HUM ACTIVE.';
     }
-    humOsc = audioCtx.createOscillator();
-    humGain = audioCtx.createGain();
-    humOsc.type = 'sine';
-    humOsc.frequency.setValueAtTime(60, audioCtx.currentTime);
-    humGain.gain.setValueAtTime(0.08, audioCtx.currentTime);
-    humOsc.connect(humGain);
-    humGain.connect(audioCtx.destination);
-    humOsc.start();
-    status.textContent = 'CABLE HUM ACTIVE (60Hz GROUND LOOP).';
-  }
+  });
 </script>
 </body>
 </html>
