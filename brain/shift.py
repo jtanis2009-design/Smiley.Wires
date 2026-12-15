@@ -34,6 +34,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 DEFAULT_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
 DEFAULT_MODEL = "gemini-3.5-flash"
+# Small jobs (art director, wire contacts) go to a lighter model with its own
+# daily quota, and any call falls back to it when the main model's quota runs out.
+LITE_MODEL = "gemini-3.5-flash-lite"
 
 # --- limits -----------------------------------------------------------------
 MAX_BUILDS = 4
@@ -641,7 +644,11 @@ def call_model(system: str, user: str, images: list[str] | None = None, critic: 
     base = (os.environ.get("SMILEY_API_BASE") or "").strip() or DEFAULT_BASE
     base = base.rstrip("/")
     base_model = (os.environ.get("SMILEY_MODEL") or "").strip() or DEFAULT_MODEL
-    model = ((os.environ.get("SMILEY_BIG_MODEL") or "").strip() or X.BIG_MODEL) if big else base_model
+    lite_model = (os.environ.get("SMILEY_LITE_MODEL") or "").strip() or LITE_MODEL
+    big_model = (os.environ.get("SMILEY_BIG_MODEL") or "").strip() or X.BIG_MODEL
+    model = lite_model if critic else big_model if big else base_model
+    # where to go when a model is busy or out of quota (each model has its own quota)
+    chain = list(dict.fromkeys(m for m in (model, base_model, big_model, lite_model) if m))
     content = [{"type": "text", "text": user}] + [{"type": "image_url", "image_url": {"url": u}} for u in (images or [])]
     messages = [{"role": "system", "content": system}, {"role": "user", "content": content if images else user}]
     body = {
@@ -689,9 +696,11 @@ def call_model(system: str, user: str, images: list[str] | None = None, critic: 
             elif e.code == 400 and images and not critic:
                 body["messages"][1]["content"] = user
                 images = None
-            elif e.code in (429, 500, 502, 503, 504) and big and body["model"] != base_model:
-                # A busy premium model should not prevent a normal shift.
-                body["model"] = base_model
+            elif e.code in (429, 500, 502, 503, 504) and body["model"] in chain and chain.index(body["model"]) + 1 < len(chain):
+                # Out of quota or busy: try the next model (it has its own quota).
+                body["model"] = chain[chain.index(body["model"]) + 1]
+                print(f"switching to {body['model']}", file=sys.stderr)
+                continue
         except (ValueError, KeyError, urllib.error.URLError, TimeoutError) as e:
             last_err = repr(e)
         print(f"attempt {attempt + 1}/{attempts} failed: {last_err}", file=sys.stderr)
@@ -707,7 +716,7 @@ def parse_json(text: str) -> dict:
     start, end = text.find("{"), text.rfind("}")
     if start == -1 or end == -1:
         raise ValueError("no JSON object in reply")
-    obj = json.loads(text[start:end + 1])
+    obj = json.loads(text[start:end + 1], strict=False)  # tolerate raw newlines/tabs inside strings
     if not isinstance(obj, dict):
         raise ValueError("reply is not an object")
     return obj

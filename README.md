@@ -132,6 +132,10 @@ Smiley can request up to two public-web searches during a shift. The results are
 - **Storage**: `"store"` boxes a room up in `site/rooms/storage/` (off the budget, max 10,
   links fixed automatically, listed at `rooms/storage/index.html`); `"restore"` brings it
   back when there's space. (Needs are now tidiness, curiosity, restlessness, crowding, craft pride.)
+- **Quota-friendly models**: the art director and wire contacts use a lighter model
+  (`gemini-3.5-flash-lite`, override with variable `SMILEY_LITE_MODEL`), which has its own
+  daily quota. When any model is out of quota or busy, the call falls back to the next one
+  instead of failing the shift. Gemini's free tier allows about 20 requests per model per day.
 - **Art director**: each shift a critic scores the screenshots of his rooms (1-10)
   with specific fixes. Low scores raise his *craft pride* need, so he redoes weak rooms.
 - **Interactive parts** (`site/kit/parts.js`): terminals, doors, hidden secrets, fake
