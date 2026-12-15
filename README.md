@@ -101,6 +101,8 @@ Smiley can request up to two public-web searches during a shift. The results are
   alternating between a big room and a big artwork (a full illustration made with the
   scene/freehand tools in `site/kit/scribble.js`), using the
   stronger `gemini-3.5-flash` model (override with variable `SMILEY_BIG_MODEL`).
+  To get one right now: **Actions → Smiley shift → Run workflow**, and pick
+  `big_art` or `big_room` as the shift type.
 - **Look and fix**: on big shifts, after building he screenshots what he just made,
   gets the art director's notes, and has one free pass to fix it before the shift ends.
 - **Resting rooms**: a room he rebuilt in 2 of his last 3 shifts "rests" (rebuilds are

@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: "17 0,2,5,7,10,12,14,17,19,22 * * *"   # 10 shifts a day (UTC hours). Change to taste.
   workflow_dispatch:         # "Run workflow" button for a manual shift
+    inputs:
+      shift_type:
+        description: "What kind of shift"
+        type: choice
+        default: normal
+        options:
+          - normal      # whatever the schedule says is next
+          - big_art     # a big artwork (look-and-fix, hung in /gallery.html)
+          - big_room    # a big room
 
 permissions:
   contents: write
@@ -50,6 +59,8 @@ jobs:
           SMILEY_MODEL: ${{ vars.SMILEY_MODEL }}
           SMILEY_CHAT_URL: ${{ vars.SMILEY_CHAT_URL }}
           SMILEY_SYNC_TOKEN: ${{ secrets.SMILEY_SYNC_TOKEN }}
+          SMILEY_FORCE_BIG: ${{ (inputs.shift_type == 'big_art' || inputs.shift_type == 'big_room') && '1' || '' }}
+          SMILEY_BIG_KIND: ${{ inputs.shift_type == 'big_art' && 'art' || (inputs.shift_type == 'big_room' && 'room' || '') }}
         run: python brain/shift.py
       - name: Save what he did (safe against duplicate shifts and concurrent pushes)
         shell: bash
