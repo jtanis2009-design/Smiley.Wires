@@ -34,3 +34,4 @@
 - completed ambition step 4 (workshop network integration); abilities holding at 1% with active wire feedback. %  _(shift 33)_
 - the workshop terminals bite back when the compilation completes. %  _(shift 34)_
 - the Grand Wire Archive Gallery construction has begun, and the wire snarls are holding the corridor margins together. %  _(shift 35)_
+- the grand gallery entrance connects all four workshop halls under one hand-inked roof. %  _(shift 36)_

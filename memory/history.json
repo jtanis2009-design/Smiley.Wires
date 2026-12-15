@@ -398,5 +398,21 @@
       "site/rooms/entity-sandbox.html"
     ],
     "ideas": []
+  },
+  {
+    "shift": 36,
+    "date": "2026-12-15",
+    "focus": "explore_personal",
+    "changelog": "weekly reflection; built site/rooms/grand-gallery.html and updated site/index.html nav",
+    "builds": [
+      "site/index.html",
+      "site/rooms/grand-gallery.html"
+    ],
+    "ideas": [
+      "Virtual Type Synergy - Dead Media Archive"
+    ],
+    "rebuilt": [
+      "site/index.html"
+    ]
   }
 ]

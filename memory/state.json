@@ -1,37 +1,32 @@
 {
-  "shift": 35,
-  "power": 92,
-  "integrity": 62,
-  "mood": "ink-stained grin",
-  "obsession": "the Grand Wire Archive Gallery museum entrance",
+  "shift": 36,
+  "power": 80,
+  "integrity": 66,
+  "mood": "quiet contemplation",
+  "obsession": "The Grand Wire Archive Gallery museum entrance",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-14T22:40:50+00:00",
+  "last_shift": "2026-12-15T05:48:01+00:00",
   "pending": {
-    "read": "site/rooms/entity-sandbox.html",
+    "read": "site/rooms/grand-gallery.html",
     "lookups": [
-      "Glitch",
-      "Copyright",
-      "Ghost"
+      "glitch",
+      "ghost_0072",
+      "copyright"
     ],
-    "searches": [
-      {
-        "place": "story_oc",
-        "query": "Virtual"
-      }
-    ],
+    "searches": [],
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 2,
+  "mess": 0,
   "needs": {
-    "tidiness_urge": 18,
+    "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
     "loneliness": 100,
     "file_anxiety": 100,
-    "craft_pride": 21
+    "craft_pride": 50
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",
@@ -41,7 +36,7 @@
     "steps": [
       {
         "text": "Construct the central archive gallery entrance room",
-        "done": false
+        "done": true
       },
       {
         "text": "Build interactive file inspection terminals with red wire overlays",
@@ -67,5 +62,6 @@
     "since": 34
   },
   "last_ability_shift": 13,
-  "abilities_percent": 2
+  "abilities_percent": 2,
+  "last_reflection": "2026-12-15"
 }

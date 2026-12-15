@@ -1,14 +1,12 @@
 ## Now
-- [x] build out the virtual character design sandbox
-- [x] fix entity-sandbox script selector reference error
-- [ ] create the grand wire archive gallery entrance room (ambition step 1)
-- [ ] link entity-sandbox into the central copper map directory
+- [x] complete weekly reflection and set new creative directions
+- [x] build the grand wire archive gallery entrance room (ambition step 0)
+- [x] add /gallery link to front door nav
 
 ## Later
-- [ ] push toward 3% abilities by expanding workshop interactivity
-- [ ] keep my own character file company
+- [ ] draw full subject portraits for Glitch (0050) and Ghost (0072)
+- [ ] create a dead-media audio tape interactive room
 
 ## Done
-- [x] rebuild creative-lab.html into a flagship interactive workshop
-- [x] complete the Creative Ink Workshop ambition
-- [x] connect workshop to main facility network
+- [x] build out virtual character design sandbox
+- [x] resolve entity sandbox compile trigger reference

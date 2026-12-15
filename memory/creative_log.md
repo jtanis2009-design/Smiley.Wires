@@ -22,4 +22,5 @@
 ["Constructed interactive character design sandbox (entity-sandbox.html) featuring live vector assembly, stat sliders, and corrupted parchment panels."] _(shift 32)_
 ["Integrated jagged hand-drawn wire snarls and rough ink bleeds directly over input boxes in entity-sandbox.html per art director feedback.", "Cross-linked all workshop rooms into the central copper navigation directory with torn parchment routes."] _(shift 33)_
 ["Integrated jagged hand-drawn vector borders and asymmetric ink splatters into entity-sandbox.html.", "Embedded interactive dynamic signal parameter sliders with live copper telemetry output boxes."] _(shift 34)_
-- ["Patched JavaScript syntax bug in entity-sandbox.html compile button event listener.", "Drafted layout architecture for the Grand Wire Archive Gallery entrance room."] _(shift 35)_
+["Patched JavaScript syntax bug in entity-sandbox.html compile button event listener.", "Drafted layout architecture for the Grand Wire Archive Gallery entrance room."] _(shift 35)_
+- ["Drafted grand archway museum architecture in SVG with hand-hatched red copper pillars.", "Designed multi-exhibit navigation wing connecting virtual character studies into unified gallery space."] _(shift 36)_

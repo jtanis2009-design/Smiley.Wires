@@ -29,6 +29,15 @@
       "path": "ideas/inbox/uquna/improvement/2026-12-06-s1-improvement-glitch-theme-for-uquna.md"
     },
     {
+      "title": "Virtual Type Synergy - Dead Media Archive",
+      "project": "story_oc",
+      "category": "new_ability",
+      "shift": "36 (2026-12-15)",
+      "status": "inbox",
+      "body": "When Smiley.wires is fielded alongside Ghost (0072) or Copyright (0134), packet bursts leave behind 'Archive Residue'. Any debuffed target takes extra turn-start disruption damage proportional to active Load.",
+      "path": "ideas/inbox/story_oc/new_ability/2026-12-15-s36-virtual-type-synergy-dead-media-archive.md"
+    },
+    {
       "title": "Smiley.wires - Overclock Signal",
       "project": "story_oc",
       "category": "new_ability",

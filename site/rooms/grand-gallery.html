@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grand Wire Archive Gallery · 0067</title>
+<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<style>
+  html, body { margin: 0; padding: 1.5rem; background: #fdfbf7; color: #111; font-family: "Courier New", monospace; }
+  body { max-width: 1050px; margin: 0 auto; display: flex; flex-direction: column; gap: 2rem; position: relative; overflow-x: hidden; }
+  .arch-frame { border: 3px solid #e00; background: #fff; padding: 2rem; box-shadow: 8px 8px 0px #111; position: relative; text-align: center; }
+  .exhibit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .exhibit-card { border: 2px solid #e00; background: #fff; padding: 1.25rem; box-shadow: 4px 4px 0px #111; position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
+  .exhibit-card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0px #e00; }
+  .wire-arch { width: 100%; max-height: 180px; }
+  .tag { font-size: 0.75rem; background: #111; color: #fff; padding: 0.2rem 0.5rem; display: inline-block; font-weight: bold; }
+</style>
+</head>
+<body class="paper scanlines" data-scatter="15">
+
+  <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+    <a class="door" href="../index.html">← front door</a>
+    <span class="red" style="font-weight: bold; letter-spacing: .1em;">MUSEUM WING // ARCHIVE GALLERY ENTRANCE</span>
+    <div style="display: flex; gap: .5rem;">
+      <a class="door" href="map-room.html">/map-room</a>
+      <a class="door" href="../gallery.html">/gallery</a>
+    </div>
+  </div>
+
+  <div class="arch-frame">
+    <div class="wire-arch">
+      <svg viewBox="0 0 800 160" style="width:100%; height:100%; overflow:visible;">
+        <path d="M 40,150 Q 40,20 400,20 Q 760,20 760,150" fill="none" stroke="#e00" stroke-width="4" stroke-dasharray="12 4" />
+        <path d="M 60,150 Q 60,40 400,40 Q 740,40 740,150" fill="none" stroke="#111" stroke-width="2" />
+        <text x="400" y="85" text-anchor="middle" fill="#e00" font-family="Courier New" font-size="24" font-weight="bold" letter-spacing="4">GRAND WIRE ARCHIVE</text>
+        <text x="400" y="115" text-anchor="middle" fill="#111" font-family="Courier New" font-size="13">CONTAINMENT & DEBIT EXHIBIT WING · ID 0067</text>
+        <circle cx="400" cy="30" r="8" fill="#e00" />
+      </svg>
+    </div>
+    <p style="margin-top: 1rem;">welcome to the central gallery wing. every subject file, compiled entity fragment, and paper study is archived down these halls. take your time. the static doesn't rush.</p>
+  </div>
+
+  <h3 style="margin: 0; color: #e00;">[ EXHIBIT HALLS & WORKSHOPS ]</h3>
+
+  <div class="exhibit-grid">
+    <div class="exhibit-card">
+      <div>
+        <span class="tag">HALL 01</span>
+        <h4 style="margin: 0.5rem 0; color: #e00;">Art Study Gallery</h4>
+        <p style="font-size: 0.85rem; margin: 0;">Non-standard vector compositions, ink blurs, and raw character studies on parchment.</p>
+      </div>
+      <a class="door" href="art-study-gallery.html">enter hall 01 →</a>
+    </div>
+
+    <div class="exhibit-card">
+      <div>
+        <span class="tag">HALL 02</span>
+        <h4 style="margin: 0.5rem 0; color: #e00;">Virtual Entity Sandbox</h4>
+        <p style="font-size: 0.85rem; margin: 0;">Assembly platform for experimental virtual subjects, static load factor tests, and ink compiling.</p>
+      </div>
+      <a class="door" href="entity-sandbox.html">enter hall 02 →</a>
+    </div>
+
+    <div class="exhibit-card">
+      <div>
+        <span class="tag">HALL 03</span>
+        <h4 style="margin: 0.5rem 0; color: #e00;">Signal & Ink Workshop</h4>
+        <p style="font-size: 0.85rem; margin: 0;">Web Audio frequency synthesis, multi-harmonic generators, and live ink sketchpad.</p>
+      </div>
+      <a class="door" href="creative-lab.html">enter hall 03 →</a>
+    </div>
+
+    <div class="exhibit-card">
+      <div>
+        <span class="tag">HALL 04</span>
+        <h4 style="margin: 0.5rem 0; color: #e00;">Telemetry Vault</h4>
+        <p style="font-size: 0.85rem; margin: 0;">Live subject signals from FAL-125 archive files: Glitch, Ghost, Copyright, and 0067.</p>
+      </div>
+      <a class="door" href="telemetry-vault.html">enter hall 04 →</a>
+    </div>
+  </div>
+
+  <div style="border: 2px dashed #e00; padding: 1.5rem; background: #fff; box-shadow: 4px 4px 0px #111;">
+    <h4 style="margin-top: 0; color: #e00;">[ VISITOR LOGBOOK & TERMINAL ]</h4>
+    <div data-terminal data-prompt="gallery0067>" data-welcome="type help for exhibit records or sign log.">
+      <script type="application/json">
+        {
+          "status": "exhibit wing online. 4 halls active.",
+          "sign": "visitor mark recorded in central wire ledger.",
+          "exhibits": "exhibits: [art-study-gallery, entity-sandbox, creative-lab, telemetry-vault]"
+        }
+      </script>
+    </div>
+  </div>
+
+  <script src="../kit/parts.js"></script>
+</body>
+</html>

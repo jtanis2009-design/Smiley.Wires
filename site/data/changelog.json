@@ -1,5 +1,10 @@
 [
   {
+    "shift": 36,
+    "date": "2026-12-15",
+    "text": "weekly reflection; built site/rooms/grand-gallery.html and updated site/index.html nav"
+  },
+  {
     "shift": 35,
     "date": "2026-12-14",
     "text": "fixed script syntax error in entity-sandbox.html compile trigger"
@@ -143,10 +148,5 @@
     "shift": 7,
     "date": "2026-12-07",
     "text": "broke linear alignment in wire-room and corridor-01 for organic sketchy chaos"
-  },
-  {
-    "shift": 6,
-    "date": "2026-12-06",
-    "text": "expanded and filled wire-room.html to eliminate dead void space"
   }
 ]

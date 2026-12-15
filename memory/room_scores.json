@@ -30,10 +30,10 @@
     "shift": 28
   },
   "rooms/telemetry-vault.html": {
-    "score": 9,
-    "good": "Rich subject dossiers, brilliant lore integration ('Subject 0067 Smiley.wires'), and a densely packed, eerie interface.",
-    "fix": "Tighten the vertical spacing so elements feel less stretched out, and add a flickering animation effect to the red warning icons.",
-    "shift": 23
+    "score": 4,
+    "good": "Clear atmospheric UI arrangement and dark terminal integration.",
+    "fix": "Add real illustration work—draw a massive vaulted archives door tangled in heavy ink-drawn copper cables and cracked monitors displaying shadowed subject silhouettes rather than just plain text lists and small icon stamps.",
+    "shift": 36
   },
   "rooms/creative-lab.html": {
     "score": 8,
@@ -48,9 +48,9 @@
     "shift": 33
   },
   "rooms/entity-sandbox.html": {
-    "score": 7,
-    "good": "Great interactive layout with distinct parameter controls and a classic terminal log window.",
-    "fix": "Push the hand-drawn, glitchy aesthetic further by making the form inputs look more scribbled and raw instead of standard UI elements.",
-    "shift": 35
+    "score": 4,
+    "good": "Solid layout structure with thematic red-accented terminal boxes and subtle background scribbles.",
+    "fix": "Draw an actual glitching entity sprite inside the Compiled Entity Preview panel using heavy black ink shading, tangled wire limbs, and chaotic red scratch marks instead of empty UI containers.",
+    "shift": 36
   }
 }
