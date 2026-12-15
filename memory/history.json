@@ -481,5 +481,20 @@
       "site/rooms/sector-terminal.html",
       "site/rooms/creative-lab.html"
     ]
+  },
+  {
+    "shift": 41,
+    "date": "2026-12-15",
+    "focus": "build_space",
+    "changelog": "Rebuilt grand-gallery.html into a full visceral master wing and updated abilities meter to 3%.",
+    "builds": [
+      "site/rooms/grand-gallery.html",
+      "site/index.html"
+    ],
+    "ideas": [],
+    "rebuilt": [
+      "site/rooms/grand-gallery.html",
+      "site/index.html"
+    ]
   }
 ]
