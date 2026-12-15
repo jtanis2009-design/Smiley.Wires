@@ -576,7 +576,7 @@ def big_build_prompt(state: dict) -> str:
             "It doesn't have to be the facility: landscapes, creatures, portraits of other characters, a comic strip, "
             "a poster, a still life, a dream, a map, pixel art...\n"
             "- compose it in depth: background, middle ground, foreground subject, small hidden details\n"
-            "- a light source and shadow (glow + hatching), a deliberate palette of 3-6 colours\n"
+            "- a light source and shadow (glow + hatching), in YOUR palette: red, white and black (paper + ink + red, or void + white + red light). No other colours except one tiny accent with a reason\n"
             "- 15-40+ drawn elements, many drawn freehand by you, at least 700px wide\n"
             "- give it a title, a short caption in your voice, and a line in your creative log\n"
             "- optional: make it alive (boil, a hover detail, a hidden thing to click, a day/night toggle)\n"
@@ -607,7 +607,7 @@ honestly and specifically, like a demanding but encouraging teacher. Score 1-10:
 8-9 impressive (strong concept, rich composition, clearly explorable), 10 masterpiece.
 Judge the ART like an illustration teacher: a single stock symbol (circle, wires, warning sign, eye) alone in a box is NOT
 an artwork and caps the page at 4. Reward real pictures: a subject, depth (background/middle/foreground), light and shadow,
-a deliberate palette, many hand-drawn elements, details worth discovering. In "fix", name what to draw, not just CSS tweaks.
+his red/white/black palette used well (other colours beyond a tiny accent are off-style: say so), many hand-drawn elements, details worth discovering. In "fix", name what to draw, not just CSS tweaks.
 Reply with ONE JSON object: {"rooms": [{"page": "...", "score": 1-10, "good": "what works (short)", "fix": "the most important improvements (specific)"}]}"""
 
 

@@ -16,16 +16,17 @@
    SUBJECTS (for real pictures, not just symbols):
      tree, pine, cloud, moon, sun, star, flower, mountain, house, bird, fish,
      leaf, grass, wave, rain, lamp, key, cat, ghost, robot
-     data-fill="#7bc96f" colours the inside, data-color the ink.
+     default palette is his own: white paper fills, black ink, red accents.
+     data-fill colours the inside, data-color the ink.
 
    SCENES: compose a whole illustration from layers (see persona/art.md):
      <div data-scene><script type="application/json">{"w":800,"h":500,
-       "sky":["#0b1030","#40306a"], "items":[ ... ]}</script></div>
+       "sky":["#111","#2a0507"], "items":[ ... ]}</script></div>
 
    FREEHAND: draw anything yourself with the hand-drawn pen:
-     const art = Scribble.canvas(600, 400, {sky: ["#fde", "#9cf"]});
+     const art = Scribble.canvas(600, 400, {sky: "#fdfbf7"});
      art.pen.curve([[20,300],[200,220],[400,320],[580,240]], {color:"#222", width:4});
-     art.pen.blob(300, 200, 60, {fill:"#f8c"}); art.pen.hatch(pts, {gap:6});
+     art.pen.blob(300, 200, 60, {fill:"#fff"}); art.pen.hatch(pts, {gap:6});
      someDiv.appendChild(art.svg);                                              */
 (function () {
   "use strict";
@@ -246,14 +247,14 @@
     // ---- subjects: things from the world, for real pictures ----
     tree(pen, s, o) {
       const w = s / 40;
-      pen.poly([[s * 0.45, s], [s * 0.47, s * 0.55], [s * 0.53, s * 0.55], [s * 0.56, s]], { fill: o.fill2 || "#6b4a2f", width: w });
+      pen.poly([[s * 0.45, s], [s * 0.47, s * 0.55], [s * 0.53, s * 0.55], [s * 0.56, s]], { fill: o.fill2 || "#111", width: w });
       [[0.5, 0.36, 0.3], [0.3, 0.45, 0.2], [0.7, 0.45, 0.21], [0.5, 0.2, 0.22]].forEach(([x, y, rr]) =>
-        pen.blob(s * x, s * y, s * rr, { fill: o.fill || "#5fae5a", width: w, lumps: 8 }));
+        pen.blob(s * x, s * y, s * rr, { fill: o.fill || "#fff", width: w, lumps: 8 }));
     },
     pine(pen, s, o) {
       const w = s / 40;
-      pen.rect(s * 0.46, s * 0.82, s * 0.08, s * 0.18, { fill: o.fill2 || "#5a3c25", width: w });
-      [0.05, 0.28, 0.5].forEach((y, i) => pen.poly([[s / 2, s * y], [s * (0.72 + i * 0.07), s * (y + 0.34)], [s * (0.28 - i * 0.07), s * (y + 0.34)]], { fill: o.fill || "#2f6b4a", width: w }));
+      pen.rect(s * 0.46, s * 0.82, s * 0.08, s * 0.18, { fill: o.fill2 || "#111", width: w });
+      [0.05, 0.28, 0.5].forEach((y, i) => pen.poly([[s / 2, s * y], [s * (0.72 + i * 0.07), s * (y + 0.34)], [s * (0.28 - i * 0.07), s * (y + 0.34)]], { fill: o.fill || "#fff", width: w }));
     },
     cloud(pen, s, o) {
       const w = o.width || s * 1.6, h = o.height || s * 0.7;
@@ -261,89 +262,89 @@
         pen.blob(w * x, h * y, h * rr * 1.25, { fill: o.fill || "#fff", width: s / 60, irregular: 0.12 }));
     },
     moon(pen, s, o) {
-      pen.ellipse(s / 2, s / 2, s * 0.4, s * 0.4, { fill: o.fill || "#f4efd6", width: s / 50 });
+      pen.ellipse(s / 2, s / 2, s * 0.4, s * 0.4, { fill: o.fill || "#fff", width: s / 50 });
       for (let i = 0; i < 4; i++) pen.ellipse(s * (0.28 + pen.r() * 0.44), s * (0.28 + pen.r() * 0.44), s * 0.05, s * 0.05, { width: s / 120, passes: 1, color: "#888" });
     },
     sun(pen, s, o) {
       const c = s / 2;
-      for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; pen.line(c + Math.cos(a) * s * 0.3, c + Math.sin(a) * s * 0.3, c + Math.cos(a) * s * 0.47, c + Math.sin(a) * s * 0.47, { color: o.color || "#e8a01b", width: s / 40 }); }
-      pen.ellipse(c, c, s * 0.24, s * 0.24, { fill: o.fill || "#ffd34d", color: o.color || "#e8a01b", width: s / 40 });
+      for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; pen.line(c + Math.cos(a) * s * 0.3, c + Math.sin(a) * s * 0.3, c + Math.cos(a) * s * 0.47, c + Math.sin(a) * s * 0.47, { color: o.color || "#e8232b", width: s / 40 }); }
+      pen.ellipse(c, c, s * 0.24, s * 0.24, { fill: o.fill || "#fff", color: o.color || "#e8232b", width: s / 40 });
     },
-    star(pen, s, o) { pen.star(s / 2, s / 2, s * 0.45, { fill: o.fill || "#ffe680", width: s / 40 }); },
+    star(pen, s, o) { pen.star(s / 2, s / 2, s * 0.45, { fill: o.fill || "#fff", width: s / 40 }); },
     flower(pen, s, o) {
-      pen.curve([[s / 2, s], [s * 0.47, s * 0.75], [s / 2, s * 0.4]], { color: "#3f7d3a", width: s / 35 });
-      pen.blob(s * 0.38, s * 0.75, s * 0.08, { ry: s * 0.04, fill: "#6cbf5f", width: s / 60 });
-      for (let i = 0; i < 6; i++) { const a = (i / 6) * Math.PI * 2; pen.blob(s / 2 + Math.cos(a) * s * 0.14, s * 0.3 + Math.sin(a) * s * 0.14, s * 0.1, { fill: o.fill || "#f27ca8", width: s / 60, irregular: 0.1 }); }
-      pen.ellipse(s / 2, s * 0.3, s * 0.08, s * 0.08, { fill: "#ffcf3f", width: s / 60 });
+      pen.curve([[s / 2, s], [s * 0.47, s * 0.75], [s / 2, s * 0.4]], { color: "#111", width: s / 35 });
+      pen.blob(s * 0.38, s * 0.75, s * 0.08, { ry: s * 0.04, fill: "#fff", width: s / 60 });
+      for (let i = 0; i < 6; i++) { const a = (i / 6) * Math.PI * 2; pen.blob(s / 2 + Math.cos(a) * s * 0.14, s * 0.3 + Math.sin(a) * s * 0.14, s * 0.1, { fill: o.fill || "#fff", width: s / 60, irregular: 0.1 }); }
+      pen.ellipse(s / 2, s * 0.3, s * 0.08, s * 0.08, { fill: "#e8232b", width: s / 60 });
     },
     mountain(pen, s, o) {
       const w = o.width || s * 1.6, h = o.height || s;
-      pen.poly([[0, h], [w * 0.35, h * 0.12], [w * 0.55, h * 0.45], [w * 0.7, h * 0.3], [w, h]], { fill: o.fill || "#7d8aa3", width: s / 50 });
+      pen.poly([[0, h], [w * 0.35, h * 0.12], [w * 0.55, h * 0.45], [w * 0.7, h * 0.3], [w, h]], { fill: o.fill || "#fff", width: s / 50 });
       pen.poly([[w * 0.27, h * 0.33], [w * 0.35, h * 0.12], [w * 0.43, h * 0.33], [w * 0.38, h * 0.28], [w * 0.33, h * 0.35]], { fill: "#fff", width: s / 90, passes: 1 });
       pen.hatch([[w * 0.35, h * 0.12], [w * 0.55, h * 0.45], [w * 0.5, h], [w * 0.35, h]], { gap: s / 22, angle: 60, opacity: 0.35 });
     },
     house(pen, s, o) {
       const w = s / 45;
-      pen.rect(s * 0.18, s * 0.45, s * 0.64, s * 0.5, { fill: o.fill || "#f2e6cf", width: w });
-      pen.poly([[s * 0.1, s * 0.47], [s / 2, s * 0.12], [s * 0.9, s * 0.47]], { fill: o.fill2 || "#b5473a", width: w });
-      pen.rect(s * 0.44, s * 0.68, s * 0.14, s * 0.27, { fill: "#6b4a2f", width: w });
-      pen.rect(s * 0.25, s * 0.55, s * 0.13, s * 0.12, { fill: o.light || "#ffe27a", width: w });
-      pen.rect(s * 0.64, s * 0.55, s * 0.13, s * 0.12, { fill: o.light || "#ffe27a", width: w });
+      pen.rect(s * 0.18, s * 0.45, s * 0.64, s * 0.5, { fill: o.fill || "#fff", width: w });
+      pen.poly([[s * 0.1, s * 0.47], [s / 2, s * 0.12], [s * 0.9, s * 0.47]], { fill: o.fill2 || "#e8232b", width: w });
+      pen.rect(s * 0.44, s * 0.68, s * 0.14, s * 0.27, { fill: "#111", width: w });
+      pen.rect(s * 0.25, s * 0.55, s * 0.13, s * 0.12, { fill: o.light || "#e8232b", width: w });
+      pen.rect(s * 0.64, s * 0.55, s * 0.13, s * 0.12, { fill: o.light || "#e8232b", width: w });
     },
     bird(pen, s, o) {
-      pen.blob(s * 0.48, s * 0.55, s * 0.26, { ry: s * 0.18, fill: o.fill || "#5aa9e6", width: s / 40, irregular: 0.08 });
-      pen.ellipse(s * 0.72, s * 0.38, s * 0.13, s * 0.13, { fill: o.fill || "#5aa9e6", width: s / 40 });
-      pen.poly([[s * 0.84, s * 0.36], [s * 0.97, s * 0.4], [s * 0.84, s * 0.44]], { fill: "#f2a33a", width: s / 60 });
+      pen.blob(s * 0.48, s * 0.55, s * 0.26, { ry: s * 0.18, fill: o.fill || "#fff", width: s / 40, irregular: 0.08 });
+      pen.ellipse(s * 0.72, s * 0.38, s * 0.13, s * 0.13, { fill: o.fill || "#fff", width: s / 40 });
+      pen.poly([[s * 0.84, s * 0.36], [s * 0.97, s * 0.4], [s * 0.84, s * 0.44]], { fill: "#e8232b", width: s / 60 });
       pen.dot(s * 0.75, s * 0.35, s / 40, INK);
       pen.curve([[s * 0.3, s * 0.5], [s * 0.45, s * 0.38], [s * 0.6, s * 0.52]], { width: s / 50 });
-      pen.poly([[s * 0.24, s * 0.52], [s * 0.04, s * 0.42], [s * 0.1, s * 0.6]], { fill: o.fill || "#5aa9e6", width: s / 50 });
+      pen.poly([[s * 0.24, s * 0.52], [s * 0.04, s * 0.42], [s * 0.1, s * 0.6]], { fill: o.fill || "#fff", width: s / 50 });
       pen.line(s * 0.45, s * 0.72, s * 0.43, s * 0.9, { width: s / 70 }); pen.line(s * 0.55, s * 0.72, s * 0.56, s * 0.9, { width: s / 70 });
     },
     fish(pen, s, o) {
-      pen.curve([[s * 0.15, s / 2], [s * 0.45, s * 0.28], [s * 0.78, s / 2], [s * 0.45, s * 0.72]], { close: true, fill: o.fill || "#f08a4b", width: s / 45 });
-      pen.poly([[s * 0.76, s / 2], [s * 0.96, s * 0.32], [s * 0.96, s * 0.68]], { fill: o.fill || "#f08a4b", width: s / 45 });
+      pen.curve([[s * 0.15, s / 2], [s * 0.45, s * 0.28], [s * 0.78, s / 2], [s * 0.45, s * 0.72]], { close: true, fill: o.fill || "#fff", width: s / 45 });
+      pen.poly([[s * 0.76, s / 2], [s * 0.96, s * 0.32], [s * 0.96, s * 0.68]], { fill: o.fill || "#fff", width: s / 45 });
       pen.dot(s * 0.3, s * 0.46, s / 30, INK);
       pen.curve([[s * 0.42, s * 0.36], [s * 0.38, s / 2], [s * 0.42, s * 0.64]], { width: s / 80, passes: 1 });
     },
     leaf(pen, s, o) {
-      pen.curve([[s * 0.1, s * 0.9], [s * 0.3, s * 0.3], [s * 0.9, s * 0.1], [s * 0.7, s * 0.7]], { close: true, fill: o.fill || "#7bc96f", width: s / 40 });
+      pen.curve([[s * 0.1, s * 0.9], [s * 0.3, s * 0.3], [s * 0.9, s * 0.1], [s * 0.7, s * 0.7]], { close: true, fill: o.fill || "#fff", width: s / 40 });
       pen.line(s * 0.1, s * 0.9, s * 0.75, s * 0.25, { width: s / 70, passes: 1 });
     },
     grass(pen, s, o) {
       const w = o.width || s * 2, h = o.height || s * 0.5;
-      for (let x = 0; x < w; x += s / 14) pen.curve([[x, h], [x + pen.j(4), h * 0.5], [x + pen.j(10), h * (0.05 + pen.r() * 0.3)]], { color: o.color || "#3f7d3a", width: s / 70, passes: 1 });
+      for (let x = 0; x < w; x += s / 14) pen.curve([[x, h], [x + pen.j(4), h * 0.5], [x + pen.j(10), h * (0.05 + pen.r() * 0.3)]], { color: o.color || "#111", width: s / 70, passes: 1 });
     },
     wave(pen, s, o) {
       const w = o.width || s * 2, h = o.height || s * 0.5;
       const pts = [[0, h]];
       for (let x = 0; x <= w; x += w / 30) pts.push([x, h * 0.4 + Math.sin(x / w * Math.PI * 6) * h * 0.2]);
       pts.push([w, h]);
-      pen.poly(pts, { fill: o.fill || "#3d7fc1", color: o.color || "#1d4f80", width: s / 60 });
+      pen.poly(pts, { fill: o.fill || "#fff", color: o.color || "#111", width: s / 60 });
     },
     rain(pen, s, o) {
       const w = o.width || s, h = o.height || s;
-      for (let i = 0; i < 40; i++) { const x = pen.r() * w, y = pen.r() * h; pen.line(x, y, x - s * 0.03, y + s * 0.09, { color: o.color || "#6fa8dc", width: s / 120, passes: 1 }); }
+      for (let i = 0; i < 40; i++) { const x = pen.r() * w, y = pen.r() * h; pen.line(x, y, x - s * 0.03, y + s * 0.09, { color: o.color || "#111", width: s / 120, passes: 1 }); }
     },
     lamp(pen, s, o) {
       const g = el("radialGradient", { id: "lg" + (++uid) }, pen.svg);
-      el("stop", { offset: "0", "stop-color": o.light || "#ffe9a0", "stop-opacity": 0.8 }, g);
-      el("stop", { offset: "1", "stop-color": o.light || "#ffe9a0", "stop-opacity": 0 }, g);
+      el("stop", { offset: "0", "stop-color": o.light || "#e8232b", "stop-opacity": 0.8 }, g);
+      el("stop", { offset: "1", "stop-color": o.light || "#e8232b", "stop-opacity": 0 }, g);
       el("circle", { cx: s / 2, cy: s * 0.2, r: s * 0.35, fill: `url(#lg${uid})` }, pen.svg);
       pen.line(s / 2, s * 0.25, s / 2, s, { width: s / 35 });
-      pen.poly([[s * 0.4, s * 0.12], [s * 0.6, s * 0.12], [s * 0.56, s * 0.26], [s * 0.44, s * 0.26]], { fill: o.light || "#ffe27a", width: s / 50 });
+      pen.poly([[s * 0.4, s * 0.12], [s * 0.6, s * 0.12], [s * 0.56, s * 0.26], [s * 0.44, s * 0.26]], { fill: o.light || "#e8232b", width: s / 50 });
     },
     key(pen, s, o) {
-      pen.ellipse(s * 0.25, s / 2, s * 0.16, s * 0.16, { fill: o.fill || "#e0b84a", width: s / 35 });
+      pen.ellipse(s * 0.25, s / 2, s * 0.16, s * 0.16, { fill: o.fill || "#fff", width: s / 35 });
       pen.line(s * 0.4, s / 2, s * 0.92, s / 2, { width: s / 25 });
       pen.line(s * 0.78, s / 2, s * 0.78, s * 0.64, { width: s / 30 }); pen.line(s * 0.88, s / 2, s * 0.88, s * 0.6, { width: s / 30 });
     },
     cat(pen, s, o) {
-      const f = o.fill || "#444";
+      const f = o.fill || "#111";
       pen.blob(s * 0.5, s * 0.68, s * 0.27, { ry: s * 0.24, fill: f, width: s / 45, irregular: 0.08 });
       pen.ellipse(s * 0.5, s * 0.35, s * 0.2, s * 0.18, { fill: f, width: s / 45 });
       pen.poly([[s * 0.33, s * 0.28], [s * 0.35, s * 0.08], [s * 0.45, s * 0.2]], { fill: f, width: s / 50 });
       pen.poly([[s * 0.67, s * 0.28], [s * 0.65, s * 0.08], [s * 0.55, s * 0.2]], { fill: f, width: s / 50 });
-      pen.dot(s * 0.43, s * 0.34, s / 30, o.eyes || "#ffd34d"); pen.dot(s * 0.57, s * 0.34, s / 30, o.eyes || "#ffd34d");
+      pen.dot(s * 0.43, s * 0.34, s / 30, o.eyes || "#e8232b"); pen.dot(s * 0.57, s * 0.34, s / 30, o.eyes || "#e8232b");
       pen.curve([[s * 0.75, s * 0.8], [s * 0.92, s * 0.7], [s * 0.88, s * 0.45]], { color: f, width: s / 25 });
     },
     ghost(pen, s, o) {
@@ -351,7 +352,7 @@
       pen.ellipse(s * 0.4, s * 0.38, s * 0.05, s * 0.08, { fill: INK, width: 1 }); pen.ellipse(s * 0.6, s * 0.38, s * 0.05, s * 0.08, { fill: INK, width: 1 });
     },
     robot(pen, s, o) {
-      const f = o.fill || "#b8c2cc", w = s / 45;
+      const f = o.fill || "#fff", w = s / 45;
       pen.line(s / 2, s * 0.05, s / 2, s * 0.15, { width: w }); pen.dot(s / 2, s * 0.05, s / 30, RED);
       pen.rect(s * 0.3, s * 0.15, s * 0.4, s * 0.28, { fill: f, width: w });
       pen.ellipse(s * 0.41, s * 0.28, s * 0.05, s * 0.05, { fill: "#fff", width: w / 2 }); pen.ellipse(s * 0.59, s * 0.28, s * 0.05, s * 0.05, { fill: "#fff", width: w / 2 });
@@ -437,16 +438,16 @@
         for (let i = 0; i < it.repeat; i++) item(Object.assign({}, it, { repeat: 0, x: ax + R() * aw, y: ay + R() * ah, size: pick(it.size || 20), fill: pickCol(it.fill), color: pickCol(it.color), rot: it.rot != null ? pick(it.rot) : 0 }), parent);
         return;
       }
-      if (it.glow) {     // soft light: {"glow":[x,y,r],"color":"#ffd"}
+      if (it.glow) {     // soft light: {"glow":[x,y,r],"color":"#e8232b"}
         const [x, y, r] = it.glow;
-        el("circle", { cx: x, cy: y, r, fill: gradient(svg, [[it.color || "#fff8c0", 0.85], [it.color || "#fff8c0", 0]], true, true) }, g);
+        el("circle", { cx: x, cy: y, r, fill: gradient(svg, [[it.color || "#e8232b", 0.85], [it.color || "#e8232b", 0]], true, true) }, g);
         return;
       }
-      if (it.ground != null) {   // rolling ground: {"ground":380,"hills":30,"fill":"#4a7"}
+      if (it.ground != null) {   // rolling ground: {"ground":380,"hills":30,"fill":"#fff"}
         const pts = [[0, H]], amp = it.hills || 0, ph = R() * 6;
         for (let x = 0; x <= W; x += W / 40) pts.push([x, it.ground + Math.sin(x / W * Math.PI * (it.waves || 2) + ph) * amp + Math.sin(x / W * 13 + ph) * amp * 0.15]);
         pts.push([W, H]);
-        pen.path(pts, Object.assign({ wobble: 1 }, style, { close: true, fill: style.fill || "#5d9b57" }));
+        pen.path(pts, Object.assign({ wobble: 1 }, style, { close: true, fill: style.fill || "#fff" }));
         return;
       }
       if (it.text != null) {
