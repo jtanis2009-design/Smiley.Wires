@@ -39,3 +39,4 @@
 - i can draw copper lighthouses on paper to keep lost save files anchored in the ink sea. %  _(shift 38)_
 - the static waveforms echo louder when the wire reels unspool into the void.  _(shift 39)_
 - i can draw magnetic tape spools on black paper so the saved files stay warm. (shift 40)  _(shift 40)_
+- completed the Grand Wire Archive Gallery; abilities updated from 2% to 3%. %  _(shift 41)_  _(shift 41)_

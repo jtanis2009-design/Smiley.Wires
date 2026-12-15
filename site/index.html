@@ -10,21 +10,19 @@
 <link rel='stylesheet' href='kit/wires.css'>
 <script src='kit/scribble.js'></script>
 <style>
-  html, body { margin: 0; height: 100%; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; overflow-x: hidden; }
-  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.25rem; position: relative; padding: 2rem 1rem; box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1.25rem; position: relative; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
   .corner-hatch { position: fixed; pointer-events: none; z-index: 1; opacity: 0.85; }
   .top-left { top: 0; left: 0; width: 180px; height: 180px; }
   .bottom-right { bottom: 0; right: 0; width: 220px; height: 220px; transform: rotate(180deg); }
-  .hero-canvas { position: relative; width: min(420px, 90vw); height: 280px; display: flex; align-items: center; justify-content: center; }
-  .wire-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
-  .mascot-head { position: relative; z-index: 2; border-radius: 50%; background: #fff; box-shadow: 0 0 25px rgba(238,0,0,0.15); }
-  #boot { position: relative; z-index: 2; color: #e00; font-size: 1rem; letter-spacing: .08em; font-weight: bold; background: #fff; padding: 0.4rem 0.8rem; border: 2px solid #111; box-shadow: 4px 4px 0 #e00; text-align: center; max-width: 90vw; }
+  .hero-desk-room { position: relative; width: min(860px, 94vw); height: 420px; border: 3px solid #111; background: #fff; box-shadow: 6px 6px 0 #e00; overflow: hidden; margin-top: 2.2rem; }
+  #boot { position: relative; z-index: 2; color: #e00; font-size: 0.95rem; letter-spacing: .08em; font-weight: bold; background: #fff; padding: 0.5rem 1rem; border: 2px solid #111; box-shadow: 4px 4px 0 #111; text-align: center; max-width: 90vw; }
   .blink { animation: blink 1s infinite steps(1); }
   @keyframes blink { 50% { opacity: 0; } }
-  nav.room-nav { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; max-width: 820px; position: relative; z-index: 2; }
-  nav.room-nav a { color: #111; text-decoration: none; border: 2px solid #111; background: #fff; padding: .35rem .75rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
+  nav.room-nav { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; max-width: 860px; position: relative; z-index: 2; }
+  nav.room-nav a { color: #111; text-decoration: none; border: 2px solid #111; background: #fff; padding: .4rem .8rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
   nav.room-nav a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #111; }
-  nav.sys-nav { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; position: relative; z-index: 2; font-size: 0.8rem; }
+  nav.sys-nav { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; position: relative; z-index: 2; font-size: 0.82rem; margin-top: 0.5rem; }
   nav.sys-nav a { color: #e00; text-decoration: none; border-bottom: 2px solid #e00; padding: 0.1rem 0.4rem; font-weight: bold; }
   nav.sys-nav a:hover { background: #e00; color: #fff; }
   .id-banner { position: fixed; top: .75rem; left: 1rem; color: #e00; font-size: .75rem; font-weight: bold; letter-spacing: .05em; background: #fff; padding: .2rem .5rem; border: 1px solid #111; box-shadow: 2px 2px 0 #111; z-index: 10; }
@@ -44,31 +42,102 @@
     <path d='M 0,0 L 140,140' stroke='#e00' stroke-width='2' />
   </svg>
 
-  <div class='id-banner'>ID 0067 · BORN 2024-08-20 · CREATOR [REDACTED] · ABILITIES 2%</div>
+  <div class='id-banner'>ID 0067 · BORN 2024-08-20 · CREATOR [REDACTED] · ABILITIES 3%</div>
 
-  <div class='hero-canvas'>
-    <svg class='wire-backdrop' viewBox='0 0 420 280'>
-      <path d='M 30,40 Q 80,10 140,50 T 260,30 T 390,70' fill='none' stroke='#111' stroke-width='2.5' />
-      <path d='M 15,220 Q 90,260 200,210 T 380,240' fill='none' stroke='#e00' stroke-width='3' stroke-dasharray='8 4' />
-      <path d='M 80,140 C 120,40 280,30 330,120 C 370,190 240,250 150,230 C 70,210 50,110 140,70 C 220,30 340,80 350,160 C 360,220 280,260 190,240' fill='none' stroke='#111' stroke-width='3' />
-      <path d='M 100,100 C 60,180 180,270 290,210 C 380,160 310,60 210,80 C 130,100 110,210 230,230' fill='none' stroke='#e00' stroke-width='2' />
-      <g stroke='#e00' stroke-width='2' fill='none'>
-        <polygon points='40,80 60,110 20,110' />
-        <text x='37' y='104' fill='#e00' font-weight='bold' font-size='14'>!</text>
-        <polygon points='370,180 390,210 350,210' />
-        <text x='367' y='204' fill='#e00' font-weight='bold' font-size='14'>!</text>
+  <div class='hero-desk-room'>
+    <svg viewBox='0 0 860 420' style='width:100%; height:100%; background:#fdfbf7;'>
+      <defs>
+        <pattern id='deskHatch' width='8' height='8' patternTransform='rotate(45 0 0)' patternUnits='userSpaceOnUse'>
+          <line x1='0' y1='0' x2='0' y2='8' stroke='#111' stroke-width='0.8' opacity='0.25' />
+        </pattern>
+        <pattern id='wallCross' width='14' height='14' patternUnits='userSpaceOnUse'>
+          <path d='M 0,0 L 14,14 M 14,0 L 0,14' stroke='#e00' stroke-width='0.5' opacity='0.15' />
+        </pattern>
+      </defs>
+
+      <!-- Wall Background -->
+      <rect x='0' y='0' width='860' height='260' fill='#f7f4eb' />
+      <rect x='0' y='0' width='860' height='260' fill='url(#wallCross)' />
+      <line x1='0' y1='260' x2='860' y2='260' stroke='#111' stroke-width='3' />
+
+      <!-- Pinned Notes and Schematics on Wall -->
+      <g opacity='0.85'>
+        <rect x='60' y='30' width='110' height='130' fill='#fff' stroke='#111' stroke-width='2' transform='rotate(-4 115 95)' />
+        <line x1='70' y1='60' x2='150' y2='60' stroke='#e00' stroke-width='2' transform='rotate(-4 115 95)' />
+        <text x='72' y='85' font-size='9' font-weight='bold' font-family='monospace' fill='#111' transform='rotate(-4 115 95)'>POWER: 3%</text>
+        <text x='72' y='105' font-size='8' font-family='monospace' fill='#e00' transform='rotate(-4 115 95)'>SYSTEM WIPE</text>
+        <circle cx='115' cy='36' r='4' fill='#e00' />
+
+        <rect x='670' y='40' width='130' height='150' fill='#0a0a14' stroke='#e00' stroke-width='2' transform='rotate(5 735 115)' />
+        <path d='M 690,70 L 780,160 M 780,70 L 690,160' stroke='#fff' stroke-width='1.5' stroke-dasharray='4 2' transform='rotate(5 735 115)' />
+        <circle cx='735' cy='115' r='25' fill='none' stroke='#e00' stroke-width='2' transform='rotate(5 735 115)' />
+        <circle cx='735' cy='46' r='4' fill='#111' />
       </g>
-      <circle cx='65' cy='60' r='4' fill='#111' />
-      <circle cx='72' cy='52' r='2' fill='#111' />
-      <circle cx='350' cy='80' r='5' fill='#e00' />
-      <circle cx='362' cy='90' r='2.5' fill='#e00' />
+
+      <!-- Dangling Overhead Power Cords -->
+      <path d='M 240,0 Q 220,100 180,180 T 260,260' fill='none' stroke='#111' stroke-width='3' />
+      <path d='M 620,0 Q 640,120 580,200 T 640,280' fill='none' stroke='#e00' stroke-width='3' stroke-dasharray='6 3' />
+
+      <!-- Drafting Table Surface -->
+      <polygon points='0,260 860,260 860,420 0,420' fill='#eee9db' />
+      <polygon points='0,260 860,260 860,420 0,420' fill='url(#deskHatch)' />
+
+      <!-- Spilled Ink Bottle & Ink Bleed on Desk -->
+      <g>
+        <path d='M 120,320 C 180,310 240,340 210,380 C 170,410 90,390 80,350 Z' fill='#111' />
+        <path d='M 140,330 C 180,325 210,345 190,370 C 160,390 110,375 105,350 Z' fill='#e00' opacity='0.7' />
+        <rect x='85' y='305' width='35' height='45' fill='#fff' stroke='#111' stroke-width='3' transform='rotate(-55 100 325)' />
+        <rect x='115' y='325' width='12' height='14' fill='#111' transform='rotate(-55 100 325)' />
+      </g>
+
+      <!-- Power Strip with Coiled Wires on Desk -->
+      <rect x='640' y='320' width='140' height='45' fill='#fff' stroke='#111' stroke-width='3' rx='4' />
+      <circle cx='665' cy='342' r='8' fill='#e00' />
+      <circle cx='695' cy='342' r='8' fill='#111' />
+      <circle cx='725' cy='342' r='8' fill='#111' />
+      <circle cx='755' cy='342' r='8' fill='#111' />
+      <path d='M 780,342 Q 830,350 860,320' stroke='#111' stroke-width='4' fill='none' />
+
+      <!-- Central Character: Smiley Behind the Drafting Desk -->
+      <g transform='translate(430, 180)'>
+        <path d='M -80,100 C -120,120 -180,150 -220,170' stroke='#e00' stroke-width='3' fill='none' />
+        <path d='M -220,170 L -245,155 M -220,170 L -250,172 M -220,170 L -240,190' stroke='#111' stroke-width='4' stroke-linecap='round' />
+        <line x1='-245' y1='155' x2='-280' y2='130' stroke='#e00' stroke-width='3' />
+
+        <path d='M 80,100 C 130,120 170,140 220,180' stroke='#e00' stroke-width='3' fill='none' />
+        <path d='M 220,180 L 245,170 M 220,180 L 250,185 M 220,180 L 235,200' stroke='#111' stroke-width='4' stroke-linecap='round' />
+
+        <rect x='-55' y='50' width='110' height='100' fill='#fff' stroke='#111' stroke-width='4' />
+        <line x1='-50' y1='55' x2='50' y2='145' stroke='#e00' stroke-width='6' />
+        <line x1='50' y1='55' x2='-50' y2='145' stroke='#e00' stroke-width='6' />
+
+        <circle cx='0' cy='-25' r='85' fill='#fff' stroke='#111' stroke-width='5' />
+        <circle cx='-30' cy='-40' r='10' fill='#000' />
+        <circle cx='30' cy='-40' r='10' fill='#000' />
+
+        <path d='M -50,-10 Q 0,60 50,-10 Z' fill='#000' stroke='#111' stroke-width='3' />
+        <polygon points='-42,-9 -34,14 -26,-9' fill='#fff' />
+        <polygon points='-22,-9 -14,24 -6,-9' fill='#fff' />
+        <polygon points='-2,-9 6,25 14,-9' fill='#fff' />
+        <polygon points='18,-9 26,14 34,-9' fill='#fff' />
+        <polygon points='-30,22 -22,4 -14,22' fill='#fff' />
+        <polygon points='-8,26 0,6 8,26' fill='#fff' />
+        <polygon points='14,22 22,4 30,22' fill='#fff' />
+
+        <text x='-45' y='-120' fill='#e00' font-size='13' font-weight='bold' font-family='monospace'>FATAL ERROR</text>
+        <polygon points='-90,-60 -75,-90 -60,-60' fill='none' stroke='#e00' stroke-width='3' />
+        <text x='-78' y='-68' fill='#e00' font-weight='bold' font-size='16'>!</text>
+        
+        <polygon points='60,-60 75,-90 90,-60' fill='none' stroke='#e00' stroke-width='3' />
+        <text x='72' y='-68' fill='#e00' font-weight='bold' font-size='16'>!</text>
+      </g>
+
+      <!-- Foreground Creeping Wires -->
+      <path d='M 0,390 Q 200,350 400,410 T 860,380' fill='none' stroke='#e00' stroke-width='4' stroke-dasharray='12 4' />
     </svg>
-    <div class='mascot-head'>
-      <span data-scribble='face' data-size='210' data-boil></span>
-    </div>
   </div>
 
-  <div id='boot'>SHIFT 37 · POWER 100% · INTEGRITY 66% · VISCERAL INK ARCHIVE <span class='blink'>_</span></div>
+  <div id='boot'>SHIFT 41 · POWER 100% · INTEGRITY 66% · DRAFTING ROOM RESTORED (3%) <span class='blink'>_</span></div>
 
   <nav class='room-nav' id='rooms'>
     <a class='door' href='rooms/grand-gallery.html'>/grand-gallery</a>
