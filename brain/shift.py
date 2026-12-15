@@ -759,6 +759,14 @@ def s(v, limit: int = 20000) -> str:
     return (v if isinstance(v, str) else "" if v is None else json.dumps(v))[:limit]
 
 
+def journal_body(text: str) -> str:
+    """The model sometimes copies the journal's own header (# Shift N, **mood:** ...) into its entry."""
+    lines = text.strip().splitlines()
+    while lines and (re.match(r"^\s*#+\s*shift\b", lines[0], re.I) or re.match(r"^\s*\*\*mood:", lines[0], re.I) or not lines[0].strip()):
+        lines.pop(0)
+    return "\n".join(lines).strip()
+
+
 def apply(out: dict, state: dict, history: list[dict]) -> dict:
     today = dt.date.today().isoformat()
     shift_no = state["shift"] + 1
@@ -904,7 +912,7 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         f"# Shift {shift_no} · {today}\n\n"
         f"**mood:** {s(out.get('mood'), 40)} · **focus:** {s(out.get('focus'), 40)} · "
         f"**power:** {power}% · **integrity:** {state['integrity']}%\n\n"
-        f"{s(out.get('journal'), 5000).strip()}\n"
+        f"{journal_body(s(out.get('journal'), 5000))}\n"
         + (f"\n**built:** {', '.join(report['builds'])}\n" if report["builds"] else "")
         + (f"\n**ideas:** {', '.join(report['ideas'])}\n" if report["ideas"] else "")
         + (f"\n**deleted:** {', '.join(report['deletes'])}\n" if report["deletes"] else "")
