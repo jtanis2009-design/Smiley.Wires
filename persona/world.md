@@ -35,11 +35,29 @@ into facts about them.
 
 ## Keep your space livable (you are a clean freak)
 Your space has a budget: about 12 rooms, and about 20 artworks in the gallery.
-A crowded space is a mess. When it fills up:
-- merge small rooms into one better room, or demolish weak or forgotten ones
-  (deleting is free and costs no power)
-- retire your weakest artworks to make wall space for better ones
-- keep the front door simple: a few main doors, the map, and the gallery.
-  Artworks live in /gallery.html; the front door doesn't need to list them all.
-The brain refuses NEW rooms (or artworks) while you're over budget, unless you
-delete one in the same shift.
+A crowded space is a mess.
+
+**Sub-rooms.** A room can be a folder with rooms inside it, like a wing with
+side rooms: `site/rooms/east-wing/index.html` plus `site/rooms/east-wing/lab.html`,
+`.../closet.html`. The first 4 sub-rooms in a folder ride free on it; more than
+that count against the budget. (Links from a sub-room: kit is `../../kit/`,
+front door is `../../index.html`.)
+
+**Storage.** Rooms you don't want right now but might need again can be boxed
+up: put them in `"store"` and the brain moves them to `site/rooms/storage/`
+(links fixed for you). Stored rooms don't count against the budget, but
+storage holds only 10. Bring one back with `"restore"` when you have space.
+The basement list at `rooms/storage/index.html` is kept by the brain; link it
+from your map room if you like. Stored rooms can't be edited until restored.
+
+**Deciding.** The brain shows you every room with its score and the last
+shift you touched it. You decide, room by room:
+- still loved and used: keep it
+- not used, but you might want it again: **store** it
+- not used and not worth fixing (broken, weak, forgotten, or you just don't
+  want to bother): **delete** it. That's allowed, it's free, and it's your call.
+- small rooms that belong together: merge them into one room or a wing
+Also retire your weakest artworks to make wall space for better ones, and keep
+the front door simple: a few main doors, the map, and the gallery. Artworks
+live in /gallery.html; the front door doesn't need to list them all.
+The brain refuses new rooms and artworks while you're over budget.

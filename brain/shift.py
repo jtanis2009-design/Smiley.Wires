@@ -48,7 +48,7 @@ ACCEPT_POWER = 10        # power per newly accepted idea
 ACCEPT_INTEGRITY = 5
 REJECT_INTEGRITY = -3
 ALLOWED_EXT = {".html", ".css", ".js", ".svg", ".md", ".txt", ".json"}
-PROTECTED = ("site/data/", "site/diagnostics.html", "site/kit/", "site/ideas.html", "site/notebook.html", "site/chat.html", "site/gallery.html")
+PROTECTED = ("site/data/", "site/diagnostics.html", "site/kit/", "site/ideas.html", "site/notebook.html", "site/chat.html", "site/gallery.html", "site/rooms/storage/index.html")
 
 # Things his pages may never contain (no outside connections, no data capture).
 BANNED_PATTERNS = [
@@ -397,7 +397,7 @@ def mess_report() -> list[str]:
         if len(fs) > 1:
             problems.append(f"same title '{t}' on: {', '.join(fs)}")
     for f in html:
-        if f.startswith("site/rooms/") and f not in linked:
+        if f.startswith("site/rooms/") and f not in linked and not f.startswith(X.STORAGE + "/"):
             problems.append(f"{f} is lonely: no other page links to it (only the auto-list does)")
     front = read("site/index.html")
     for page in ("diagnostics.html", "ideas.html", "notebook.html", "chat.html", "gallery.html"):
@@ -461,7 +461,9 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
   "creative_log": "optional 1-3 concise bullet lines recording new creative subjects/styles/mediums you explored this shift; do not repeat old entries",
   "ideas": [ {"for": "story_oc|fal125|clash|uquna|smiley|other", "type": "new_character|character_upgrade|new_ability|lore|feature|improvement|file_fix|other", "title": "short title", "body": "markdown: what it is, why it fits, how it could work. for character_upgrade/file_fix name the character."} ],
   "builds": [ {"path": "site/rooms/name.html", "content": "the complete file", "why": "short"} ],
-  "deletes": ["site/rooms/old.html"],
+  "deletes": ["site/rooms/old.html (a folder room: site/rooms/wing/)"],
+  "store": ["optional: rooms to box up in storage (kept, restorable, off the budget): site/rooms/old.html or site/rooms/wing/"],
+  "restore": ["optional: rooms to bring back from storage: site/rooms/storage/old.html"],
   "journal": "your in-character journal entry for this shift (markdown, 3-15 lines)",
   "changelog": "one short line describing what you changed",
   "reply_to_creator": "optional reply to the creator's messages, or empty string",
@@ -600,7 +602,8 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         X.ability_prompt(ability) if ability else "",
         X.study_prompt(study) if study else "",
         X.contact_prompt(contact) if contact else "",
-        "## Your space and your guests\n" + X.crowding_text() + "\n" + X.cameo_text(history, names),
+        "## Your rooms (judge what's still used and worth keeping)\n" + X.rooms_table(history) + "\n\n"
+        + "## Your space and your guests\n" + X.crowding_text() + "\n" + X.cameo_text(history, names),
         "## Your task board\n" + read("tasks/board.md", limit=3000),
         "## Your creative history\n" + read("memory/creative_log.md", "(no creative work recorded yet)", limit=3000),
         "## Your roadmap\n" + read("memory/roadmap.md", "(you have no roadmap yet. write one.)", limit=3000),
@@ -778,11 +781,21 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
     # deletes
     for raw in (out.get("deletes") or [])[:MAX_DELETES]:
         rel = safe_site_path(raw)
-        if rel and p(rel).is_file() and rel != "site/index.html":
+        folder = X._room_target(raw, "site/rooms") or X._room_target(raw, X.STORAGE)
+        if rel and p(rel).is_file() and rel != "site/index.html" and rel != X.STORAGE + "/index.html":
             p(rel).unlink()
             report["deletes"].append(rel)
+        elif folder and folder.is_dir() and folder.name != "storage":
+            import shutil
+            shutil.rmtree(folder)
+            report["deletes"].append(folder.relative_to(ROOT).as_posix() + "/")
         else:
             report["rejected"].append(f"delete '{raw}': not allowed")
+    for key, fn in (("store", X.store_rooms), ("restore", X.restore_rooms)):
+        done, refused = fn(out.get(key), shift_no)
+        if done:
+            report[key] = done
+        report["rejected"].extend(refused)
 
     # builds
     resting = set(X.resting_rooms(history))
@@ -791,7 +804,7 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
     broken = " ".join(X.vision_errors() + mess_report())
     names = X.guest_names(universe())
     cameos, _ = X.cameo_status(history, names)
-    rooms_n, art_n = X.space_counts()
+    planned: list[str] = []
     for b in (out.get("builds") or [])[:(MAX_BUILDS_BIG if state.get("_big") else MAX_BUILDS)]:
         if not isinstance(b, dict):
             continue
@@ -804,12 +817,15 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         if problem:
             report["rejected"].append(f"build '{rel}': {problem}")
             continue
+        if rel.startswith(X.STORAGE + "/"):
+            report["rejected"].append(f"build '{rel}': that room is boxed up in storage. restore it first")
+            continue
         is_new_page = rel.startswith("site/rooms/") and rel.endswith(".html") and not p(rel).exists()
         if is_new_page:
-            art = X.is_art_page(rel)
-            full = (art_n >= X.ART_BUDGET) if art else (rooms_n >= X.ROOM_BUDGET and (rel.count("/") == 2 or rel.endswith("/index.html")))
-            if full and not report["deletes"]:
-                report["rejected"].append(f"build '{rel}': your space is full ({rooms_n}/{X.ROOM_BUDGET} rooms, {art_n}/{X.ART_BUDGET} artworks). delete or merge one first")
+            rooms_n, art_n = X.space_counts(planned + [rel])
+            if rooms_n > X.ROOM_BUDGET or art_n > X.ART_BUDGET:
+                report["rejected"].append(f"build '{rel}': your space is full ({X.ROOM_BUDGET} rooms, {X.ART_BUDGET} artworks; "
+                                          f"sub-rooms past {X.SUBROOMS_FREE} per folder count too). store, delete or merge one first")
                 continue
             guests = X.guests_in(content, names)
             if guests and cameos >= 1:
@@ -817,10 +833,7 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
                 continue
             if guests:
                 cameos += 1
-            if art:
-                art_n += 1
-            elif rel.count("/") == 2 or rel.endswith("/index.html"):
-                rooms_n += 1
+            planned.append(rel)
         if rel in resting and p(rel).exists() and rel.removeprefix("site/") not in broken and rel not in broken:
             report["rejected"].append(f"build '{rel}': that room is resting (polished too often lately). make something new")
             continue
@@ -883,6 +896,9 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         f"{s(out.get('journal'), 5000).strip()}\n"
         + (f"\n**built:** {', '.join(report['builds'])}\n" if report["builds"] else "")
         + (f"\n**ideas:** {', '.join(report['ideas'])}\n" if report["ideas"] else "")
+        + (f"\n**deleted:** {', '.join(report['deletes'])}\n" if report["deletes"] else "")
+        + (f"\n**boxed up in storage:** {', '.join(report['store'])}\n" if report.get("store") else "")
+        + (f"\n**brought back from storage:** {', '.join(report['restore'])}\n" if report.get("restore") else "")
         + (f"\n**NEW ABILITY:** {report['ability']}\n" if report.get("ability") else "")
         + (f"\n**improved for the creator:** {', '.join(report['revised'])}\n" if report.get("revised") else "")
         + (f"\n**ambition:** {report['ambition']}\n" if report.get("ambition") else "")
@@ -951,7 +967,7 @@ def feedback(state: dict) -> None:
 
 
 def publish_site_data(state: dict, history: list[dict]) -> None:
-    rooms = [f.removeprefix("site/") for f in list_files("site/rooms", {".html"})]
+    rooms = [f.removeprefix("site/") for f in list_files("site/rooms", {".html"}) if not f.startswith(X.STORAGE + "/")]
     write("site/data/rooms.json", json.dumps(rooms, indent=2) + "\n")
     public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next", "pending", "msg_hash", "story_hash", "unlocked_seen", "revise", "studied", "contact")}
     write("site/data/state.json", json.dumps(public_state, indent=2) + "\n")
@@ -1093,6 +1109,7 @@ def main() -> None:
     write("memory/history.json", json.dumps(history[-50:], indent=2) + "\n")
     publish_site_data(state, history)
     X.publish_gallery(state["shift"])
+    X.publish_storage()
     X.publish_extras(state)
     X.publish_ambition(state)
 

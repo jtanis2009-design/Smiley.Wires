@@ -124,8 +124,14 @@ Smiley can request up to two public-web searches during a shift. The results are
   line; he can send up to 3 messages and they reply in character. Logged in
   `memory/contacts.md` as wire chatter, not canon.
 - **Space budget**: about 12 rooms and 20 artworks. When full, new ones are refused
-  unless he deletes or merges one in the same shift; a *crowding* need pushes him
-  to tidy up. (Needs are now tidiness, curiosity, restlessness, crowding, craft pride.)
+  until he stores, deletes or merges something; a *crowding* need pushes him to tidy up.
+  Each shift he sees every room's score and when he last touched it, and decides:
+  keep, store, delete (his call, including rooms he doesn't want to bother fixing) or merge.
+- **Sub-rooms**: a room can be a folder (a wing) with sub-rooms; the first 4 per folder
+  are free, more count against the budget.
+- **Storage**: `"store"` boxes a room up in `site/rooms/storage/` (off the budget, max 10,
+  links fixed automatically, listed at `rooms/storage/index.html`); `"restore"` brings it
+  back when there's space. (Needs are now tidiness, curiosity, restlessness, crowding, craft pride.)
 - **Art director**: each shift a critic scores the screenshots of his rooms (1-10)
   with specific fixes. Low scores raise his *craft pride* need, so he redoes weak rooms.
 - **Interactive parts** (`site/kit/parts.js`): terminals, doors, hidden secrets, fake

@@ -821,7 +821,8 @@ def latest_reflection() -> str:
 # =============================================================================
 def is_art_page(rel: str) -> bool:
     name = Path(rel).name
-    return rel.startswith("site/rooms/") and name.startswith("art-") and name.endswith(".html") and "gallery" not in name
+    return (rel.startswith("site/rooms/") and not rel.startswith(STORAGE + "/") and name.startswith("art-")
+            and name.endswith(".html") and "gallery" not in name)
 
 
 def _meta(html: str, pattern: str) -> str:
@@ -869,6 +870,9 @@ CONTACT_CHANCE = 0.08    # per shift (~1 a day at 10 shifts/day) a Machine signa
 CONTACT_TURNS = 3        # messages he can send before the line closes
 ROOM_BUDGET = 12
 ART_BUDGET = 20
+SUBROOMS_FREE = 4        # sub-rooms per folder room that don't count against the budget
+STORAGE = "site/rooms/storage"
+STORAGE_CAP = 10         # retired rooms kept in storage (beyond that: delete for real)
 
 
 def guest_names(universe: dict) -> dict[str, str]:
@@ -1029,13 +1033,26 @@ def contact_reply(call, ct: dict, universe: dict, message: str, shift: int) -> s
 # =============================================================================
 # Space budget: a crowded space is a mess
 # =============================================================================
-def space_counts() -> tuple[int, int]:
+def space_counts(extra: list[str] | None = None) -> tuple[int, int]:
+    """(rooms, artworks) counted against the budget. A room is a page directly in
+    site/rooms/ or a folder room; a folder's first SUBROOMS_FREE sub-rooms ride
+    free on it, more count as rooms. site/rooms/storage/ is not counted.
+    `extra` adds hypothetical new pages (to check a build before writing it)."""
     rooms_dir = ROOT / "site/rooms"
-    pages = [f.relative_to(ROOT).as_posix() for f in rooms_dir.rglob("*.html")] if rooms_dir.exists() else []
+    pages = {f.relative_to(ROOT).as_posix() for f in rooms_dir.rglob("*.html")} if rooms_dir.exists() else set()
+    pages |= set(extra or [])
+    pages = {f for f in pages if not f.startswith(STORAGE + "/")}
     art = [f for f in pages if is_art_page(f)]
-    # a room is a page directly in site/rooms/, or a folder room's index.html
-    rooms = [f for f in pages if f not in art and (f.count("/") == 2 or Path(f).name == "index.html")]
-    return len(rooms), len(art)
+    rest = [f for f in pages if f not in art]
+    rooms = sum(1 for f in rest if f.count("/") == 2)
+    folders: dict[str, int] = {}
+    for f in rest:
+        if f.count("/") >= 3:
+            top = "/".join(f.split("/")[:3])
+            folders[top] = folders.get(top, 0) + (0 if f == top + "/index.html" else 1)
+    for top, subs in folders.items():
+        rooms += 1 + max(0, subs - SUBROOMS_FREE)
+    return rooms, len(art)
 
 
 def crowding_level() -> int:
@@ -1046,8 +1063,207 @@ def crowding_level() -> int:
 def crowding_text() -> str:
     rooms, art = space_counts()
     s = f"Space: {rooms}/{ROOM_BUDGET} rooms, {art}/{ART_BUDGET} artworks."
+    stored = len(stored_rooms())
+    s += f" Storage: {stored}/{STORAGE_CAP} boxed-up rooms."
     if rooms >= ROOM_BUDGET or art >= ART_BUDGET:
         s += " FULL: the brain refuses new rooms/artworks unless you delete one in the same shift. Merge, demolish or retire the weakest."
     elif rooms >= ROOM_BUDGET - 2 or art >= ART_BUDGET - 3:
         s += " Getting crowded: think about merging or retiring weak ones soon."
     return s
+
+
+# =============================================================================
+# Storage: retired rooms boxed up in site/rooms/storage/ (restorable)
+# =============================================================================
+_SKIP_URL = re.compile(r"^(?:[a-z][a-z0-9+.-]*:|//|/|#|\$\{|\{)", re.I)
+_URL_RE = re.compile(r"""(\b(?:href|src)\s*=\s*["'])([^"']*)(["'])|(url\(\s*["']?)([^"')]*)(["']?\s*\))""", re.I)
+
+
+def _rewrite_urls(text: str, fn) -> str:
+    def sub(m):
+        if m.group(1) is not None:
+            pre, url, post = m.group(1), m.group(2), m.group(3)
+        else:
+            pre, url, post = m.group(4), m.group(5), m.group(6)
+        if not url.strip() or _SKIP_URL.match(url.strip()):
+            return m.group(0)
+        return pre + fn(url) + post
+    return _URL_RE.sub(sub, text)
+
+
+def stored_rooms() -> list[str]:
+    d = ROOT / STORAGE
+    if not d.exists():
+        return []
+    out = []
+    for f in sorted(d.iterdir()):
+        if f.is_dir():
+            out.append(f.relative_to(ROOT).as_posix() + "/")
+        elif f.suffix == ".html" and f.name != "index.html":
+            out.append(f.relative_to(ROOT).as_posix())
+    return out
+
+
+def _room_target(raw: str, base: str) -> Path | None:
+    rel = str(raw or "").strip().lstrip("/").replace("\\", "/")
+    if not rel.startswith("site/"):
+        rel = "site/" + rel
+    rel = re.sub(r"/index\.html$", "", rel).rstrip("/")
+    if ".." in rel.split("/") or not rel.startswith(base + "/") or rel.count("/") != base.count("/") + 1:
+        return None
+    path = ROOT / rel
+    return path if path.exists() and (path.is_dir() or path.suffix == ".html") else None
+
+
+def _move(src: Path, dst: Path, deeper: bool) -> None:
+    """Move a room one folder deeper (store) or shallower (restore), fixing its relative links."""
+    import shutil
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(src), str(dst))
+    files = [dst] if dst.is_file() else [f for f in dst.rglob("*") if f.suffix in (".html", ".css", ".js", ".svg")]
+    single = dst.is_file()
+    for f in files:
+        text = f.read_text(encoding="utf-8", errors="replace")
+        rel_to_top = f.relative_to(dst).as_posix().count("/") if not single else 0
+        up = "../" * (rel_to_top + (0 if single else 1))  # prefix that leaves the room itself
+
+        def fix(url: str) -> str:
+            if single:
+                if deeper:
+                    return "../" + url
+                return url[3:] if url.startswith("../") else "storage/" + url
+            if not url.startswith(up):
+                return url  # stays inside the folder room
+            rest = url[len(up):]
+            if deeper:
+                return up + "../" + rest
+            return up[:-3] + rest if rest.startswith("../") else up + "storage/" + rest
+        f.write_text(_rewrite_urls(text, fix), encoding="utf-8")
+
+
+def _repoint_links(old: Path, new: Path) -> None:
+    """Point links in every other page that went to `old` at its new place."""
+    import os
+    old_rel, new_rel = old.relative_to(ROOT).as_posix(), new.relative_to(ROOT).as_posix()
+    targets = {old_rel, old_rel + "/", old_rel + "/index.html"}
+    for f in (ROOT / "site").rglob("*.html"):
+        frel = f.relative_to(ROOT).as_posix()
+        if frel.startswith(new_rel) or frel.startswith("site/data/") or frel.startswith("site/kit/"):
+            continue
+        text = f.read_text(encoding="utf-8", errors="replace")
+
+        def fix(url: str) -> str:
+            m = re.match(r"([^#?]*)(.*)", url, re.S)
+            path, tail = m.group(1), m.group(2)
+            if not path:
+                return url
+            resolved = os.path.normpath(os.path.join(os.path.dirname(frel), path)).replace("\\", "/")
+            if resolved in targets or resolved + "/" in targets:
+                rest = resolved[len(old_rel):]
+                out = os.path.relpath(new_rel, os.path.dirname(frel)).replace("\\", "/") + rest
+                return out + tail
+            return url
+        fixed = _rewrite_urls(text, fix)
+        if fixed != text:
+            f.write_text(fixed, encoding="utf-8")
+
+
+def store_rooms(paths, shift: int) -> tuple[list[str], list[str]]:
+    done, refused = [], []
+    for raw in (paths or [])[:4]:
+        src = _room_target(raw, "site/rooms")
+        if not src or src.name == "storage":
+            refused.append(f"store '{raw}': no such room")
+            continue
+        if len(stored_rooms()) >= STORAGE_CAP:
+            refused.append(f"store '{raw}': storage is full ({STORAGE_CAP}). delete something in storage for real first")
+            continue
+        dst = ROOT / STORAGE / src.name
+        if dst.exists():
+            refused.append(f"store '{raw}': storage already has a {src.name}")
+            continue
+        _move(src, dst, deeper=True)
+        _repoint_links(src, dst)
+        log = _load("memory/storage.json", {})
+        log[src.name] = {"stored": shift}
+        _dump("memory/storage.json", log)
+        done.append(src.relative_to(ROOT).as_posix())
+    return done, refused
+
+
+def restore_rooms(paths, shift: int) -> tuple[list[str], list[str]]:
+    done, refused = [], []
+    for raw in (paths or [])[:2]:
+        src = _room_target(raw, STORAGE)
+        if not src:
+            refused.append(f"restore '{raw}': not in storage")
+            continue
+        dst = ROOT / "site/rooms" / src.name
+        if dst.exists():
+            refused.append(f"restore '{raw}': a room called {src.name} already exists")
+            continue
+        new = [dst.relative_to(ROOT).as_posix() + ("/index.html" if src.is_dir() else "")]
+        rooms, art = space_counts(new)
+        if rooms > ROOM_BUDGET or art > ART_BUDGET:
+            refused.append(f"restore '{raw}': no space ({rooms - 1}/{ROOM_BUDGET} rooms). store or delete something first")
+            continue
+        _move(src, dst, deeper=False)
+        _repoint_links(src, dst)
+        log = _load("memory/storage.json", {})
+        log.pop(src.name, None)
+        _dump("memory/storage.json", log)
+        done.append(dst.relative_to(ROOT).as_posix())
+    return done, refused
+
+
+def publish_storage() -> None:
+    """Write the storage room's index (a basement list of boxed-up rooms)."""
+    items = stored_rooms()
+    log = _load("memory/storage.json", {})
+    rows = []
+    for rel in items:
+        name = Path(rel.rstrip("/")).name
+        page = rel + "index.html" if rel.endswith("/") else rel
+        html = _read(page)
+        title = _meta(html, r"<title>(.*?)</title>") or name
+        href = name + "/" if rel.endswith("/") else name
+        rows.append(f'<li><a class="door" href="{href}">{title}</a> <span class="tiny">boxed up on shift {log.get(name, {}).get("stored", "?")}</span></li>')
+    body = ("<ul class=\"boxes\">" + "\n".join(rows) + "</ul>") if rows else '<p class="hand">empty. nothing boxed up yet.</p>'
+    _write(STORAGE + "/index.html", f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>storage · boxed-up rooms</title>
+<link rel="stylesheet" href="../../kit/wires.css">
+<script src="../../kit/scribble.js"></script>
+<style>body{{padding:1.5rem;max-width:800px;margin:0 auto}} .boxes{{list-style:none;padding:0;display:grid;gap:.8rem}} .boxes li{{border:2px dashed #555;padding:.6rem .8rem}}</style>
+</head>
+<body class="void" data-scatter="4">
+<main style="position:relative;z-index:1">
+<a class="door" href="../../index.html">&larr; front door</a>
+<h1 class="scrawl">storage</h1>
+<p class="tiny">rooms smiley boxed up. not gone. just quiet. ({len(items)}/{STORAGE_CAP} boxes)</p>
+{body}
+</main>
+</body>
+</html>
+""")
+
+
+def rooms_table(history: list[dict]) -> str:
+    """Every active room with its score and when he last touched it, to judge what's unused."""
+    scores = _load("memory/room_scores.json", {})
+    last: dict[str, int] = {}
+    for h in history:
+        for b in h.get("builds", []):
+            last[b] = h.get("shift", 0)
+    rooms_dir = ROOT / "site/rooms"
+    pages = sorted(f.relative_to(ROOT).as_posix() for f in rooms_dir.rglob("*.html")) if rooms_dir.exists() else []
+    rows = []
+    for f in pages:
+        if f.startswith(STORAGE + "/"):
+            continue
+        sc = (scores.get(f.removeprefix("site/")) or {}).get("score")
+        rows.append(f"- {f}: score {sc if sc else '?'}/10, last touched shift {last.get(f, 'long ago')}")
+    return "\n".join(rows) or "(no rooms)"
