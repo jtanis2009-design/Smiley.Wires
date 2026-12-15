@@ -265,7 +265,7 @@ def update_roadmap(text: str, shift: int, date: str) -> bool:
 # =============================================================================
 # Abilities (rare), sometimes copied from another character
 # =============================================================================
-ABILITY_CHANCE = 0.04      # per shift (~1 every 2-3 days at 10 shifts/day)
+ABILITY_CHANCE = 0.065     # per shift (~1 every 2-3 days at 6 shifts/day)
 COPY_CHANCE = 0.35         # chance a new ability is his own copy of someone else's
 ABILITY_COOLDOWN = 8       # shifts between abilities
 
@@ -543,7 +543,7 @@ def apply_revisions(state: dict, revisions, shift: int, date: str) -> list[str]:
 # =============================================================================
 # Big builds, art-director critic, craft pride, ambition
 # =============================================================================
-BIG_EVERY = 2                     # every 2nd shift is a big build (10 shifts a day -> 5 big jobs a day)
+BIG_EVERY = 2                     # every 2nd shift is a big build (6 shifts a day -> 3 big jobs a day)
 BIG_MODEL = "gemini-3.5-flash"    # stronger model for big builds (override: SMILEY_BIG_MODEL)
 
 
@@ -866,7 +866,7 @@ def publish_gallery(shift: int) -> None:
 # =============================================================================
 CAMEO_WINDOW = 10        # at most 1 guest appearance per 10 new works
 STUDY_EVERY = 3          # every 3rd shift he gets a character file to study
-CONTACT_CHANCE = 0.08    # per shift (~1 a day at 10 shifts/day) a Machine signal opens
+CONTACT_CHANCE = 0.13    # per shift (~1 a day at 6 shifts/day) a Machine signal opens
 CONTACT_TURNS = 3        # messages he can send before the line closes
 ROOM_BUDGET = 12
 ART_BUDGET = 20

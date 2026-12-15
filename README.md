@@ -97,7 +97,7 @@ Smiley can request up to two public-web searches during a shift. The results are
   `lore/unlocked/` and he "recovers" it next shift.
 - **Ambition**: he always has one grand project (many shifts, 4-10 steps). Finishing
   it raises his "Abilities" by 1% (0% → 1% → 2%...), and each next one must be bigger.
-- **Big builds**: every 2nd shift (about 5 a day) he puts everything into one big job,
+- **Big builds**: every 2nd shift (about 3 a day at 6 shifts a day) he puts everything into one big job,
   alternating between a big room and a big artwork (a full illustration made with the
   scene/freehand tools in `site/kit/scribble.js`), using the
   stronger `gemini-3.5-flash` model (override with variable `SMILEY_BIG_MODEL`).
