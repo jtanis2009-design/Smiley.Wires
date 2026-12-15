@@ -478,6 +478,9 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
   "ambition": "ONLY to start a new ambition (or abandon the current one with \"abandon\": true): {\"project\": \"\", \"why\": \"\", \"steps\": [\"4-10 concrete steps\"]}, else null",
   "ambition_done": [0],
   "revisions": [ {"path": "exact path of an idea the creator asked you to improve", "title": "new or same title", "body": "the reworked idea"} ],
+  "my_world": "optional: the FULL new markdown of memory/my_world.md (your own characters, creatures, places, things) when you add to it, else empty string",
+  "study_note": "ONLY if the brain gave you a file to study: what you learned from their ways (2-5 lines), else empty string",
+  "contact_message": "ONLY if a signal is open on your wire: what you send (1-4 lines), or empty string",
   "reflection": "ONLY on a weekly reflection shift: your reflection (markdown), else empty string",
   "new_ability": "ONLY if the brain says you're developing an ability this shift: {\"name\": \"\", \"desc\": \"what it does (story + a game-style effect)\", \"how_it_happened\": \"\"}, else null"
 }"""
@@ -532,12 +535,15 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         read("persona/rules.md"),
         read("persona/art.md"),
         read("persona/creative.md"),
+        read("persona/world.md"),
         "## Canon lore (never contradict it)\n" + read("lore/bible.md", limit=12000),
         "## The FAL-125 universe (your creator's world; you are character 0067 in it)\n" + universe_digest(u),
         ("## Recovered lore files (unlocked by the creator, canon)\n" + "\n\n".join(f"### {n}\n{t}" for n, t in X.unlocked_lore())) if X.unlocked_lore() else "",
         "## Your long-term memory\n" + read("memory/for_good.md", limit=4000),
         "## Your recent creative history (avoid repeating subjects, styles, palettes, and compositions)\n" + read("memory/creative_log.md", "(no creative log yet)", limit=3000),
         "## Abilities you've developed (beyond your FAL-125 kit)\n" + X.abilities_text(),
+        "## Your own world (memory/my_world.md, yours to grow)\n" + X.my_world_text(),
+        ("## Things you learned from others' ways\n" + X.learned_text()) if X.learned_text() else "",
         "## Ambition\n" + X.AMBITION_INFO,
         "## Lines you've added to your own character sheet\n" + read("memory/growth.md", limit=3000),
         ("## What you learned (your latest weekly reflection)\n" + X.latest_reflection()) if X.latest_reflection() else "",
@@ -554,7 +560,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 - Investigating your creator's projects: ask for ONE file (read_next), up to 3 character files (lookups) and up to 2 searches (searches). Results arrive at the start of your next shift. You can't change those projects; you suggest.
 - Ideas: give each one a project (for) and a type. The brain sorts them into tabs for the creator (e.g. Story-Oc > New characters / Character upgrades / ...). Point at what you saw.
 - Your notebook (every shift), browser history (fictional sites you "visited", plus your real research which the brain logs), roadmap (yours, update it when your plans change) and abilities are shown publicly on /notebook.html. System pages you don't edit: /diagnostics.html, /ideas.html, /notebook.html, /gallery.html (your artworks, auto-hung), /chat.html (your creator can talk to you there).
-- Needs: you have urges (tidiness, curiosity, restlessness, loneliness, file anxiety) that rise and fall. Let the most urgent one colour what you do.""",
+- Needs: you have urges (tidiness, curiosity, restlessness, crowding, craft pride) that rise and fall. Let the most urgent one colour what you do.""",
     ])
 
     mess = mess_report()
@@ -569,6 +575,10 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         warnings.append(pw)
     ability = X.roll_ability(state, u)
     state["_ability"] = ability
+    study = X.pick_study(state, u)
+    state["_study"] = study
+    contact = X.contact_event(state, u)
+    names = X.guest_names(u)
     discoveries = X.new_discoveries(state)
     state["_discovered"] = bool(discoveries)
     vision_txt, images = X.vision()
@@ -588,6 +598,9 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         "## Your needs right now\n" + X.needs_text(state),
         ("## !!! RECOVERED FILE !!!\nSomething new surfaced in the wires: lore your creator just unlocked. React to it (journal, notebook, maybe a room).\n" + "\n\n".join(f"### {n}\n{t}" for n, t in discoveries)) if discoveries else "",
         X.ability_prompt(ability) if ability else "",
+        X.study_prompt(study) if study else "",
+        X.contact_prompt(contact) if contact else "",
+        "## Your space and your guests\n" + X.crowding_text() + "\n" + X.cameo_text(history, names),
         "## Your task board\n" + read("tasks/board.md", limit=3000),
         "## Your creative history\n" + read("memory/creative_log.md", "(no creative work recorded yet)", limit=3000),
         "## Your roadmap\n" + read("memory/roadmap.md", "(you have no roadmap yet. write one.)", limit=3000),
@@ -718,6 +731,9 @@ def dry_run_response() -> dict:
         "browsing": [{"site": "https://wires.null/how-to-dust-a-wire", "title": "how to dust a wire (5 steps)", "note": "step 3 is just screaming."}],
         "roadmap": "# my roadmap\n## phase 1\n- build a corridor system\n## someday\n- a room nobody can find",
         "new_ability": {"name": "Echo Patch", "desc": "test ability", "how_it_happened": "it just did"},
+        "my_world": "# my world\n- the Dead Media Lighthouse: guards lost save files on the ink sea.\n- Spool: a moth that eats static.",
+        "study_note": "they never waste a move. every action sets up the next one. i could build rooms like that.",
+        "contact_message": "hello? this is 0067. your hum is very tidy.",
         "reflection": "## What worked\n- dry run reflection: corridor-01 worked because it had a story.\n## Next week\n- something new",
         "ambition": {"project": "The Maintenance Wing", "why": "a clean wing. finally.", "steps": ["corridor", "closet", "map"]},
         "ambition_done": [0, 1, 2] if os.environ.get("SMILEY_DRY_DONE") == "1" else [],
@@ -773,6 +789,9 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
     if state.get("_big") and X.big_build_kind(state) == "room":
         resting = set()   # a big room shift may fully rebuild a weak room
     broken = " ".join(X.vision_errors() + mess_report())
+    names = X.guest_names(universe())
+    cameos, _ = X.cameo_status(history, names)
+    rooms_n, art_n = X.space_counts()
     for b in (out.get("builds") or [])[:(MAX_BUILDS_BIG if state.get("_big") else MAX_BUILDS)]:
         if not isinstance(b, dict):
             continue
@@ -785,6 +804,23 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         if problem:
             report["rejected"].append(f"build '{rel}': {problem}")
             continue
+        is_new_page = rel.startswith("site/rooms/") and rel.endswith(".html") and not p(rel).exists()
+        if is_new_page:
+            art = X.is_art_page(rel)
+            full = (art_n >= X.ART_BUDGET) if art else (rooms_n >= X.ROOM_BUDGET and (rel.count("/") == 2 or rel.endswith("/index.html")))
+            if full and not report["deletes"]:
+                report["rejected"].append(f"build '{rel}': your space is full ({rooms_n}/{X.ROOM_BUDGET} rooms, {art_n}/{X.ART_BUDGET} artworks). delete or merge one first")
+                continue
+            guests = X.guests_in(content, names)
+            if guests and cameos >= 1:
+                report["rejected"].append(f"build '{rel}': features {', '.join(guests[:3])}. you had a guest cameo in your last {X.CAMEO_WINDOW} works. use your own world")
+                continue
+            if guests:
+                cameos += 1
+            if art:
+                art_n += 1
+            elif rel.count("/") == 2 or rel.endswith("/index.html"):
+                rooms_n += 1
         if rel in resting and p(rel).exists() and rel.removeprefix("site/") not in broken and rel not in broken:
             report["rejected"].append(f"build '{rel}': that room is resting (polished too often lately). make something new")
             continue
@@ -883,6 +919,10 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         "changelog": changelog, "builds": report["builds"], "ideas": report["ideas"],
         "rebuilt": report.get("rebuilt", []),
     })
+    if X.save_my_world(s(out.get("my_world"), 9000)):
+        report["my_world"] = True
+    if X.save_study(state.get("_study"), s(out.get("study_note"), 1000), state, shift_no):
+        report["studied"] = state["_study"].get("name")
     if state.get("_reflect") and X.save_reflection(s(out.get("reflection"), 8000), shift_no, today):
         state["last_reflection"] = today
         report["reflection"] = True
@@ -913,7 +953,7 @@ def feedback(state: dict) -> None:
 def publish_site_data(state: dict, history: list[dict]) -> None:
     rooms = [f.removeprefix("site/") for f in list_files("site/rooms", {".html"})]
     write("site/data/rooms.json", json.dumps(rooms, indent=2) + "\n")
-    public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next", "pending", "msg_hash", "story_hash", "unlocked_seen", "revise")}
+    public_state = {k: v for k, v in state.items() if not k.startswith("_") and k not in ("accepted_seen", "rejected_seen", "read_next", "pending", "msg_hash", "story_hash", "unlocked_seen", "revise", "studied", "contact")}
     write("site/data/state.json", json.dumps(public_state, indent=2) + "\n")
     journals = list_files("memory/journal", {".md"})[-10:]
     write("site/data/journal.json", json.dumps([read(j) for j in reversed(journals)], indent=2) + "\n")
@@ -1014,6 +1054,15 @@ def main() -> None:
     mess_before = state.pop("_mess", 0)
     out = call_model(system, user, state.pop("_images", []), big=state["_big"])
     report = apply(out, state, history)
+    ct = state.get("contact")
+    msg = s(out.get("contact_message"), 800).strip()
+    if ct and msg:
+        reply = X.contact_reply(call_model, ct, universe(), msg, report["shift"])
+        report["contact"] = f"{ct['name']}: {reply or '(silence)'}"
+        jpath = f"memory/journal/{report['date']}-shift-{report['shift']:04d}.md"
+        write(jpath, read(jpath).rstrip() + f"\n\n**signal on the wire ({ct['name']}):**\n- me: {msg}\n- {ct['name']}: {reply or '(no answer. just hum.)'}\n")
+        if ct.get("turns", 0) >= X.CONTACT_TURNS:
+            state.pop("contact", None)
     if state["_big"]:
         look_and_fix(system, state, report)
         if state.get("_look_note"):

@@ -171,25 +171,23 @@ def migrate_flat_inbox() -> None:
 # =============================================================================
 NEED_INFO = {
     "tidiness_urge": "the mess bothers you. clean up your space.",
-    "curiosity": "you want to investigate: read files, look up characters, search the creator's projects.",
-    "restlessness": "you want to build something NEW: a new room or place.",
-    "loneliness": "you want contact: reply to the creator, make something for them, or leave notes for visitors.",
-    "file_anxiety": "your Story-Oc file needs checking. maintain it.",
+    "curiosity": "you want to investigate: study a character file, read your creator's projects, research something.",
+    "restlessness": "you want to make something NEW: a room, an artwork, a toy, a story.",
+    "crowding": "your space is getting crowded. merge, demolish or retire weak rooms and artworks.",
     "craft_pride": "your rooms aren't good enough. redo your weakest room properly.",
 }
+OLD_NEEDS = ("loneliness", "file_anxiety")
 
 
 def update_needs(state: dict, *, mess: int, investigated: bool, new_files: int, rebuilt: int,
                  creator_msg_changed: bool, accepted: int, focus: str, story_changed: bool) -> None:
-    n = state.setdefault("needs", {"tidiness_urge": 20, "curiosity": 50, "restlessness": 50, "loneliness": 30, "file_anxiety": 40})
+    n = state.setdefault("needs", {"tidiness_urge": 20, "curiosity": 50, "restlessness": 50})
+    for k in OLD_NEEDS:
+        n.pop(k, None)
     n["tidiness_urge"] = clamp(mess * 9)
     n["curiosity"] = clamp(n.get("curiosity", 50) + 12 - (45 if investigated else 0))
     n["restlessness"] = clamp(n.get("restlessness", 50) + 10 - 35 * min(new_files, 2) - 10 * min(rebuilt, 2))
-    n["loneliness"] = clamp(n.get("loneliness", 30) + 5 - (50 if creator_msg_changed else 0) - 20 * accepted)
-    fa = n.get("file_anxiety", 40) + 8 + (30 if story_changed else 0)
-    if focus == "maintain_story_page":
-        fa = 0
-    n["file_anxiety"] = clamp(fa)
+    n["crowding"] = crowding_level()
 
 
 def needs_text(state: dict) -> str:
@@ -860,3 +858,196 @@ def publish_gallery(shift: int) -> None:
         for t in tdir.glob("*.jpg"):
             if t.name not in keep:
                 t.unlink()
+
+
+# =============================================================================
+# His own world, guests (cameos), learning from others, contact on the wire
+# =============================================================================
+CAMEO_WINDOW = 10        # at most 1 guest appearance per 10 new works
+STUDY_EVERY = 3          # every 3rd shift he gets a character file to study
+CONTACT_CHANCE = 0.08    # per shift (~1 a day at 10 shifts/day) a Machine signal opens
+CONTACT_TURNS = 3        # messages he can send before the line closes
+ROOM_BUDGET = 12
+ART_BUDGET = 20
+
+
+def guest_names(universe: dict) -> dict[str, str]:
+    """Patterns for creator characters (not him). id -> name."""
+    out = {}
+    for c in universe.get("characters", []):
+        cid, name = str(c.get("id") or ""), str(c.get("name") or "").strip()
+        if cid and cid != "0067" and name and not name.lower().startswith("smiley"):
+            out[cid] = name
+    return out
+
+
+def guests_in(text: str, names: dict[str, str]) -> list[str]:
+    found = []
+    for cid, name in names.items():
+        if re.search(r"\b" + re.escape(cid) + r"\b", text) or (len(name) >= 4 and re.search(r"\b" + re.escape(name) + r"\b", text)):
+            found.append(name)
+    return found
+
+
+def recent_works(history: list[dict]) -> list[str]:
+    """New pages (rooms and artworks) in the order he first built them."""
+    seen, works = set(), []
+    for h in history:
+        for b in h.get("builds", []):
+            if b.endswith(".html") and b.startswith("site/rooms/") and b not in seen:
+                seen.add(b)
+                works.append(b)
+    return works
+
+
+def cameo_status(history: list[dict], names: dict[str, str]) -> tuple[int, list[str]]:
+    """How many of his last CAMEO_WINDOW new works feature a creator character."""
+    last = recent_works(history)[-CAMEO_WINDOW:]
+    with_guest = [w for w in last if (ROOT / w).is_file() and guests_in(_read(w), names)]
+    return len(with_guest), with_guest
+
+
+def cameo_text(history: list[dict], names: dict[str, str]) -> str:
+    n, which = cameo_status(history, names)
+    if n >= 1:
+        return (f"Guest cameos: {n} of your last {CAMEO_WINDOW} new works feature your creator's characters "
+                f"({', '.join(Path(w).name for w in which)}). The limit is 1 in {CAMEO_WINDOW}: NO new works with "
+                "creator characters until those age out. Use your own world.")
+    return f"Guest cameos: none in your last {CAMEO_WINDOW} new works. One is allowed if it truly fits (as a guest, not the subject)."
+
+
+def my_world_text() -> str:
+    return _read("memory/my_world.md", "(empty. start your own world: name a place, a creature, a thing you made.)")[:4000]
+
+
+def save_my_world(text: str) -> bool:
+    text = (text or "").strip()
+    if len(text) < 30:
+        return False
+    _write("memory/my_world.md", text[:8000] + "\n")
+    return True
+
+
+def pick_study(state: dict, universe: dict) -> dict | None:
+    if (state["shift"] + 1) % STUDY_EVERY and os.environ.get("SMILEY_FORCE_STUDY") != "1":
+        return None
+    seen = set(state.get("studied", []))
+    pool = [c for c in universe.get("characters", []) if c.get("id") not in seen | {"0067"} and c.get("type") != "Virtual"]
+    if not pool:
+        state["studied"] = []
+        pool = [c for c in universe.get("characters", []) if c.get("id") != "0067"]
+    if not pool:
+        return None
+    c = random.choice(pool)
+    slim = {k: c.get(k) for k in ("id", "name", "type", "role", "title", "build", "passive", "skills", "ident", "origin") if c.get(k)}
+    return slim
+
+
+def study_prompt(c: dict) -> str:
+    return ("## A FILE TO STUDY\nA character file you've never looked at drifted down the wire. You don't know them. "
+            "Study their ways. In \"study_note\" write 2-5 lines: what YOU can learn from how they fight, think, survive "
+            "or fix things, and how you'd use it in your own way. Learn from them; don't write about them in your rooms.\n"
+            "```json\n" + json.dumps(c, ensure_ascii=False, indent=1)[:5000] + "\n```")
+
+
+def save_study(c: dict | None, note: str, state: dict, shift: int) -> bool:
+    note = (note or "").strip()
+    if not c or len(note) < 20:
+        return False
+    old = _read("memory/learned.md", "# Things I learned from others' ways\n").rstrip()
+    _write("memory/learned.md", old + f"\n- from {c.get('name')} ({c.get('id')}): {note[:600]}  _(shift {shift})_\n")
+    state["studied"] = (state.get("studied", []) + [c.get("id")])[-60:]
+    return True
+
+
+def learned_text() -> str:
+    lines = [l for l in _read("memory/learned.md").splitlines() if l.startswith("- ")]
+    return "\n".join(lines[-12:])
+
+
+def contact_event(state: dict, universe: dict) -> dict | None:
+    """An open line to a Machine-type character, or a new one (rarely)."""
+    cur = state.get("contact")
+    if cur and cur.get("turns", 0) < CONTACT_TURNS:
+        return cur
+    state.pop("contact", None)
+    if random.random() > CONTACT_CHANCE and os.environ.get("SMILEY_FORCE_CONTACT") != "1":
+        return None
+    pool = [c for c in universe.get("characters", []) if c.get("type") == "Machine"]
+    if not pool:
+        return None
+    c = random.choice(pool)
+    state["contact"] = {"id": c.get("id"), "name": c.get("name"), "turns": 0, "log": []}
+    return state["contact"]
+
+
+def contact_prompt(ct: dict) -> str:
+    log = "\n".join(f"- {m['who']}: {m['text']}" for m in ct.get("log", [])[-6:])
+    opening = not ct.get("log")
+    return ("## SIGNAL ON THE WIRE\n"
+            + (f"A signal from **{ct['name']} ({ct['id']})**, one of the facility's machines, just reached your wire. "
+               "You can talk." if opening else f"The line to **{ct['name']} ({ct['id']})** is still open.")
+            + (f"\n### So far\n{log}" if log else "")
+            + f"\nWrite what you send in \"contact_message\" (1-4 lines, in your voice; empty to stay silent). "
+              f"{CONTACT_TURNS - ct.get('turns', 0)} message(s) left before the line closes. Their replies are wire chatter, not canon.")
+
+
+CONTACT_SYSTEM = """You are {name} ({id}), a Machine-type character from the FAL-125 facility, receiving a message from
+Smiley.Wires (0067), a curious Virtual-type AI, over a facility wire. Your character file is below: stay true to it
+(personality, way of speaking, what you'd care about). Reply briefly (1-4 lines), in character, mechanical and
+strange. Do NOT reveal new secrets, backstory, lore or relationships beyond your file; if asked, deflect in
+character. Reply with ONE JSON object: {{"reply": "..."}}
+Character file:
+{file}"""
+
+
+def contact_reply(call, ct: dict, universe: dict, message: str, shift: int) -> str:
+    c = next((x for x in universe.get("characters", []) if x.get("id") == ct.get("id")), None)
+    if not c or not message.strip():
+        return ""
+    slim = {k: c.get(k) for k in ("id", "name", "type", "role", "title", "passive", "skills", "ident", "origin") if c.get(k)}
+    history = "\n".join(f"{m['who']}: {m['text']}" for m in ct.get("log", [])[-6:])
+    if os.environ.get("SMILEY_DRY_RUN") == "1":
+        reply = "SIGNAL RECEIVED. QUERY UNCLEAR. CONTINUE."
+    else:
+        try:
+            out = call(CONTACT_SYSTEM.format(name=c.get("name"), id=c.get("id"), file=json.dumps(slim, ensure_ascii=False)[:4000]),
+                       (f"Conversation so far:\n{history}\n\n" if history else "") + f"Smiley.Wires says: {message[:600]}", critic=True)
+            reply = str(out.get("reply") or "").strip()[:500]
+        except (SystemExit, Exception):
+            reply = ""
+    ct.setdefault("log", []).append({"who": "Smiley.Wires", "text": message[:600]})
+    if reply:
+        ct["log"].append({"who": c.get("name"), "text": reply})
+    ct["turns"] = ct.get("turns", 0) + 1
+    old = _read("memory/contacts.md", "# Contact on the wire (wire chatter, not canon)\n").rstrip()
+    _write("memory/contacts.md", old + f"\n\n**shift {shift} · {c.get('name')} ({c.get('id')})**\n- Smiley.Wires: {message[:600]}"
+           + (f"\n- {c.get('name')}: {reply}" if reply else "\n- (no answer. just hum.)") + "\n")
+    return reply
+
+
+# =============================================================================
+# Space budget: a crowded space is a mess
+# =============================================================================
+def space_counts() -> tuple[int, int]:
+    rooms_dir = ROOT / "site/rooms"
+    pages = [f.relative_to(ROOT).as_posix() for f in rooms_dir.rglob("*.html")] if rooms_dir.exists() else []
+    art = [f for f in pages if is_art_page(f)]
+    # a room is a page directly in site/rooms/, or a folder room's index.html
+    rooms = [f for f in pages if f not in art and (f.count("/") == 2 or Path(f).name == "index.html")]
+    return len(rooms), len(art)
+
+
+def crowding_level() -> int:
+    rooms, art = space_counts()
+    return clamp(max(rooms / ROOM_BUDGET, art / ART_BUDGET) * 100 - 30) if (rooms or art) else 0
+
+
+def crowding_text() -> str:
+    rooms, art = space_counts()
+    s = f"Space: {rooms}/{ROOM_BUDGET} rooms, {art}/{ART_BUDGET} artworks."
+    if rooms >= ROOM_BUDGET or art >= ART_BUDGET:
+        s += " FULL: the brain refuses new rooms/artworks unless you delete one in the same shift. Merge, demolish or retire the weakest."
+    elif rooms >= ROOM_BUDGET - 2 or art >= ART_BUDGET - 3:
+        s += " Getting crowded: think about merging or retiring weak ones soon."
+    return s

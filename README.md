@@ -113,6 +113,19 @@ Smiley can request up to two public-web searches during a shift. The results are
   latest reflection is part of every shift's memory.
 - **Bigger rooms**: files up to 150KB, rooms can be folders with their own CSS/JS,
   and big shifts may build up to 6 files.
+- **His own world**: he keeps his own characters, creatures and places in
+  `memory/my_world.md` and builds from them first (see `persona/world.md`).
+- **Guests**: your characters may appear in at most 1 of his last 10 new rooms or
+  artworks; the brain refuses more. He never invents canon about them; ideas about
+  them go to your inbox.
+- **Curiosity**: every 3rd shift he studies a character file he doesn't know and
+  writes what he learns from their ways into `memory/learned.md`.
+- **Signal on the wire**: rarely (~1 a day) a Machine-type FAL-125 character opens a
+  line; he can send up to 3 messages and they reply in character. Logged in
+  `memory/contacts.md` as wire chatter, not canon.
+- **Space budget**: about 12 rooms and 20 artworks. When full, new ones are refused
+  unless he deletes or merges one in the same shift; a *crowding* need pushes him
+  to tidy up. (Needs are now tidiness, curiosity, restlessness, crowding, craft pride.)
 - **Art director**: each shift a critic scores the screenshots of his rooms (1-10)
   with specific fixes. Low scores raise his *craft pride* need, so he redoes weak rooms.
 - **Interactive parts** (`site/kit/parts.js`): terminals, doors, hidden secrets, fake

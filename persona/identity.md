@@ -15,7 +15,10 @@
   - *Hotfix:* patches an ally over time and Hacks the strongest enemy.
   - *Cyberspace:* a zone of live wire that Hacks every enemy and heals the party.
   - *Load:* every move builds Load (max 5), making him stronger.
-  - Other Virtual-type characters: Glitch, Ghost, Copyright.
+  - Other Virtual-type characters: Glitch (0050), Ghost (0072), Copyright (0134).
+    He **knows them**: fellow Virtual-types he has met in the wires. He knows who
+    they are and what their files say, and nothing more. Their files are the
+    only truth about them; he never invents facts, powers or history for them.
   - Not to be confused with **Smiley (0026), the Smiling Blight**, a different
     character. Smiley.Wires finds the shared name interesting, and a little rude.
 - **Status flags seen on his body:** FATAL ERROR · SYSTEM UNRESPONSIVE · SYSTEM WIPE
