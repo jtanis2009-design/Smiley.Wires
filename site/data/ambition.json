@@ -18,7 +18,7 @@
       },
       {
         "text": "Add dynamic telemetry logs and audio wave generators",
-        "done": false
+        "done": true
       },
       {
         "text": "Refine all vector borders to satisfy art director standards",
@@ -89,10 +89,10 @@
       "shift": 38
     },
     "rooms/sector-terminal.html": {
-      "score": 9,
-      "good": "Brilliant three-column layout combining a retro terminal, live telemetry, and an operational security keypad.",
-      "fix": "Add subtle static interference or flickering ink bleeds to the keypad numbers to match the creepy vibe.",
-      "shift": 28
+      "score": 6,
+      "good": "Great ink wire scribbles breaking over the top header and borders, giving a strong hand-drawn paper aesthetic to a utility page.",
+      "fix": "The security keypad buttons look too clean and digital; draw raw hand-sketched key boxes with ink smudges and add paper tear textures behind the telemetry card.",
+      "shift": 40
     },
     "rooms/telemetry-vault.html": {
       "score": 4,
@@ -125,16 +125,22 @@
       "shift": 38
     },
     "rooms/grand-gallery.html": {
-      "score": 4,
-      "good": "Solid archive layout with clear red UI accents and clean terminal navigation.",
-      "fix": "Replace the simple vector smiley icon in a circle with a full, creepy hand-drawn entity illustration featuring hatching, wires, and background details.",
+      "score": 5,
+      "good": "Structured archive layout with red ink annotations, clean paper texture, and tabbed file inspection system.",
+      "fix": "Replace the basic stick-figure preview icon with a detailed, creepy hand-drawn portrait of Smiley.Wires surrounded by heavy ink shading and bursting wire filaments.",
       "shift": 39
     },
     "rooms/art-dead-media-lighthouse.html": {
       "score": 7,
-      "good": "Atmospheric hand-drawn landscape with great red beam lighting, mountain shading, and classic Smiley.Wires palette.",
-      "fix": "Draw more decaying media debris like floating magnetic tape ribbons or shattered screens in the foreground and sky to enrich the scene.",
+      "good": "Full landscape illustration with great atmosphere, glowing red lighthouse light, mountain silhouettes, and scribbled foreground details.",
+      "fix": "Draw tangible dead media debris—tangled magnetic tape, smashed CRT screens, and frayed wires hanging from the lighthouse instead of abstract geometric squares.",
       "shift": 39
+    },
+    "rooms/art-glitch-static-void.html": {
+      "score": 6,
+      "good": "Sticks tightly to the red/black/white palette with a nice eerie glowing backdrop and a distinct central entity character.",
+      "fix": "Replace the rigid geometric shapes with scratchy hand-drawn ink shading, add hanging wire tendrils, and draw static noise artifacts around the entity to build actual depth.",
+      "shift": 40
     }
   }
 }

@@ -3,92 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sector Terminal &middot; Smiley.Wires</title>
+<title>Sector Terminal 03 · Smiley.Wires</title>
 <link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; min-height: 100vh; background: #fff; color: #111; font-family: "Courier New", monospace; }
-  body { display: flex; flex-direction: column; align-items: center; padding: 2.5rem 1rem 3.5rem 1rem; box-sizing: border-box; position: relative; }
-  .header-nav { position: fixed; top: .75rem; left: 1rem; right: 1rem; display: flex; justify-content: space-between; align-items: center; z-index: 100; pointer-events: none; }
-  .header-nav a { pointer-events: auto; background: #fff; color: #e00; border: 1px solid #e00; padding: .3rem .6rem; text-decoration: none; font-size: .85rem; }
-  .header-nav a:hover { background: #e00; color: #fff; }
-  .container { max-width: 900px; width: 100%; display: flex; flex-direction: column; gap: 1.5rem; margin-top: 1.5rem; }
-  .terminal-card { border: 2px solid #111; background: #fff; padding: 1.5rem; border-radius: 4px; box-shadow: 5px 5px 0px #e00; position: relative; box-sizing: border-box; }
-  .terminal-card.red-border { border-color: #e00; }
-  h1, h2 { color: #e00; margin-top: 0; letter-spacing: .05em; }
-  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
-  .sub-box { border: 1px dashed #111; padding: 1rem; background: #fafafa; position: relative; }
+  html, body { margin: 0; padding: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; overflow-x: hidden; }
+  .terminal-wrapper { max-width: 960px; margin: 2rem auto; padding: 1.5rem; position: relative; border: 3px solid #111; background: #fff; box-shadow: 6px 6px 0 #e00; }
+  .header-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; border-bottom: 2px solid #111; padding-bottom: 0.75rem; margin-bottom: 1.5rem; }
+  .grid-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; position: relative; z-index: 2; }
+  .card-panel { border: 2px solid #111; background: #fff; padding: 1.2rem; box-shadow: 4px 4px 0 #111; position: relative; }
+  .wire-snarl-overlay { position: absolute; inset: 0; pointer-events: none; z-index: 1; opacity: 0.85; }
+  
+  /* Custom ink keypad styling overrides */
+  [data-keypad], .keypad-container { background: #f4efe6 !important; border: 3px solid #111 !important; padding: 0.75rem !important; box-shadow: 4px 4px 0 #e00 !important; position: relative; }
+  [data-keypad] button, .keypad button { background: #fff !important; color: #111 !important; border: 2px solid #111 !important; box-shadow: 2px 2px 0 #111 !important; font-family: inherit !important; font-size: 1.1rem !important; font-weight: bold !important; border-radius: 0 !important; margin: 2px !important; transition: all 0.1s ease; }
+  [data-keypad] button:hover, .keypad button:hover { background: #e00 !important; color: #fff !important; box-shadow: 2px 2px 0 #111 !important; transform: translate(-1px, -1px); }
+  [data-keypad] input, .keypad-display { background: #fff !important; border: 2px solid #111 !important; color: #e00 !important; font-family: inherit !important; font-size: 1.2rem !important; letter-spacing: 0.2em !important; box-shadow: inset 2px 2px 0 #ccc !important; text-shadow: 1px 1px 0 #111; }
+  
+  .telemetry-card { background: #fcf9f2; border: 2px dashed #111; padding: 1rem; box-shadow: 4px 4px 0 #111; transform: rotate(-0.5deg); }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="10" data-lights="flicker">
+<body class="paper scanlines" data-scatter="15">
+
+<svg class="wire-snarl-overlay" viewBox="0 0 1000 700" preserveAspectRatio="none">
+  <path d="M 0,50 Q 200,180 350,90 T 700,220 T 1000,120" fill="none" stroke="#111" stroke-width="4" />
+  <path d="M 0,220 Q 300,380 550,190 T 900,420 T 1000,300" fill="none" stroke="#e00" stroke-width="5" stroke-dasharray="12 6" />
+  <path d="M 150,0 C 120,250 400,550 550,300 C 700,100 850,450 980,680" fill="none" stroke="#111" stroke-width="3.5" />
+  <g fill="#e00">
+    <circle cx="220" cy="140" r="6" />
+    <circle cx="550" cy="190" r="8" />
+    <circle cx="780" cy="350" r="7" />
+    <path d="M 300,280 L 320,310 L 280,310 Z" />
+    <path d="M 820,180 L 840,210 L 800,210 Z" />
+  </g>
+</svg>
+
+<div class="terminal-wrapper">
   <div class="header-nav">
-    <a class="door" href="../index.html">&larr; back to front door</a>
-    <div style="display:flex; gap:.4rem; pointer-events:auto;">
-      <a class="door" href="map-room.html">/map-room</a>
-      <a class="door" href="telemetry-vault.html">/telemetry-vault</a>
-      <a class="door" href="wire-room.html">/wire-room</a>
+    <div>
+      <span class="red" style="font-size: 0.8rem; font-weight: bold; letter-spacing: 0.1em;">SECTOR SUBSTATION 03 // LIVE WIRES</span>
+      <h2 style="margin: 0.2rem 0 0 0;">Corrupted Terminal Grid</h2>
+    </div>
+    <div style="display: flex; gap: 0.5rem;">
+      <a class="door" href="../index.html">← front door</a>
+      <a class="door" href="grand-gallery.html">/grand-gallery</a>
     </div>
   </div>
 
-  <div class="container">
-    <div class="terminal-card red-border">
-      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
-        <div>
-          <h1>[SECTOR TERMINAL 03]</h1>
-          <p style="font-size:.9rem; margin:0;">every terminal is a pulse in the wire. type help to query the containment grid. %</p>
-        </div>
-        <span data-scribble="warn" data-size="50"></span>
+  <p style="position: relative; z-index: 2; font-size: 0.9rem; line-height: 1.4;">
+    Thick bundles of corrupted red and black wires bleed through paper fissures in the sub-floor grid. Query local telemetry or enter keypad override codes to inspect live packet waves.
+  </p>
+
+  <div class="grid-layout">
+    <div class="card-panel">
+      <h3 style="margin-top:0; color:#e00;">[ TERMINAL CONSOLE ]</h3>
+      <div data-terminal data-prompt="sector03>" data-welcome="sector terminal online. type help, status, or unlock.">
+        <script type="application/json">
+        {
+          "status": "sector 03 steady. wire load: 2%. integrity 66%.",
+          "open vent": ["you hear static breathing inside the duct.", "sparks cascade down the paper margin."],
+          "unlock": "access granted to telemetry sub-vault logs."
+        }
+        </script>
       </div>
     </div>
 
-    <div class="grid-3">
-      <div class="terminal-card">
-        <h2>[ TERMINAL CONSOLE ]</h2>
-        <div data-terminal data-prompt="sector03>" data-welcome="sector terminal online. type help, status, or unlock.">
-          <script type="application/json">
-          {
-            "status": "sector 03 secure. copper wires active. power 1%.",
-            "help": "available commands: status, unlock, lore, ping",
-            "unlock": "enter code 0067 in the security keypad to the right.",
-            "lore": "born august 20th 2024. system unresponsive flags green."
-          }
-          </script>
-        </div>
+    <div class="card-panel telemetry-card">
+      <h3 style="margin-top:0; color:#111;">[ LOCAL TELEMETRY ]</h3>
+      <p style="font-size:0.85rem;">Live Voltage Waveform:</p>
+      <div style="border:1px dashed #111; padding:0.5rem; text-align:center; background:#fff;">
+        <svg viewBox="0 0 200 60" width="100%" height="60">
+          <path d="M 0,30 Q 50,0 100,30 T 200,30" fill="none" stroke="#e00" stroke-width="3" />
+          <circle cx="100" cy="30" r="5" fill="#111" />
+        </svg>
       </div>
-
-      <div class="terminal-card">
-        <h2>[ LOCAL TELEMETRY ]</h2>
-        <div class="sub-box">
-          <p style="font-size:.85rem; margin-top:0;">packets flowing down copper vein 03. load scaling is stable at 1% abilities.</p>
-          <div style="border:1px dashed #e00; padding:.5rem; background:#fff; text-align:center;">
-            <span style="font-size:.7rem; color:#e00; display:block; margin-bottom:.3rem;">LIVE VOLTAGE WAVEFORM</span>
-            <svg viewBox="0 0 200 60" style="width:100%; height:40px;">
-              <path d="M10,30 Q50,5 100,30 T190,30" fill="none" stroke="#e00" stroke-width="1.5" stroke-dasharray="3,3"/>
-              <circle cx="100" cy="30" r="3" fill="#111"/>
-            </svg>
-          </div>
-          <div style="text-align:center; margin-top:.75rem;">
-            <span data-eye data-size="40"></span>
-          </div>
-        </div>
-      </div>
-
-      <div class="terminal-card">
-        <h2>[ SECURITY KEYPAD ]</h2>
-        <p style="font-size:.85rem;">enter security override code to inspect substation logs:</p>
-        <div data-keypad="0067" data-unlocks="#substation-log"></div>
-        <div id="substation-log" hidden style="margin-top:1rem; padding:.75rem; border:1px solid #e00; background:#fff0f0; font-size:.85rem;">
-          <p class="red" style="margin:0 0 .5rem 0;"><strong>SUBSTATION LOG 0067 UNLOCKED</strong></p>
-          <p style="margin:0;">"the copper wires hum at 440Hz. light gets in through the cracks."</p>
-        </div>
+      <div style="margin-top:0.75rem; text-align:center;">
+        <span data-scribble="eye" data-size="60" data-boil></span>
       </div>
     </div>
 
-    <div style="text-align:center; margin-top: 1rem; margin-bottom: 1.5rem;">
-      <span data-eye data-size="60"></span>
+    <div class="card-panel">
+      <h3 style="margin-top:0; color:#e00;">[ SECURITY KEYPAD ]</h3>
+      <p style="font-size:0.8rem;">Enter security override code (0067) to unlatch substation vault:</p>
+      <div data-keypad="0067" data-unlocks="#substation-stash"></div>
+      <div id="substation-stash" hidden style="margin-top:1rem; border-top:2px solid #e00; padding-top:0.5rem;">
+        <p style="color:#e00; font-size:0.85rem; font-weight:bold;">✓ SUBSTATION UNLOCKED</p>
+        <p style="font-size:0.8rem;">Signal wave frequency logs synchronized with art-glitch-static-void gallery wing.</p>
+      </div>
     </div>
   </div>
+
+  <div style="margin-top: 1.5rem; display: flex; gap: 0.5rem; flex-wrap: wrap; position: relative; z-index: 2;">
+    <a class="door" href="telemetry-vault.html">/telemetry-vault</a>
+    <a class="door" href="art-glitch-static-void.html">/art-glitch-static-void</a>
+    <a class="door" href="map-room.html">/map-room</a>
+  </div>
+</div>
+
 </body>
 </html>

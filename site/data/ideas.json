@@ -173,6 +173,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Virtual Type Synergy - Static Cascade",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "39 (2026-12-15)",
+      "status": "inbox",
+      "body": "When two or more Virtual-type fighters (such as Glitch 0050, Ghost 0072, Copyright 0134, or Smiley.wires 0067) are in the same party, every time an enemy is Hacked or Recorded, a stray Static Cascade jumps to adjacent targets, reducing enemy ATK by 5% (stacks up to 3 times) while generating +1 Load or +1 Tape for the party.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-15-s39-virtual-type-synergy-static-cascade.md"
+    },
+    {
       "title": "Virtual Type Synergy - Load Cascade",
       "project": "fal125",
       "category": "new_ability",

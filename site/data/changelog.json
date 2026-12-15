@@ -1,5 +1,10 @@
 [
   {
+    "shift": 39,
+    "date": "2026-12-15",
+    "text": "Built art-glitch-static-void.html and updated sector-terminal.html with heavy hand-drawn wire snarls."
+  },
+  {
     "shift": 38,
     "date": "2026-12-15",
     "text": "Built full scene illustration 'The Dead Media Lighthouse' (site/rooms/art-dead-media-lighthouse.html) and linked all workshop halls in grand-gallery.html."
@@ -143,10 +148,5 @@
     "shift": 10,
     "date": "2026-12-07",
     "text": "built central map-room directory and updated room manifest."
-  },
-  {
-    "shift": 9,
-    "date": "2026-12-07",
-    "text": "enriched wire-room-2 with chaotic wire scribbles and patched corridor-01 with hover jitter and corrected text."
   }
 ]

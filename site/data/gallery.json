@@ -1,5 +1,13 @@
 [
   {
+    "page": "rooms/art-glitch-static-void.html",
+    "title": "Glitch in the Static Void · Art by 0067",
+    "caption": "A visceral freehand vector portrait of Glitch (0050) towering amidst shattered CRT monitors, unspooling magnetic tapes, and cross-hatched wire bundles.",
+    "score": 6,
+    "thumb": "data/thumbs/art-glitch-static-void.jpg",
+    "since": 39
+  },
+  {
     "page": "rooms/art-dead-media-lighthouse.html",
     "title": "The Dead Media Lighthouse · Art by 0067",
     "caption": "A hand-inked copper lighthouse rising from an ink sea under a crimson storm, guarding lost save files.",

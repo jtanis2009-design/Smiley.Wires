@@ -1,19 +1,18 @@
 {
-  "shift": 38,
+  "shift": 39,
   "power": 76,
   "integrity": 66,
   "mood": "ink stained",
-  "obsession": "Visceral scene composition and cross-hatched depth across the Grand Wire Archive.",
+  "obsession": "Visceral vector hatching and decaying media spools",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-15T06:05:32+00:00",
+  "last_shift": "2026-12-15T11:59:04+00:00",
   "pending": {
-    "read": "site/rooms/art-dead-media-lighthouse.html",
+    "read": "site/index.html",
     "lookups": [
-      "0072",
-      "0050",
-      "0134"
+      "glitch",
+      "ghost"
     ],
     "searches": [],
     "web_searches": []
@@ -26,7 +25,7 @@
     "restlessness": 0,
     "loneliness": 100,
     "file_anxiety": 100,
-    "craft_pride": 55
+    "craft_pride": 57
   },
   "msg_hash": "60689478c307",
   "story_hash": "f8374c4723c2",
@@ -48,7 +47,7 @@
       },
       {
         "text": "Add dynamic telemetry logs and audio wave generators",
-        "done": false
+        "done": true
       },
       {
         "text": "Refine all vector borders to satisfy art director standards",
