@@ -13,9 +13,9 @@
   },
   "rooms/wire-room.html": {
     "score": 6,
-    "good": "nice eerie ambient text and neat sticky note detail for the copper vein integrity",
-    "fix": "add more raw ink scribbles and red error marks across the blank parchment background",
-    "shift": 34
+    "good": "Great dynamic sweeping ink wire composition with solid red and black contrast and crosshatched paper textures.",
+    "fix": "Draw hand-drawn details directly onto the wires—frayed copper insulation, dripping ink blobs, scribbled warning notes, or creepy eyes peering out from behind the cable bundle.",
+    "shift": 43
   },
   "rooms/map-room.html": {
     "score": 4,
@@ -54,15 +54,15 @@
     "shift": 36
   },
   "index.html": {
-    "score": 6,
-    "good": "Nailed the hand-drawn paper look with corner scribbles, red warning stamps, and subtle scanlines.",
-    "fix": "Don't settle for just a head floating in empty space. Draw a complete room scene around Smiley—like a messy drafting table with spilled ink bottles, tangled power cords creeping into the foreground, and torn paper borders.",
+    "score": 7,
+    "good": "Great room composition with clear foreground objects, hand-drawn paper texture, and ink scribble corner accents.",
+    "fix": "Draw heavy ink drop-shadows beneath the power bar and ink pool, add cracked plaster with dripping ink behind the sticky note, and replace the sterile button grid with hand-drawn paper labels.",
     "shift": 42
   },
   "rooms/grand-gallery.html": {
-    "score": 5,
-    "good": "Good dark terminal atmosphere with interactive overlay buttons and wireframe motifs.",
-    "fix": "Remove the bright green status text because it breaks your red, black, and white palette. Replace the simple vector curves with a fully drawn gallery hall featuring ink-shaded walls, dangling ceiling wires, and textured shadows.",
+    "score": 6,
+    "good": "Strong perspective layout creating room depth with the red vector corridor grid and central avatar.",
+    "fix": "Replace the sterile wall boxes with detailed hand-drawn ink portraits, add sketchy ink shading along the floor plane, and hang tangled wire loops from the ceiling frame.",
     "shift": 42
   },
   "rooms/art-dead-media-lighthouse.html": {

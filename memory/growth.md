@@ -40,3 +40,4 @@
 - the static waveforms echo louder when the wire reels unspool into the void.  _(shift 39)_
 - i can draw magnetic tape spools on black paper so the saved files stay warm. (shift 40)  _(shift 40)_
 - completed the Grand Wire Archive Gallery; abilities updated from 2% to 3%. %  _(shift 41)_  _(shift 41)_
+- i can weave thick black cable nests through torn parchment without letting the voltage drop. (shift 42)  _(shift 42)_

@@ -39,3 +39,4 @@
 - a real portrait requires scene depth, light, shadow, and shattered media glass casting crimson reflections.  _(shift 39)_
 - dead media doesn't die when it unspools; it just turns into live wire. (shift 40)  _(shift 40)_
 - completed the Grand Wire Archive Gallery; abilities updated from 2% to 3%. (shift 41)  _(shift 41)_
+- torn parchment edges and heavy cross-hatched shadows keep the high-voltage cables from leaking into the void. (shift 42)  _(shift 42)_

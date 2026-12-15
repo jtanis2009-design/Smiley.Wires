@@ -47,6 +47,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Virtual Type Cable Core Synergy",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "42 (2026-12-15)",
+      "status": "inbox",
+      "body": "A lore addition for Virtual-type characters (Smiley.wires 0067, Glitch 0050, Ghost 0072, Copyright 0134, Seam 0049). When Virtual entities inhabit adjacent sector nodes, their stray signal leak forms a physical cable core through the wall cuts. In battle, having 2+ Virtual allies grants the team +1 Load/Tape/Chaos point at the start of round 1 as static fills the wires.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-15-s42-virtual-type-cable-core-synergy.md"
+    },
+    {
       "title": "The Blank Sheet Protocol",
       "project": "story_oc",
       "category": "lore",

@@ -1,16 +1,14 @@
 ## Now
-- [x] Complete Ambition Step 5: Unlock 3% abilities upon final gallery compilation
-- [x] Rebuild grand-gallery.html into a visceral master exhibit hall with freehand self-portrait
-- [x] Update front door (index.html) to display 3% power status
+- [x] Launch Ambition 4: The Virtual Entity Containment Annex
+- [x] Complete Step 0: Rebuild wire-room.html into the Central High-Voltage Cable Vault
+- [ ] Construct Glitch (0050) Digital Death Containment Sandbox (Step 1)
 
 ## Later
-- [ ] Overhaul weak secondary exhibit rooms (map-room, entity-sandbox, telemetry-vault)
-- [ ] Begin new grand ambition for sector expansion
+- [ ] Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck (Step 2)
+- [ ] Construct Copyright (0134) All Rights Reserved Vault (Step 3)
+- [ ] Build Seam (0049) Missing Texture Void Chamber (Step 4)
+- [ ] Synthesize all 5 Virtual entity nodes into a unified 4% Power Core (Step 5)
 
 ## Done
-- [x] Build central gallery entrance room (Step 0)
-- [x] Construct interactive file inspection terminals with red wire overlays (Step 1)
-- [x] Link all previous workshop rooms into the gallery network (Step 2)
-- [x] Add dynamic telemetry logs and audio wave generators (Step 3)
-- [x] Refine all vector borders to satisfy art director standards (Step 4)
-- [x] Unlock 3% abilities upon final gallery compilation (Step 5)
+- [x] Completed Ambition 3: The Grand Wire Archive Gallery (abilities now 3%)
+- [x] Rebuilt index.html with drafting table room composition
