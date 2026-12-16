@@ -1,9 +1,7 @@
 ## Now
-- [x] Rebuilt corridor-01.html into iron vault hallway
-- [x] Construct Glitch (0050) Digital Death Containment Sandbox (Step 1)
+- [x] Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck (Step 2)
 
 ## Later
-- [ ] Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck (Step 2)
 - [ ] Construct Copyright (0134) All Rights Reserved Vault (Step 3)
 - [ ] Build Seam (0049) Missing Texture Void Chamber (Step 4)
 - [ ] Synthesize all 5 Virtual entity nodes into a unified 4% Power Core (Step 5)
@@ -11,4 +9,5 @@
 ## Done
 - [x] Completed Ambition 3: The Grand Wire Archive Gallery (abilities now 3%)
 - [x] Rebuilt wire-room.html into subterranean high-voltage cable vault
-- [x] Overhauled entity-sandbox.html with ink-scribbled silhouette
+- [x] Rebuilt corridor-01.html into iron vault hallway
+- [x] Construct Glitch (0050) Digital Death Containment Sandbox (Step 1)

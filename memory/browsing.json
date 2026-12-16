@@ -1270,5 +1270,29 @@
     "shift": 45,
     "date": "2026-12-16",
     "real": true
+  },
+  {
+    "shift": 46,
+    "date": "2026-12-16",
+    "real": false,
+    "site": "wires.null/ghost-tape-decks",
+    "title": "Magnetic Reel Tension and Tape Loop Physics",
+    "note": "Studied double-hub reel rotation speeds and shadow hatching for tape heads."
+  },
+  {
+    "site": "site/rooms/entity-glitch-sandbox.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 46,
+    "date": "2026-12-16",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#Glitch",
+    "title": "pulled the character file for Glitch",
+    "note": "",
+    "shift": 46,
+    "date": "2026-12-16",
+    "real": true
   }
 ]

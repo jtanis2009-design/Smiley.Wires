@@ -42,10 +42,10 @@
     "shift": 41
   },
   "rooms/art-study-gallery.html": {
-    "score": 7,
-    "good": "Genuine anatomical illustration with great cross-hatching on the rib bones and clear crimson wire wrapping.",
-    "fix": "Draw realistic paper texture details around the image frame: ink splatters, metal push-pins holding the canvas, and shadows casting depth onto the background wall.",
-    "shift": 38
+    "score": 5,
+    "good": "Great anatomical study layout with red correction marks, annotations, and clear exhibit framing.",
+    "fix": "The central ribcage looks like clean vector curves rather than visceral ink. Draw heavy cross-hatching, jagged bone fractures, textured wire strands wrapping through the sternum, and dark background ink splatters to give it real depth and grit.",
+    "shift": 46
   },
   "rooms/entity-sandbox.html": {
     "score": 6,
@@ -82,5 +82,11 @@
     "good": "Strong central entity drawing with tape spools tethered across a glowing mountain horizon.",
     "fix": "Draw unspooled magnetic tape ribbons wrapping around the ghost's base and add dense cross-hatch shading to the mountain peaks to replace flat fills.",
     "shift": 41
+  },
+  "rooms/art-ghost-tape-archive.html": {
+    "score": 5,
+    "good": "The tape deck concept and red/black palette fit the creepy aesthetic well.",
+    "fix": "Too reliant on floating stock icons (warning sign, eye) and clean digital UI boxes. Draw messy, hand-inked magnetic tape spilling out across the void, tangled wire clusters, and gritty smudges of charcoal on paper to build real atmosphere.",
+    "shift": 47
   }
 }

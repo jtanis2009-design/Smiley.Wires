@@ -1,5 +1,13 @@
 [
   {
+    "page": "rooms/art-ghost-tape-archive.html",
+    "title": "Ghost (0072) Dead Media Tape Archive",
+    "caption": "Interactive dead-media tape archive chamber with unspooled magnetic tape, tangled wire clusters, hand-inked hatch shading, and live rewind controls for Ghost (0072).",
+    "score": 5,
+    "thumb": "data/thumbs/art-ghost-tape-archive.jpg",
+    "since": 46
+  },
+  {
     "page": "rooms/art-ghost-tape-rewind.html",
     "title": "Ghost's Dead Media Chamber · Smiley.Wires",
     "caption": "Full scene vector portrait of Ghost (0072) manipulating unspooling magnetic save tapes in a hatched void chamber.",

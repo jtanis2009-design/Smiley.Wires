@@ -1,16 +1,16 @@
 {
-  "shift": 45,
-  "power": 100,
-  "integrity": 71,
-  "mood": "methodical static",
-  "obsession": "Dammed rage and digital death containment cages.",
-  "last_shift": "2026-12-16T07:44:20+00:00",
-  "mess": 0,
+  "shift": 46,
+  "power": 88,
+  "integrity": 70,
+  "mood": "magnetic static",
+  "obsession": "Unspooled magnetic save tape and vector cross-hatching.",
+  "last_shift": "2026-12-16T19:04:06+00:00",
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
+    "tidiness_urge": 9,
     "curiosity": 0,
-    "restlessness": 10,
-    "craft_pride": 67,
+    "restlessness": 0,
+    "craft_pride": 70,
     "crowding": 53
   },
   "ambition": {
@@ -27,7 +27,7 @@
       },
       {
         "text": "Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck",
-        "done": false
+        "done": true
       },
       {
         "text": "Construct Copyright (0134) All Rights Reserved Vault",

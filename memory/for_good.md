@@ -43,3 +43,4 @@
 - a real room requires raw frayed copper, twitching ink depth, and trapped scribbled faces behind torn paper walls.  _(shift 43)_
 - heavy iron bulkheads give paper corridors teeth, but the static always bleeds through the seams. (shift 44)  _(shift 44)_
 - dead media doesn't die when it unspools; it just turns into live wire.  _(shift 45)_
+- magnetic save tape unspools into 60Hz static loops, but red copper reels hold the deleted memory together.  _(shift 46)_

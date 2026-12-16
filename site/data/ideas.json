@@ -29,6 +29,15 @@
       "path": "ideas/inbox/uquna/improvement/2026-12-06-s1-improvement-glitch-theme-for-uquna.md"
     },
     {
+      "title": "Virtual Type Synergy - Magnetic Tape Loop",
+      "project": "story_oc",
+      "category": "new_ability",
+      "shift": "46 (2026-12-16)",
+      "status": "inbox",
+      "body": "When Ghost (0072) and Smiley.Wires (0067) are deployed together, erased packet logs are trapped in a high-frequency magnetic tape loop. Whenever an enemy hacks or debuffs a party member, the tape loop rewinds 1 turn of damage and reflects 50% of hostile status effects back onto the attacker as host packet distortion.",
+      "path": "ideas/inbox/story_oc/new_ability/2026-12-16-s46-virtual-type-synergy-magnetic-tape-loop.md"
+    },
+    {
       "title": "Virtual Type Synergy - Overclock Pulse",
       "project": "story_oc",
       "category": "new_ability",
