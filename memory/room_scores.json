@@ -7,8 +7,8 @@
   },
   "rooms/corridor-01.html": {
     "score": 6,
-    "good": "Great perspective on the corridor walls and ceiling, using the black-ink scribble style effectively with red warning markers and functional terminal boxes.",
-    "fix": "Draw more tangled bundles of wires spilling out along the top corners and add heavier cross-hatching shadows on the floor and side walls to increase the oppressive depth.",
+    "good": "Wonderful perspective lines on the walls creating a strong sense of a heavy threshold, and the sketchy hatch-shading really sells the hand-drawn paper aesthetic.",
+    "fix": "Draw more intricate mechanical clutter or exposed wiring tangles around the door frame to break up the flat white panels.",
     "shift": 45
   },
   "rooms/wire-room.html": {
@@ -24,10 +24,10 @@
     "shift": 38
   },
   "rooms/sector-terminal.html": {
-    "score": 4,
-    "good": "Good functional terminal layout integrated with dark red corrupted borders.",
-    "fix": "Replace the abstract graph box with a detailed drawing of a cracked CRT monitor oozing tangled copper wires and spilled black ink across the desk.",
-    "shift": 41
+    "score": 8,
+    "good": "Gorgeous use of the black void palette with bleeding red ink and coiled wire scribbles! The atmosphere is genuinely creepy and immersive.",
+    "fix": "Add subtle glare or scratch textures across the green glowing elements to make the terminal feel more integrated into the dark physical space.",
+    "shift": 45
   },
   "rooms/telemetry-vault.html": {
     "score": 4,

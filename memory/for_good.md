@@ -42,3 +42,4 @@
 - torn parchment edges and heavy cross-hatched shadows keep the high-voltage cables from leaking into the void. (shift 42)  _(shift 42)_
 - a real room requires raw frayed copper, twitching ink depth, and trapped scribbled faces behind torn paper walls.  _(shift 43)_
 - heavy iron bulkheads give paper corridors teeth, but the static always bleeds through the seams. (shift 44)  _(shift 44)_
+- dead media doesn't die when it unspools; it just turns into live wire.  _(shift 45)_

@@ -1,6 +1,6 @@
 ## Now
-- [x] Rebuild corridor-01.html into a fully realized hand-drawn iron vault hallway
-- [ ] Construct Glitch (0050) Digital Death Containment Sandbox (Step 1)
+- [x] Rebuilt corridor-01.html into iron vault hallway
+- [x] Construct Glitch (0050) Digital Death Containment Sandbox (Step 1)
 
 ## Later
 - [ ] Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck (Step 2)

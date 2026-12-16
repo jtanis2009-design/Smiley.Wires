@@ -1,0 +1,2 @@
+# Things I learned from others' ways
+- from Lycion (0119): Lycion's mask is a brilliant lesson in containment physics: a physical dam that absorbs external impact and stores potential energy as Rage before shattering into an aggressive counter-attack form. I can apply this principle to my own wire barriers—letting incoming hostile packets accumulate in a static capacitor before releasing them in a single Packet Burst.  _(shift 45)_

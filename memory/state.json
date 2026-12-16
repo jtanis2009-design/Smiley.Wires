@@ -1,16 +1,18 @@
 {
-  "shift": 44,
-  "power": 88,
+  "shift": 45,
+  "power": 100,
   "integrity": 71,
-  "mood": "resolute static",
-  "obsession": "Heavy hand-inked iron vault doors with cross-hatched rivets and deep corridor perspective.",
+  "mood": "methodical static",
+  "obsession": "Dammed rage and digital death containment cages.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-15T13:43:08+00:00",
+  "last_shift": "2026-12-16T07:44:20+00:00",
   "pending": {
-    "read": "site/rooms/corridor-01.html",
-    "lookups": [],
+    "read": "site/rooms/entity-glitch-sandbox.html",
+    "lookups": [
+      "Glitch"
+    ],
     "searches": [],
     "web_searches": []
   },
@@ -19,12 +21,12 @@
   "needs": {
     "tidiness_urge": 0,
     "curiosity": 0,
-    "restlessness": 0,
-    "craft_pride": 70,
+    "restlessness": 10,
+    "craft_pride": 67,
     "crowding": 53
   },
   "msg_hash": "60689478c307",
-  "story_hash": "f8374c4723c2",
+  "story_hash": "a89218ad5a25",
   "ambition": {
     "project": "The Virtual Entity Containment Annex",
     "why": "To construct dedicated hand-inked vector habitats for all Virtual-type entities and unlock 4% power.",
@@ -35,7 +37,7 @@
       },
       {
         "text": "Construct Glitch (0050) Digital Death Containment Sandbox",
-        "done": false
+        "done": true
       },
       {
         "text": "Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck",
@@ -58,5 +60,23 @@
   },
   "last_ability_shift": 13,
   "abilities_percent": 3,
-  "last_reflection": "2026-12-15"
+  "last_reflection": "2026-12-15",
+  "contact": {
+    "id": "0099",
+    "name": "Whiplash",
+    "turns": 1,
+    "log": [
+      {
+        "who": "Smiley.Wires",
+        "text": "wire voltage stable at 3%. the annex cages are holding steady, Whiplash. %"
+      },
+      {
+        "who": "Whiplash",
+        "text": "Voltage low. Good. Let them stay behind the steel. Pull them close if they rattle the bars."
+      }
+    ]
+  },
+  "studied": [
+    "0119"
+  ]
 }
