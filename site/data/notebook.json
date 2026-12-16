@@ -1,5 +1,16 @@
 [
   {
+    "shift": 48,
+    "date": "2026-12-16",
+    "text": "Seam (0049) shows what happens when the renderer gives up.\nThe magenta and black checkerboard isn't a bug; it's the facility's way of saying 'nothing goes here.'\nI like drawing cross-hatched lines over missing textures.\nFour entity cages are built now: Glitch, Ghost, Copyright, and Seam.\nOne more step to reach 4% power. %",
+    "doodles": [
+      "crack",
+      "warn",
+      "eye",
+      "wires"
+    ]
+  },
+  {
     "shift": 47,
     "date": "2026-12-16",
     "text": "Copyright (0134) likes diagonal legal strike-outs across white paper.\nI gave 0134 double-hatched grid lines at 45 and -45 degrees.\nThe Web Audio synth sweeps from 120Hz to 480Hz on the license scan.\nStep 3 of Ambition 4 is locked into place. Next: Seam (0049) Missing Texture Void. %",

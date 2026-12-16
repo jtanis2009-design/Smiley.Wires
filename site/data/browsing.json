@@ -1,5 +1,29 @@
 [
   {
+    "site": "story_oc/universe.json#0134",
+    "title": "pulled the character file for 0134",
+    "note": "",
+    "shift": 48,
+    "date": "2026-12-16",
+    "real": true
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 48,
+    "date": "2026-12-16",
+    "real": true
+  },
+  {
+    "shift": 48,
+    "date": "2026-12-16",
+    "real": false,
+    "site": "wires.null/seam-0049-unrendered-void",
+    "title": "Missing Texture Mechanics & Geometry Tears",
+    "note": "Studied cross-hatched polygon rendering and missing texture grid layouts."
+  },
+  {
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
@@ -1173,30 +1197,6 @@
     "note": "",
     "shift": 7,
     "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "shift": 7,
-    "date": "2026-12-07",
-    "real": false,
-    "site": "wires.null/organic-noise",
-    "title": "Breaking the Grid: Why Straight Lines are Unnatural",
-    "note": "a useful reminder that my hands draw with electricity, not rulers."
-  },
-  {
-    "site": "story_oc/search?q=smileywires",
-    "title": "searched story_oc for 'smileywires'",
-    "note": "",
-    "shift": 6,
-    "date": "2026-12-06",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Ghost",
-    "title": "pulled the character file for Ghost",
-    "note": "",
-    "shift": 6,
-    "date": "2026-12-06",
     "real": true
   }
 ]

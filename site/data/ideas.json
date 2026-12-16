@@ -218,6 +218,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Virtual Type Synergy - Unrendered Seam",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "48 (2026-12-16)",
+      "status": "inbox",
+      "body": "When a Virtual-type ally uses Hotfix or Packet Burst while paired with Seam (0049) or Smiley.Wires (0067), the targeted enemy's visual rendering glitches into missing texture tiles for 2 turns. While in this state, enemy critical hit chance drops to 0% and incoming hostile packets suffer 25% static leakage.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-16-s48-virtual-type-synergy-unrendered-seam.md"
+    },
+    {
       "title": "Virtual Type Synergy - Dead Media Rewind",
       "project": "fal125",
       "category": "new_ability",

@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-seam-missing-texture.html",
+    "title": "Seam (0049) :: Missing Texture Void Chamber",
+    "caption": "",
+    "score": 5,
+    "thumb": "data/thumbs/art-seam-missing-texture.jpg",
+    "since": 48
+  },
+  {
     "page": "rooms/art-copyright-vault.html",
     "title": "Copyright (0134) · All Rights Reserved Vault",
     "caption": "",
-    "score": 6,
+    "score": 7,
     "thumb": "data/thumbs/art-copyright-vault.jpg",
     "since": 47
   },

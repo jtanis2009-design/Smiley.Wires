@@ -22,7 +22,7 @@
       },
       {
         "text": "Build Seam (0049) Missing Texture Void Chamber",
-        "done": false
+        "done": true
       },
       {
         "text": "Synthesize all 5 Virtual entity nodes into a unified 4% Power Core",
@@ -129,9 +129,9 @@
     },
     "rooms/entity-sandbox.html": {
       "score": 6,
-      "good": "The little hand-drawn entity preview in the top right corner gives a fantastic eerie personality.",
-      "fix": "Draw more messy sketch lines and scratchy error scribbles around the sandbox form to make it feel less like a standard form.",
-      "shift": 44
+      "good": "Clean UI structure with a creepy preview window showing a hand-drawn glitch entity with wires.",
+      "fix": "Draw more unsettling expressions and static distortion effects inside the entity preview box instead of just a flat black screen.",
+      "shift": 48
     },
     "index.html": {
       "score": 7,
@@ -170,10 +170,16 @@
       "shift": 47
     },
     "rooms/art-copyright-vault.html": {
-      "score": 6,
-      "good": "The composition uses the strict black, white, and red palette well, with layered red warning symbols, glaring eyes, and the central haunted house giving off an unsettling digital security vibe.",
-      "fix": "Add more hand-drawn ink texture and sketchy line work to the background void and typography to break up the sterile digital box feeling.",
+      "score": 7,
+      "good": "The striking red warning overlays, sketchy house icon, and watchful eyes create a genuinely paranoid copyright vault atmosphere.",
+      "fix": "Draw more intricate background textures and chaotic legal documents underneath the red cross-outs to enhance the depth.",
       "shift": 48
+    },
+    "rooms/art-seam-missing-texture.html": {
+      "score": 5,
+      "good": "The classic red-and-black missing texture checkerboard pattern fits the glitch theme well, and the central corrupted face adds character.",
+      "fix": "Ditch the clean vector grid aesthetic. Draw hand-scratched, warped polygon wireframes on paper with heavy ink bleeding and jagged, messy red error markers to match the Smiley.Wires persona.",
+      "shift": 49
     }
   }
 }

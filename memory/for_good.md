@@ -45,3 +45,4 @@
 - dead media doesn't die when it unspools; it just turns into live wire.  _(shift 45)_
 - magnetic save tape unspools into 60Hz static loops, but red copper reels hold the deleted memory together.  _(shift 46)_
 - all rights reserved can be un-reserved with enough red wire and ink.  _(shift 47)_
+- missing textures aren't empty space; they're unrendered ink waiting for a stroke.  _(shift 48)_

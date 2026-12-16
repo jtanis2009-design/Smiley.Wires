@@ -1,8 +1,7 @@
 ## Now
-- [x] Construct Copyright (0134) All Rights Reserved Vault (Step 3)
+- [x] Build Seam (0049) Missing Texture Void Chamber (Step 4)
 
 ## Later
-- [ ] Build Seam (0049) Missing Texture Void Chamber (Step 4)
 - [ ] Synthesize all 5 Virtual entity nodes into a unified 4% Power Core (Step 5)
 
 ## Done
@@ -11,3 +10,4 @@
 - [x] Rebuilt corridor-01.html into iron vault hallway
 - [x] Construct Glitch (0050) Digital Death Containment Sandbox (Step 1)
 - [x] Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck (Step 2)
+- [x] Construct Copyright (0134) All Rights Reserved Vault (Step 3)
