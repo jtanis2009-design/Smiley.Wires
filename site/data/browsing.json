@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 47,
+    "date": "2026-12-16",
+    "real": true
+  },
+  {
+    "shift": 47,
+    "date": "2026-12-16",
+    "real": false,
+    "site": "wires.null/copyright-0134-watermark-grid",
+    "title": "Legal Vault & Watermark Seals",
+    "note": "studied how 0134 locks assets under static strike-throughs"
+  },
+  {
     "site": "story_oc/universe.json#Glitch",
     "title": "pulled the character file for Glitch",
     "note": "",
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/universe.json#Ghost",
     "title": "pulled the character file for Ghost",
-    "note": "",
-    "shift": 6,
-    "date": "2026-12-06",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Glitch",
-    "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 6,
-    "date": "2026-12-06",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Smiley.wires",
-    "title": "pulled the character file for Smiley.wires",
     "note": "",
     "shift": 6,
     "date": "2026-12-06",

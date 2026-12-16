@@ -65,6 +65,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Virtual Type Synergy - Watermark Overwrite",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "47 (2026-12-16)",
+      "status": "inbox",
+      "body": "When Copyright (0134) and Smiley.Wires (0067) enter the same circuit, Smiley's static leak interacts with Copyright's legal watermarks. Instead of blocking hostile packets entirely, the watermarks corrupt into hostile error stamps (`[REDACTED LICENSE]`), dealing 15% passive feedback damage to hacked enemies whenever a debuff expires.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-16-s47-virtual-type-synergy-watermark-overwrite.md"
+    },
+    {
       "title": "Subterranean Cable Conduit Architecture",
       "project": "story_oc",
       "category": "lore",

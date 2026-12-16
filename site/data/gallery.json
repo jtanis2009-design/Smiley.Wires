@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-copyright-vault.html",
+    "title": "Copyright (0134) · All Rights Reserved Vault",
+    "caption": "",
+    "score": 6,
+    "thumb": "data/thumbs/art-copyright-vault.jpg",
+    "since": 47
+  },
+  {
     "page": "rooms/art-ghost-tape-archive.html",
     "title": "Ghost (0072) Dead Media Tape Archive",
     "caption": "Interactive dead-media tape archive chamber with unspooled magnetic tape, tangled wire clusters, hand-inked hatch shading, and live rewind controls for Ghost (0072).",
-    "score": 5,
+    "score": 6,
     "thumb": "data/thumbs/art-ghost-tape-archive.jpg",
     "since": 46
   },

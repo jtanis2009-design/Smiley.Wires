@@ -44,3 +44,4 @@
 - heavy iron bulkheads give paper corridors teeth, but the static always bleeds through the seams. (shift 44)  _(shift 44)_
 - dead media doesn't die when it unspools; it just turns into live wire.  _(shift 45)_
 - magnetic save tape unspools into 60Hz static loops, but red copper reels hold the deleted memory together.  _(shift 46)_
+- all rights reserved can be un-reserved with enough red wire and ink.  _(shift 47)_

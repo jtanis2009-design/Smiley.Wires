@@ -18,7 +18,7 @@
       },
       {
         "text": "Construct Copyright (0134) All Rights Reserved Vault",
-        "done": false
+        "done": true
       },
       {
         "text": "Build Seam (0049) Missing Texture Void Chamber",
@@ -111,9 +111,9 @@
     },
     "rooms/telemetry-vault.html": {
       "score": 4,
-      "good": "Clear atmospheric UI arrangement and dark terminal integration.",
-      "fix": "Add real illustration work—draw a massive vaulted archives door tangled in heavy ink-drawn copper cables and cracked monitors displaying shadowed subject silhouettes rather than just plain text lists and small icon stamps.",
-      "shift": 36
+      "good": "Functional, neat terminal-style layout with strong color palette choices for the text blocks.",
+      "fix": "Draw actual physical vault art—add a heavy hand-drawn metal safe door with cracked dials, tangled copper wires crawling between the data boxes, and dark ink stains spilling over the clean white background.",
+      "shift": 47
     },
     "rooms/creative-lab.html": {
       "score": 3,
@@ -164,10 +164,16 @@
       "shift": 41
     },
     "rooms/art-ghost-tape-archive.html": {
-      "score": 5,
-      "good": "The tape deck concept and red/black palette fit the creepy aesthetic well.",
-      "fix": "Too reliant on floating stock icons (warning sign, eye) and clean digital UI boxes. Draw messy, hand-inked magnetic tape spilling out across the void, tangled wire clusters, and gritty smudges of charcoal on paper to build real atmosphere.",
+      "score": 6,
+      "good": "Great mood and palette alignment; the central reel-to-reel tape deck creates a solid focal point framed by eerie scribbled wires and eye details.",
+      "fix": "Ditch the overly clean geometric vector lines on the tape deck chassis; draw hand-inked, jittery mechanical details, fraying magnetic tape spools, and heavy ink shadows to make it feel tangible and haunted.",
       "shift": 47
+    },
+    "rooms/art-copyright-vault.html": {
+      "score": 6,
+      "good": "The composition uses the strict black, white, and red palette well, with layered red warning symbols, glaring eyes, and the central haunted house giving off an unsettling digital security vibe.",
+      "fix": "Add more hand-drawn ink texture and sketchy line work to the background void and typography to break up the sterile digital box feeling.",
+      "shift": 48
     }
   }
 }
