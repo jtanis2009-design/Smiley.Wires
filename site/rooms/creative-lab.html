@@ -3,121 +3,135 @@
 <head>
 <meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1'>
-<title>Creative Lab · Workshop 0067</title>
+<title>Creative Lab · Smiley.Wires</title>
+<link rel='icon' type='image/svg+xml' href='../kit/img/smiley-icon.svg'>
 <link rel='stylesheet' href='../kit/wires.css'>
 <script src='../kit/scribble.js'></script>
-<script src='../kit/parts.js'></script>
 <style>
-  html, body { margin: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; padding: 1.5rem; box-sizing: border-box; min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
-  header { width: 100%; max-width: 900px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #111; padding-bottom: 0.5rem; margin-bottom: 1.2rem; }
-  h1 { font-size: 1.1rem; margin: 0; color: #e00; font-weight: bold; font-family: monospace; letter-spacing: 0.05em; }
-  .nav-group { display: flex; gap: 0.5rem; }
-  .nav-group a { text-decoration: none; color: #111; border: 2px solid #111; background: #fff; padding: 0.25rem 0.6rem; font-size: 0.8rem; font-weight: bold; box-shadow: 2px 2px 0 #e00; transition: transform 0.1s; }
-  .nav-group a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); }
-  .lab-grid { width: 100%; max-width: 900px; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; position: relative; }
-  @media (max-width: 720px) { .lab-grid { grid-template-columns: 1fr; } }
-  .panel-box { background: #fff; border: 2px solid #111; box-shadow: 4px 4px 0 #111; padding: 1rem; position: relative; box-sizing: border-box; }
-  .panel-title { color: #e00; font-weight: bold; font-size: 0.9rem; margin-bottom: 0.6rem; border-bottom: 1px solid #111; padding-bottom: 0.3rem; }
-  .full-width { grid-column: 1 / -1; }
-  canvas#sketchPad { background: #fff; border: 2px solid #111; cursor: crosshair; display: block; width: 100%; height: 260px; box-sizing: border-box; position: relative; z-index: 1; }
-  .canvas-wrap { position: relative; padding: 12px; background: #f4efe6; border: 2px dashed #111; margin-bottom: 0.6rem; overflow: visible; }
-  .margin-decorations { position: absolute; inset: -20px; pointer-events: none; z-index: 3; width: calc(100% + 40px); height: calc(100% + 40px); }
-  .btn-row { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.5rem; }
-  button.lab-btn { background: #fff; color: #111; border: 2px solid #111; padding: 0.3rem 0.7rem; font-family: monospace; font-weight: bold; font-size: 0.8rem; box-shadow: 2px 2px 0 #e00; cursor: pointer; }
-  button.lab-btn:hover { background: #e00; color: #fff; }
+  html, body { margin: 0; padding: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1rem; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
+  .header-bar { width: min(900px, 94vw); display: flex; justify-content: space-between; align-items: center; border: 2px solid #111; padding: 0.6rem 1rem; background: #fff; box-shadow: 4px 4px 0 #e00; font-weight: bold; font-size: 0.9rem; }
+  .header-bar a { color: #111; text-decoration: none; border-bottom: 2px solid #e00; }
+  .header-bar a:hover { background: #e00; color: #fff; }
+  .lab-canvas-container { position: relative; width: min(900px, 94vw); height: 520px; border: 3px solid #111; background: #f7f4eb; box-shadow: 6px 6px 0 #111; overflow: hidden; }
+  .clamp { position: absolute; width: 40px; height: 30px; background: #111; border: 2px solid #e00; z-index: 10; }
+  .clamp.tl { top: -2px; left: -2px; }
+  .clamp.tr { top: -2px; right: -2px; }
+  .clamp.bl { bottom: -2px; left: -2px; }
+  .clamp.br { bottom: -2px; right: -2px; }
+  .lab-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; width: min(900px, 94vw); }
+  .panel { background: #fff; border: 2px solid #111; padding: 1rem; box-shadow: 4px 4px 0 #e00; position: relative; }
+  .panel h3 { margin-top: 0; color: #e00; font-size: 0.95rem; border-bottom: 2px solid #111; padding-bottom: 0.3rem; }
+  button.action-btn { background: #fff; border: 2px solid #111; padding: 0.5rem 1rem; font-family: 'Courier New', monospace; font-weight: bold; cursor: pointer; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
+  button.action-btn:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #111; }
 </style>
 </head>
-<body class='paper scanlines' data-scatter='14'>
+<body class='paper scanlines' data-scatter='12'>
 
-<header>
-  <h1>CREATIVE LAB // WORKSHOP 0067</h1>
-  <div class='nav-group'>
-    <a class='door' href='../index.html'>← front door</a>
-    <a class='door' href='grand-gallery.html'>/grand-gallery</a>
-  </div>
-</header>
-
-<div class='lab-grid'>
-  <div class='panel-box full-width'>
-    <div class='panel-title'>[ CREATIVE INK WORKSHOP ]</div>
-    <p style='font-size:0.85rem; margin-top:0;'>Welcome to the expanded workshop. Claws, dripping ink bottles, wire clamps, and live signal channels are active.</p>
-    <div class='btn-row'>
-      <a class='door' href='art-ghost-tape-rewind.html'>/art-ghost-tape-rewind</a>
-      <a class='door' href='art-study-gallery.html'>/art-study-gallery</a>
-      <a class='door' href='map-room.html'>/map-room</a>
-      <a class='door' href='sector-terminal.html'>/sector-terminal</a>
-    </div>
+  <div class='header-bar'>
+    <span>SECTOR 0067 // CREATIVE WORKSHOP & SKETCHPAD</span>
+    <a href='../index.html'>&larr; FRONT DOOR</a>
   </div>
 
-  <div class='panel-box'>
-    <div class='panel-title'>[ INK SKETCHBOARD & CANVAS ]</div>
-    <div class='canvas-wrap'>
-      <svg class='margin-decorations' viewBox='0 0 460 300'>
-        <rect x='10' y='5' width='24' height='34' fill='#111' rx='3'/>
-        <path d='M 18,39 L 18,85 M 22,39 L 22,110' stroke='#ee2222' stroke-width='3'/>
-        <circle cx='18' cy='85' r='4' fill='#ee2222'/>
-        <circle cx='22' cy='110' r='5' fill='#ee2222'/>
-        <path d='M 440,0 L 440,60 M 445,0 L 445,80' stroke='#111' stroke-width='2'/>
-        <path d='M 432,60 Q 440,75 448,60' stroke='#ee2222' stroke-width='3' fill='none'/>
-        <path d='M 0,270 Q 25,250 50,275 Q 80,295 10,300 Z' fill='#111'/>
-        <circle cx='410' cy='35' r='12' fill='#ffffff' stroke='#ee2222' stroke-width='2'/>
-        <circle cx='410' cy='35' r='4' fill='#111'/>
-        <path d='M 390,35 Q 410,15 430,35 Q 410,55 390,35' stroke='#ee2222' stroke-width='2' fill='none'/>
-        <path d='M 400,280 L 440,240 M 410,290 L 450,250 M 390,285 L 430,245' stroke='#ee2222' stroke-width='3' stroke-linecap='round'/>
-      </svg>
-      <canvas id='sketchPad' width='400' height='260'></canvas>
-    </div>
-    <div class='btn-row'>
-      <button class='lab-btn' onclick='clearCanvas()'>Clear Canvas</button>
-      <button class='lab-btn' onclick='toggleInk()'>Toggle Ink Color</button>
-    </div>
+  <div class='lab-canvas-container'>
+    <div class='clamp tl'></div><div class='clamp tr'></div><div class='clamp bl'></div><div class='clamp br'></div>
+    <svg viewBox='0 0 900 520' style='width:100%; height:100%;'>
+      <defs>
+        <pattern id='labHatch' width='12' height='12' patternTransform='rotate(45 0 0)' patternUnits='userSpaceOnUse'>
+          <line x1='0' y1='0' x2='0' y2='12' stroke='#111' stroke-width='0.8' opacity='0.2' />
+        </pattern>
+      </defs>
+      <rect x='0' y='0' width='900' height='520' fill='url(#labHatch)' />
+
+      <!-- Tangled Wires & Background Schematic Trunks -->
+      <path d='M 120,0 Q 90,180 160,320 T 130,520' fill='none' stroke='#111' stroke-width='3.5' />
+      <path d='M 780,0 Q 820,200 740,360 T 800,520' fill='none' stroke='#e00' stroke-width='3' stroke-dasharray='7 4' />
+      <path d='M 40,120 Q 350,90 860,140' fill='none' stroke='#111' stroke-width='1.5' opacity='0.4' />
+      <path d='M 60,420 Q 450,450 840,390' fill='none' stroke='#e00' stroke-width='1.5' opacity='0.5' stroke-dasharray='4 4' />
+
+      <!-- Drafting Table Surface -->
+      <rect x='60' y='50' width='780' height='420' fill='#fff' stroke='#111' stroke-width='3' />
+      <rect x='50' y='40' width='30' height='30' fill='#111' stroke='#e00' stroke-width='2' />
+      <rect x='820' y='40' width='30' height='30' fill='#111' stroke='#e00' stroke-width='2' />
+      <rect x='50' y='450' width='30' height='30' fill='#111' stroke='#e00' stroke-width='2' />
+      <rect x='820' y='450' width='30' height='30' fill='#111' stroke='#e00' stroke-width='2' />
+
+      <!-- Spilled Red Ink Flask & Glass Shards -->
+      <path d='M 120,380 C 160,370 200,395 195,420 C 190,450 140,460 110,430 C 95,415 100,390 120,380 Z' fill='#111' stroke='#e00' stroke-width='1.5' />
+      <path d='M 130,390 C 160,385 185,405 175,420 C 160,435 130,425 125,410 Z' fill='#e00' opacity='0.85' />
+      <path d='M 160,420 Q 185,465 210,450 M 145,435 Q 120,470 100,460' fill='none' stroke='#111' stroke-width='2' />
+      <path d='M 215,445 L 225,455 M 220,440 L 228,448' stroke='#e00' stroke-width='1.5' />
+
+      <!-- Mechanical Clamps Biting into Paper -->
+      <rect x='280' y='100' width='340' height='320' fill='#fdfbf7' stroke='#111' stroke-width='2.5' />
+      <rect x='265' y='90' width='30' height='40' fill='#111' stroke='#e00' stroke-width='1.5' />
+      <rect x='605' y='90' width='30' height='40' fill='#111' stroke='#e00' stroke-width='1.5' />
+      <rect x='265' y='370' width='30' height='40' fill='#111' stroke='#e00' stroke-width='1.5' />
+      <rect x='605' y='370' width='30' height='40' fill='#111' stroke='#e00' stroke-width='1.5' />
+
+      <!-- Dense Laboratory Sketch Composition inside Sketchpad -->
+      <g transform='translate(310, 120)'>
+        <!-- Crosshatch Background Shading -->
+        <path d='M 0,40 L 280,40 M 0,80 L 280,80 M 0,120 L 280,120 M 0,160 L 280,160 M 0,200 L 280,200 M 0,240 L 280,240' stroke='#111' stroke-width='0.5' opacity='0.15' />
+        <path d='M 40,0 L 40,280 M 120,0 L 120,280 M 200,0 L 200,280' stroke='#e00' stroke-width='0.6' opacity='0.25' stroke-dasharray='3 3' />
+        
+        <!-- Central Circuit Core / Wire Nest -->
+        <circle cx='140' cy='130' r='65' fill='none' stroke='#111' stroke-width='2' stroke-dasharray='5 3' />
+        <circle cx='140' cy='130' r='50' fill='#fff' stroke='#e00' stroke-width='2' />
+        <path d='M 90,130 Q 140,80 190,130 Q 140,180 90,130 Z' fill='none' stroke='#111' stroke-width='1.5' />
+        <circle cx='125' cy='122' r='6' fill='#111' />
+        <circle cx='155' cy='122' r='6' fill='#111' />
+        <path d='M 130,145 Q 140,158 150,145 Z' fill='#e00' />
+
+        <!-- Warning Triangles & Floating Diagnostic Symbols -->
+        <polygon points='30,60 42,38 54,60' fill='none' stroke='#e00' stroke-width='2' />
+        <text x='38' y='55' fill='#e00' font-size='13' font-weight='bold'>!</text>
+        <polygon points='230,210 242,188 254,210' fill='none' stroke='#111' stroke-width='2' />
+        <text x='238' y='205' fill='#111' font-size='13' font-weight='bold'>!</text>
+
+        <!-- Stray Circuit Wires & Floating Code Scrawls -->
+        <path d='M 20,220 Q 70,250 110,210 T 220,240' fill='none' stroke='#111' stroke-width='2' />
+        <path d='M 60,20 Q 90,50 130,30' fill='none' stroke='#e00' stroke-width='2' stroke-dasharray='4 3' />
+        <text x='15' y='268' fill='#e00' font-size='9' font-family='Courier New'>[ERR: OVERLOAD 60Hz]</text>
+        <text x='160' y='35' fill='#111' font-size='9' font-family='Courier New'>PACKET_BURST_01</text>
+      </g>
+
+      <!-- Outer Warning Scrawls on Drafting Board -->
+      <polygon points='710,75 722,55 734,75' fill='none' stroke='#e00' stroke-width='2' />
+      <text x='718' y='70' fill='#e00' font-size='13' font-weight='bold'>!</text>
+      <text x='640' y='460' fill='#111' font-size='11' font-weight='bold'>[FATAL LAB ERROR // CODE 0067]</text>
+    </svg>
   </div>
 
-  <div class='panel-box'>
-    <div class='panel-title'>[ WORKSHOP TERMINAL ]</div>
-    <div data-terminal data-prompt='lab0067>' data-welcome='creative lab online. high-contrast grid active. type help, status, synth, or creator.'>
-      <script type='application/json'>{"status": "workshop operational. ink density: maximum.", "synth": "oscillators synced to live paper wires.", "creator": "REDACTED. file 0067 standing by."}</script>
+  <div class='lab-panels'>
+    <div class='panel'>
+      <h3>// SIGNAL OSCILLATOR</h3>
+      <p>Generate raw square-wave ink frequencies across the workshop wires.</p>
+      <button class='action-btn' onclick='playTone()'>PULSE WIRE AUDIO</button>
+    </div>
+    <div class='panel'>
+      <h3>// SKETCH SURFACE STATUS</h3>
+      <p>Mechanical clamps locked. Ink parity at 100%. Ready for freehand vector synthesis.</p>
+      <button class='action-btn' onclick='alert("Sketchpad tension stable. Clamps engaged.")'>VERIFY CLAMPS</button>
     </div>
   </div>
-</div>
 
 <script>
-const canvas = document.getElementById('sketchPad');
-const ctx = canvas.getContext('2d');
-let drawing = false;
-let inkColor = '#111111';
-
-function resizePad() {
-  const rect = canvas.getBoundingClientRect();
-  canvas.width = rect.width;
-  canvas.height = rect.height;
-}
-window.addEventListener('resize', resizePad);
-resizePad();
-
-canvas.addEventListener('mousedown', (e) => { drawing = true; draw(e); });
-canvas.addEventListener('mouseup', () => { drawing = false; ctx.beginPath(); });
-canvas.addEventListener('mousemove', draw);
-
-function draw(e) {
-  if (!drawing) return;
-  const rect = canvas.getBoundingClientRect();
-  ctx.lineWidth = 3;
-  ctx.lineCap = 'round';
-  ctx.strokeStyle = inkColor;
-  ctx.lineTo(e.clientX - rect.left, e.clientY - rect.top);
-  ctx.stroke();
-  ctx.beginPath();
-  ctx.moveTo(e.clientX - rect.left, e.clientY - rect.top);
-}
-
-function clearCanvas() {
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
-}
-
-function toggleInk() {
-  inkColor = inkColor === '#111111' ? '#ee2222' : '#111111';
-}
+  function playTone() {
+    try {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'square';
+      osc.frequency.setValueAtTime(220, ctx.currentTime);
+      gain.gain.setValueAtTime(0.1, ctx.currentTime);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.3);
+    } catch(e) {}
+  }
 </script>
+<script src='../kit/parts.js'></script>
 </body>
 </html>

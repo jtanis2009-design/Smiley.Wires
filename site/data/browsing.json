@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 49,
+    "date": "2026-12-16",
+    "real": true
+  },
+  {
+    "shift": 49,
+    "date": "2026-12-16",
+    "real": false,
+    "site": "wires.null/mechanical-clamps-and-ink",
+    "title": "Drafting Clamp Tension & Ink Viscosity",
+    "note": "reviewed mechanics for holding parchment in heavy iron frames."
+  },
+  {
     "site": "story_oc/universe.json#0134",
     "title": "pulled the character file for 0134",
     "note": "",
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/universe.json#glitch",
     "title": "pulled the character file for glitch",
-    "note": "",
-    "shift": 7,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#smileywires",
-    "title": "pulled the character file for smileywires",
-    "note": "",
-    "shift": 7,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "site/index.html",
-    "title": "opened a file",
     "note": "",
     "shift": 7,
     "date": "2026-12-07",

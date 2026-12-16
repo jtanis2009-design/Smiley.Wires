@@ -6,10 +6,10 @@
     "shift": 35
   },
   "rooms/corridor-01.html": {
-    "score": 6,
-    "good": "Wonderful perspective lines on the walls creating a strong sense of a heavy threshold, and the sketchy hatch-shading really sells the hand-drawn paper aesthetic.",
-    "fix": "Draw more intricate mechanical clutter or exposed wiring tangles around the door frame to break up the flat white panels.",
-    "shift": 45
+    "score": 8,
+    "good": "Strong perspective drawing of the heavy threshold corridor with atmospheric hatching, interactive camera elements, and a solid terminal layout.",
+    "fix": "Add more hand-drawn scratches, grime, and flickering shadow tones on the side walls to increase the oppressive depth.",
+    "shift": 49
   },
   "rooms/wire-room.html": {
     "score": 7,
@@ -36,10 +36,10 @@
     "shift": 47
   },
   "rooms/creative-lab.html": {
-    "score": 3,
-    "good": "Neat workshop structure combining interactive canvas and terminal controls.",
-    "fix": "Draw mechanical claw clamps gripping the canvas edges, ink bottles dripping down the borders, and frayed power cords hanging from the top frame.",
-    "shift": 41
+    "score": 4,
+    "good": "Clean paper texture and a nice use of the red-and-black palette with hand-drawn elements like the signature smiley and sketch marks.",
+    "fix": "The central box only contains a single stock smiley face symbol, capping the score. Draw a complex laboratory scene here with tangled ink-splattered wires, spilled red ink flasks, and mechanical clamps biting into the paper.",
+    "shift": 50
   },
   "rooms/art-study-gallery.html": {
     "score": 5,
@@ -96,9 +96,9 @@
     "shift": 48
   },
   "rooms/art-seam-missing-texture.html": {
-    "score": 5,
-    "good": "The classic red-and-black missing texture checkerboard pattern fits the glitch theme well, and the central corrupted face adds character.",
-    "fix": "Ditch the clean vector grid aesthetic. Draw hand-scratched, warped polygon wireframes on paper with heavy ink bleeding and jagged, messy red error markers to match the Smiley.Wires persona.",
+    "score": 7,
+    "good": "Wonderful use of the red-on-black palette, with great hand-drawn glitch polygons and the iconic Smiley face centerpiece giving it a lot of personality.",
+    "fix": "Draw more intricate background interference patterns and tangled wire elements around the edges to deepen the void effect.",
     "shift": 49
   }
 }

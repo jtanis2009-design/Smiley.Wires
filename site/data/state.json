@@ -1,16 +1,16 @@
 {
-  "shift": 48,
+  "shift": 49,
   "power": 88,
   "integrity": 70,
-  "mood": "unrendered noise",
-  "obsession": "Missing textures, null geometry, and magenta/black ink hatchings.",
-  "last_shift": "2026-12-16T22:31:31+00:00",
+  "mood": "ink-stained",
+  "obsession": "mechanical clamps, dripping drafting ink, and heavy cross-hatched paper margins.",
+  "last_shift": "2026-12-16T22:38:01+00:00",
   "mess": 1,
   "needs": {
     "tidiness_urge": 9,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 69,
+    "craft_pride": 56,
     "crowding": 53
   },
   "ambition": {
