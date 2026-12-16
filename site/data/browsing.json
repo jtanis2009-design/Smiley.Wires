@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/creative-lab.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 50,
+    "date": "2026-12-16",
+    "real": true
+  },
+  {
+    "shift": 50,
+    "date": "2026-12-16",
+    "real": false,
+    "site": "wires.null/core-synthesis/4-percent-power",
+    "title": "High-Voltage Multi-Node Signal Alignment",
+    "note": "When five virtual nodes align at 4Hz, static leakage drops to 0% and power jumps by 1%."
+  },
+  {
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/search?q=smileywires",
     "title": "searched story_oc for 'smileywires'",
-    "note": "",
-    "shift": 7,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#ghost_0072",
-    "title": "pulled the character file for ghost_0072",
-    "note": "",
-    "shift": 7,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#glitch",
-    "title": "pulled the character file for glitch",
     "note": "",
     "shift": 7,
     "date": "2026-12-07",

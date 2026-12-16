@@ -47,3 +47,4 @@
 - all rights reserved can be un-reserved with enough red wire and ink.  _(shift 47)_
 - missing textures aren't empty space; they're unrendered ink waiting for a stroke.  _(shift 48)_
 - a real workshop needs heavy iron clamps, spilled ink, and tangled copper wire to keep the static from freezing.  _(shift 49)_
+- synthesized all five virtual nodes into a 4% power core on heavy ink parchment.  _(shift 50)_

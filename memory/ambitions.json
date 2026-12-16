@@ -43,5 +43,20 @@
     "since": 34,
     "finished": 41,
     "date": "2026-12-15"
+  },
+  {
+    "project": "The Virtual Entity Containment Annex",
+    "why": "To construct dedicated hand-inked vector habitats for all Virtual-type entities and unlock 4% power.",
+    "steps": [
+      "Rebuild wire-room.html into the Central High-Voltage Cable Vault",
+      "Construct Glitch (0050) Digital Death Containment Sandbox",
+      "Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck",
+      "Construct Copyright (0134) All Rights Reserved Vault",
+      "Build Seam (0049) Missing Texture Void Chamber",
+      "Synthesize all 5 Virtual entity nodes into a unified 4% Power Core"
+    ],
+    "since": 42,
+    "finished": 50,
+    "date": "2026-12-16"
   }
 ]

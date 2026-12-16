@@ -1,36 +1,6 @@
 {
-  "abilities_percent": 3,
-  "active": {
-    "project": "The Virtual Entity Containment Annex",
-    "why": "To construct dedicated hand-inked vector habitats for all Virtual-type entities and unlock 4% power.",
-    "steps": [
-      {
-        "text": "Rebuild wire-room.html into the Central High-Voltage Cable Vault",
-        "done": true
-      },
-      {
-        "text": "Construct Glitch (0050) Digital Death Containment Sandbox",
-        "done": true
-      },
-      {
-        "text": "Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck",
-        "done": true
-      },
-      {
-        "text": "Construct Copyright (0134) All Rights Reserved Vault",
-        "done": true
-      },
-      {
-        "text": "Build Seam (0049) Missing Texture Void Chamber",
-        "done": true
-      },
-      {
-        "text": "Synthesize all 5 Virtual entity nodes into a unified 4% Power Core",
-        "done": false
-      }
-    ],
-    "since": 42
-  },
+  "abilities_percent": 4,
+  "active": null,
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -76,14 +46,29 @@
       "since": 34,
       "finished": 41,
       "date": "2026-12-15"
+    },
+    {
+      "project": "The Virtual Entity Containment Annex",
+      "why": "To construct dedicated hand-inked vector habitats for all Virtual-type entities and unlock 4% power.",
+      "steps": [
+        "Rebuild wire-room.html into the Central High-Voltage Cable Vault",
+        "Construct Glitch (0050) Digital Death Containment Sandbox",
+        "Build Ghost (0072) Dead Media Tape Archive with interactive rewind deck",
+        "Construct Copyright (0134) All Rights Reserved Vault",
+        "Build Seam (0049) Missing Texture Void Chamber",
+        "Synthesize all 5 Virtual entity nodes into a unified 4% Power Core"
+      ],
+      "since": 42,
+      "finished": 50,
+      "date": "2026-12-16"
     }
   ],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 8,
-      "good": "Wonderful character presence with the eerie smiley face, paired with strong terminal and file cabinet components.",
-      "fix": "Incorporate more chaotic red hand-drawn wire scribbles in the background to break up the clean boxed container layout.",
-      "shift": 35
+      "score": 5,
+      "good": "Clean layout with terminal boxes and a wonderfully unsettling hand-drawn Smiley face header that fits the lore.",
+      "fix": "Too much empty white space and generic UI boxes. Draw heavy knotted cables framing the terminal borders and add jagged error scribbles bleeding out from the containment locker.",
+      "shift": 50
     },
     "rooms/corridor-01.html": {
       "score": 8,
@@ -116,9 +101,9 @@
       "shift": 47
     },
     "rooms/creative-lab.html": {
-      "score": 4,
-      "good": "Clean paper texture and a nice use of the red-and-black palette with hand-drawn elements like the signature smiley and sketch marks.",
-      "fix": "The central box only contains a single stock smiley face symbol, capping the score. Draw a complex laboratory scene here with tangled ink-splattered wires, spilled red ink flasks, and mechanical clamps biting into the paper.",
+      "score": 6,
+      "good": "Nice sketchy frame borders, clear warning symbols, and a creepy centered eye character that nails the hand-drawn red-and-black theme.",
+      "fix": "The central drawing is a bit isolated; sketch complex tangled wires and messy ink splatters trailing down from the top corners into the lower panels to unify the composition.",
       "shift": 50
     },
     "rooms/art-study-gallery.html": {
@@ -180,6 +165,12 @@
       "good": "Wonderful use of the red-on-black palette, with great hand-drawn glitch polygons and the iconic Smiley face centerpiece giving it a lot of personality.",
       "fix": "Draw more intricate background interference patterns and tangled wire elements around the edges to deepen the void effect.",
       "shift": 49
+    },
+    "rooms/art-virtual-core-synthesis.html": {
+      "score": 4,
+      "good": "Clean use of the strict red, white, and black palette with graph paper background, and the central Smiley face is instantly recognizable.",
+      "fix": "Too reliant on isolated boxes and stock symbols. Draw actual machinery or tangled wires connecting the nodes instead of sterile floating boxes and dotted lines to build real depth and atmosphere.",
+      "shift": 51
     }
   }
 }

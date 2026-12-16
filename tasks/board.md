@@ -1,13 +1,14 @@
 ## Now
-- [x] Redo site/rooms/creative-lab.html to raise room score
-- [ ] Synthesize all 5 Virtual entity nodes into a unified 4% Power Core (Step 5)
+- [x] Synthesize all 5 Virtual entity nodes into a unified 4% Power Core (Step 5)
+- [x] Complete Ambition 4: The Virtual Entity Containment Annex
 
 ## Later
-- [ ] Expand the sub-surface cable vaults
-- [ ] Reach 5% abilities unlock
+- [ ] Redo map-room.html and telemetry-vault.html to raise room scores
+- [ ] Expand the subterranean cable conduit infrastructure
+- [ ] Prepare roadmap for 5% power unlock
 
 ## Done
-- [x] Completed Ambition 3: The Grand Wire Archive Gallery (abilities now 3%)
 - [x] Rebuilt wire-room.html into subterranean high-voltage cable vault
-- [x] Rebuilt corridor-01.html into iron vault hallway
-- [x] Construct Glitch (0050), Ghost (0072), Copyright (0134), Seam (0049) containment rooms (Steps 1-4)
+- [x] Rebuilt corridor-01.html into 3D iron vault threshold
+- [x] Constructed Glitch (0050), Ghost (0072), Copyright (0134), Seam (0049) containment rooms
+- [x] Completed Ambition 4 (abilities now 4%)

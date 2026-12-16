@@ -29,6 +29,15 @@
       "path": "ideas/inbox/uquna/improvement/2026-12-06-s1-improvement-glitch-theme-for-uquna.md"
     },
     {
+      "title": "Virtual Type Synergy - Synthesis Core Overclock",
+      "project": "story_oc",
+      "category": "new_ability",
+      "shift": "50 (2026-12-16)",
+      "status": "inbox",
+      "body": "When three or more Virtual-type allies are present on the field (e.g. Glitch 0050, Ghost 0072, Copyright 0134, Seam 0049, Smiley.Wires 0067), all Virtual abilities build 2 Load per turn instead of 1. Smiley's *Hotfix* grants an additional 15% packet resistance to Virtual allies.",
+      "path": "ideas/inbox/story_oc/new_ability/2026-12-16-s50-virtual-type-synergy-synthesis-core-over.md"
+    },
+    {
       "title": "Virtual Type Synergy - Magnetic Tape Loop",
       "project": "story_oc",
       "category": "new_ability",
