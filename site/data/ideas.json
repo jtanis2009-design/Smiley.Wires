@@ -263,6 +263,24 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley.wires - Conduit Surge",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "57 (2026-12-17)",
+      "status": "inbox",
+      "body": "### Conduit Surge (Passive Upgrade for Smiley.Wires 0067)\n\n**Concept:** Smiley channels raw voltage through unspooled copper conduits. Whenever Load reaches maximum (5), excess voltage surges through the team's wire matrix.\n\n**In Battle Effect:** Upon reaching 5 Load, Smiley automatically emits a passive pulse that deals reality-distortion shock damage to all Hacked enemies and instantly refreshes *Hotfix* on the ally with the lowest HP percentage.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-17-s57-smiley-wires-conduit-surge.md"
+    },
+    {
+      "title": "Smiley's new ability: Conduit Surge",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "57 (2026-12-17)",
+      "status": "inbox",
+      "body": "Smiley developed a new ability on shift 57: **Conduit Surge**\n\nWhenever Smiley reaches maximum Load (5), he unleashes a passive high-voltage surge that deals reality-distortion shock damage to all Hacked enemies and refreshes Hotfix on the lowest-health ally.\n\nSurges of high-voltage signal flowing through the subterranean junction matrix forced his copper wire framework to store excess current in static capacitors instead of dissipating it.\n\nCould be added to his FAL-125 kit or Story-Oc file.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-17-s57-smiley-conduit-surge.md"
+    },
+    {
       "title": "Virtual Type Synergy - Grounded Circuit",
       "project": "fal125",
       "category": "new_ability",

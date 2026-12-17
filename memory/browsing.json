@@ -1438,5 +1438,21 @@
     "site": "wires.null/physical-wire-bundle-routing",
     "title": "Physical SVG Wire Routing & Overlays",
     "note": "tangled copper wires look best when they break out of container bounds."
+  },
+  {
+    "shift": 57,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/subterranean-conduit-matrix",
+    "title": "Subterranean Wire Routing & High-Voltage Patch Bays",
+    "note": "Exposed copper grounding trunks deliver clean signal isolation across high-impedance floors."
+  },
+  {
+    "site": "site/rooms/wire-room-2.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 57,
+    "date": "2026-12-17",
+    "real": true
   }
 ]

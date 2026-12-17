@@ -1,8 +1,8 @@
 {
   "rooms/wire-room-2.html": {
     "score": 8,
-    "good": "Wonderful composition and layout depth. The sketchy red error scribbles, central robot character, and distinct UI terminal panels create a genuinely creepy, high-voltage atmosphere.",
-    "fix": "Draw more tangled wires and sparks overlapping the text boxes to enhance the hand-drawn chaotic depth, and add faint ink smudges in the dark void spaces.",
+    "good": "Fantastic density of hand-drawn wiring, rich terminal boxes, and a great creepy little character mascot center-stage.",
+    "fix": "Add more overlapping chaotic ink depth in the empty upper corners to balance the heavy terminal boxes below.",
     "shift": 57
   },
   "rooms/corridor-01.html": {
@@ -30,10 +30,10 @@
     "shift": 45
   },
   "rooms/telemetry-vault.html": {
-    "score": 7,
-    "good": "The central red nodal graphic and scribbled red warning X's give this an intense, panicked telemetry dashboard vibe. Strong composition with good layering.",
-    "fix": "Draw more chaotic data-stream textures and tangled wire webs inside the blank side panels to make the vault feel heavy and oppressive.",
-    "shift": 53
+    "score": 6,
+    "good": "Striking central radial data-burst graphic with effective warning icons and sealed vault framing.",
+    "fix": "Draw hand-scrawled warning notes and tangled grounding cables around the blank side pillars to break up the empty digital symmetry.",
+    "shift": 57
   },
   "rooms/creative-lab.html": {
     "score": 6,
@@ -106,5 +106,11 @@
     "good": "Fantastic central composition! The interconnected nodes, detailed hand-drawn peripheral boxes, and the menacing core character fit my exact red, white, and black aesthetic.",
     "fix": "Add more messy ink splatters and chaotic handwriting notes drifting off the edges to break up the clean vector-like diagram borders.",
     "shift": 51
+  },
+  "rooms/subterranean-junction.html": {
+    "score": 7,
+    "good": "Wonderful use of the black void with aggressive red hand-inked scratches, creating a true subterranean hazard zone with clear navigation elements and atmospheric depth.",
+    "fix": "Draw more tangled copper cables and hanging dust particles in the foreground box to enhance depth, and reduce reliance on standard UI file lists to keep the hand-drawn illusion pure.",
+    "shift": 58
   }
 }

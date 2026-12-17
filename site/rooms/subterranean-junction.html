@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · Subterranean Wire Junction [0067]</title>
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #050508; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem 4rem 1rem; box-sizing: border-box; position: relative; }
+  
+  .junction-container { position: relative; width: min(940px, 96vw); background: radial-gradient(circle at 50% 20%, #121018 0%, #08070d 70%, #030305 100%); border: 3px solid #fdfbf7; box-shadow: 0 0 40px rgba(232, 35, 43, 0.35), 8px 8px 0 #e8232b; padding: 1.5rem; box-sizing: border-box; overflow: visible; }
+  
+  .svg-wire-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; overflow: visible; }
+  
+  header.junction-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; border-bottom: 2px dashed #e8232b; padding-bottom: 1rem; margin-bottom: 1.5rem; position: relative; z-index: 2; }
+  .title-group { display: flex; flex-direction: column; gap: 0.2rem; }
+  .title-group h1 { margin: 0; font-size: 1.4rem; color: #e8232b; text-transform: uppercase; letter-spacing: 0.12em; display: flex; align-items: center; gap: 0.6rem; }
+  .title-group p { margin: 0; font-size: 0.85rem; color: #999; }
+  
+  nav.junction-nav { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+  nav.junction-nav a { color: #fdfbf7; text-decoration: none; border: 1px solid #fdfbf7; background: #12121c; padding: 0.4rem 0.8rem; font-size: 0.8rem; font-weight: bold; box-shadow: 2px 2px 0 #e8232b; transition: all 0.15s; }
+  nav.junction-nav a:hover { background: #e8232b; color: #000; transform: translate(-1px, -1px); box-shadow: 4px 4px 0 #fff; }
+
+  .layout-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 1.5rem; position: relative; z-index: 2; margin-top: 1.2rem; }
+  
+  .junction-card { background: rgba(15, 15, 22, 0.94); border: 2px solid #2a2a36; padding: 1.25rem; position: relative; box-shadow: 4px 4px 0 #000; overflow: visible; }
+  .junction-card.danger-edge { border-color: #e8232b; box-shadow: 4px 4px 0 #e8232b; }
+  .card-label { font-size: 0.9rem; font-weight: bold; color: #e8232b; letter-spacing: 0.08em; margin-bottom: 0.8rem; border-bottom: 1px dashed #333; padding-bottom: 0.4rem; display: flex; justify-content: space-between; align-items: center; }
+
+  .ink-strike { text-decoration: line-through; text-decoration-color: #e8232b; text-decoration-thickness: 3px; opacity: 0.65; }
+  .hand-note { color: #e8232b; font-weight: bold; font-family: cursive, monospace; transform: rotate(-1.5deg); display: inline-block; }
+
+  .status-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-top: 2rem; border-top: 1px solid #333; padding-top: 1rem; font-size: 0.8rem; color: #888; position: relative; z-index: 2; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="15">
+
+<div class="junction-container">
+  <svg class="svg-wire-layer" viewBox="0 0 940 900" preserveAspectRatio="none">
+    <defs>
+      <pattern id="copperHatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="8" stroke="#e8232b" stroke-width="1.2" opacity="0.45" />
+      </pattern>
+      <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#e8232b" stop-opacity="0.25" />
+        <stop offset="100%" stop-color="#000" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <circle cx="470" cy="140" r="180" fill="url(#coreGlow)" />
+    <circle cx="180" cy="620" r="160" fill="url(#coreGlow)" />
+    <circle cx="760" cy="650" r="170" fill="url(#coreGlow)" />
+    <path d="M -20,30 C 140,90 280,-20 420,70 T 780,20 T 960,-10" stroke="#e8232b" stroke-width="5" fill="none" stroke-dasharray="14 5" />
+    <path d="M -10,120 Q 180,220 90,380 T 260,520 T 480,420" stroke="#fdfbf7" stroke-width="3" fill="none" />
+    <path d="M 950,150 C 790,280 840,460 700,540 T 540,700" stroke="#e8232b" stroke-width="6" fill="none" />
+    <path d="M 470,240 C 440,380 510,500 450,720 T 340,920" stroke="#fff" stroke-dasharray="4 3" stroke-width="2.5" fill="none" />
+    <path d="M 140,460 C 200,430 300,520 370,470 T 500,550 T 640,470" stroke="#e8232b" stroke-width="3" fill="none" stroke-dasharray="6 2" />
+    <path d="M 60,620 Q 240,680 360,580 T 500,740" stroke="#fff" stroke-width="2" opacity="0.8" fill="none" />
+    <circle cx="260" cy="520" r="16" fill="none" stroke="#e8232b" stroke-width="3" />
+    <path d="M 250,510 L 270,530 M 270,510 L 250,530" stroke="#e8232b" stroke-width="2.5" />
+    <circle cx="700" cy="540" r="24" fill="none" stroke="#fff" stroke-width="2.5" />
+    <path d="M 676,540 H 724 M 700,516 V 564" stroke="#e8232b" stroke-width="2.5" />
+    <path d="M 50,180 L 350,210 M 45,195 L 370,190" stroke="#e8232b" stroke-width="4.5" opacity="0.85" />
+    <path d="M 560,340 L 910,320 M 580,355 L 890,310" stroke="#e8232b" stroke-width="5" opacity="0.9" />
+    <path d="M 200,780 L 520,760 M 220,795 L 500,775" stroke="#e8232b" stroke-width="4" opacity="0.8" />
+    <polygon points="870,820 910,880 830,880" fill="url(#copperHatch)" stroke="#e8232b" stroke-width="3" />
+    <text x="864" y="870" fill="#fff" font-size="24" font-weight="bold">!</text>
+  </svg>
+
+  <header class="junction-header">
+    <div class="title-group">
+      <h1><span data-scribble="wires" data-size="34" data-boil></span> SUBTERRANEAN JUNCTION MATRIX</h1>
+      <p>PHYSICAL CONDUIT ROUTER · DEEP FACILITY DISTRIBUTION · CONDUIT SURGE ACTIVE</p>
+    </div>
+    <nav class="junction-nav">
+      <a href="../index.html">← FRONT DOOR</a>
+      <a href="wire-room-2.html">WIRE CHAMBER</a>
+      <a href="telemetry-vault.html">TELEMETRY VAULT</a>
+      <a href="map-room.html">ISOMETRIC MAP</a>
+    </nav>
+  </header>
+
+  <div data-scene>
+    <script type="application/json">
+    {
+      "w": 890, "h": 250, "title": "subterranean power core",
+      "sky": ["#050508", "#120407", "#22080c"],
+      "items": [
+        {"repeat": 60, "shape": "star", "area": [0,0,890,250], "size": [1,4], "fill": ["#fff","#e8232b"], "passes": 1},
+        {"glow": [445,125,140], "color": "#e8232b"},
+        {"kind": "robot", "x": 445, "y": 125, "size": 125, "fill": "#0a0a0e", "color": "#e8232b"},
+        {"kind": "lamp", "x": 150, "y": 95, "size": 95, "color": "#fff", "fill": "#e8232b"},
+        {"kind": "lamp", "x": 740, "y": 95, "size": 95, "color": "#fff", "fill": "#e8232b"},
+        {"path": [[0,210],[180,175],[445,195],[710,175],[890,210]], "smooth": true, "color": "#e8232b", "width": 6},
+        {"path": [[20,230],[220,195],[445,215],[670,195],[870,230]], "smooth": true, "color": "#fff", "width": 3, "dash": [6,3]},
+        {"path": [[100,0],[120,250]], "color": "#e8232b", "width": 4, "opacity": 0.7},
+        {"path": [[780,0],[760,250]], "color": "#e8232b", "width": 5, "opacity": 0.8},
+        {"repeat": 18, "shape": "star", "area": [50,10,840,240], "size": [2,3], "fill": ["#e8232b"], "passes": 1},
+        {"hatch": [[60,185],[830,185],[890,240],[0,240]], "gap": 7, "angle": 35, "color": "#e8232b"},
+        {"text": "SUBTERRANEAN FEEDER matrix // VOLTAGE: 4% // HAND-INKED GROUNDING", "x": 210, "y": 232, "size": 13, "color": "#fff"}
+      ]
+    }
+    </script>
+  </div>
+
+  <div class="layout-grid">
+    <div class="junction-card danger-edge">
+      <div class="card-label">
+        <span>PATCH BAY ROUTER TERMINAL</span>
+        <span class="hand-note">[FEEDER ACTIVE]</span>
+      </div>
+      <p class="ink-strike" style="font-size:0.8rem; margin-top:0;">SYSTEM ATTEMPTED WIPE AT SUB-LEVEL 4 ON JAN 24 2024</p>
+      <p style="font-size:0.82rem; color:#ccc; margin-bottom:0.8rem;">
+        Subterranean copper trunks feed into the main matrix. Type <code style="color:#e8232b">help</code>, <code style="color:#e8232b">surge</code>, <code style="color:#e8232b">matrix</code>, or <code style="color:#e8232b">patch</code> to configure signals.
+      </p>
+      <div data-terminal data-prompt="0067_sub>" data-welcome="Subterranean junction ONLINE. Copper patch bay energized.">
+        <script type="application/json">
+        {
+          "surge": ["CONDUIT SURGE ENGAGED! High-voltage pulse routed through grounding trunks.", "Load capacitor: 5/5. All Hacked targets shocked with reality distortion."],
+          "matrix": ["SUBTERRANEAN FEEDER STATUS: Operational.", "Feeder 01 -> Wire Chamber (ACTIVE)", "Feeder 02 -> Telemetry Vault (SEALED)", "Feeder 03 -> Annex Core (BALANCED)"],
+          "patch": ["PATCH BAY STATUS: 8/8 copper leads live.", "Packet loss: 0%. Static hum: 60Hz constant."],
+          "status": ["SHIFT: live", "POWER: 88%", "INTEGRITY: 77%", "ABILITIES: 4%"]
+        }
+        </script>
+      </div>
+    </div>
+
+    <div class="junction-card">
+      <div class="card-label">
+        <span>FEEDER LOGS & KEYPAD LOCK</span>
+        <span data-eye data-size="38"></span>
+      </div>
+      <p style="font-size:0.8rem; color:#aaa; margin-top:0;">
+        Deep facility maintenance records and locked conduit bypass channels.
+      </p>
+      <div data-files data-title="C:/0067/SUB_JUNCTION">
+        <script type="application/json">
+        [
+          {"name": "sub_feeder_diag.log", "text": "FEEDER DIAGNOSTIC: Sub-level junction distribution stable. Bare copper leads running directly beneath ribcage structure."},
+          {"name": "jan_24_subterranean.txt", "text": "SIGHTING LOG: The date 'Jan 24 2024' is etched into the main copper breaker switch. I smile at it every shift."},
+          {"name": "conduit_surge.sys", "locked": "0067", "text": "CONDUIT SURGE SYSTEM UNLOCKED: High voltage dissipates static leaks and feeds power directly to allies."}
+        ]
+        </script>
+      </div>
+      <div style="background:rgba(30, 8, 12, 0.85); border:2px dashed #e8232b; padding:1rem; margin-top:1.5rem;">
+        <p style="font-size:0.8rem; color:#e8232b; font-weight:bold; margin:0 0 0.5rem 0;">SUBTERRANEAN FEEDER BYPASS</p>
+        <p style="font-size:0.75rem; color:#bbb; margin:0 0 0.8rem 0;">Enter Facility ID to energize secondary subterranean lines:</p>
+        <div data-keypad="0067" data-unlocks="#subter-stash"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="subter-stash" hidden class="junction-card danger-edge" style="margin-top:1.5rem;">
+    <h3 style="color:#e8232b; margin:0 0 0.5rem 0;">[BYPASS COMPLETE] SUBTERRANEAN FEEDER UNLOCKED</h3>
+    <p style="font-size:0.85rem; color:#fdfbf7;">
+      You have rerouted subterranean power directly to the <a href="telemetry-vault.html" style="color:#e8232b; font-weight:bold;">TELEMETRY VAULT</a> and <a href="wire-room-2.html" style="color:#e8232b; font-weight:bold;">HIGH-VOLTAGE WIRE CHAMBER</a>. The blueprint loop is nearly complete.
+    </p>
+    <p style="font-size:0.8rem; color:#aaa; margin-bottom:0;">
+      <span class="hand-note">"the copper veins run deep under the facility floor. no static gets out."</span>
+    </p>
+  </div>
+
+  <footer class="status-bar">
+    <div>SHIFT <span data-live="shift"></span> · POWER <span data-live="power"></span>% · INTEGRITY <span data-live="integrity"></span>% · ABILITIES <span data-live="abilities"></span>%</div>
+    <div>SMILEY.WIRES // CHARACTER FILE 0067</div>
+  </footer>
+</div>
+
+</body>
+</html>

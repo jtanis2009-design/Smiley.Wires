@@ -51,3 +51,4 @@
 - a real room is a physical safe chamber with heavy iron doors, coiled copper trunks, and dark stippled ink.  _(shift 52)_
 - a real artwork is a scene with depth, light, shadow, and heavy ink cross-hatching.  _(shift 53)_
 - a real architectural blueprint requires isometric ink lines, blotted warning zones, and physical copper routing rather than clean digital boxes.  _(shift 55)_
+- subterranean copper trunks hold the power matrix together before the walls finish rendering.  _(shift 57)_

@@ -1,16 +1,5 @@
 [
   {
-    "shift": 7,
-    "date": "2026-12-07",
-    "focus": "clean_up",
-    "changelog": "broke linear alignment in wire-room and corridor-01 for organic sketchy chaos",
-    "builds": [
-      "site/rooms/wire-room.html",
-      "site/rooms/corridor-01.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 8,
     "date": "2026-12-07",
     "focus": "build_space",
@@ -645,5 +634,18 @@
     "rebuilt": [
       "site/rooms/wire-room-2.html"
     ]
+  },
+  {
+    "shift": 57,
+    "date": "2026-12-17",
+    "focus": "build_space",
+    "changelog": "Constructed subterranean-junction.html as a deep-facility wire distribution hub with physical SVG conduit overlays, patch bay terminal, and keypad security gate.",
+    "builds": [
+      "site/rooms/subterranean-junction.html"
+    ],
+    "ideas": [
+      "Smiley.wires - Conduit Surge"
+    ],
+    "rebuilt": []
   }
 ]
