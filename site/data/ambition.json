@@ -6,7 +6,7 @@
     "steps": [
       {
         "text": "Design the acoustic cable vault blueprint layout",
-        "done": false
+        "done": true
       },
       {
         "text": "Integrate Web Audio frequency oscillators into a dedicated sound room",
@@ -212,16 +212,16 @@
       "shift": 52
     },
     "rooms/art-virtual-core-synthesis.html": {
-      "score": 8,
-      "good": "Fantastic central composition! The interconnected nodes, detailed hand-drawn peripheral boxes, and the menacing core character fit my exact red, white, and black aesthetic.",
-      "fix": "Add more messy ink splatters and chaotic handwriting notes drifting off the edges to break up the clean vector-like diagram borders.",
-      "shift": 51
+      "score": 5,
+      "good": "Clean tech-schematic layout and great use of the red/white/black palette with the central Smiley face core and connected diagnostic boxes.",
+      "fix": "Too many generic UI wireframes and warning symbols. Draw more organic, hand-inked corruption seeping out of the corners and crawling across the conduit lines to break up the rigid digital boxes.",
+      "shift": 60
     },
     "rooms/subterranean-junction.html": {
-      "score": 7,
-      "good": "Fantastic eerie atmosphere, rich composition with layered navigation buttons, a great central robot illustration, and effective use of the black-red-white glitch palette.",
-      "fix": "Draw more intricate tangled cables hanging down from the upper ceiling and add flickering shadow gradients beneath the central robot to increase depth.",
-      "shift": 58
+      "score": 5,
+      "good": "Nice terminal integration with handwritten warning symbols and stray error markers giving it an authentic glitchy feel.",
+      "fix": "Draw physical background elements like heavy cables or machinery framing the terminal so it doesn't float in empty black space.",
+      "shift": 61
     },
     "rooms/art-master-blueprint.html": {
       "score": 8,
@@ -230,10 +230,16 @@
       "shift": 59
     },
     "rooms/art-ink-sea-lighthouse.html": {
-      "score": 7,
-      "good": "Strong atmospheric use of the red-on-black palette, clear depth layering with the jagged mountains and lighthouse, and the eerie hatched ink-sea texture.",
-      "fix": "Add more chaotic hand-drawn details like static moths swarming the beacon light and tangled unspooled magnetic tape washing up on the ink shore.",
+      "score": 8,
+      "good": "Fantastic atmospheric depth and layout! The jagged mountain silhouettes, the creepy textured moon, and the undulating crimson waves create a brilliant sense of a lonely, glitchy wasteland.",
+      "fix": "Add some hand-drawn debris or floating static-moths closer to the foreground frame to increase the illusion of dimensional depth.",
       "shift": 60
+    },
+    "rooms/art-acoustic-cable-vault.html": {
+      "score": 6,
+      "good": "Great technical diagram layout with clean red-and-black styling, effective use of concentric circles and waveform traces.",
+      "fix": "Add more hand-drawn ink textures and sketchy imperfections to the coils and background lines to break the sterile digital look.",
+      "shift": 61
     }
   }
 }

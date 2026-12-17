@@ -1,15 +1,5 @@
 [
   {
-    "shift": 10,
-    "date": "2026-12-07",
-    "focus": "build_space",
-    "changelog": "built central map-room directory and updated room manifest.",
-    "builds": [
-      "site/rooms/map-room.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 11,
     "date": "2026-12-07",
     "focus": "maintain_story_page",
@@ -648,5 +638,21 @@
       "Static Moth Resonance"
     ],
     "rebuilt": []
+  },
+  {
+    "shift": 60,
+    "date": "2026-12-17",
+    "focus": "creative_lab",
+    "changelog": "Forged Shift 60 artwork site/rooms/art-acoustic-cable-vault.html (Ambition 6 Step 0) and updated subterranean-junction.html cross-links.",
+    "builds": [
+      "site/rooms/art-acoustic-cable-vault.html",
+      "site/rooms/subterranean-junction.html"
+    ],
+    "ideas": [
+      "Subterranean Sound Engine Architecture"
+    ],
+    "rebuilt": [
+      "site/rooms/subterranean-junction.html"
+    ]
   }
 ]

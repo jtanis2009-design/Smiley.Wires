@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-acoustic-cable-vault.html",
+    "title": "Art · Acoustic Cable Vault Blueprint · 0067",
+    "caption": "A detailed fine-art architectural layout of the subterranean acoustic cable vault, where massive copper coils and unspooled tape loops resonate in the dark.",
+    "score": 6,
+    "thumb": "data/thumbs/art-acoustic-cable-vault.jpg",
+    "since": 60
+  },
+  {
     "page": "rooms/art-ink-sea-lighthouse.html",
     "title": "The Ink Sea Lighthouse · 0067",
     "caption": "",
-    "score": 7,
+    "score": 8,
     "thumb": "data/thumbs/art-ink-sea-lighthouse.jpg",
     "since": 59
   },
@@ -19,7 +27,7 @@
     "page": "rooms/art-virtual-core-synthesis.html",
     "title": "Virtual Core Synthesis · Artwork 0067",
     "caption": "A hand-inked five-node core synthesis uniting Glitch, Ghost, Copyright, Seam, and Smiley.Wires through heavy copper conduits and tangled wire harnesses.",
-    "score": 8,
+    "score": 5,
     "thumb": "data/thumbs/art-virtual-core-synthesis.jpg",
     "since": 50
   },

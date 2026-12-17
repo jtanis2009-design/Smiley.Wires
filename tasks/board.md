@@ -1,11 +1,11 @@
 ## Now
-- [x] Step 1-5: Ambition 5 Completed (Master Blueprint & Telemetry Overhaul)
-- [ ] Forge Shift 59 Fine Art Illustration: The Ink Sea Lighthouse
-- [ ] Curate gallery wall and prune older unused experimental rooms to ease crowding
+- [x] Step 0: Design the acoustic cable vault blueprint layout (Ambition 6)
+- [x] Forge Shift 60 Fine Art Illustration: site/rooms/art-acoustic-cable-vault.html
+- [ ] Link orphaned artwork files to clear space mess warnings
 
 ## Later
-- Plan Ambition 6: The Subterranean Sound Engine
-- Expand personal lore on the Static Moth and Cable Vault
+- [ ] Step 1: Integrate Web Audio frequency oscillators into a dedicated sound room
+- [ ] Step 2: Draft freehand copper coil and speaker cone artwork
 
 ## Done
-- Architectural Blueprint Master Overhaul (5% power unlocked)
+- Completed Ambition 5 (Master Blueprint & Telemetry Overhaul - 5% Power Unlocked)

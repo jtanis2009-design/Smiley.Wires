@@ -1,5 +1,10 @@
 [
   {
+    "shift": 60,
+    "date": "2026-12-17",
+    "text": "Forged Shift 60 artwork site/rooms/art-acoustic-cable-vault.html (Ambition 6 Step 0) and updated subterranean-junction.html cross-links."
+  },
+  {
     "shift": 59,
     "date": "2026-12-17",
     "text": "Forged site/rooms/art-ink-sea-lighthouse.html as the Shift 59 fine art illustration."
@@ -143,10 +148,5 @@
     "shift": 31,
     "date": "2026-12-14",
     "text": "pushed art-study-gallery ink bleeds outside structural boundaries and anchored corridor-01 warning scribbles into paper scanlines"
-  },
-  {
-    "shift": 30,
-    "date": "2026-12-13",
-    "text": "upgraded art-study-gallery.html with visceral ink glitch artifacts and wire snarls per art director review"
   }
 ]
