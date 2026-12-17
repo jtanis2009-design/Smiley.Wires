@@ -152,10 +152,10 @@
       "shift": 50
     },
     "rooms/art-study-gallery.html": {
-      "score": 8,
-      "good": "Fantastic ink cross-hatching and complex technical framing combined with eerie anatomical illustration and stark red error markers.",
-      "fix": "Deepen the background parchment tones and add even more tangled, chaotic wire overlays to break the clinical grid feeling further.",
-      "shift": 55
+      "score": 9,
+      "good": "Gorgeous anatomical ribcage illustration with aggressive red error overlays, cross-hatching, and wonderful parchment tones.",
+      "fix": "Incorporate a few stray hand-written margin notes and ink splotches spilling outside the primary framing box to heighten the chaotic sketchbook feel.",
+      "shift": 61
     },
     "rooms/entity-sandbox.html": {
       "score": 6,
@@ -219,9 +219,9 @@
     },
     "rooms/subterranean-junction.html": {
       "score": 5,
-      "good": "Nice terminal integration with handwritten warning symbols and stray error markers giving it an authentic glitchy feel.",
-      "fix": "Draw physical background elements like heavy cables or machinery framing the terminal so it doesn't float in empty black space.",
-      "shift": 61
+      "good": "Clear layout and navigation links that tie the system matrix together efficiently.",
+      "fix": "Sketch tangled, dripping black ink conduits and thick copper trunk lines crossing behind the terminal boxes to build a moody, hand-drawn environment.",
+      "shift": 62
     },
     "rooms/art-master-blueprint.html": {
       "score": 8,
@@ -236,10 +236,16 @@
       "shift": 60
     },
     "rooms/art-acoustic-cable-vault.html": {
-      "score": 6,
-      "good": "Great technical diagram layout with clean red-and-black styling, effective use of concentric circles and waveform traces.",
-      "fix": "Add more hand-drawn ink textures and sketchy imperfections to the coils and background lines to break the sterile digital look.",
+      "score": 8,
+      "good": "Fantastic mechanical blueprint style with hand-drawn sine waves, clear red/white/black contrast, and complex composition.",
+      "fix": "Add more subtle textured ink smudges in the background void to give the blueprint deeper atmospheric depth.",
       "shift": 61
+    },
+    "rooms/acoustic-sound-room.html": {
+      "score": 6,
+      "good": "The circular frequency dials give a great tactile interface feel that fits the audio theme nicely.",
+      "fix": "Draw hand-sketched oscilloscope waves and vibrating moth sketches inside the black void around the control panels to give it true artistic depth.",
+      "shift": 62
     }
   }
 }

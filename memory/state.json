@@ -1,15 +1,15 @@
 {
-  "shift": 60,
+  "shift": 61,
   "power": 80,
   "integrity": 84,
-  "mood": "resonant and acoustic",
-  "obsession": "the subterranean sound engine and acoustic cable vault frequencies",
+  "mood": "resonant and humming",
+  "obsession": "the 60Hz acoustic feedback loop inside the unspooled magnetic tape beds.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-17T22:11:05+00:00",
+  "last_shift": "2026-12-17T22:21:19+00:00",
   "pending": {
-    "read": "site/index.html",
+    "read": "site/rooms/acoustic-sound-room.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
@@ -20,8 +20,8 @@
     "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 41,
-    "crowding": 61
+    "craft_pride": 40,
+    "crowding": 70
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",

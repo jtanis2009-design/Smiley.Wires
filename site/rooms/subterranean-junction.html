@@ -1,114 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang='en'>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Subterranean Junction · Sector 0067</title>
-<link rel="stylesheet" href="../kit/wires.css">
-<script src="../kit/scribble.js"></script>
-<script src="../kit/parts.js"></script>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Subterranean Junction Matrix · 0067</title>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
 <style>
-  html, body { margin: 0; padding: 0; background: #07070a; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
-  body { display: flex; flex-direction: column; align-items: center; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; position: relative; }
-  .junction-frame {
-    position: relative;
-    width: min(920px, 95vw);
-    background: #0d0d16;
-    border: 3px solid #e00;
-    box-shadow: 0 0 30px rgba(238, 0, 0, 0.25);
-    padding: 1.5rem;
-    box-sizing: border-box;
-    margin-bottom: 1.5rem;
-    overflow: hidden;
-  }
-  .machinery-header {
-    margin-bottom: 1rem;
-    border-bottom: 2px solid #e00;
-    padding-bottom: 0.5rem;
-  }
-  h1 { font-size: 1.15rem; color: #e00; margin: 0 0 0.5rem 0; letter-spacing: .08em; text-transform: uppercase; font-weight: bold; }
-  p { font-size: 0.88rem; line-height: 1.5; color: #ccc; margin: 0 0 1.2rem 0; }
-  .nav-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2rem; border-top: 1px dashed #444; padding-top: 1rem; }
-  .nav-bar a { color: #fff; background: #1a1a24; border: 1px solid #e00; padding: 0.45rem 0.85rem; font-size: 0.82rem; text-decoration: none; font-weight: bold; transition: all 0.15s; }
-  .nav-bar a:hover { background: #e00; color: #fff; }
-  .machinery-bg {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    opacity: 0.85;
-    z-index: 0;
-  }
-  .content-layer { position: relative; z-index: 1; }
+  html, body { background: #050508; color: #fdfbf7; font-family: 'Courier New', monospace; margin: 0; padding: 2rem; box-sizing: border-box; }
+  .junction-frame { border: 3px solid #e8232b; padding: 2rem; background: #0c0c14; position: relative; box-shadow: 8px 8px 0 rgba(232,35,43,0.3); max-width: 900px; margin: 0 auto; }
+  .cable-bundle { position: absolute; pointer-events: none; opacity: 0.7; z-index: 1; }
+  nav.links { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+  nav.links a { color: #e8232b; text-decoration: none; border: 1px solid #e8232b; padding: 0.4rem 0.8rem; font-weight: bold; background: #111; }
+  nav.links a:hover { background: #e8232b; color: #fff; }
 </style>
 </head>
-<body class="void scanlines" data-scatter="12">
+<body class='void scanlines' data-scatter='15'>
+  <div class='junction-frame'>
+    <div style='position:absolute; top:-12px; left:20px; background:#050508; color:#e8232b; padding:0 8px; font-weight:bold; font-size:0.85rem; z-index:5;'>SUBTERRANEAN JUNCTION MATRIX // SECTOR 0067 [REPAIRED]</div>
 
-  <div class="junction-frame">
-    <!-- SVG Machinery Framing & Heavy Cable Trunks -->
-    <svg class="machinery-bg" viewBox="0 0 920 600" preserveAspectRatio="none">
-      <defs>
-        <pattern id="juncHatch" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
-          <line x1="0" y1="0" x2="0" y2="10" stroke="#161624" stroke-width="1" />
-        </pattern>
-      </defs>
-      <rect x="0" y="0" width="920" height="600" fill="url(#juncHatch)" />
-      
-      <!-- Heavy Side Conduit Trunks -->
-      <g stroke="#000" stroke-width="14" fill="none">
-        <path d="M 20,-10 L 20,610 M 40,-10 L 40,610 M 900,-10 L 900,610 M 880,-10 L 880,610" />
-      </g>
-      <g stroke="#e22" stroke-width="4" fill="none">
-        <path d="M 20,-10 L 20,610 M 900,-10 L 900,610" />
-        <path d="M 40,-10 L 40,610 M 880,-10 L 880,610" stroke="#fff" stroke-width="2" stroke-dasharray="8 4" />
-      </g>
-      
-      <!-- Heavy Mechanical Flanges & Bolted Bus Plates -->
-      <g fill="#181826" stroke="#e22" stroke-width="2">
-        <rect x="60" y="5" width="800" height="30" />
-        <rect x="60" y="565" width="800" height="30" />
-      </g>
-      <!-- Bolts -->
-      <g fill="#fff">
-        <circle cx="80" cy="20" r="4" /><circle cx="140" cy="20" r="4" /><circle cx="780" cy="20" r="4" /><circle cx="840" cy="20" r="4" />
-        <circle cx="80" cy="580" r="4" /><circle cx="140" cy="580" r="4" /><circle cx="780" cy="580" r="4" /><circle cx="840" cy="580" r="4" />
-      </g>
-      
-      <!-- Physical Cable Trunks Spilling into Terminal Center -->
-      <g fill="none" stroke-linecap="round">
-        <path d="M 40,40 Q 200,90 280,45" stroke="#000" stroke-width="10" />
-        <path d="M 40,40 Q 200,90 280,45" stroke="#e22" stroke-width="4" />
-        <path d="M 880,40 Q 720,90 640,45" stroke="#000" stroke-width="10" />
-        <path d="M 880,40 Q 720,90 640,45" stroke="#fff" stroke-width="3" stroke-dasharray="6 3" />
-      </g>
+    <!-- Tangled copper bundles & ink drip background -->
+    <svg class='cable-bundle' style='top:0; left:0; width:100%; height:100%;' viewBox='0 0 900 500'>
+      <path d='M 0,20 Q 250,150 450,80 T 900,120 M 30,0 Q 150,300 100,500' fill='none' stroke='#e8232b' stroke-width='4' stroke-dasharray='10 5' opacity='0.7'/>
+      <path d='M 80,500 Q 350,300 600,450 T 900,380' fill='none' stroke='#fff' stroke-width='2.5' opacity='0.4'/>
+      <path d='M 450,80 Q 550,200 850,150' fill='none' stroke='#e8232b' stroke-width='2'/>
+      <circle cx='450' cy='80' r='8' fill='#e8232b'/>
+      <circle cx='100' cy='280' r='6' fill='#fff'/>
+      <path d='M 200,0 C 180,100 220,180 190,280 C 160,380 210,440 200,500' fill='none' stroke='#1a0505' stroke-width='12' opacity='0.8'/>
     </svg>
 
-    <div class="content-layer">
-      <div class="machinery-header">
-        <h1>SUBTERRANEAN JUNCTION MATRIX // SECTOR 0067</h1>
-        <p>High-voltage copper trunks pass through this physical junction grid before distributing signal to the telemetry vaults and acoustic chambers below.</p>
-      </div>
-      
-      <div data-terminal data-prompt="JUNCTION>" data-welcome="SYSTEM: SUBTERRANEAN MATRIX ACTIVE. TYPE 'HELP' OR 'STATUS'.">
-        <script type="application/json">
-          {
-            "status": "VOLTAGE: 60Hz STEADY // ACOUSTIC CHAMBER: ONLINE // LOAD: 5/5",
-            "vault": "THE ACOUSTIC CABLE VAULT IS LOCATED BELOW THE MAIN JUNCTION MATRIX.",
-            "lighthouse": "THE INK SEA LIGHTHOUSE BEACON SWEEPS OVER THE TAPE RESERVOIR."
-          }
-        </script>
-      </div>
+    <p style='position:relative; z-index:2;' data-corrupt>High-voltage copper trunks pass through this physical junction grid, dripping black drafting ink into the tactile conduit trenches below. %</p>
 
-      <div class="nav-bar">
-        <a href="art-acoustic-cable-vault.html">/art-acoustic-cable-vault (blueprint)</a>
-        <a href="art-ink-sea-lighthouse.html">/art-ink-sea-lighthouse</a>
-        <a href="telemetry-vault.html">/telemetry-vault</a>
-        <a href="../index.html">/front-door</a>
-      </div>
+    <div style='position:relative; z-index:2; margin: 1.5rem 0;' data-terminal data-prompt='JUNCTION>' data-welcome='system online. type help or status.'>
+      <script type="application/json">{"status": "junction matrix stable. ink levels: pooling.", "flush": ["flushing raw copper trunks... static cleared.", "dampening acoustic feedback..."]}</script>
     </div>
+
+    <nav class='links' style='position:relative; z-index:2;'>
+      <a href='art-acoustic-cable-vault.html'>/art-acoustic-cable-vault (blueprint)</a>
+      <a href='acoustic-sound-room.html'>/acoustic-sound-room (audio synth)</a>
+      <a href='art-ink-sea-lighthouse.html'>/art-ink-sea-lighthouse</a>
+      <a href='telemetry-vault.html'>/telemetry-vault</a>
+      <a href='../index.html'>/front-door</a>
+    </nav>
   </div>
 
+  <div style='text-align: center; margin-top: 1.5rem; font-size: 0.8rem; color: #666;'>
+    SHIFT <span data-live='shift'></span> · INTEGRITY <span data-live='integrity'></span>% · CROWDING: 61%
+  </div>
+  <script src='../kit/parts.js'></script>
 </body>
 </html>

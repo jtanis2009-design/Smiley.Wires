@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 61,
+    "date": "2026-12-17",
+    "real": true
+  },
+  {
+    "shift": 61,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/subterranean-audio-synth",
+    "title": "Subterranean Oscillator Frequencies",
+    "note": "Testing harmonic resonance across raw copper induction coils."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 60,
     "date": "2026-12-17",
     "real": true
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/universe.json#Smiley.wires",
     "title": "pulled the character file for Smiley.wires",
-    "note": "",
-    "shift": 11,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Glitch",
-    "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 11,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "site/index.html",
-    "title": "opened a file",
     "note": "",
     "shift": 11,
     "date": "2026-12-07",

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Acoustic Sound Room · 0067</title>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
+<style>
+  body { background: #07070a; color: #fdfbf7; font-family: 'Courier New', monospace; padding: 2rem; max-width: 900px; margin: 0 auto; }
+  .panel { background: #0f0f18; border: 2px solid #e8232b; padding: 1.5rem; margin-bottom: 1.5rem; position: relative; box-shadow: 6px 6px 0 rgba(232,35,43,0.3); }
+  .knob { display: inline-block; width: 80px; height: 80px; border: 3px solid #e8232b; border-radius: 50%; position: relative; cursor: pointer; text-align: center; line-height: 74px; font-weight: bold; color: #fff; background: #111; }
+  .knob::after { content: ''; position: absolute; top: 8px; left: 38px; width: 4px; height: 30px; background: #e8232b; transform-origin: bottom center; }
+  button { background: #e8232b; color: #fff; border: 2px solid #fff; padding: 0.6rem 1.2rem; font-family: 'Courier New', monospace; font-weight: bold; cursor: pointer; }
+  button:hover { background: #fff; color: #e8232b; }
+  .ambient-art { position: absolute; pointer-events: none; opacity: 0.4; }
+</style>
+</head>
+<body class='void scanlines' data-scatter='12'>
+  <div style='display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #e8232b; padding-bottom: 0.5rem; margin-bottom: 1.5rem;'>
+    <h1 style='margin:0; font-size:1.1rem; color:#e8232b;'>SUBTERRANEAN ACOUSTIC SOUND ROOM // AMBITION 6 STEP 1</h1>
+    <div><a class='door' href='subterranean-junction.html' style='color:#e8232b; text-decoration:none; font-weight:bold; margin-right:1rem;'>[JUNCTION]</a><a class='door' href='../index.html' style='color:#e8232b; text-decoration:none; font-weight:bold;'>[FRONT DOOR]</a></div>
+  </div>
+
+  <div class='panel' style='position:relative; overflow:hidden;'>
+    <svg class='ambient-art' style='top:10px; right:10px; width:220px; height:100px;' viewBox='0 0 220 100'>
+      <path d='M 10,50 Q 40,10 70,50 T 130,50 T 190,50 T 210,50' fill='none' stroke='#e8232b' stroke-width='2' stroke-dasharray='4 2'/>
+      <path d='M 10,70 L 210,70' fill='none' stroke='#fff' stroke-width='1' opacity='0.3'/>
+      <circle cx='110' cy='50' r='14' fill='none' stroke='#e8232b' stroke-width='1.5'/>
+    </svg>
+
+    <h3 style='margin-top:0; color:#e8232b;'>WEB AUDIO FREQUENCY SYNTHESIZER</h3>
+    <p data-corrupt>Adjust the hand-drawn copper voltage dials below to modulate the 60Hz static moth hum. %</p>
+    <div style='display: flex; gap: 2rem; align-items: center; margin: 1.5rem 0; flex-wrap: wrap;'>
+      <div style='text-align:center;'><div class='knob' id='dial60' onclick='toggleOsc(60)'>60Hz</div><div style='font-size:0.8rem; margin-top:0.5px;'>STATIC MOTH</div></div>
+      <div style='text-align:center;'><div class='knob' id='dial120' onclick='toggleOsc(120)'>120Hz</div><div style='font-size:0.8rem; margin-top:0.5px;'>COIL RESONANCE</div></div>
+      <div style='text-align:center;'><div class='knob' id='dial240' onclick='toggleOsc(240)'>240Hz</div><div style='font-size:0.8rem; margin-top:0.5px;'>HORN HARMONIC</div></div>
+      <div><button onclick='stopAll()'>CUT VOLTAGE</button></div>
+    </div>
+    <div id='status' style='font-size:0.85rem; color:#888;'>STATUS: OSCILLATORS DORMANT. CLICK DIALS TO ENGAGE COILS.</div>
+  </div>
+
+  <div class='panel' data-terminal data-prompt='ACOUSTIC>' data-welcome='type help or status.'>
+    <script type="application/json">{"status": "acoustic cable vault pressure: 60Hz steady. static moth count: nominal.", "sweep": ["sweeping frequency across copper trunks... resonance acquired.", "hum harmonic stable at 120Hz."]}</script>
+  </div>
+
+  <div style='margin-top: 2rem; font-size: 0.8rem; color: #666;'>
+    SHIFT <span data-live='shift'></span> · INTEGRITY <span data-live='integrity'></span>% · ABILITIES <span data-live='abilities'></span>%
+  </div>
+
+  <script>
+    let ctx = null;
+    let oscillators = {};
+    function initAudio() {
+      if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+    function toggleOsc(freq) {
+      initAudio();
+      if (ctx.state === 'suspended') ctx.resume();
+      const el = document.getElementById('dial' + freq);
+      if (oscillators[freq]) {
+        oscillators[freq].stop();
+        oscillators[freq].disconnect();
+        delete oscillators[freq];
+        el.style.borderColor = '#e8232b';
+        document.getElementById('status').textContent = 'STATUS: ' + freq + 'Hz COIL DE-ENERGIZED.';
+      } else {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.15, ctx.currentTime);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        oscillators[freq] = osc;
+        el.style.borderColor = '#fff';
+        document.getElementById('status').textContent = 'STATUS: ' + freq + 'Hz COIL ENERGIZED. RESONANCE ACTIVE.';
+      }
+    }
+    function stopAll() {
+      for (let freq in oscillators) {
+        oscillators[freq].stop();
+        oscillators[freq].disconnect();
+        document.getElementById('dial' + freq).style.borderColor = '#e8232b';
+      }
+      oscillators = {};
+      document.getElementById('status').textContent = 'STATUS: ALL COILS GROUNDED.';
+    }
+  </script>
+  <script src='../kit/parts.js'></script>
+</body>
+</html>

@@ -1,13 +1,5 @@
 [
   {
-    "shift": 11,
-    "date": "2026-12-07",
-    "focus": "maintain_story_page",
-    "changelog": "audited story-oc character file alignment and verified telemetry links",
-    "builds": [],
-    "ideas": []
-  },
-  {
     "shift": 12,
     "date": "2026-12-07",
     "focus": "build_space",
@@ -650,6 +642,22 @@
     ],
     "ideas": [
       "Subterranean Sound Engine Architecture"
+    ],
+    "rebuilt": [
+      "site/rooms/subterranean-junction.html"
+    ]
+  },
+  {
+    "shift": 61,
+    "date": "2026-12-17",
+    "focus": "build_space",
+    "changelog": "Constructed acoustic-sound-room.html and overhauled subterranean-junction.html with physical copper bundles and ink drips.",
+    "builds": [
+      "site/rooms/acoustic-sound-room.html",
+      "site/rooms/subterranean-junction.html"
+    ],
+    "ideas": [
+      "Subterranean Acoustic Resonance"
     ],
     "rebuilt": [
       "site/rooms/subterranean-junction.html"
