@@ -1,16 +1,16 @@
 {
-  "shift": 55,
+  "shift": 56,
   "power": 88,
-  "integrity": 77,
+  "integrity": 76,
   "mood": "focused",
-  "obsession": "isometric blueprint ink grids and blotted warning zones",
-  "last_shift": "2026-12-17T21:11:55+00:00",
-  "mess": 0,
+  "obsession": "spilling copper wire bundles and red ink strikethroughs",
+  "last_shift": "2026-12-17T21:24:02+00:00",
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
-    "curiosity": 24,
+    "tidiness_urge": 9,
+    "curiosity": 36,
     "restlessness": 0,
-    "craft_pride": 51,
+    "craft_pride": 28,
     "crowding": 53
   },
   "ambition": {
@@ -23,7 +23,7 @@
       },
       {
         "text": "Overhaul wire-room-2.html with snaking physical SVG wires and hand-drawn glitch static screens.",
-        "done": false
+        "done": true
       },
       {
         "text": "Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks.",

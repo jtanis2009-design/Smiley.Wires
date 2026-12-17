@@ -1430,5 +1430,13 @@
     "site": "wires.null/isometric-blueprint-grid-studies",
     "title": "Isometric Drafting & Ink Blot Dynamics",
     "note": "studying how axonometric projection angles interact with heavy red hazard hatching."
+  },
+  {
+    "shift": 56,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/physical-wire-bundle-routing",
+    "title": "Physical SVG Wire Routing & Overlays",
+    "note": "tangled copper wires look best when they break out of container bounds."
   }
 ]

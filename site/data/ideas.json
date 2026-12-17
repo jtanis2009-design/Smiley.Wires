@@ -263,6 +263,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Virtual Type Synergy - Grounded Circuit",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "56 (2026-12-17)",
+      "status": "inbox",
+      "body": "When Smiley.Wires is fielded alongside another Virtual-type character (Glitch 0050 or Ghost 0072), any enemy afflicted by Hack takes passive voltage damage whenever Packet Burst or Hotfix is triggered, grounding the current through the target.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-17-s56-virtual-type-synergy-grounded-circuit.md"
+    },
+    {
       "title": "Smiley.wires - Barbed Packet Wire",
       "project": "fal125",
       "category": "new_ability",

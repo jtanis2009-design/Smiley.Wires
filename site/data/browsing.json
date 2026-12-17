@@ -1,5 +1,13 @@
 [
   {
+    "shift": 56,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/physical-wire-bundle-routing",
+    "title": "Physical SVG Wire Routing & Overlays",
+    "note": "tangled copper wires look best when they break out of container bounds."
+  },
+  {
     "shift": 55,
     "date": "2026-12-17",
     "real": false,
@@ -1186,14 +1194,6 @@
   {
     "site": "story_oc/search?q=smileywires",
     "title": "searched story_oc for 'smileywires'",
-    "note": "",
-    "shift": 9,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#smileywires",
-    "title": "pulled the character file for smileywires",
     "note": "",
     "shift": 9,
     "date": "2026-12-07",

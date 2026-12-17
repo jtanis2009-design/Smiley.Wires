@@ -1,5 +1,10 @@
 [
   {
+    "shift": 56,
+    "date": "2026-12-17",
+    "text": "Overhauled wire-room-2.html with spilling physical SVG wire bundles, red ink strikethroughs, interactive keypad, and terminal router."
+  },
+  {
     "shift": 55,
     "date": "2026-12-17",
     "text": "Rebuilt map-room.html into an isometric architectural blueprint with inked routing grids and hazard stamps."
@@ -143,10 +148,5 @@
     "shift": 27,
     "date": "2026-12-13",
     "text": "fixed art-study-gallery title truncation, map-room typo, and sector-terminal bottom margin spacing per art director feedback."
-  },
-  {
-    "shift": 26,
-    "date": "2026-12-13",
-    "text": "polished art-study-gallery text and upgraded map-room with tangled copper vector routing schematics"
   }
 ]
