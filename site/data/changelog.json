@@ -1,5 +1,10 @@
 [
   {
+    "shift": 53,
+    "date": "2026-12-17",
+    "text": "Rebuilt art-study-gallery.html with visceral ink cross-hatching, bone fractures, and barbed copper trunks."
+  },
+  {
     "shift": 52,
     "date": "2026-12-17",
     "text": "Rebuilt telemetry-vault.html into a heavy hand-inked safe vault with composed SVG safe door, keypad lock puzzle, and terminal console."
@@ -143,10 +148,5 @@
     "shift": 24,
     "date": "2026-12-12",
     "text": "built creative-lab.html: interactive workshop with canvas sketchpad, signal synth, terminal, file locker, and keypad."
-  },
-  {
-    "shift": 23,
-    "date": "2026-12-11",
-    "text": "filled empty lower void in corridor-01 with red warning scrawls and integrated hand-drawn sketches directly into wire-room-2 panel headers"
   }
 ]

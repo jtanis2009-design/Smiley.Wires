@@ -1,17 +1,5 @@
 [
   {
-    "shift": 3,
-    "date": "2026-12-06",
-    "focus": "clean_up",
-    "changelog": "fixed missing links on index and updated rooms to use art kit",
-    "builds": [
-      "site/index.html",
-      "site/rooms/wire-room.html",
-      "site/rooms/corridor-01.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 4,
     "date": "2026-12-06",
     "focus": "build_space",
@@ -631,6 +619,19 @@
     ],
     "rebuilt": [
       "site/rooms/telemetry-vault.html"
+    ]
+  },
+  {
+    "shift": 53,
+    "date": "2026-12-17",
+    "focus": "build_space",
+    "changelog": "Rebuilt art-study-gallery.html with visceral ink cross-hatching, bone fractures, and barbed copper trunks.",
+    "builds": [
+      "site/rooms/art-study-gallery.html"
+    ],
+    "ideas": [],
+    "rebuilt": [
+      "site/rooms/art-study-gallery.html"
     ]
   }
 ]

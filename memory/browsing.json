@@ -1398,5 +1398,21 @@
     "shift": 52,
     "date": "2026-12-17",
     "real": true
+  },
+  {
+    "shift": 53,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/cross-hatch-bone-study",
+    "title": "Visceral Ink Shading & Fracture Dynamics",
+    "note": "Cross-hatching gives flat vector bones genuine weight and volume."
+  },
+  {
+    "site": "site/rooms/art-study-gallery.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 53,
+    "date": "2026-12-17",
+    "real": true
   }
 ]

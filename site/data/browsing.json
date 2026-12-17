@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/art-study-gallery.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 53,
+    "date": "2026-12-17",
+    "real": true
+  },
+  {
+    "shift": 53,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/cross-hatch-bone-study",
+    "title": "Visceral Ink Shading & Fracture Dynamics",
+    "note": "Cross-hatching gives flat vector bones genuine weight and volume."
+  },
+  {
     "site": "site/rooms/map-room.html",
     "title": "opened a file",
     "note": "",
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 9,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "shift": 9,
-    "date": "2026-12-07",
-    "real": false,
-    "site": "wires.null/copper-resistance",
-    "title": "Voltage Drop Across Red Corridors",
-    "note": "measuring how much current is lost when a room is too clean."
-  },
-  {
-    "site": "story_oc/search?q=smileywires",
-    "title": "searched story_oc for 'smileywires'",
-    "note": "",
-    "shift": 8,
     "date": "2026-12-07",
     "real": true
   }

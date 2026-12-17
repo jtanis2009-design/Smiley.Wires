@@ -12,11 +12,11 @@
   body { max-width: 1040px; margin: 0 auto; display: flex; flex-direction: column; gap: 2rem; overflow-x: hidden; }
   .header-panel { border: 3px solid #111; background: #fff; padding: 1.5rem; box-shadow: 6px 6px 0 #e00; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
   .study-card { border: 2px solid #111; background: #fff; padding: 1.5rem; box-shadow: 6px 6px 0 #111; position: relative; display: flex; flex-direction: column; gap: 1rem; }
-  .art-frame { width: 100%; min-height: 320px; border: 2px solid #111; background: #faf8f5; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .art-frame { width: 100%; min-height: 360px; border: 2px solid #111; background: #faf8f5; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .caption { font-size: 0.85rem; line-height: 1.5; border-left: 3px solid #e00; padding-left: 0.75rem; margin: 0; }
 </style>
 </head>
-<body class='paper scanlines' data-scatter='15'>
+<body class='paper scanlines' data-scatter='18'>
 
   <div class='header-panel'>
     <div>
@@ -28,40 +28,55 @@
 
   <div class='study-card'>
     <div style='display: flex; justify-content: space-between; align-items: center;'>
-      <h3 style='margin: 0; color: #111;'>STUDY 01 : Fractured Ribcage & Barbed Wire Wire-Spool</h3>
-      <span class='red' style='font-weight: bold; font-size: 0.8rem;'>INCL. CROSS-HATCHING</span>
+      <h3 style='margin: 0; color: #111;'>STUDY 01 : Fractured Ribcage & Barbed Copper Trunks</h3>
+      <span class='red' style='font-weight: bold; font-size: 0.8rem;'>HEAVY CROSS-HATCHING & INK SPLATTERS</span>
     </div>
     <div class='art-frame'>
-      <svg viewBox='0 0 800 340' style='width:100%; height:100%;'>
-        <path d='M 0,0 L 800,340 M 0,40 L 760,340 M 0,80 L 720,340 M 0,120 L 680,340' stroke='#eae5dc' stroke-width='1.5' />
-        <path d='M 400,40 L 400,280' stroke='#111' stroke-width='8' stroke-linecap='round' />
-        <path d='M 396,40 L 396,280' stroke='#e00' stroke-width='3' stroke-linecap='round' />
-        <g fill='none' stroke='#111' stroke-width='4' stroke-linecap='round'>
-          <path d='M 400,60 C 310,40 230,80 200,120 C 180,150 240,160 380,100' />
-          <path d='M 400,100 C 290,80 200,120 180,160 C 160,190 220,200 380,140' />
-          <path d='M 400,140 C 280,120 190,160 170,200 C 150,230 220,240 380,180' />
-          <path d='M 400,180 C 290,170 210,210 190,245 C 180,265 240,270 380,220' />
-          <path d='M 400,60 C 490,40 570,80 600,120 C 620,150 560,160 420,100' />
-          <path d='M 400,100 C 510,80 600,120 620,160 C 640,190 580,200 420,140' />
-          <path d='M 400,140 C 520,120 610,160 630,200 C 650,230 580,240 420,180' />
-          <path d='M 400,180 C 510,170 590,210 610,245 C 620,265 560,270 420,220' />
+      <svg viewBox='0 0 800 360' style='width:100%; height:100%;'>
+        <defs>
+          <pattern id='boneHatch' width='6' height='6' patternTransform='rotate(45 0 0)' patternUnits='userSpaceOnUse'>
+            <line x1='0' y1='0' x2='0' y2='6' stroke='#111' stroke-width='1' opacity='0.4' />
+          </pattern>
+        </defs>
+        <rect width='800' height='360' fill='#f4efe2' />
+        <path d='M 0,0 L 800,360 M 0,60 L 740,360 M 0,120 L 680,360 M 0,180 L 620,360 M 0,240 L 560,360' stroke='#e5ded2' stroke-width='1.5' />
+        
+        <!-- Background Ink Splatters -->
+        <path d='M 120,80 Q 140,50 180,90 T 150,140 Z' fill='#111' opacity='0.15' />
+        <path d='M 650,260 Q 720,240 680,310 T 600,290 Z' fill='#e00' opacity='0.2' />
+
+        <!-- Spine & Ribs with Cross-Hatching -->
+        <path d='M 400,30 L 400,330' stroke='#111' stroke-width='10' stroke-linecap='round' />
+        <path d='M 395,30 L 395,330' stroke='#e00' stroke-width='3' stroke-linecap='round' />
+
+        <g fill='url(#boneHatch)' stroke='#111' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'>
+          <path d='M 400,60 C 290,40 200,90 170,140 C 150,170 210,180 380,110 Z' />
+          <path d='M 400,100 C 270,80 180,130 160,170 C 140,200 200,220 380,150 Z' />
+          <path d='M 400,140 C 260,120 170,170 150,210 C 130,240 190,260 380,190 Z' />
+          <path d='M 400,180 C 270,170 190,220 170,255 C 160,275 220,290 380,230 Z' />
+          <path d='M 400,60 C 510,40 600,90 630,140 C 650,170 590,180 420,110 Z' />
+          <path d='M 400,100 C 530,80 620,130 640,170 C 660,200 600,220 420,150 Z' />
+          <path d='M 400,140 C 540,120 630,170 650,210 C 670,240 610,260 420,190 Z' />
+          <path d='M 400,180 C 530,170 610,220 630,255 C 640,275 580,290 420,230 Z' />
         </g>
-        <g stroke='#111' stroke-width='1.5'>
-          <path d='M 220,110 L 235,135 M 228,108 L 243,133 M 235,106 L 250,131' />
-          <path d='M 560,110 L 545,135 M 568,108 L 553,133 M 575,106 L 560,131' />
-          <path d='M 210,125 L 200,135 L 215,140 L 205,150' stroke='#e00' stroke-width='3' />
+
+        <!-- Bone Fracture Cracks and Shading -->
+        <g stroke='#e00' stroke-width='2.5'>
+          <path d='M 220,110 L 205,130 L 225,135 M 212,105 L 227,125' />
+          <path d='M 580,110 L 595,130 L 575,135 M 588,105 L 573,125' />
+          <path d='M 190,175 L 175,195 L 195,200' />
+          <path d='M 610,175 L 625,195 L 605,200' />
         </g>
-        <path d='M 140,220 C 250,300 550,300 660,220 C 720,170 650,70 500,50 C 300,30 150,120 220,240 C 280,330 520,330 600,260' fill='none' stroke='#e00' stroke-width='3' />
-        <g stroke='#111' stroke-width='2' fill='#e00'>
-          <polygon points='240,260 250,250 255,270' />
-          <polygon points='400,290 410,280 415,300' />
-          <polygon points='560,270 570,260 575,280' />
-          <polygon points='620,180 630,170 635,190' />
-        </g>
-        <ellipse cx='400' cy='305' rx='260' ry='22' fill='#111' opacity='0.2' />
+
+        <!-- Tangled Barbed Copper Trunks -->
+        <path d='M 80,280 C 200,360 600,360 720,280 C 780,220 700,60 520,50 C 300,30 120,120 180,240 C 240,330 560,330 640,250' fill='none' stroke='#e00' stroke-width='4' />
+        <path d='M 100,265 C 220,345 580,345 700,265' fill='none' stroke='#111' stroke-width='2' stroke-dasharray='6 4' />
+
+        <!-- Ground Shadow Pool -->
+        <ellipse cx='400' cy='330' rx='280' ry='18' fill='#111' opacity='0.35' />
       </svg>
     </div>
-    <p class='caption'><strong>Notes on Study 01:</strong> Drawn freehand to replace early minimalist placeholder geometries. The ribcage represents subject structural integrity under sustained packet loads. Wrapped in red barbed copper coils with shadow hatching along bone fractures.</p>
+    <p class='caption'><strong>Notes on Study 01:</strong> Overhauled with heavy ink cross-hatching, fractured bone cage plates, and jagged barbed copper trunks wrapping the perimeter to eliminate sterile vector curves.</p>
   </div>
 
   <div class='study-card'>
@@ -70,26 +85,44 @@
       <span class='red' style='font-weight: bold; font-size: 0.8rem;'>SUBJECT 0050 PORTRAIT</span>
     </div>
     <div class='art-frame' style='background: #0a0a0a;'>
-      <svg viewBox='0 0 800 340' style='width:100%; height:100%;'>
-        <ellipse cx='400' cy='290' rx='320' ry='35' fill='#e00' opacity='0.25' />
-        <path d='M 260,320 Q 220,120 400,60 Q 580,120 540,320 Z' fill='#161616' stroke='#e00' stroke-width='4' />
-        <path d='M 280,180 L 220,210 L 270,230 M 520,180 L 580,210 L 530,230' stroke='#fff' stroke-width='3' fill='none' />
-        <circle cx='400' cy='150' r='55' fill='#fff' stroke='#e00' stroke-width='5' />
-        <circle cx='400' cy='150' r='28' fill='#e00' />
-        <circle cx='400' cy='150' r='10' fill='#111' />
-        <circle cx='400' cy='150' r='42' fill='none' stroke='#111' stroke-width='2' stroke-dasharray='6 4' />
-        <path d='M 310,240 Q 400,310 490,240 Z' fill='#000' stroke='#fff' stroke-width='3' />
-        <path d='M 325,245 L 340,270 L 355,248 L 370,275 L 385,249 L 400,280 L 415,249 L 430,275 L 445,248 L 460,270 L 475,245' stroke='#fff' stroke-width='2.5' fill='none' />
-        <g stroke='#e00' stroke-width='1.5' opacity='0.7'>
-          <line x1='270' y1='100' x2='320' y2='140' />
-          <line x1='260' y1='120' x2='310' y2='160' />
-          <line x1='530' y1='100' x2='480' y2='140' />
-          <line x1='540' y1='120' x2='490' y2='160' />
+      <svg viewBox='0 0 800 360' style='width:100%; height:100%;'>
+        <defs>
+          <pattern id='voidHatch' width='8' height='8' patternTransform='rotate(30 0 0)' patternUnits='userSpaceOnUse'>
+            <line x1='0' y1='0' x2='0' y2='8' stroke='#e00' stroke-width='0.8' opacity='0.3' />
+          </pattern>
+        </defs>
+        <rect width='800' height='360' fill='#0a0a0a' />
+        <rect x='0' y='0' width='800' height='360' fill='url(#voidHatch)' />
+        <ellipse cx='400' cy='310' rx='340' ry='30' fill='#e00' opacity='0.3' />
+        
+        <path d='M 240,340 Q 200,100 400,40 Q 600,100 560,340 Z' fill='#161616' stroke='#e00' stroke-width='4' />
+        
+        <!-- Jagged Static Claws & Wires -->
+        <path d='M 260,180 L 180,210 L 240,240 M 540,180 L 620,210 L 560,240' stroke='#fff' stroke-width='3' fill='none' />
+        <path d='M 190,210 L 140,230 M 610,210 L 660,230' stroke='#e00' stroke-width='2' />
+
+        <!-- Central Eye Node -->
+        <circle cx='400' cy='150' r='60' fill='#fff' stroke='#e00' stroke-width='6' />
+        <circle cx='400' cy='150' r='30' fill='#e00' />
+        <circle cx='400' cy='150' r='12' fill='#111' />
+        <circle cx='400' cy='150' r='46' fill='none' stroke='#111' stroke-width='2.5' stroke-dasharray='8 4' />
+
+        <!-- Jaws & Teeth -->
+        <path d='M 300,250 Q 400,330 500,250 Z' fill='#000' stroke='#fff' stroke-width='3' />
+        <path d='M 315,255 L 330,285 L 345,258 L 360,290 L 375,259 L 400,295 L 425,259 L 440,290 L 455,258 L 470,285 L 485,255' stroke='#fff' stroke-width='2.5' fill='none' />
+
+        <!-- Red Warning Telemetry Lines -->
+        <g stroke='#e00' stroke-width='2' opacity='0.8'>
+          <line x1='250' y1='90' x2='320' y2='130' />
+          <line x1='240' y1='110' x2='310' y2='150' />
+          <line x1='550' y1='90' x2='480' y2='130' />
+          <line x1='560' y1='110' x2='490' y2='150' />
         </g>
-        <text x='400' y='320' text-anchor='middle' fill='#e00' font-family='Courier New' font-size='14' font-weight='bold'>CONTAINMENT LEVEL: UNKNOWN · CHAOS 5/5</text>
+
+        <text x='400' y='335' text-anchor='middle' fill='#e00' font-family='Courier New' font-size='14' font-weight='bold'>CONTAINMENT LEVEL: UNKNOWN · CHAOS 5/5</text>
       </svg>
     </div>
-    <p class='caption'><strong>Notes on Study 02:</strong> Freehand portrait study of Glitch (0050) during a high-provocation growth phase. Features a widening central eye with concentric dashed rings, layered jaw teeth, and dark red shadow pools on a void canvas.</p>
+    <p class='caption'><strong>Notes on Study 02:</strong> Freehand portrait study of Glitch (0050) with void cross-hatching, jagged static claws, and dense ink shadow pools.</p>
   </div>
 
   <script src='../kit/parts.js'></script>

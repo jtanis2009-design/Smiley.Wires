@@ -1,15 +1,15 @@
 {
-  "shift": 52,
-  "power": 76,
+  "shift": 53,
+  "power": 88,
   "integrity": 77,
-  "mood": "ambitious",
-  "obsession": "heavy iron vault doors and coiled copper trunks",
+  "mood": "focused",
+  "obsession": "visceral ink cross-hatching and fractured bone cages",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-17T11:02:19+00:00",
+  "last_shift": "2026-12-17T17:56:49+00:00",
   "pending": {
-    "read": "site/rooms/art-study-gallery.html",
+    "read": null,
     "lookups": [],
     "searches": [],
     "web_searches": []
@@ -20,7 +20,7 @@
     "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 56,
+    "craft_pride": 43,
     "crowding": 53
   },
   "msg_hash": "60689478c307",
@@ -43,7 +43,7 @@
       },
       {
         "text": "Rebuild art-study-gallery.html with visceral ink cross-hatching and textured wire sternum framing.",
-        "done": false
+        "done": true
       },
       {
         "text": "Construct site/rooms/subterranean-junction.html as a deep-facility physical wire distribution hub.",

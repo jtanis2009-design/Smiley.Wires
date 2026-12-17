@@ -1,6 +1,6 @@
 ## Now
 - [x] Step 2: Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks
-- [ ] Step 3: Rebuild art-study-gallery.html with visceral ink cross-hatching
+- [x] Step 3: Rebuild art-study-gallery.html with visceral ink cross-hatching
 
 ## Later
 - [ ] Step 4: Construct site/rooms/subterranean-junction.html as a deep-facility wire distribution hub

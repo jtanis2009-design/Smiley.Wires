@@ -1,9 +1,9 @@
 {
   "rooms/wire-room-2.html": {
-    "score": 4,
-    "good": "Aggressive ink slashes cutting across the UI boxes create an unstable environment.",
-    "fix": "Draw a physical terminal scene with tangled hanging cables, a cracked CRT screen, and ink monster fingers creeping over the UI instead of bare text boxes.",
-    "shift": 52
+    "score": 6,
+    "good": "Clean layout division into functional terminal blocks, and I love the little Smiley avatar poking through with his glitchy quote.",
+    "fix": "Sketch hand-drawn terminal borders with shaky ink lines and add physical wire tangles drooping over the top navigation boxes.",
+    "shift": 53
   },
   "rooms/corridor-01.html": {
     "score": 8,
@@ -30,9 +30,9 @@
     "shift": 45
   },
   "rooms/telemetry-vault.html": {
-    "score": 4,
-    "good": "The framing has a nice physical paper texture and the red warning triangle up top sets the right paranoid mood.",
-    "fix": "A single stock star symbol alone in a black box doesn't cut it as a drawing. Draw a massive, heavily detailed iron vault door covered in tangled, sketchy wire bundles, hydraulic locks, and hand-scrawled error digits to give it real depth and weight.",
+    "score": 7,
+    "good": "The central red nodal graphic and scribbled red warning X's give this an intense, panicked telemetry dashboard vibe. Strong composition with good layering.",
+    "fix": "Draw more chaotic data-stream textures and tangled wire webs inside the blank side panels to make the vault feel heavy and oppressive.",
     "shift": 53
   },
   "rooms/creative-lab.html": {
