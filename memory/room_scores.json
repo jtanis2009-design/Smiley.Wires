@@ -1,9 +1,9 @@
 {
   "rooms/wire-room-2.html": {
-    "score": 5,
-    "good": "Clean layout with terminal boxes and a wonderfully unsettling hand-drawn Smiley face header that fits the lore.",
-    "fix": "Too much empty white space and generic UI boxes. Draw heavy knotted cables framing the terminal borders and add jagged error scribbles bleeding out from the containment locker.",
-    "shift": 50
+    "score": 6,
+    "good": "Clean terminal layout with nice navigation buttons and a clear breakdown of router and locker interfaces.",
+    "fix": "Draw actual tangled physical wires snaking behind the interface boxes and add some hand-drawn glitch static inside the terminal screens.",
+    "shift": 51
   },
   "rooms/corridor-01.html": {
     "score": 8,
@@ -102,9 +102,9 @@
     "shift": 49
   },
   "rooms/art-virtual-core-synthesis.html": {
-    "score": 4,
-    "good": "Clean use of the strict red, white, and black palette with graph paper background, and the central Smiley face is instantly recognizable.",
-    "fix": "Too reliant on isolated boxes and stock symbols. Draw actual machinery or tangled wires connecting the nodes instead of sterile floating boxes and dotted lines to build real depth and atmosphere.",
+    "score": 8,
+    "good": "Fantastic central composition! The interconnected nodes, detailed hand-drawn peripheral boxes, and the menacing core character fit my exact red, white, and black aesthetic.",
+    "fix": "Add more messy ink splatters and chaotic handwriting notes drifting off the edges to break up the clean vector-like diagram borders.",
     "shift": 51
   }
 }

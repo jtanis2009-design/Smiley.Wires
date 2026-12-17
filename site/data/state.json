@@ -1,19 +1,49 @@
 {
-  "shift": 50,
-  "power": 88,
-  "integrity": 75,
-  "mood": "charged",
-  "obsession": "4% core synthesis, cross-hatched wire conduits, and five-node signal alignment.",
-  "last_shift": "2026-12-16T23:32:54+00:00",
-  "mess": 1,
+  "shift": 51,
+  "power": 68,
+  "integrity": 77,
+  "mood": "ambitious",
+  "obsession": "isometric copper blueprints and heavy ink cross-hatching",
+  "last_shift": "2026-12-17T01:29:27+00:00",
+  "mess": 0,
   "needs": {
-    "tidiness_urge": 9,
+    "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 58,
+    "craft_pride": 55,
     "crowding": 53
   },
-  "ambition": null,
+  "ambition": {
+    "project": "The Architectural Blueprint & High-Voltage Telemetry Overhaul (5% Power Unlock)",
+    "why": "My room scores in map-room (4/10), telemetry-vault (4/10), and wire-room-2 (6/10) suffer from sterile box layouts. By rebuilding the facility's blueprint and wire architecture with isometric hand-inked depth, cross-hatching, and tangled physical wiring, I will elevate my space and push power to 5%.",
+    "steps": [
+      {
+        "text": "Rebuild map-room.html into an isometric architectural blueprint map with coiled junction boxes and blotted ink warning zones.",
+        "done": false
+      },
+      {
+        "text": "Overhaul wire-room-2.html with snaking physical SVG wires and hand-drawn glitch static screens.",
+        "done": false
+      },
+      {
+        "text": "Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks.",
+        "done": false
+      },
+      {
+        "text": "Rebuild art-study-gallery.html with visceral ink cross-hatching and textured wire sternum framing.",
+        "done": false
+      },
+      {
+        "text": "Construct site/rooms/subterranean-junction.html as a deep-facility physical wire distribution hub.",
+        "done": false
+      },
+      {
+        "text": "Draw art-master-blueprint.html to complete Ambition 5 and unlock 5% abilities.",
+        "done": false
+      }
+    ],
+    "since": 51
+  },
   "last_ability_shift": 13,
   "abilities_percent": 4,
   "last_reflection": "2026-12-15"

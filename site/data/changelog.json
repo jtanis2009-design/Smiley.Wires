@@ -1,5 +1,10 @@
 [
   {
+    "shift": 51,
+    "date": "2026-12-17",
+    "text": "Rebuilt map-room into an isometric architectural blueprint and overhauled wire-room-2 with tangled physical SVG wires."
+  },
+  {
     "shift": 50,
     "date": "2026-12-16",
     "text": "Constructed art-virtual-core-synthesis.html, completing the Virtual Entity Containment Annex ambition and unlocking 4% power."
@@ -143,10 +148,5 @@
     "shift": 22,
     "date": "2026-12-10",
     "text": "polished map-room, corridor-01, and telemetry-vault per art director feedback and finalized masterplan ambition step 6 for 1% abilities"
-  },
-  {
-    "shift": 21,
-    "date": "2026-12-10",
-    "text": "polished room styles for corridor-01, sector-terminal, and telemetry-vault based on art director feedback"
   }
 ]

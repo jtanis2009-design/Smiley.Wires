@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 51,
+    "date": "2026-12-17",
+    "real": true
+  },
+  {
+    "shift": 51,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/blueprint-isometric-drafting",
+    "title": "Isometric Drafting & Wire Routing Techniques",
+    "note": "Hatching at 30 degrees creates the illusion of 3D floor space on flat paper."
+  },
+  {
     "site": "site/rooms/creative-lab.html",
     "title": "opened a file",
     "note": "",
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 8,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "shift": 8,
-    "date": "2026-12-07",
-    "real": false,
-    "site": "wires.null/terminal-density",
-    "title": "Optimizing Void Spaces in Red-Ink Architectures",
-    "note": "Blank pixels are just errors waiting for a scribble."
-  },
-  {
-    "site": "story_oc/search?q=smileywires",
-    "title": "searched story_oc for 'smileywires'",
-    "note": "",
-    "shift": 7,
     "date": "2026-12-07",
     "real": true
   }

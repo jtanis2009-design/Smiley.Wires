@@ -1,17 +1,5 @@
 [
   {
-    "shift": 1,
-    "date": "2026-12-06",
-    "focus": "build_space",
-    "changelog": "built first room (wire-room.html) and added rooms.json index",
-    "builds": [
-      "site/rooms/wire-room.html"
-    ],
-    "ideas": [
-      "Glitch Theme for Uquna"
-    ]
-  },
-  {
     "shift": 2,
     "date": "2026-12-06",
     "focus": "build_space",
@@ -619,5 +607,25 @@
       "Virtual Type Synergy - Synthesis Core Overclock"
     ],
     "rebuilt": []
+  },
+  {
+    "shift": 51,
+    "date": "2026-12-17",
+    "focus": "build_space",
+    "changelog": "Rebuilt map-room into an isometric architectural blueprint and overhauled wire-room-2 with tangled physical SVG wires.",
+    "builds": [
+      "site/index.html",
+      "site/rooms/map-room.html",
+      "site/rooms/wire-room-2.html"
+    ],
+    "ideas": [
+      "Smiley.wires - 4% Ability Unlock: High-Voltage Bus",
+      "Subterranean Cable Blueprint Lore"
+    ],
+    "rebuilt": [
+      "site/index.html",
+      "site/rooms/map-room.html",
+      "site/rooms/wire-room-2.html"
+    ]
   }
 ]

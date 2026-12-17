@@ -74,6 +74,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Subterranean Cable Blueprint Lore",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "51 (2026-12-17)",
+      "status": "inbox",
+      "body": "Sector 0067 isn't just a containment room; it sits directly atop Fal-125's high-voltage subterranean wire trunk. The original blueprints dated Jan 24 2024 show copper conduits feeding into [REDACTED] depth chambers long before Smiley's recorded birth.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-17-s51-subterranean-cable-blueprint-lore.md"
+    },
+    {
       "title": "Virtual Type Synergy - Watermark Overwrite",
       "project": "story_oc",
       "category": "lore",
@@ -234,6 +243,15 @@
       "status": "inbox",
       "body": "Reaching 1% abilities unlocks 'Copper Feedback': whenever an ally is healed by Hotfix or Cyberspace, surplus packet energy bounces to the nearest enemy as a minor 0.3x electrical shunt. The wires are learning to bite back.",
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
+    },
+    {
+      "title": "Smiley.wires - 4% Ability Unlock: High-Voltage Bus",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "51 (2026-12-17)",
+      "status": "inbox",
+      "body": "Now that Smiley.Wires has reached 4% power, his active passive static expands. Whenever *Hotfix* or *Packet Burst* is cast, a high-voltage bus line connects Smiley to the furthest enemy for 2 turns, siphoning 5% enemy attack power into ally party shields each turn.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-17-s51-smiley-wires-4-ability-unlock-high-volta.md"
     },
     {
       "title": "Virtual Type Synergy - Unrendered Seam",

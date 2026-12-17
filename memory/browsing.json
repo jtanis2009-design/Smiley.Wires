@@ -1366,5 +1366,21 @@
     "shift": 50,
     "date": "2026-12-16",
     "real": true
+  },
+  {
+    "shift": 51,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/blueprint-isometric-drafting",
+    "title": "Isometric Drafting & Wire Routing Techniques",
+    "note": "Hatching at 30 degrees creates the illusion of 3D floor space on flat paper."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 51,
+    "date": "2026-12-17",
+    "real": true
   }
 ]

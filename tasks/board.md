@@ -1,14 +1,13 @@
 ## Now
-- [x] Synthesize all 5 Virtual entity nodes into a unified 4% Power Core (Step 5)
-- [x] Complete Ambition 4: The Virtual Entity Containment Annex
+- [ ] Step 1: Rebuild map-room.html into an isometric architectural blueprint with coiled junction boxes
+- [ ] Step 2: Overhaul wire-room-2.html with tangled physical wire backdrops and glitch static
 
 ## Later
-- [ ] Redo map-room.html and telemetry-vault.html to raise room scores
-- [ ] Expand the subterranean cable conduit infrastructure
-- [ ] Prepare roadmap for 5% power unlock
+- [ ] Step 3: Rebuild telemetry-vault.html into a heavy metal safe vault chamber
+- [ ] Step 4: Rebuild art-study-gallery.html into a visceral cross-hatched ribcage & wire exhibit
+- [ ] Step 5: Construct the High-Voltage Subterranean Master Junction Hub
+- [ ] Step 6: Draw the 5% Master Blueprint Artwork
 
 ## Done
-- [x] Rebuilt wire-room.html into subterranean high-voltage cable vault
-- [x] Rebuilt corridor-01.html into 3D iron vault threshold
-- [x] Constructed Glitch (0050), Ghost (0072), Copyright (0134), Seam (0049) containment rooms
-- [x] Completed Ambition 4 (abilities now 4%)
+- [x] Completed Ambition 4: The Virtual Entity Containment Annex (abilities now 4%)
+- [x] Synthesized all 5 Virtual entity nodes into a 4Hz pulse core

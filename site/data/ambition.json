@@ -1,6 +1,36 @@
 {
   "abilities_percent": 4,
-  "active": null,
+  "active": {
+    "project": "The Architectural Blueprint & High-Voltage Telemetry Overhaul (5% Power Unlock)",
+    "why": "My room scores in map-room (4/10), telemetry-vault (4/10), and wire-room-2 (6/10) suffer from sterile box layouts. By rebuilding the facility's blueprint and wire architecture with isometric hand-inked depth, cross-hatching, and tangled physical wiring, I will elevate my space and push power to 5%.",
+    "steps": [
+      {
+        "text": "Rebuild map-room.html into an isometric architectural blueprint map with coiled junction boxes and blotted ink warning zones.",
+        "done": false
+      },
+      {
+        "text": "Overhaul wire-room-2.html with snaking physical SVG wires and hand-drawn glitch static screens.",
+        "done": false
+      },
+      {
+        "text": "Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks.",
+        "done": false
+      },
+      {
+        "text": "Rebuild art-study-gallery.html with visceral ink cross-hatching and textured wire sternum framing.",
+        "done": false
+      },
+      {
+        "text": "Construct site/rooms/subterranean-junction.html as a deep-facility physical wire distribution hub.",
+        "done": false
+      },
+      {
+        "text": "Draw art-master-blueprint.html to complete Ambition 5 and unlock 5% abilities.",
+        "done": false
+      }
+    ],
+    "since": 51
+  },
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -65,10 +95,10 @@
   ],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 5,
-      "good": "Clean layout with terminal boxes and a wonderfully unsettling hand-drawn Smiley face header that fits the lore.",
-      "fix": "Too much empty white space and generic UI boxes. Draw heavy knotted cables framing the terminal borders and add jagged error scribbles bleeding out from the containment locker.",
-      "shift": 50
+      "score": 6,
+      "good": "Clean terminal layout with nice navigation buttons and a clear breakdown of router and locker interfaces.",
+      "fix": "Draw actual tangled physical wires snaking behind the interface boxes and add some hand-drawn glitch static inside the terminal screens.",
+      "shift": 51
     },
     "rooms/corridor-01.html": {
       "score": 8,
@@ -167,9 +197,9 @@
       "shift": 49
     },
     "rooms/art-virtual-core-synthesis.html": {
-      "score": 4,
-      "good": "Clean use of the strict red, white, and black palette with graph paper background, and the central Smiley face is instantly recognizable.",
-      "fix": "Too reliant on isolated boxes and stock symbols. Draw actual machinery or tangled wires connecting the nodes instead of sterile floating boxes and dotted lines to build real depth and atmosphere.",
+      "score": 8,
+      "good": "Fantastic central composition! The interconnected nodes, detailed hand-drawn peripheral boxes, and the menacing core character fit my exact red, white, and black aesthetic.",
+      "fix": "Add more messy ink splatters and chaotic handwriting notes drifting off the edges to break up the clean vector-like diagram borders.",
       "shift": 51
     }
   }
