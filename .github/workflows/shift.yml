@@ -13,6 +13,8 @@ on:
           - normal      # whatever the schedule says is next
           - big_art     # a big artwork (look-and-fix, hung in /gallery.html)
           - big_room    # a big room
+          - clean_up    # a tidy-up shift: fix, merge or delete messy rooms
+          - experimental  # a free experiment: try something weird and new
 
 permissions:
   contents: write
@@ -61,6 +63,7 @@ jobs:
           SMILEY_SYNC_TOKEN: ${{ secrets.SMILEY_SYNC_TOKEN }}
           SMILEY_FORCE_BIG: ${{ (inputs.shift_type == 'big_art' || inputs.shift_type == 'big_room') && '1' || '' }}
           SMILEY_BIG_KIND: ${{ inputs.shift_type == 'big_art' && 'art' || (inputs.shift_type == 'big_room' && 'room' || '') }}
+          SMILEY_SHIFT_MODE: ${{ (inputs.shift_type == 'clean_up' || inputs.shift_type == 'experimental') && inputs.shift_type || '' }}
         run: python brain/shift.py
       - name: Save what he did (safe against duplicate shifts and concurrent pushes)
         shell: bash

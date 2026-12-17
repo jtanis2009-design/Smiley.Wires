@@ -493,6 +493,28 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
 }"""
 
 
+def shift_mode_prompt() -> str:
+    """Extra instructions for manually dispatched 'clean_up' / 'experimental' shifts."""
+    mode = (os.environ.get("SMILEY_SHIFT_MODE") or "").strip().lower()
+    if mode == "clean_up":
+        return (
+            "## !!! CLEAN-UP SHIFT !!!\n"
+            "This shift is for tidying, not for starting something big. Look at your rooms table, the art director's "
+            "review and the mess report: fix broken pages and dead links, merge rooms that overlap, delete what is "
+            "unused or weak (deleting is free), tidy your task board, notebook and roadmap. Prefer small fixes over "
+            "new builds. You are a clean freak: enjoy it."
+        )
+    if mode == "experimental":
+        return (
+            "## !!! EXPERIMENTAL SHIFT !!!\n"
+            "This shift is a free experiment. Try something you have never tried: a strange interaction, an odd "
+            "format, a tiny game, a new art technique, a weird little machine. It is allowed to be rough, "
+            "unfinished or to fail. Keep it self-contained, put it somewhere sensible in site/, and write down in "
+            "your notebook what you tried and what you learned."
+        )
+    return ""
+
+
 def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
     journals = list_files("memory/journal", {".md"})
     last_journal = read(journals[-1], limit=3000) if journals else "(no journal yet. this is your first shift.)"
@@ -599,6 +621,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         "## Your last journal entry\n" + last_journal,
         X.reflection_prompt(history) if state.get("_reflect") else "",
         X.big_build_prompt(state) if state.get("_big") else "",
+        shift_mode_prompt(),
         "## Your ambition\n" + X.ambition_text(state),
         ("## ART DIRECTOR'S REVIEW of the rooms you just looked at\n" + state["_review"]) if state.get("_review") else "",
         "## All room scores so far\n" + X.scores_text(),
