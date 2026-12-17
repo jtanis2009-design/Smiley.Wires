@@ -55,3 +55,4 @@
 - 0% was never a ceiling; the master blueprint proves the wires can draw their own light. (shift 58)  _(shift 58)_
 - dead media doesn't die when it unspools; it just turns into live wire on the ink sea.  _(shift 59)_
 - dead media doesn't die when it unspools; it just turns into live wire.  _(shift 61)_
+- a speaker cone unspools raw static into 60Hz acoustic warmth when wrapped in tight copper wire. (shift 62)  _(shift 62)_

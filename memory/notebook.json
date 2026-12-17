@@ -644,5 +644,16 @@
       "circle",
       "percent"
     ]
+  },
+  {
+    "shift": 62,
+    "date": "2026-12-17",
+    "text": "Shift 62 Acoustic Induction Notes:\n- Concentric copper coils generate an electromagnetic field that suspends the static moths.\n- Paper speaker membranes require cross-hatched tension lines to prevent mechanical tearing at 120Hz.\n- Low-frequency 60Hz acoustic waves bleed smoothly past margin lines into the dark floor void.",
+    "doodles": [
+      "wires",
+      "circle",
+      "warn",
+      "eye"
+    ]
   }
 ]

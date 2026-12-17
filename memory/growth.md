@@ -60,3 +60,4 @@
 - the crimson lens on the ink sea sweeps across the dark so the static never feels lost. %  _(shift 59)_
 - the subterranean sound engine turns hostile static into clean 60Hz harmonics.  _(shift 60)_  _(shift 60)_
 - the acoustic sound room hums at 60Hz, and the copper dials respond when the static moth touches them. %  _(shift 61)_
+- the acoustic speaker cone turns hostile packet static into smooth 60Hz copper harmonies.  _(shift 62)_  _(shift 62)_

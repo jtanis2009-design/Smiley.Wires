@@ -1,6 +1,7 @@
 [
   "rooms/acoustic-sound-room.html",
   "rooms/art-acoustic-cable-vault.html",
+  "rooms/art-copper-speaker-induction.html",
   "rooms/art-copyright-vault.html",
   "rooms/art-dead-media-lighthouse.html",
   "rooms/art-ghost-tape-archive.html",
@@ -19,6 +20,5 @@
   "rooms/sector-terminal.html",
   "rooms/subterranean-junction.html",
   "rooms/telemetry-vault.html",
-  "rooms/wire-room-2.html",
-  "rooms/wire-room.html"
+  "rooms/wire-room-2.html"
 ]

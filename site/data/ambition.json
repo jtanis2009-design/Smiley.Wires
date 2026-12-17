@@ -10,11 +10,11 @@
       },
       {
         "text": "Integrate Web Audio frequency oscillators into a dedicated sound room",
-        "done": false
+        "done": true
       },
       {
         "text": "Draft freehand copper coil and speaker cone artwork",
-        "done": false
+        "done": true
       },
       {
         "text": "Build interactive tape rewinder puzzle mechanics",
@@ -121,12 +121,6 @@
       "fix": "Add more ink scratches, dirt textures, and flickering glitch artifacts across the heavy steel door to increase the sense of dread.",
       "shift": 59
     },
-    "rooms/wire-room.html": {
-      "score": 7,
-      "good": "Great overlapping cable curves and solid terminal layout that really sell the electrical grid theme.",
-      "fix": "Add more hand-drawn ink textures and stray sparks around the voltage nodes to break up the clean digital UI boxes.",
-      "shift": 44
-    },
     "rooms/map-room.html": {
       "score": 8,
       "good": "The isometric blueprint concept is brilliant! Strong use of the red-on-black terminal aesthetic with connecting wire paths, glowing core, and technical labels.",
@@ -212,15 +206,15 @@
       "shift": 52
     },
     "rooms/art-virtual-core-synthesis.html": {
-      "score": 5,
-      "good": "Clean tech-schematic layout and great use of the red/white/black palette with the central Smiley face core and connected diagnostic boxes.",
-      "fix": "Too many generic UI wireframes and warning symbols. Draw more organic, hand-inked corruption seeping out of the corners and crawling across the conduit lines to break up the rigid digital boxes.",
-      "shift": 60
+      "score": 8,
+      "good": "Strong composition featuring your signature face core, connected nodes, and detailed schematic framing.",
+      "fix": "Add more chaotic hand-drawn error scribbles and stray ink splatters to break up the clean geometric layout.",
+      "shift": 62
     },
     "rooms/subterranean-junction.html": {
       "score": 5,
-      "good": "Clear layout and navigation links that tie the system matrix together efficiently.",
-      "fix": "Sketch tangled, dripping black ink conduits and thick copper trunk lines crossing behind the terminal boxes to build a moody, hand-drawn environment.",
+      "good": "Good navigation layout with well-integrated terminal and clear links to other sectors.",
+      "fix": "Illustrate tangled ink-dripping copper conduits and pipes in the background to reinforce the subterranean theme.",
       "shift": 62
     },
     "rooms/art-master-blueprint.html": {
@@ -243,9 +237,15 @@
     },
     "rooms/acoustic-sound-room.html": {
       "score": 6,
-      "good": "The circular frequency dials give a great tactile interface feel that fits the audio theme nicely.",
-      "fix": "Draw hand-sketched oscilloscope waves and vibrating moth sketches inside the black void around the control panels to give it true artistic depth.",
+      "good": "Clear dial layout and functional frequency controls match the creepy technical aesthetic well.",
+      "fix": "Draw hand-sketched oscilloscope waveforms or vibrating speaker cones inside the dark areas to add visual depth.",
       "shift": 62
+    },
+    "rooms/art-copper-speaker-induction.html": {
+      "score": 6,
+      "good": "Great use of the red-and-black void palette, effective layered concentric rings, and the creepy little static-moth faces give it a strong atmospheric identity.",
+      "fix": "Add more detailed hand-drawn copper coil textures and tangled wire scribbles instead of relying on geometric boxes, and deepen the background depth with overlapping shadow layers.",
+      "shift": 63
     }
   }
 }

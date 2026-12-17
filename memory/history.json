@@ -1,15 +1,5 @@
 [
   {
-    "shift": 12,
-    "date": "2026-12-07",
-    "focus": "build_space",
-    "changelog": "constructed sector-terminal.html and linked map-room into the copper navigation network",
-    "builds": [
-      "site/rooms/sector-terminal.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 13,
     "date": "2026-12-07",
     "focus": "build_space",
@@ -662,5 +652,18 @@
     "rebuilt": [
       "site/rooms/subterranean-junction.html"
     ]
+  },
+  {
+    "shift": 62,
+    "date": "2026-12-17",
+    "focus": "creative_lab",
+    "changelog": "Drafted Big Art illustration site/rooms/art-copper-speaker-induction.html for Ambition 6 Step 2 and deleted unused wire-room.html.",
+    "builds": [
+      "site/rooms/art-copper-speaker-induction.html"
+    ],
+    "ideas": [
+      "Smiley.wires - Acoustic Induction Surge"
+    ],
+    "rebuilt": []
   }
 ]

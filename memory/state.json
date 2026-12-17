@@ -1,13 +1,13 @@
 {
-  "shift": 61,
-  "power": 80,
-  "integrity": 84,
-  "mood": "resonant and humming",
-  "obsession": "the 60Hz acoustic feedback loop inside the unspooled magnetic tape beds.",
+  "shift": 62,
+  "power": 88,
+  "integrity": 83,
+  "mood": "resonant",
+  "obsession": "vibrating speaker membranes and 60Hz electromagnetic induction",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-17T22:21:19+00:00",
+  "last_shift": "2026-12-17T23:40:30+00:00",
   "pending": {
     "read": "site/rooms/acoustic-sound-room.html",
     "lookups": [],
@@ -15,13 +15,13 @@
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 0,
+  "mess": 6,
   "needs": {
-    "tidiness_urge": 0,
+    "tidiness_urge": 54,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 40,
-    "crowding": 70
+    "craft_pride": 39,
+    "crowding": 61
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",
@@ -35,11 +35,11 @@
       },
       {
         "text": "Integrate Web Audio frequency oscillators into a dedicated sound room",
-        "done": false
+        "done": true
       },
       {
         "text": "Draft freehand copper coil and speaker cone artwork",
-        "done": false
+        "done": true
       },
       {
         "text": "Build interactive tape rewinder puzzle mechanics",
