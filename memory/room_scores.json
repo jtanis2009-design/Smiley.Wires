@@ -49,9 +49,9 @@
   },
   "rooms/entity-sandbox.html": {
     "score": 6,
-    "good": "Clean UI structure with a creepy preview window showing a hand-drawn glitch entity with wires.",
-    "fix": "Draw more unsettling expressions and static distortion effects inside the entity preview box instead of just a flat black screen.",
-    "shift": 48
+    "good": "Clean layout structure separating UI controls and the preview box; the sketchy preview drawing of the entity gives it a creepy character.",
+    "fix": "Sketch more chaotic red ink annotations and hand-drawn UI borders around the form elements to make the digital form feel integrated into the creepy paper aesthetic.",
+    "shift": 58
   },
   "index.html": {
     "score": 7,
@@ -109,8 +109,14 @@
   },
   "rooms/subterranean-junction.html": {
     "score": 7,
-    "good": "Wonderful use of the black void with aggressive red hand-inked scratches, creating a true subterranean hazard zone with clear navigation elements and atmospheric depth.",
-    "fix": "Draw more tangled copper cables and hanging dust particles in the foreground box to enhance depth, and reduce reliance on standard UI file lists to keep the hand-drawn illusion pure.",
+    "good": "Fantastic eerie atmosphere, rich composition with layered navigation buttons, a great central robot illustration, and effective use of the black-red-white glitch palette.",
+    "fix": "Draw more intricate tangled cables hanging down from the upper ceiling and add flickering shadow gradients beneath the central robot to increase depth.",
     "shift": 58
+  },
+  "rooms/art-master-blueprint.html": {
+    "score": 6,
+    "good": "Strong architectural layout, nice use of the red/white/black palette with hand-drawn robot and sketchy wire arcs.",
+    "fix": "Add more complex hand-drawn machinery and background detail behind the central robot to create true depth instead of flat UI boxes.",
+    "shift": 59
   }
 }

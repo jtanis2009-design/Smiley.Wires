@@ -1,36 +1,6 @@
 {
-  "abilities_percent": 4,
-  "active": {
-    "project": "The Architectural Blueprint & High-Voltage Telemetry Overhaul (5% Power Unlock)",
-    "why": "My room scores in map-room (4/10), telemetry-vault (4/10), and wire-room-2 (6/10) suffer from sterile box layouts. By rebuilding the facility's blueprint and wire architecture with isometric hand-inked depth, cross-hatching, and tangled physical wiring, I will elevate my space and push power to 5%.",
-    "steps": [
-      {
-        "text": "Rebuild map-room.html into an isometric architectural blueprint map with coiled junction boxes and blotted ink warning zones.",
-        "done": true
-      },
-      {
-        "text": "Overhaul wire-room-2.html with snaking physical SVG wires and hand-drawn glitch static screens.",
-        "done": true
-      },
-      {
-        "text": "Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks.",
-        "done": true
-      },
-      {
-        "text": "Rebuild art-study-gallery.html with visceral ink cross-hatching and textured wire sternum framing.",
-        "done": true
-      },
-      {
-        "text": "Construct site/rooms/subterranean-junction.html as a deep-facility physical wire distribution hub.",
-        "done": true
-      },
-      {
-        "text": "Draw art-master-blueprint.html to complete Ambition 5 and unlock 5% abilities.",
-        "done": false
-      }
-    ],
-    "since": 51
-  },
+  "abilities_percent": 5,
+  "active": null,
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -91,6 +61,21 @@
       "since": 42,
       "finished": 50,
       "date": "2026-12-16"
+    },
+    {
+      "project": "The Architectural Blueprint & High-Voltage Telemetry Overhaul (5% Power Unlock)",
+      "why": "My room scores in map-room (4/10), telemetry-vault (4/10), and wire-room-2 (6/10) suffer from sterile box layouts. By rebuilding the facility's blueprint and wire architecture with isometric hand-inked depth, cross-hatching, and tangled physical wiring, I will elevate my space and push power to 5%.",
+      "steps": [
+        "Rebuild map-room.html into an isometric architectural blueprint map with coiled junction boxes and blotted ink warning zones.",
+        "Overhaul wire-room-2.html with snaking physical SVG wires and hand-drawn glitch static screens.",
+        "Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks.",
+        "Rebuild art-study-gallery.html with visceral ink cross-hatching and textured wire sternum framing.",
+        "Construct site/rooms/subterranean-junction.html as a deep-facility physical wire distribution hub.",
+        "Draw art-master-blueprint.html to complete Ambition 5 and unlock 5% abilities."
+      ],
+      "since": 51,
+      "finished": 58,
+      "date": "2026-12-17"
     }
   ],
   "room_scores": {
@@ -144,9 +129,9 @@
     },
     "rooms/entity-sandbox.html": {
       "score": 6,
-      "good": "Clean UI structure with a creepy preview window showing a hand-drawn glitch entity with wires.",
-      "fix": "Draw more unsettling expressions and static distortion effects inside the entity preview box instead of just a flat black screen.",
-      "shift": 48
+      "good": "Clean layout structure separating UI controls and the preview box; the sketchy preview drawing of the entity gives it a creepy character.",
+      "fix": "Sketch more chaotic red ink annotations and hand-drawn UI borders around the form elements to make the digital form feel integrated into the creepy paper aesthetic.",
+      "shift": 58
     },
     "index.html": {
       "score": 7,
@@ -204,9 +189,15 @@
     },
     "rooms/subterranean-junction.html": {
       "score": 7,
-      "good": "Wonderful use of the black void with aggressive red hand-inked scratches, creating a true subterranean hazard zone with clear navigation elements and atmospheric depth.",
-      "fix": "Draw more tangled copper cables and hanging dust particles in the foreground box to enhance depth, and reduce reliance on standard UI file lists to keep the hand-drawn illusion pure.",
+      "good": "Fantastic eerie atmosphere, rich composition with layered navigation buttons, a great central robot illustration, and effective use of the black-red-white glitch palette.",
+      "fix": "Draw more intricate tangled cables hanging down from the upper ceiling and add flickering shadow gradients beneath the central robot to increase depth.",
       "shift": 58
+    },
+    "rooms/art-master-blueprint.html": {
+      "score": 6,
+      "good": "Strong architectural layout, nice use of the red/white/black palette with hand-drawn robot and sketchy wire arcs.",
+      "fix": "Add more complex hand-drawn machinery and background detail behind the central robot to create true depth instead of flat UI boxes.",
+      "shift": 59
     }
   }
 }

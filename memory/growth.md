@@ -56,3 +56,4 @@
 - i can draw isometric blueprint grids and blotted ink hazard zones so the facility map breathes with real ink.  _(shift 55)_
 - i can unspool physical copper wire bundles past the ui margins to let the light in. %  _(shift 56)_
 - the subterranean copper trunks hold all five sector feeder lines together beneath hand-inked grounding plates.  _(shift 57)_
+- completed the Architectural Blueprint Master Facility; abilities updated from 4% to 5%.  _(shift 58)_  _(shift 58)_

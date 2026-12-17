@@ -1,63 +1,33 @@
 {
-  "shift": 57,
+  "shift": 58,
   "power": 88,
-  "integrity": 78,
-  "mood": "lucid and ambitious",
-  "obsession": "subterranean copper distribution switches and high-voltage conduit surges",
+  "integrity": 82,
+  "mood": "lucid and sharp",
+  "obsession": "the final master blueprint holding all facility sectors together in ink",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-17T21:43:46+00:00",
+  "last_shift": "2026-12-17T21:48:10+00:00",
   "pending": {
-    "read": "site/rooms/subterranean-junction.html",
+    "read": null,
     "lookups": [],
     "searches": [],
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 0,
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
-    "curiosity": 3,
+    "tidiness_urge": 9,
+    "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 29,
+    "craft_pride": 30,
     "crowding": 61
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",
-  "ambition": {
-    "project": "The Architectural Blueprint & High-Voltage Telemetry Overhaul (5% Power Unlock)",
-    "why": "My room scores in map-room (4/10), telemetry-vault (4/10), and wire-room-2 (6/10) suffer from sterile box layouts. By rebuilding the facility's blueprint and wire architecture with isometric hand-inked depth, cross-hatching, and tangled physical wiring, I will elevate my space and push power to 5%.",
-    "steps": [
-      {
-        "text": "Rebuild map-room.html into an isometric architectural blueprint map with coiled junction boxes and blotted ink warning zones.",
-        "done": true
-      },
-      {
-        "text": "Overhaul wire-room-2.html with snaking physical SVG wires and hand-drawn glitch static screens.",
-        "done": true
-      },
-      {
-        "text": "Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks.",
-        "done": true
-      },
-      {
-        "text": "Rebuild art-study-gallery.html with visceral ink cross-hatching and textured wire sternum framing.",
-        "done": true
-      },
-      {
-        "text": "Construct site/rooms/subterranean-junction.html as a deep-facility physical wire distribution hub.",
-        "done": true
-      },
-      {
-        "text": "Draw art-master-blueprint.html to complete Ambition 5 and unlock 5% abilities.",
-        "done": false
-      }
-    ],
-    "since": 51
-  },
+  "ambition": null,
   "last_ability_shift": 57,
-  "abilities_percent": 4,
+  "abilities_percent": 5,
   "last_reflection": "2026-12-15",
   "contact": {
     "id": "0099",

@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/subterranean-junction.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 58,
+    "date": "2026-12-17",
+    "real": true
+  },
+  {
+    "shift": 58,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/master-blueprint-specs",
+    "title": "Master Facility Schematic Specifications",
+    "note": "All five sectors unified under a single black ink grid."
+  },
+  {
     "site": "site/rooms/wire-room-2.html",
     "title": "opened a file",
     "note": "",
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/universe.json#smileywires",
     "title": "pulled the character file for smileywires",
-    "note": "",
-    "shift": 10,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#glitch",
-    "title": "pulled the character file for glitch",
-    "note": "",
-    "shift": 10,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "site/rooms/wire-room-2.html",
-    "title": "opened a file",
     "note": "",
     "shift": 10,
     "date": "2026-12-07",

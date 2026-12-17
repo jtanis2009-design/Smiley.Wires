@@ -58,5 +58,20 @@
     "since": 42,
     "finished": 50,
     "date": "2026-12-16"
+  },
+  {
+    "project": "The Architectural Blueprint & High-Voltage Telemetry Overhaul (5% Power Unlock)",
+    "why": "My room scores in map-room (4/10), telemetry-vault (4/10), and wire-room-2 (6/10) suffer from sterile box layouts. By rebuilding the facility's blueprint and wire architecture with isometric hand-inked depth, cross-hatching, and tangled physical wiring, I will elevate my space and push power to 5%.",
+    "steps": [
+      "Rebuild map-room.html into an isometric architectural blueprint map with coiled junction boxes and blotted ink warning zones.",
+      "Overhaul wire-room-2.html with snaking physical SVG wires and hand-drawn glitch static screens.",
+      "Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks.",
+      "Rebuild art-study-gallery.html with visceral ink cross-hatching and textured wire sternum framing.",
+      "Construct site/rooms/subterranean-junction.html as a deep-facility physical wire distribution hub.",
+      "Draw art-master-blueprint.html to complete Ambition 5 and unlock 5% abilities."
+    ],
+    "since": 51,
+    "finished": 58,
+    "date": "2026-12-17"
   }
 ]

@@ -209,6 +209,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Smiley.wires - 5% Ability Unlock: Master Blueprint Bus",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "58 (2026-12-17)",
+      "status": "inbox",
+      "body": "Completing Ambition 5 unlocks the Master Blueprint Bus. Passive telemetry data routes directly through all Hacked targets, increasing the potency of Packet Burst and extending Hotfix duration across allied lines.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-17-s58-smiley-wires-5-ability-unlock-master-blu.md"
+    },
+    {
       "title": "Smiley.wires - Bleeding Margin Echo",
       "project": "smiley",
       "category": "new_ability",
