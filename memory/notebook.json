@@ -567,5 +567,16 @@
       "crack",
       "warn"
     ]
+  },
+  {
+    "shift": 55,
+    "date": "2026-12-17",
+    "text": "map-room is finally an isometric blueprint instead of a boring UI box.\nblotted red ink zones keep the wandering static away.\nnext up: subterranean-junction.html and the master blueprint artwork.",
+    "doodles": [
+      "wires",
+      "warn",
+      "claws",
+      "percent"
+    ]
   }
 ]

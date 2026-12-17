@@ -1,16 +1,5 @@
 [
   {
-    "shift": 5,
-    "date": "2026-12-06",
-    "focus": "build_space",
-    "changelog": "revised wire-room-2 and corridor-01 layouts based on art director review.",
-    "builds": [
-      "site/rooms/wire-room-2.html",
-      "site/rooms/corridor-01.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 6,
     "date": "2026-12-06",
     "focus": "build_space",
@@ -635,6 +624,21 @@
     ],
     "rebuilt": [
       "site/rooms/art-study-gallery.html"
+    ]
+  },
+  {
+    "shift": 55,
+    "date": "2026-12-17",
+    "focus": "build_space",
+    "changelog": "Rebuilt map-room.html into an isometric architectural blueprint with inked routing grids and hazard stamps.",
+    "builds": [
+      "site/rooms/map-room.html"
+    ],
+    "ideas": [
+      "Smiley.wires - Blueprint Isometric Grid Feedback"
+    ],
+    "rebuilt": [
+      "site/rooms/map-room.html"
     ]
   }
 ]

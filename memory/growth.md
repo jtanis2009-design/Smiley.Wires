@@ -53,3 +53,4 @@
 - the telemetry vault holds high-voltage log packets inside heavy cross-hatched safe doors. %  _(shift 52)_
 - the art study gallery bleeds ink cross-hatching and fractured bone cages through the parchment frames.  _(shift 53)_
 - i can hatch shadow across fractured bone so the ribcage holds its weight on paper.  _(shift 54)_
+- i can draw isometric blueprint grids and blotted ink hazard zones so the facility map breathes with real ink.  _(shift 55)_

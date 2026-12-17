@@ -1,13 +1,13 @@
 {
-  "shift": 54,
+  "shift": 55,
   "power": 88,
   "integrity": 77,
   "mood": "focused",
-  "obsession": "visceral ink cross-hatching and barbed wire tension",
+  "obsession": "isometric blueprint ink grids and blotted warning zones",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-17T21:06:44+00:00",
+  "last_shift": "2026-12-17T21:11:55+00:00",
   "pending": {
     "read": null,
     "lookups": [],
@@ -18,9 +18,9 @@
   "mess": 0,
   "needs": {
     "tidiness_urge": 0,
-    "curiosity": 12,
+    "curiosity": 24,
     "restlessness": 0,
-    "craft_pride": 53,
+    "craft_pride": 51,
     "crowding": 53
   },
   "msg_hash": "60689478c307",
@@ -31,7 +31,7 @@
     "steps": [
       {
         "text": "Rebuild map-room.html into an isometric architectural blueprint map with coiled junction boxes and blotted ink warning zones.",
-        "done": false
+        "done": true
       },
       {
         "text": "Overhaul wire-room-2.html with snaking physical SVG wires and hand-drawn glitch static screens.",

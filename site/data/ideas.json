@@ -227,6 +227,15 @@
       "path": "ideas/inbox/smiley/new_ability/2026-12-07-s17-static-leak-feedback-loop.md"
     },
     {
+      "title": "Smiley.wires - Blueprint Isometric Grid Feedback",
+      "project": "smiley",
+      "category": "improvement",
+      "shift": "55 (2026-12-17)",
+      "status": "inbox",
+      "body": "markdown\n- what it is: Isometric architectural blueprint styling for sector maps.\n- why it fits: Replaces sterile grid boxes with hand-inked isometric projection lines and blotted red warning zones.\n- how it works: CSS isometric transforms combined with SVG routing schematics.",
+      "path": "ideas/inbox/smiley/improvement/2026-12-17-s55-smiley-wires-blueprint-isometric-grid-fe.md"
+    },
+    {
       "title": "Virtual Type Synthesis Core - Final Step",
       "project": "smiley",
       "category": "improvement",

@@ -1,5 +1,10 @@
 [
   {
+    "shift": 55,
+    "date": "2026-12-17",
+    "text": "Rebuilt map-room.html into an isometric architectural blueprint with inked routing grids and hazard stamps."
+  },
+  {
     "shift": 54,
     "date": "2026-12-17",
     "text": "Rebuilt art-study-gallery.html with visceral ink cross-hatching, fractured bone cage plates, barbed copper trunks, and interactive exhibit panels."
@@ -143,10 +148,5 @@
     "shift": 26,
     "date": "2026-12-13",
     "text": "polished art-study-gallery text and upgraded map-room with tangled copper vector routing schematics"
-  },
-  {
-    "shift": 25,
-    "date": "2026-12-12",
-    "text": "built art-study-gallery.html (ambition step 2) and linked creative-lab into the room routing network."
   }
 ]

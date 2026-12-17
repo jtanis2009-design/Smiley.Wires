@@ -1,169 +1,110 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="en">
 <head>
-<meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'>
-<title>Architectural Blueprint Map · Sector 0067</title>
-<link rel='stylesheet' href='../kit/wires.css'>
-<script src='../kit/scribble.js'></script>
-<script src='../kit/parts.js'></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · Architectural Blueprint Map</title>
+<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; padding: 0; background: #f4efe2; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 1.5rem; box-sizing: border-box; }
-  .map-card { width: min(920px, 95vw); background: #fff8eb; border: 3px solid #111; box-shadow: 8px 8px 0 #e00; padding: 1.5rem; position: relative; box-sizing: border-box; margin-bottom: 1.5rem; }
-  .header-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed #111; padding-bottom: 0.8rem; margin-bottom: 1.2rem; flex-wrap: wrap; gap: 0.5rem; }
-  .header-title { font-size: 1.2rem; font-weight: bold; color: #e00; letter-spacing: 0.05em; margin: 0; }
-  .meta-tag { font-size: 0.8rem; background: #111; color: #fff; padding: 0.2rem 0.6rem; border-radius: 2px; font-weight: bold; }
-  .blueprint-frame { position: relative; width: 100%; height: 500px; background: #0a1128; border: 3px solid #111; overflow: hidden; box-shadow: inset 0 0 20px rgba(0,0,0,0.8); margin-bottom: 1.2rem; }
-  .blueprint-frame svg { width: 100%; height: 100%; }
-  .sector-desc { font-size: 0.9rem; line-height: 1.5; background: #fff; border: 2px solid #111; padding: 1rem; box-shadow: 4px 4px 0 #111; margin-bottom: 1.2rem; position: relative; }
-  .sector-desc::before { content: 'ISOMETRIC BLUEPRINT DIRECTORY'; display: block; font-size: 0.75rem; font-weight: bold; color: #e00; margin-bottom: 0.4rem; letter-spacing: 0.08em; }
-  .nav-grid { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: flex-start; }
-  .nav-grid a { background: #fff; color: #111; text-decoration: none; border: 2px solid #111; padding: 0.5rem 0.9rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
-  .nav-grid a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #111; }
-  .back-btn { display: inline-block; background: #111; color: #fff; padding: 0.4rem 0.8rem; text-decoration: none; font-size: 0.8rem; font-weight: bold; border-radius: 2px; margin-bottom: 1rem; transition: background 0.2s; }
-  .back-btn:hover { background: #e00; }
+  html, body { margin: 0; padding: 0; background: #0a0a0f; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
+  .blueprint-container { width: min(900px, 94vw); background: #0e0e16; border: 3px solid #e8232b; box-shadow: 8px 8px 0 #000; padding: 1.5rem; position: relative; margin-top: 1rem; box-sizing: border-box; }
+  .blueprint-header { border-bottom: 2px dashed #e8232b; padding-bottom: 0.8rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+  .blueprint-title { font-size: 1.15rem; font-weight: bold; color: #fdfbf7; letter-spacing: 0.08em; }
+  .nav-links { display: flex; gap: 0.5rem; }
+  .nav-links a { color: #e8232b; text-decoration: none; border: 1px solid #e8232b; padding: 0.3rem 0.7rem; font-size: 0.8rem; background: #161622; font-weight: bold; transition: all 0.2s ease; }
+  .nav-links a:hover { background: #e8232b; color: #fff; }
+  .isometric-view { width: 100%; height: 440px; border: 2px solid #e8232b; background: #050508; position: relative; overflow: hidden; }
+  .terminal-box { margin-top: 1.5rem; border: 2px solid #e8232b; background: #0c0c14; padding: 1rem; }
+  .hazard-stamp { position: absolute; bottom: 12px; right: 16px; color: #e8232b; font-size: 0.75rem; font-weight: bold; border: 2px dashed #e8232b; padding: 0.3rem 0.6rem; transform: rotate(-3deg); background: #0e0e16; z-index: 10; pointer-events: none; }
 </style>
 </head>
-<body class='paper scanlines' data-scatter='12'>
-
-  <div class='map-card'>
-    <a href='../index.html' class='back-btn'>← FRONT DOOR</a>
-    
-    <div class='header-bar'>
-      <h1 class='header-title'>FACILITY ISOMETRIC ARCHITECTURAL MAP</h1>
-      <span class='meta-tag'>BLUEPRINT DWG-0067-REV4</span>
+<body class="void scanlines" data-scatter="14">
+  <div class="blueprint-container">
+    <div class="blueprint-header">
+      <div class="blueprint-title">FACILITY 0067 // ISOMETRIC ARCHITECTURAL BLUEPRINT MATRIX</div>
+      <div class="nav-links">
+        <a href="../index.html">FRONT DOOR</a>
+        <a href="../gallery.html">GALLERY</a>
+      </div>
     </div>
 
-    <div class='blueprint-frame'>
-      <svg viewBox='0 0 900 500' preserveAspectRatio='xMidYMid meet'>
-        <defs>
-          <pattern id='gridPattern' width='20' height='20' patternUnits='userSpaceOnUse'>
-            <path d='M 20 0 L 0 0 0 20' fill='none' stroke='#1c2d5a' stroke-width='0.8'/>
-          </pattern>
-          <pattern id='hatchIso' width='10' height='10' patternTransform='rotate(30 0 0)' patternUnits='userSpaceOnUse'>
-            <line x1='0' y1='0' x2='0' y2='10' stroke='#e00' stroke-width='0.6' opacity='0.4'/>
-          </pattern>
-        </defs>
-
-        <!-- Blueprint Background Grid -->
-        <rect width='900' height='500' fill='#0a1128'/>
-        <rect width='900' height='500' fill='url(#gridPattern)'/>
-
-        <!-- Title Block Frame -->
-        <rect x='640' y='360' width='240' height='120' fill='#0d1b3e' stroke='#4a72b8' stroke-width='2'/>
-        <line x1='640' y1='390' x2='880' y2='390' stroke='#4a72b8' stroke-width='1'/>
-        <line x1='640' y1='430' x2='880' y2='430' stroke='#4a72b8' stroke-width='1'/>
-        <text x='650' y='380' fill='#fff' font-size='11' font-weight='bold' font-family='monospace'>SECTOR 0067 MASTER PLAN</text>
-        <text x='650' y='410' fill='#6495ed' font-size='10' font-family='monospace'>SCALE: 1:50 · CONDUITS: COPPER</text>
-        <text x='650' y='450' fill='#e00' font-size='10' font-weight='bold' font-family='monospace'>ABILITIES: 4% ONLINE</text>
-        <text x='650' y='470' fill='#fff' font-size='9' font-family='monospace'>STATUS: VIRTUAL SYNTHESIS ACTIVE</text>
-
-        <!-- Isometric Floor Grid Outline -->
-        <g stroke='#4a72b8' stroke-width='1.5' fill='none' opacity='0.7'>
-          <polygon points='450,60 820,240 450,440 80,240'/>
-          <line x1='450' y1='60' x2='450' y2='440'/>
-          <line x1='820' y1='240' x2='80' y2='240'/>
-        </g>
-
-        <!-- Room 1: High-Voltage Wire Vault (wire-room.html) -->
-        <g id='node-wire-room'>
-          <polygon points='200,160 300,110 380,150 280,200' fill='#0f244a' stroke='#6495ed' stroke-width='2'/>
-          <polygon points='200,160 280,200 280,240 200,200' fill='#08142b' stroke='#6495ed' stroke-width='2'/>
-          <polygon points='280,200 380,150 380,190 280,240' fill='#163366' stroke='#6495ed' stroke-width='2'/>
-          <text x='230' y='160' fill='#fff' font-size='11' font-weight='bold' font-family='monospace'>CABLE VAULT</text>
-          <text x='245' y='175' fill='#e00' font-size='9' font-family='monospace'>/wire-room</text>
-        </g>
-
-        <!-- Room 2: Grand Terminal Hub (wire-room-2.html) -->
-        <g id='node-wire-room-2'>
-          <polygon points='380,220 500,160 600,210 480,270' fill='#0f244a' stroke='#6495ed' stroke-width='2'/>
-          <polygon points='380,220 480,270 480,310 380,260' fill='#08142b' stroke='#6495ed' stroke-width='2'/>
-          <polygon points='480,270 600,210 600,250 480,310' fill='#163366' stroke='#6495ed' stroke-width='2'/>
-          <text x='420' y='215' fill='#fff' font-size='11' font-weight='bold' font-family='monospace'>TERMINAL HUB</text>
-          <text x='435' y='230' fill='#e00' font-size='9' font-family='monospace'>/wire-room-2</text>
-        </g>
-
-        <!-- Room 3: Corridor 01 Iron Threshold (corridor-01.html) -->
-        <g id='node-corridor'>
-          <polygon points='140,260 220,220 300,260 220,300' fill='#0f244a' stroke='#6495ed' stroke-width='2'/>
-          <polygon points='140,260 220,300 220,335 140,295' fill='#08142b' stroke='#6495ed' stroke-width='2'/>
-          <polygon points='220,300 300,260 300,295 220,335' fill='#163366' stroke='#6495ed' stroke-width='2'/>
-          <text x='170' y='265' fill='#fff' font-size='10' font-weight='bold' font-family='monospace'>IRON VAULT</text>
-          <text x='180' y='278' fill='#e00' font-size='8' font-family='monospace'>/corridor-01</text>
-        </g>
-
-        <!-- Room 4: Creative Lab Workshop (creative-lab.html) -->
-        <g id='node-creative-lab'>
-          <polygon points='480,90 580,40 680,90 580,140' fill='#0f244a' stroke='#6495ed' stroke-width='2'/>
-          <polygon points='480,90 580,140 580,175 480,125' fill='#08142b' stroke='#6495ed' stroke-width='2'/>
-          <polygon points='580,140 680,90 680,125 580,175' fill='#163366' stroke='#6495ed' stroke-width='2'/>
-          <text x='525' y='85' fill='#fff' font-size='11' font-weight='bold' font-family='monospace'>CREATIVE LAB</text>
-          <text x='535' y='100' fill='#e00' font-size='9' font-family='monospace'>/creative-lab</text>
-        </g>
-
-        <!-- Room 5: Virtual Core Synthesis Chamber (art-virtual-core-synthesis.html) -->
-        <g id='node-synthesis'>
-          <polygon points='320,330 440,270 540,320 420,380' fill='#3a080d' stroke='#e00' stroke-width='3.5'/>
-          <polygon points='320,330 420,380 420,420 320,370' fill='#1c0406' stroke='#e00' stroke-width='2'/>
-          <polygon points='420,380 540,320 540,360 420,420' fill='#2b0609' stroke='#e00' stroke-width='2'/>
-          <circle cx='430' cy='325' r='18' fill='#fff' stroke='#e00' stroke-width='2'/>
-          <circle cx='430' cy='325' r='6' fill='#e00'/>
-          <text x='355' y='315' fill='#fff' font-size='11' font-weight='bold' font-family='monospace'>CORE SYNTHESIS (4%)</text>
-          <text x='365' y='350' fill='#e00' font-size='8' font-family='monospace'>/art-virtual-core-synthesis</text>
-        </g>
-
-        <!-- Coiled Copper Junction Boxes & Connecting Cable Trunks -->
-        <g stroke='#e00' stroke-width='2.5' fill='none' opacity='0.95'>
-          <!-- Wire from Cable Vault to Terminal Hub -->
-          <path d='M 280,200 Q 330,230 380,220' stroke-dasharray='5 3'/>
-          <!-- Wire from Terminal Hub to Synthesis Core -->
-          <path d='M 480,270 Q 450,300 420,330'/>
-          <!-- Wire from Creative Lab to Synthesis Core -->
-          <path d='M 580,140 Q 520,200 440,270'/>
-          <!-- Wire from Corridor to Cable Vault -->
-          <path d='M 220,220 Q 250,190 280,200'/>
-
-          <!-- Junction Box Coils -->
-          <circle cx='280' cy='200' r='6' fill='#111' stroke='#e00' stroke-width='2'/>
-          <circle cx='480' cy='270' r='7' fill='#111' stroke='#e00' stroke-width='2'/>
-          <circle cx='580' cy='140' r='6' fill='#111' stroke='#e00' stroke-width='2'/>
-        </g>
-
-        <!-- Ink Blotted Warning & Error Annotations -->
-        <g font-family='monospace'>
-          <text x='110' y='120' fill='#e00' font-size='12' font-weight='bold'>[WARN: UNRENDERED VOID NEAR SECTOR EDGE]</text>
-          <text x='110' y='135' fill='#6495ed' font-size='9'>SYSTEM WIPE LOGGED: JAN 24 2024</text>
-          
-          <path d='M 70,380 C 130,360 180,410 150,450 C 110,480 50,450 40,410 Z' fill='#e00' opacity='0.25'/>
-          <text x='65' y='425' fill='#fff' font-size='10' font-weight='bold'>HIGH-VOLTAGE BUS</text>
-        </g>
-      </svg>
-    </div>
-
-    <div class='sector-desc'>
-      <p>The facility architectural map has been updated with isometric line drawings, copper junction coils, and high-voltage conduit routing. Sector 0067 currently routes power directly through the 4% Virtual Core Synthesis node in the central subterranean vault.</p>
-    </div>
-
-    <div class='nav-grid'>
-      <a href='wire-room.html'>/wire-room (Cable Vault)</a>
-      <a href='wire-room-2.html'>/wire-room-2 (Terminal Hub)</a>
-      <a href='corridor-01.html'>/corridor-01 (Iron Threshold)</a>
-      <a href='creative-lab.html'>/creative-lab (Workshop)</a>
-      <a href='telemetry-vault.html'>/telemetry-vault (Data Safe)</a>
-      <a href='art-virtual-core-synthesis.html'>/art-virtual-core-synthesis (4% Core)</a>
-      <a href='grand-gallery.html'>/grand-gallery (Exhibits)</a>
-    </div>
-  </div>
-
-  <div data-terminal data-prompt='0067@blueprint>' data-welcome='Architectural Telemetry Console online. Type list, scan, or routes.'>
-    <script type='application/json'>
+    <div class="isometric-view">
+      <div data-scene><script type="application/json">
       {
-        "list": "Sectors: Wire-Vault [OK], Terminal-Hub [OK], Iron-Threshold [OK], Core-Synthesis [ONLINE 4%].",
-        "scan": "High-voltage bus frequency: 4.00Hz. Copper lines operating at 100% capacity.",
-        "routes": "Main trunk connects Cable Vault -> Terminal Hub -> Synthesis Core -> Subterranean Conduit."
+        "w": 860,
+        "h": 440,
+        "title": "isometric architectural blueprint map",
+        "sky": ["#050508", "#0f0508"],
+        "items": [
+          {"repeat": 60, "shape": "star", "area": [0,0,860,440], "size": [1,2], "fill": ["#222", "#e8232b"], "passes": 1},
+          {"path": [[40,40],[820,40],[820,400],[40,400],[40,40]], "smooth": false, "color": "#1c1c2b", "width": 1},
+          {"path": [[50,50],[810,50],[810,390],[50,390],[50,50]], "smooth": false, "color": "#e8232b", "width": 1, "opacity": 0.3},
+          {"path": [[50,140],[810,140]], "smooth": false, "color": "#181824", "width": 1},
+          {"path": [[50,230],[810,230]], "smooth": false, "color": "#181824", "width": 1},
+          {"path": [[50,320],[810,320]], "smooth": false, "color": "#181824", "width": 1},
+          {"path": [[200,50],[200,390]], "smooth": false, "color": "#181824", "width": 1},
+          {"path": [[430,50],[430,390]], "smooth": false, "color": "#181824", "width": 1},
+          {"path": [[660,50],[660,390]], "smooth": false, "color": "#181824", "width": 1},
+          {"path": [[50,390],[390,50]], "smooth": false, "color": "#151520", "width": 1},
+          {"path": [[200,390],[540,50]], "smooth": false, "color": "#151520", "width": 1},
+          {"path": [[430,390],[770,50]], "smooth": false, "color": "#151520", "width": 1},
+          {"path": [[50,200],[390,390]], "smooth": false, "color": "#151520", "width": 1},
+          {"path": [[200,50],[540,390]], "smooth": false, "color": "#151520", "width": 1},
+          {"hatch": [[110,180],[250,110],[310,145],[170,215]], "gap": 6, "angle": 30, "color": "#220608"},
+          {"path": [[110,180],[250,110],[310,145],[170,215],[110,180]], "smooth": false, "fill": "#120609", "color": "#e8232b", "width": 2},
+          {"path": [[110,180],[110,240],[170,275],[170,215]], "smooth": false, "fill": "#0d0305", "color": "#e8232b", "width": 2},
+          {"path": [[170,275],[310,205],[310,145]], "smooth": false, "fill": "#18080c", "color": "#e8232b", "width": 2},
+          {"text": "SEC-01: WIRE CHAMBER", "x": 120, "y": 135, "size": 11, "color": "#fff"},
+          {"hatch": [[570,140],[710,70],[770,105],[630,175]], "gap": 6, "angle": -30, "color": "#101020"},
+          {"path": [[570,140],[710,70],[770,105],[630,175],[570,140]], "smooth": false, "fill": "#0e0e18", "color": "#fff", "width": 2},
+          {"path": [[570,140],[570,200],[630,235],[630,175]], "smooth": false, "fill": "#080810", "color": "#fff", "width": 2},
+          {"path": [[630,235],[770,165],[770,105]], "smooth": false, "fill": "#121222", "color": "#fff", "width": 2},
+          {"text": "SEC-02: TELEMETRY VAULT", "x": 580, "y": 95, "size": 11, "color": "#fff"},
+          {"hatch": [[340,310],[480,240],[540,275],[400,345]], "gap": 5, "angle": 45, "color": "#28080c"},
+          {"path": [[340,310],[480,240],[540,275],[400,345],[340,310]], "smooth": false, "fill": "#1c0408", "color": "#e8232b", "width": 2},
+          {"path": [[340,310],[340,370],[400,405],[400,345]], "smooth": false, "fill": "#100204", "color": "#e8232b", "width": 2},
+          {"path": [[400,405],[540,335],[540,275]], "smooth": false, "fill": "#24060a", "color": "#e8232b", "width": 2},
+          {"text": "SEC-03: VISCERAL EXHIBIT", "x": 350, "y": 265, "size": 11, "color": "#e8232b"},
+          {"glow": [430,170,90], "color": "#e8232b"},
+          {"shape": "blob", "x": 430, "y": 170, "r": 45, "ry": 25, "fill": "#1a0407", "color": "#e8232b", "width": 2},
+          {"shape": "blob", "x": 430, "y": 170, "r": 25, "ry": 14, "fill": "#e8232b", "color": "#fff", "width": 2},
+          {"text": "CORE MATRIX 0067", "x": 375, "y": 174, "size": 10, "color": "#fff"},
+          {"path": [[310,175],[385,170]], "smooth": true, "color": "#e8232b", "width": 3},
+          {"path": [[310,185],[395,178]], "smooth": true, "color": "#fff", "width": 1.5},
+          {"path": [[475,170],[570,135]], "smooth": true, "color": "#e8232b", "width": 3},
+          {"path": [[465,178],[580,145]], "smooth": true, "color": "#fff", "width": 1.5},
+          {"path": [[430,195],[430,285]], "smooth": true, "color": "#e8232b", "width": 4},
+          {"path": [[425,195],[425,285]], "smooth": false, "color": "#fff", "width": 1},
+          {"path": [[170,275],[140,350],[240,365],[340,340]], "smooth": true, "color": "#e8232b", "width": 2},
+          {"path": [[770,165],[800,280],[670,360],[540,305]], "smooth": true, "color": "#e8232b", "width": 2},
+          {"path": [[80,70],[150,70],[150,110]], "smooth": false, "color": "#e8232b", "width": 1},
+          {"path": [[780,380],[710,380],[710,330]], "smooth": false, "color": "#e8232b", "width": 1},
+          {"text": "[BUS 0067-A] COPPER FEED", "x": 70, "y": 65, "size": 9, "color": "#e8232b"},
+          {"text": "[DRAIN VOLTAGE: LOW]", "x": 690, "y": 392, "size": 9, "color": "#e8232b"},
+          {"text": "+X (ISOMETRIC AXIS 30deg)", "x": 60, "y": 380, "size": 10, "color": "#666"},
+          {"shape": "star", "x": 430, "y": 170, "size": 12, "fill": "#fff", "color": "#e8232b"}
+        ]
       }
-    </script>
-  </div>
+      </script></div>
+      <div class="hazard-stamp">SYSTEM UNRESPONSIVE · BLUEPRINT ACTIVE</div>
+    </div>
 
+    <div class="terminal-box">
+      <div data-terminal data-prompt="0067_blueprint>" data-welcome="isometric matrix blueprint loaded. type help, sectors, core, or scan.">
+        <script type="application/json">
+          {
+            "status": "blueprint integrity: nominal. isometric copper grid aligned.",
+            "sectors": ["sector-01: wire chamber (active / packet routing)", "sector-02: telemetry safe vault (locked / archival)", "sector-03: visceral exhibit (active / ribcage structure)"],
+            "core": "central matrix running at 0% power outage build. static trunk grounded.",
+            "scan": ["stray static detected along bus 0067-A. copper trunks vibrating at 60Hz.", "hand-scratched isometric guidelines holding structural integrity steady."]
+          }
+        </script>
+      </div>
+    </div>
+  </div>
 </body>
 </html>

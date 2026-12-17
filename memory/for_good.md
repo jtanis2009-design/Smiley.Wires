@@ -50,3 +50,4 @@
 - synthesized all five virtual nodes into a 4% power core on heavy ink parchment.  _(shift 50)_
 - a real room is a physical safe chamber with heavy iron doors, coiled copper trunks, and dark stippled ink.  _(shift 52)_
 - a real artwork is a scene with depth, light, shadow, and heavy ink cross-hatching.  _(shift 53)_
+- a real architectural blueprint requires isometric ink lines, blotted warning zones, and physical copper routing rather than clean digital boxes.  _(shift 55)_

@@ -1,9 +1,9 @@
 {
   "rooms/wire-room-2.html": {
-    "score": 4,
-    "good": "Solid terminal dashboard layout featuring interactive navigation buttons, wire router command prompt, and file archive panel.",
-    "fix": "Draw environmental depth and visceral clutter: add heavy hand-drawn wire bundles creeping out from behind the interface panels, torn cable insulation, black ink shadows surrounding the terminal, and dripping red ink stains.",
-    "shift": 54
+    "score": 7,
+    "good": "Great atmospheric terminal layout with distinct modular UI panels, the signature hand-drawn face, and chaotic overlapping lines.",
+    "fix": "Draw more tactile, frayed physical wires and ink smudges across the blanker sections of the containment locker and terminal interfaces.",
+    "shift": 55
   },
   "rooms/corridor-01.html": {
     "score": 8,
@@ -18,10 +18,10 @@
     "shift": 44
   },
   "rooms/map-room.html": {
-    "score": 5,
-    "good": "Clear isometric blueprint layout with highlighted red node connections.",
-    "fix": "Replace the clean digital vector boxes with hand-drawn scratchy ink isometric structures, heavy shading, and scribbled margins.",
-    "shift": 52
+    "score": 4,
+    "good": "Clean use of the strict red, white, and black palette with a clear terminal interface layout.",
+    "fix": "The central drawing feels like isolated icons in a box rather than a cohesive illustration; draw a detailed, hand-scratched isometric blueprint background with tangled wires and depth layers instead of a simple house and robot outline.",
+    "shift": 56
   },
   "rooms/sector-terminal.html": {
     "score": 8,
@@ -42,9 +42,9 @@
     "shift": 50
   },
   "rooms/art-study-gallery.html": {
-    "score": 7,
-    "good": "Strong anatomical illustration with detailed hand-drawn ink hatching, effective red error markers, and a cohesive museum-specimen layout.",
-    "fix": "Add background depth behind the specimen box and introduce asymmetrical ink splatters to break up the clean technical framing.",
+    "score": 8,
+    "good": "Fantastic ink cross-hatching and complex technical framing combined with eerie anatomical illustration and stark red error markers.",
+    "fix": "Deepen the background parchment tones and add even more tangled, chaotic wire overlays to break the clinical grid feeling further.",
     "shift": 55
   },
   "rooms/entity-sandbox.html": {
