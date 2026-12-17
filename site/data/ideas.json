@@ -209,6 +209,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Static Moth Resonance",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "59 (2026-12-17)",
+      "status": "inbox",
+      "body": "A passive ability where unspooled magnetic tape ribbons absorb incoming debuffs and convert them into micro-packet health over time.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-17-s59-static-moth-resonance.md"
+    },
+    {
       "title": "Smiley.wires - 5% Ability Unlock: Master Blueprint Bus",
       "project": "smiley",
       "category": "new_ability",

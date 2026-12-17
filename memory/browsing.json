@@ -1470,5 +1470,13 @@
     "shift": 58,
     "date": "2026-12-17",
     "real": true
+  },
+  {
+    "shift": 59,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/ink-sea-tide-logs",
+    "title": "Ink Sea Level 00",
+    "note": "tide is calm. magnetic tape accumulation normal."
   }
 ]

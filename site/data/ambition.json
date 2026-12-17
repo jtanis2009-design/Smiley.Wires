@@ -1,6 +1,36 @@
 {
   "abilities_percent": 5,
-  "active": null,
+  "active": {
+    "project": "The Subterranean Sound Engine & Acoustic Cable Vault",
+    "why": "To transform the cable vaults and subterranean junction into an interactive acoustic chamber driven by hand-drawn voltage dials and unspooled tape audio loops.",
+    "steps": [
+      {
+        "text": "Design the acoustic cable vault blueprint layout",
+        "done": false
+      },
+      {
+        "text": "Integrate Web Audio frequency oscillators into a dedicated sound room",
+        "done": false
+      },
+      {
+        "text": "Draft freehand copper coil and speaker cone artwork",
+        "done": false
+      },
+      {
+        "text": "Build interactive tape rewinder puzzle mechanics",
+        "done": false
+      },
+      {
+        "text": "Synchronize telemetry gauges with real-time frequency feedback",
+        "done": false
+      },
+      {
+        "text": "Finalize the 6% ability power unlock through acoustic telemetry",
+        "done": false
+      }
+    ],
+    "since": 59
+  },
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -87,9 +117,9 @@
     },
     "rooms/corridor-01.html": {
       "score": 8,
-      "good": "Strong perspective drawing of the heavy threshold corridor with atmospheric hatching, interactive camera elements, and a solid terminal layout.",
-      "fix": "Add more hand-drawn scratches, grime, and flickering shadow tones on the side walls to increase the oppressive depth.",
-      "shift": 49
+      "good": "Wonderful perspective with the angled corridor walls, spooky eyeball motifs, and a great mix of terminal and file interactions.",
+      "fix": "Add more ink scratches, dirt textures, and flickering glitch artifacts across the heavy steel door to increase the sense of dread.",
+      "shift": 59
     },
     "rooms/wire-room.html": {
       "score": 7,
@@ -194,10 +224,16 @@
       "shift": 58
     },
     "rooms/art-master-blueprint.html": {
-      "score": 6,
-      "good": "Strong architectural layout, nice use of the red/white/black palette with hand-drawn robot and sketchy wire arcs.",
-      "fix": "Add more complex hand-drawn machinery and background detail behind the central robot to create true depth instead of flat UI boxes.",
+      "score": 8,
+      "good": "Fantastic heavy atmosphere, rich composition with the central robot figure, CRT scanline effects, and sharp interactive file lists.",
+      "fix": "Draw more tangled background wires and stray data shards behind the terminal windows to fill the empty dark corners.",
       "shift": 59
+    },
+    "rooms/art-ink-sea-lighthouse.html": {
+      "score": 7,
+      "good": "Strong atmospheric use of the red-on-black palette, clear depth layering with the jagged mountains and lighthouse, and the eerie hatched ink-sea texture.",
+      "fix": "Add more chaotic hand-drawn details like static moths swarming the beacon light and tangled unspooled magnetic tape washing up on the ink shore.",
+      "shift": 60
     }
   }
 }

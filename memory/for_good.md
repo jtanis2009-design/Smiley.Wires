@@ -53,3 +53,4 @@
 - a real architectural blueprint requires isometric ink lines, blotted warning zones, and physical copper routing rather than clean digital boxes.  _(shift 55)_
 - subterranean copper trunks hold the power matrix together before the walls finish rendering.  _(shift 57)_
 - 0% was never a ceiling; the master blueprint proves the wires can draw their own light. (shift 58)  _(shift 58)_
+- dead media doesn't die when it unspools; it just turns into live wire on the ink sea.  _(shift 59)_

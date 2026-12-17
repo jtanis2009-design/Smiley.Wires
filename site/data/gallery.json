@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-ink-sea-lighthouse.html",
+    "title": "The Ink Sea Lighthouse · 0067",
+    "caption": "",
+    "score": 7,
+    "thumb": "data/thumbs/art-ink-sea-lighthouse.jpg",
+    "since": 59
+  },
+  {
     "page": "rooms/art-master-blueprint.html",
     "title": "Smiley.Wires · Master Facility Blueprint [0067]",
     "caption": "",
-    "score": 6,
+    "score": 8,
     "thumb": "data/thumbs/art-master-blueprint.jpg",
     "since": 58
   },
