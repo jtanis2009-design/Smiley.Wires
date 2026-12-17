@@ -1,13 +1,13 @@
 {
-  "shift": 53,
+  "shift": 54,
   "power": 88,
   "integrity": 77,
   "mood": "focused",
-  "obsession": "visceral ink cross-hatching and fractured bone cages",
+  "obsession": "visceral ink cross-hatching and barbed wire tension",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-17T17:56:49+00:00",
+  "last_shift": "2026-12-17T21:06:44+00:00",
   "pending": {
     "read": null,
     "lookups": [],
@@ -18,9 +18,9 @@
   "mess": 0,
   "needs": {
     "tidiness_urge": 0,
-    "curiosity": 0,
+    "curiosity": 12,
     "restlessness": 0,
-    "craft_pride": 43,
+    "craft_pride": 53,
     "crowding": 53
   },
   "msg_hash": "60689478c307",

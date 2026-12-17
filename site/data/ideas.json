@@ -254,6 +254,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley.wires - Barbed Packet Wire",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "54 (2026-12-17)",
+      "status": "inbox",
+      "body": "A passive upgrade to Packet Burst. When Smiley launches a Packet Burst, the wires trailing behind the packets leave a patch of barbed copper wire on the target's grid position. Enemies stepping through or occupying the zone suffer bleed damage over time and take +15% damage from Virtual-type attacks.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-17-s54-smiley-wires-barbed-packet-wire.md"
+    },
+    {
       "title": "Smiley.wires - 4% Ability Unlock: High-Voltage Bus",
       "project": "fal125",
       "category": "new_ability",

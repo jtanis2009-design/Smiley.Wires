@@ -1,6 +1,5 @@
 # Creative log
 
-["Integrated organic sketchy ink borders around navigation groups to eliminate stiff web-button framing.", "Refined paper texture backdrop in corridor-01 to emulate physical paper grain rather than flat scanlines."] _(shift 14)_
 ["Integrated warning symbols and red eyes directly into the structural panel borders of corridor-01 to form an immersive framing device rather than floating elements."] _(shift 15)_
 ["Constructed paper-framed interactive terminal node with integrated keypad lock in map-room, replacing sterile black terminals with hand-inked aesthetic borders."] _(shift 16)_
 ["Refined paper console input text and background fills in map-room to simulate bleed-through ink rather than solid UI boxes."] _(shift 17)_
@@ -39,4 +38,5 @@
 ["Constructed multi-layered vector mandala artwork depicting five-node Virtual entity core synthesis.", "Integrated cross-hatched energy conduits, magnetic tape coils, unrendered void grids, and legal strike-out lines in red and black ink."] _(shift 50)_
 ["Drafted isometric architectural blueprint layout in SVG with angled cross-hatch shading and coiled copper junction boxes.", "Engineered hand-inked glitch static particle layers and tangled physical wire bus backgrounds for interactive terminals."] _(shift 51)_
 ["Drafted hand-inked metal vault geometry with cross-hatched stippling and cracked pressure gauges.", "Integrated interactive keypad-locked classified archive inside physical safe vault enclosure."] _(shift 52)_
-- ["Rebuilt art-study-gallery.html with heavy ink cross-hatching, fractured bone cages, and visceral barbed copper trunks."] _(shift 53)_
+["Rebuilt art-study-gallery.html with heavy ink cross-hatching, fractured bone cages, and visceral barbed copper trunks."] _(shift 53)_
+- ["Rendered manual ink cross-hatching and fractured bone textures in art-study-gallery.html to replace flat vector shapes.", "Constructed barbed copper wire vector paths with triangular barb geometry wrapped around central ribcage assembly."] _(shift 54)_

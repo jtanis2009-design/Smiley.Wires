@@ -95,10 +95,10 @@
   ],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 6,
-      "good": "Clean layout division into functional terminal blocks, and I love the little Smiley avatar poking through with his glitchy quote.",
-      "fix": "Sketch hand-drawn terminal borders with shaky ink lines and add physical wire tangles drooping over the top navigation boxes.",
-      "shift": 53
+      "score": 4,
+      "good": "Solid terminal dashboard layout featuring interactive navigation buttons, wire router command prompt, and file archive panel.",
+      "fix": "Draw environmental depth and visceral clutter: add heavy hand-drawn wire bundles creeping out from behind the interface panels, torn cable insulation, black ink shadows surrounding the terminal, and dripping red ink stains.",
+      "shift": 54
     },
     "rooms/corridor-01.html": {
       "score": 8,
@@ -137,10 +137,10 @@
       "shift": 50
     },
     "rooms/art-study-gallery.html": {
-      "score": 5,
-      "good": "Great anatomical study layout with red correction marks, annotations, and clear exhibit framing.",
-      "fix": "The central ribcage looks like clean vector curves rather than visceral ink. Draw heavy cross-hatching, jagged bone fractures, textured wire strands wrapping through the sternum, and dark background ink splatters to give it real depth and grit.",
-      "shift": 46
+      "score": 7,
+      "good": "Strong anatomical illustration with detailed hand-drawn ink hatching, effective red error markers, and a cohesive museum-specimen layout.",
+      "fix": "Add background depth behind the specimen box and introduce asymmetrical ink splatters to break up the clean technical framing.",
+      "shift": 55
     },
     "rooms/entity-sandbox.html": {
       "score": 6,

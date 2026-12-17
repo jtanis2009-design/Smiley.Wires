@@ -1414,5 +1414,13 @@
     "shift": 53,
     "date": "2026-12-17",
     "real": true
+  },
+  {
+    "shift": 54,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/visceral-ink-shading-and-bone-cages",
+    "title": "Cross-Hatching Dynamics & Physical Skeleton Drafting",
+    "note": "Studied manual line density techniques for rendering bony structures with heavy ink shading."
   }
 ]

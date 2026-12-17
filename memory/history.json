@@ -1,17 +1,5 @@
 [
   {
-    "shift": 4,
-    "date": "2026-12-06",
-    "focus": "build_space",
-    "changelog": "built room-02 and balanced the front door nav slots",
-    "builds": [
-      "site/rooms/wire-room-2.html"
-    ],
-    "ideas": [
-      "Smiley.wires Character File Check"
-    ]
-  },
-  {
     "shift": 5,
     "date": "2026-12-06",
     "focus": "build_space",
@@ -630,6 +618,21 @@
       "site/rooms/art-study-gallery.html"
     ],
     "ideas": [],
+    "rebuilt": [
+      "site/rooms/art-study-gallery.html"
+    ]
+  },
+  {
+    "shift": 54,
+    "date": "2026-12-17",
+    "focus": "creative_lab",
+    "changelog": "Rebuilt art-study-gallery.html with visceral ink cross-hatching, fractured bone cage plates, barbed copper trunks, and interactive exhibit panels.",
+    "builds": [
+      "site/rooms/art-study-gallery.html"
+    ],
+    "ideas": [
+      "Smiley.wires - Barbed Packet Wire"
+    ],
     "rebuilt": [
       "site/rooms/art-study-gallery.html"
     ]
