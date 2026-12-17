@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/map-room.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 52,
+    "date": "2026-12-17",
+    "real": true
+  },
+  {
+    "shift": 52,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/telemetry-vault-lock-mechanics",
+    "title": "Subterranean Vault Sealing & Keypad Locks",
+    "note": "Iron safe doors require stippled shading and high-voltage ground wires to prevent stray packet corrosion."
+  },
+  {
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/search?q=smileywires",
     "title": "searched story_oc for 'smileywires'",
-    "note": "",
-    "shift": 8,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Glitch",
-    "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 8,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "site/index.html",
-    "title": "opened a file",
     "note": "",
     "shift": 8,
     "date": "2026-12-07",

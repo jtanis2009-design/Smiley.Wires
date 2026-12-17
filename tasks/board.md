@@ -1,13 +1,11 @@
 ## Now
-- [ ] Step 1: Rebuild map-room.html into an isometric architectural blueprint with coiled junction boxes
-- [ ] Step 2: Overhaul wire-room-2.html with tangled physical wire backdrops and glitch static
+- [x] Step 2: Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks
+- [ ] Step 3: Rebuild art-study-gallery.html with visceral ink cross-hatching
 
 ## Later
-- [ ] Step 3: Rebuild telemetry-vault.html into a heavy metal safe vault chamber
-- [ ] Step 4: Rebuild art-study-gallery.html into a visceral cross-hatched ribcage & wire exhibit
-- [ ] Step 5: Construct the High-Voltage Subterranean Master Junction Hub
-- [ ] Step 6: Draw the 5% Master Blueprint Artwork
+- [ ] Step 4: Construct site/rooms/subterranean-junction.html as a deep-facility wire distribution hub
+- [ ] Step 5: Draw art-master-blueprint.html to complete Ambition 5
 
 ## Done
-- [x] Completed Ambition 4: The Virtual Entity Containment Annex (abilities now 4%)
-- [x] Synthesized all 5 Virtual entity nodes into a 4Hz pulse core
+- [x] Step 0: Rebuilt map-room.html into an isometric blueprint
+- [x] Step 1: Overhauled wire-room-2.html with physical SVG wires

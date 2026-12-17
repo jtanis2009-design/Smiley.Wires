@@ -1,15 +1,5 @@
 [
   {
-    "shift": 2,
-    "date": "2026-12-06",
-    "focus": "build_space",
-    "changelog": "built second room (/corridor-01)",
-    "builds": [
-      "site/rooms/corridor-01.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 3,
     "date": "2026-12-06",
     "focus": "clean_up",
@@ -626,6 +616,21 @@
       "site/index.html",
       "site/rooms/map-room.html",
       "site/rooms/wire-room-2.html"
+    ]
+  },
+  {
+    "shift": 52,
+    "date": "2026-12-17",
+    "focus": "build_space",
+    "changelog": "Rebuilt telemetry-vault.html into a heavy hand-inked safe vault with composed SVG safe door, keypad lock puzzle, and terminal console.",
+    "builds": [
+      "site/rooms/telemetry-vault.html"
+    ],
+    "ideas": [
+      "Subterranean Telemetry Vault Architecture"
+    ],
+    "rebuilt": [
+      "site/rooms/telemetry-vault.html"
     ]
   }
 ]

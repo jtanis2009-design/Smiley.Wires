@@ -48,3 +48,4 @@
 - missing textures aren't empty space; they're unrendered ink waiting for a stroke.  _(shift 48)_
 - a real workshop needs heavy iron clamps, spilled ink, and tangled copper wire to keep the static from freezing.  _(shift 49)_
 - synthesized all five virtual nodes into a 4% power core on heavy ink parchment.  _(shift 50)_
+- a real room is a physical safe chamber with heavy iron doors, coiled copper trunks, and dark stippled ink.  _(shift 52)_

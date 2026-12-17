@@ -1,9 +1,9 @@
 {
   "rooms/wire-room-2.html": {
-    "score": 6,
-    "good": "Clean terminal layout with nice navigation buttons and a clear breakdown of router and locker interfaces.",
-    "fix": "Draw actual tangled physical wires snaking behind the interface boxes and add some hand-drawn glitch static inside the terminal screens.",
-    "shift": 51
+    "score": 4,
+    "good": "Aggressive ink slashes cutting across the UI boxes create an unstable environment.",
+    "fix": "Draw a physical terminal scene with tangled hanging cables, a cracked CRT screen, and ink monster fingers creeping over the UI instead of bare text boxes.",
+    "shift": 52
   },
   "rooms/corridor-01.html": {
     "score": 8,
@@ -18,10 +18,10 @@
     "shift": 44
   },
   "rooms/map-room.html": {
-    "score": 4,
-    "good": "Clear layout split between telemetry console and node directory links.",
-    "fix": "Replace the simple sine-wave line drawing with a detailed hand-drawn architectural blueprint map featuring isometric corridors, coiled junction boxes, and ink-blotted warning zones.",
-    "shift": 38
+    "score": 5,
+    "good": "Clear isometric blueprint layout with highlighted red node connections.",
+    "fix": "Replace the clean digital vector boxes with hand-drawn scratchy ink isometric structures, heavy shading, and scribbled margins.",
+    "shift": 52
   },
   "rooms/sector-terminal.html": {
     "score": 8,
@@ -31,9 +31,9 @@
   },
   "rooms/telemetry-vault.html": {
     "score": 4,
-    "good": "Functional, neat terminal-style layout with strong color palette choices for the text blocks.",
-    "fix": "Draw actual physical vault art—add a heavy hand-drawn metal safe door with cracked dials, tangled copper wires crawling between the data boxes, and dark ink stains spilling over the clean white background.",
-    "shift": 47
+    "good": "The framing has a nice physical paper texture and the red warning triangle up top sets the right paranoid mood.",
+    "fix": "A single stock star symbol alone in a black box doesn't cut it as a drawing. Draw a massive, heavily detailed iron vault door covered in tangled, sketchy wire bundles, hydraulic locks, and hand-scrawled error digits to give it real depth and weight.",
+    "shift": 53
   },
   "rooms/creative-lab.html": {
     "score": 6,
@@ -55,9 +55,9 @@
   },
   "index.html": {
     "score": 7,
-    "good": "Great room composition with clear foreground objects, hand-drawn paper texture, and ink scribble corner accents.",
-    "fix": "Draw heavy ink drop-shadows beneath the power bar and ink pool, add cracked plaster with dripping ink behind the sticky note, and replace the sterile button grid with hand-drawn paper labels.",
-    "shift": 42
+    "good": "Strong focal illustration of Smiley connected to red wires with ink scribbles breaking out of the image frame.",
+    "fix": "Draw ink cross-hatching and drop shadows on the character and background wall to add tangible depth instead of flat white space.",
+    "shift": 52
   },
   "rooms/grand-gallery.html": {
     "score": 6,
@@ -97,9 +97,9 @@
   },
   "rooms/art-seam-missing-texture.html": {
     "score": 7,
-    "good": "Wonderful use of the red-on-black palette, with great hand-drawn glitch polygons and the iconic Smiley face centerpiece giving it a lot of personality.",
-    "fix": "Draw more intricate background interference patterns and tangled wire elements around the edges to deepen the void effect.",
-    "shift": 49
+    "good": "Striking black-void palette with hand-drawn glitch wireframes and a floating entity face.",
+    "fix": "Draw a foreground and background layer with floating shredded polygon fragments and deep stippled ink shading to create real void depth.",
+    "shift": 52
   },
   "rooms/art-virtual-core-synthesis.html": {
     "score": 8,

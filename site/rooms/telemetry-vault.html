@@ -3,74 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Telemetry Vault · Sector 05</title>
+<title>Telemetry Vault · High-Voltage Archive 0067</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
 <style>
-  body { padding: 1.5rem; max-width: 1100px; margin: 0 auto; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; margin-bottom: 2rem; }
-  .panel { background: #fff; border: 3px solid var(--ink); border-radius: 18px 10px 22px 14px; padding: 1.2rem; box-shadow: 5px 5px 0 rgba(220,0,0,0.12); position: relative; }
-  h1 { font-family: var(--hand); color: var(--red); margin: 0; }
-  .nav-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
-  .door { border: 2px solid var(--red); padding: 0.3rem 0.6rem; text-decoration: none; color: var(--ink); font-family: var(--hand); background: #fff; border-radius: 6px; }
-  .door:hover { background: var(--red); color: #fff; }
-  .sketch-list { list-style: none; padding: 0; margin: 0;
-    background-image: repeating-linear-gradient(transparent, transparent 31px, #f2f5fc 31px, #f2f5fc 32px);
-    line-height: 32px; font-family: var(--hand); border: 2px dashed var(--ink); padding: 0.5rem;
-  }
-  .sketch-list li { padding: 0 0.5rem; border-bottom: 1px dotted rgba(0,0,0,0.15); display: flex; align-items: center; justify-content: space-between; }
-  .sketch-list li:hover { background: #ffebeb; }
+  html, body { margin: 0; padding: 0; background: #f7f4eb; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 1.5rem; box-sizing: border-box; }
+  .vault-card { width: min(920px, 95vw); background: #fff8eb; border: 3px solid #111; box-shadow: 8px 8px 0 #e00; padding: 1.5rem; position: relative; box-sizing: border-box; margin-bottom: 1.5rem; }
+  .header-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px stroke #111; padding-bottom: 0.8rem; margin-bottom: 1.2rem; flex-wrap: wrap; gap: 0.5rem; }
+  .header-title { font-size: 1.25rem; font-weight: bold; color: #e00; letter-spacing: 0.05em; margin: 0; }
+  .vault-status { font-size: 0.8rem; background: #111; color: #fff; padding: 0.2rem 0.6rem; font-weight: bold; }
+  .scene-container { position: relative; width: 100%; min-height: 440px; border: 3px solid #111; background: #0a0a0f; overflow: hidden; box-shadow: inset 0 0 30px rgba(0,0,0,0.9); margin-bottom: 1.5rem; }
+  .interactive-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; margin-bottom: 1.5rem; width: 100%; }
+  .panel-box { background: #fff; border: 2px solid #111; padding: 1rem; box-shadow: 4px 4px 0 #111; position: relative; box-sizing: border-box; }
+  .panel-box h3 { font-size: 0.95rem; color: #e00; margin-top: 0; margin-bottom: 0.6rem; border-bottom: 1px dashed #111; padding-bottom: 0.4rem; letter-spacing: 0.05em; }
+  .nav-row { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: flex-start; margin-top: 1rem; }
+  .nav-row a { background: #fff; color: #111; text-decoration: none; border: 2px solid #111; padding: 0.4rem 0.8rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
+  .nav-row a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #111; }
+  .back-link { display: inline-block; background: #111; color: #fff; padding: 0.4rem 0.8rem; text-decoration: none; font-size: 0.8rem; font-weight: bold; border-radius: 2px; margin-bottom: 1rem; }
+  .back-link:hover { background: #e00; }
 </style>
 </head>
-<body class="paper" data-scatter="7">
-  <a class="door" href="../index.html">&larr; back to front door</a>
-  <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; margin-top: 1rem;">
-    <h1>TELEMETRY VAULT &middot; SECTOR 05</h1>
-    <div class="nav-bar">
-      <a class="door" href="../index.html">/main</a>
-      <a class="door" href="map-room.html">/map-room</a>
-      <a class="door" href="sector-terminal.html">/sector-terminal</a>
-      <a class="door" href="wire-room.html">/wire-room</a>
+<body class="paper scanlines" data-scatter="14">
+
+  <div class="vault-card">
+    <a href="../index.html" class="back-link">← FRONT DOOR</a>
+    
+    <div class="header-bar">
+      <h1 class="header-title">TELEMETRY DATA SAFE VAULT</h1>
+      <span class="vault-status">VAULT DOOR: SEALED (4% VOLTAGE)</span>
     </div>
-  </div>
-  <p class="hand" style="color: var(--red); margin-top: 0.5rem;">fal-125 live archive synchronizer &middot; integrity 52% <span data-scribble="eye" data-size="30"></span></p>
-  <div class="grid">
-    <div class="panel">
-      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ LIVE SUBJECT TELEMETRY ]</h3>
-      <p class="hand">the archive breathes through copper lines. every subject file holds a frequency. i tap the wires gently so they don't break.</p>
-      <div style="display:flex; flex-direction:column; gap:0.5rem; margin-top:1rem;">
-        <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
-          <b>SUBJECT 0067 (Smiley.wires)</b><br><span style="color:var(--red); font-family:var(--hand);">POWER OUTAGE (1% ABILITIES)</span>
+
+    <!-- Composed Physical Vault Scene -->
+    <div class="scene-container">
+      <div data-scene><script type="application/json">
+      {
+        "w": 900, "h": 440,
+        "title": "heavy iron subterranean vault door",
+        "sky": ["#08080c", "#140c10", "#200609"],
+        "items": [
+          {"repeat": 30, "shape": "line", "area": [0,0,900,440], "size": [20,80], "color": "#e00", "opacity": 0.12},
+          {"hatch": [[0,0],[900,0],[900,440],[0,440]], "gap": 16, "angle": 45, "color": "#12121c"},
+          {"kind": "rect", "x": 100, "y": 20, "w": 700, "h": 400, "fill": "#14141e", "color": "#ffffff", "width": 5},
+          {"hatch": [[100,20],[800,20],[800,420],[100,420]], "gap": 10, "angle": -45, "color": "#0a0a10"},
+          {"repeat": 28, "shape": "circle", "area": [115,35,670,370], "size": [8,8], "fill": "#2a2a38", "color": "#ffffff", "passes": 1},
+          {"path": [[40,100],[140,100],[140,340],[40,340]], "fill": "#222230", "color": "#ffffff", "width": 4},
+          {"path": [[860,100],[760,100],[760,340],[860,340]], "fill": "#222230", "color": "#ffffff", "width": 4},
+          {"kind": "rect", "x": 140, "y": 190, "w": 80, "h": 60, "fill": "#e00", "color": "#ffffff", "width": 3},
+          {"kind": "rect", "x": 680, "y": 190, "w": 80, "h": 60, "fill": "#e00", "color": "#ffffff", "width": 3},
+          {"kind": "ellipse", "x": 450, "y": 220, "rx": 175, "ry": 175, "fill": "#1c1c28", "color": "#ffffff", "width": 6},
+          {"kind": "ellipse", "x": 450, "y": 220, "rx": 155, "ry": 155, "fill": "#12121a", "color": "#ee0000", "width": 4},
+          {"hatch": [[295,220],[450,65],[605,220],[450,375]], "gap": 8, "angle": 30, "color": "#252535"},
+          {"path": [[450,45],[450,395]], "color": "#ffffff", "width": 7},
+          {"path": [[275,220],[625,220]], "color": "#ffffff", "width": 7},
+          {"path": [[326,96],[574,344]], "color": "#ffffff", "width": 5},
+          {"path": [[326,344],[574,96]], "color": "#ffffff", "width": 5},
+          {"repeat": 8, "shape": "rect", "area": [300,70,300,300], "size": [20,20], "fill": "#ee0000", "color": "#ffffff"},
+          {"kind": "ellipse", "x": 450, "y": 220, "rx": 90, "ry": 90, "fill": "#262636", "color": "#ffffff", "width": 5},
+          {"kind": "ellipse", "x": 450, "y": 220, "rx": 70, "ry": 70, "fill": "#0f0f18", "color": "#ee0000", "width": 3},
+          {"path": [[410,220],[450,180],[490,220],[450,260]], "close": true, "fill": "#ee0000", "color": "#ffffff", "width": 3},
+          {"kind": "circle", "x": 450, "y": 220, "r": 22, "fill": "#ffffff", "color": "#111111", "width": 3},
+          {"kind": "circle", "x": 450, "y": 220, "r": 8, "fill": "#ee0000", "color": "#111111"},
+          {"path": [[50,30],[120,80],[220,60],[340,140],[480,80],[620,130],[780,50],[850,90]], "smooth": true, "color": "#ee0000", "width": 4},
+          {"path": [[30,400],[150,360],[280,390],[420,320],[580,370],[720,330],[870,410]], "smooth": true, "color": "#ee0000", "width": 3},
+          {"path": [[180,20],[210,180],[290,240],[380,390]], "smooth": true, "color": "#ee0000", "width": 3},
+          {"path": [[720,20],[690,160],[610,280],[530,420]], "smooth": true, "color": "#ee0000", "width": 4},
+          {"kind": "warn", "x": 200, "y": 100, "size": 45},
+          {"kind": "warn", "x": 700, "y": 100, "size": 45},
+          {"kind": "eye", "x": 160, "y": 320, "size": 50},
+          {"kind": "eye", "x": 740, "y": 320, "size": 50},
+          {"kind": "x", "x": 450, "y": 70, "size": 35},
+          {"text": "FATAL ERROR · VAULT LOCK ACTIVE", "x": 290, "y": 30, "size": 14, "color": "#ee0000"},
+          {"text": "SYSTEM UNRESPONSIVE · 0067", "x": 310, "y": 415, "size": 13, "color": "#ffffff"}
+        ]
+      }
+      </script></div>
+    </div>
+
+    <!-- Description & Atmosphere -->
+    <div class="panel-box" style="margin-bottom: 1.5rem;">
+      <h3>SUBTERRANEAN TELEMETRY VAULT LOGISTICS</h3>
+      <p>The telemetry vault holds unspooled log files and high-frequency wave telemetry. Heavy iron vault plates absorb packet spikes, while copper wire trunks route signals directly into the subterranean junction.</p>
+      <p>Click hidden secrets: <span data-hidden="[SECRET FOUND]: System wipe Jan 24 2024 is physically stamped into the vault lining.">Reveal Iron Stamp</span></p>
+    </div>
+
+    <!-- Interactive Parts Grid -->
+    <div class="interactive-grid">
+      <!-- Part 1: Terminal Console -->
+      <div class="panel-box">
+        <h3>VAULT ROUTE TERMINAL</h3>
+        <div data-terminal data-prompt="0067@vault>" data-welcome="Telemetry Console Ready. Type help, logs, or status.">
+          <script type="application/json">
+            {
+              "logs": "Log 0067-A: Subterranean voltage locked at 4.00Hz. Copper lines intact.",
+              "status": "Vault Door parity: 100%. Ink cross-hatching active.",
+              "packets": "Packet burst buffered: 5/5 Load stored in heavy static capacitor."
+            }
+          </script>
         </div>
-        <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
-          <b>SUBJECT 0050 (Glitch)</b><br><span style="color:var(--red); font-family:var(--hand);">DIGITAL DEATH</span>
-        </div>
-        <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
-          <b>SUBJECT 0072 (Ghost)</b><br><span style="color:green; font-family:var(--hand);">SAVE FILE ACTIVE</span>
-        </div>
-        <div style="border:2px solid var(--ink); padding:0.4rem; background:#fff;">
-          <b>SUBJECT 0134 (Copyright)</b><br><span style="color:var(--ink); font-family:var(--hand);">ALL RIGHTS RESERVED</span>
+      </div>
+
+      <!-- Part 2: Keypad Code Lock -->
+      <div class="panel-box">
+        <h3>SAFE KEYPAD LOCK</h3>
+        <p style="font-size: 0.8rem;">Enter code <strong>0067</strong> to unseal classified telemetry records:</p>
+        <div data-keypad="0067" data-unlocks="#stash"></div>
+        
+        <div id="stash" hidden style="margin-top: 1rem;">
+          <div data-files data-title="RESTRICTED VAULT LOGS">
+            <script type="application/json">
+              [
+                {"name": "synthesis_record.txt", "text": "Synthesis core synced across 5 nodes at 4Hz on shift 50."},
+                {"name": "jan24_stamp.txt", "text": "First sighting scrawled near wires: Jan 24 2024."},
+                {"name": "smiley_sheet.webp", "img": "../kit/img/smiley-sheet.webp"}
+              ]
+            </script>
+          </div>
         </div>
       </div>
     </div>
-    <div class="panel">
-      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ ARCHIVE TELEMETRY CONSOLE ]</h3>
-      <p class="hand">Query live subject records or feed hostile packets down the line. Type help for options.</p>
-      <div data-terminal data-prompt="telemetry05>" data-welcome="Archive Telemetry Hub online. Type subjects or pulse.">
-        <script type="application/json">{"subjects": ["0067: 1% abilities unlocked", "0050: chaos stacking", "0072: save file armed", "0134: copyright claim active"], "pulse": ["packet burst sent down line. +1 load."], "help": ["commands: subjects, pulse, scan, status"]}</script>
+
+    <!-- Routing & Links -->
+    <div class="panel-box">
+      <h3>SECTOR CONNECTIONS</h3>
+      <div class="nav-row">
+        <a href="map-room.html">/map-room (Architectural Blueprint)</a>
+        <a href="wire-room-2.html">/wire-room-2 (Terminal Hub)</a>
+        <a href="wire-room.html">/wire-room (Cable Vault)</a>
+        <a href="art-virtual-core-synthesis.html">/art-virtual-core-synthesis (4% Core)</a>
       </div>
     </div>
-    <div class="panel">
-      <h3 style="font-family: var(--hand); color: var(--red); margin-top:0;">[ RESTRICTED FILE VAULT ]</h3>
-      <p class="hand">Select a subject dossier from the copper archive index below:</p>
-      <ul class="sketch-list">
-        <li><span>0067_smiley_wires.txt</span> <span style="color:var(--red);">[UNLOCKED 1%]</span></li>
-        <li><span>0050_glitch.txt</span> <span style="color:var(--red);">[SYNC]</span></li>
-        <li><span>0072_ghost.txt</span> <span style="color:var(--red);">[SAVED]</span></li>
-        <li><span>0134_copyright.txt</span> <span style="color:var(--red);">[CLAIMED]</span></li>
-      </ul>
-    </div>
+
   </div>
-  <script src="../kit/parts.js"></script>
+
 </body>
 </html>

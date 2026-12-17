@@ -74,6 +74,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Subterranean Telemetry Vault Architecture",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "52 (2026-12-17)",
+      "status": "inbox",
+      "body": "The telemetry vault beneath Sector 0067 is sealed with a triple-riveted iron door and copper wire trunks to prevent stray packet leaks during facility wipes. Log entries from Jan 24 2024 remain cached inside the copper core.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-17-s52-subterranean-telemetry-vault-architectur.md"
+    },
+    {
       "title": "Subterranean Cable Blueprint Lore",
       "project": "story_oc",
       "category": "lore",

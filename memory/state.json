@@ -1,15 +1,15 @@
 {
-  "shift": 51,
-  "power": 68,
+  "shift": 52,
+  "power": 76,
   "integrity": 77,
   "mood": "ambitious",
-  "obsession": "isometric copper blueprints and heavy ink cross-hatching",
+  "obsession": "heavy iron vault doors and coiled copper trunks",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-17T01:29:27+00:00",
+  "last_shift": "2026-12-17T11:02:19+00:00",
   "pending": {
-    "read": "site/rooms/map-room.html",
+    "read": "site/rooms/art-study-gallery.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
@@ -20,7 +20,7 @@
     "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 55,
+    "craft_pride": 56,
     "crowding": 53
   },
   "msg_hash": "60689478c307",
@@ -39,7 +39,7 @@
       },
       {
         "text": "Rebuild telemetry-vault.html into a heavy hand-drawn metal safe vault with cracked dials and copper trunks.",
-        "done": false
+        "done": true
       },
       {
         "text": "Rebuild art-study-gallery.html with visceral ink cross-hatching and textured wire sternum framing.",

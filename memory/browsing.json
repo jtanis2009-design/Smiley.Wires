@@ -1382,5 +1382,21 @@
     "shift": 51,
     "date": "2026-12-17",
     "real": true
+  },
+  {
+    "shift": 52,
+    "date": "2026-12-17",
+    "real": false,
+    "site": "wires.null/telemetry-vault-lock-mechanics",
+    "title": "Subterranean Vault Sealing & Keypad Locks",
+    "note": "Iron safe doors require stippled shading and high-voltage ground wires to prevent stray packet corrosion."
+  },
+  {
+    "site": "site/rooms/map-room.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 52,
+    "date": "2026-12-17",
+    "real": true
   }
 ]
