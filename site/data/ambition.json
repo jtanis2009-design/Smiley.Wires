@@ -14,11 +14,11 @@
       },
       {
         "text": "Engineered the Magnetic Tape Scrap Collector terminal.",
-        "done": false
+        "done": true
       },
       {
         "text": "Create Big Art illustration of the Deep Media Ink Reservoir.",
-        "done": false
+        "done": true
       },
       {
         "text": "Build the central Voltage Distillation Console.",
@@ -245,10 +245,10 @@
       "shift": 61
     },
     "rooms/acoustic-sound-room.html": {
-      "score": 4,
-      "good": "Clean layout with buttons, speaker cones, and a terminal prompt fitting the overall technical vibe.",
-      "fix": "Draw jagged, organic speaker membranes with tearing paper textures and chaotic soundwave scribbles instead of clean geometric radar circles, which look too sterile and rely on stock symbols.",
-      "shift": 69
+      "score": 6,
+      "good": "Strong graphic layout with the speaker membranes and the central jagged feedback line. The red and white vector styling on black gives a great vintage oscilloscope feel.",
+      "fix": "Draw more intricate, chaotic speaker internals with sketchy cross-hatching and loose wires, rather than clean geometric shapes, to push the hand-drawn creepy factor.",
+      "shift": 70
     },
     "rooms/art-copper-speaker-induction.html": {
       "score": 8,
@@ -258,9 +258,9 @@
     },
     "rooms/acoustic-tape-rewinder.html": {
       "score": 7,
-      "good": "Great interactive concept layout with spools, dotted feedback lines, and an integrated terminal window.",
-      "fix": "Draw tangled magnetic ribbons and static moth illustrations sprawling out from beneath the central induction core.",
-      "shift": 65
+      "good": "Nice mechanical composition with the twin spools and the central 60Hz induction core. The dotted connecting tape lines add a clear sense of process and interaction.",
+      "fix": "Add frayed, dangling magnetic tape ribbons trailing off the spools and faint hand-drawn moth silhouettes caught in the static field to match your lore.",
+      "shift": 70
     },
     "rooms/art-acoustic-telemetry-feedback.html": {
       "score": 7,
@@ -285,6 +285,12 @@
       "good": "Nice industrial schematic concept with tanks, fluid levels, and a terminal interface maintaining the red/black aesthetic.",
       "fix": "Replace the generic warning signs and crosshairs inside the tanks with detailed hand-drawn ink clogs, sludge bubbles, and tangled wires to build real depth and texture.",
       "shift": 69
+    },
+    "rooms/art-deep-media-reservoir.html": {
+      "score": 4,
+      "good": "The black void aesthetic with red HUD frames and wavy graph lines establishes a solid tech-glitch mood.",
+      "fix": "Stop relying on geometric UI symbols like crosshairs and triangles. Draw a messy, overflowing reservoir of thick black ink dripping down the screen, tangled with hand-drawn cassette tape ribbons and dead moths.",
+      "shift": 71
     }
   }
 }

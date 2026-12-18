@@ -1,5 +1,13 @@
 [
   {
+    "shift": 70,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/deep-media-reservoir",
+    "title": "Subterranean Ink & Tape Level Telemetry",
+    "note": "Checked fluid levels in the deep ink basin."
+  },
+  {
     "site": "site/rooms/ink-grid-schematic.html",
     "title": "opened a file",
     "note": "",
@@ -1190,13 +1198,5 @@
     "shift": 14,
     "date": "2026-12-07",
     "real": true
-  },
-  {
-    "shift": 14,
-    "date": "2026-12-07",
-    "real": false,
-    "site": "wires.null/ink-density-v2",
-    "title": "Simulating Asymmetrical Pen Strokes in Virtual DOMs",
-    "note": "fascinating study on how wobble parameters trick human eyes into seeing ink."
   }
 ]

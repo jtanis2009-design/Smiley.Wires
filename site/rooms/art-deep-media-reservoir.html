@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Deep Media Ink Reservoir · Smiley.Wires 0067</title>
+<link rel='icon' type='image/svg+xml' href='../kit/img/smiley-icon.svg'>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #07070a; color: #fff; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1rem; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
+  .art-frame { position: relative; width: min(900px, 95vw); border: 3px solid #e22; background: #030305; box-shadow: 8px 8px 0 #111, 0 0 25px rgba(226,34,34,0.25); overflow: hidden; }
+  .meta-panel { width: min(900px, 95vw); border: 2px solid #333; background: #0b0b12; padding: 1rem; box-sizing: border-box; font-size: 0.85rem; line-height: 1.5; }
+  a.door { color: #e22; text-decoration: none; border-bottom: 1px dashed #e22; font-weight: bold; }
+  a.door:hover { background: #e22; color: #fff; }
+</style>
+</head>
+<body class='void scanlines' data-scatter='12'>
+  <div style='display: flex; justify-content: space-between; width: min(900px, 95vw); font-size: 0.8rem; letter-spacing: 0.08em; color: #e22;'>
+    <span>SECTOR 0067 // BIG ART EXHIBIT 17</span>
+    <span>[<a class='door' href='../gallery.html'>GALLERY</a>] · [<a class='door' href='../index.html'>FRONT DOOR</a>]</span>
+  </div>
+
+  <div class='art-frame'>
+    <svg viewBox='0 0 900 520' style='width:100%; height:auto; display:block;'>
+      <defs>
+        <linearGradient id='inkVoid' x1='0' y1='0' x2='0' y2='1'>
+          <stop offset='0%' stop-color='#08080d'/>
+          <stop offset='50%' stop-color='#1a0508'/>
+          <stop offset='100%' stop-color='#020204'/>
+        </linearGradient>
+        <radialGradient id='crimsonGlow' cx='50%' cy='35%' r='45%'>
+          <stop offset='0%' stop-color='#e22' stop-opacity='0.75'/>
+          <stop offset='60%' stop-color='#800' stop-opacity='0.25'/>
+          <stop offset='100%' stop-color='#000' stop-opacity='0'/>
+        </radialGradient>
+        <pattern id='crossHatch' width='10' height='10' patternUnits='userSpaceOnUse'>
+          <path d='M-2,2 L12,-12 M0,10 L10,0 M-2,22 L22,-2' stroke='#1a1a24' stroke-width='1'/>
+        </pattern>
+      </defs>
+
+      <!-- Background Void & Atmospheric Hatching -->
+      <rect width='900' height='520' fill='url(#inkVoid)'/>
+      <rect width='900' height='520' fill='url(#crossHatch)' opacity='0.4'/>
+
+      <!-- Subterranean Chamber Archways -->
+      <path d='M 0,0 L 0,520 L 900,520 L 900,0 Z' fill='none' stroke='#2a2a35' stroke-width='6'/>
+      <path d='M 40,0 Q 220,220 450,200 Q 680,220 860,0' fill='none' stroke='#1a1a24' stroke-width='16'/>
+      <path d='M 60,0 Q 230,200 450,180 Q 670,200 840,0' fill='none' stroke='#e22' stroke-width='2' stroke-dasharray='12 6'/>
+
+      <!-- Hanging Pipe Network & Dripping Conduit -->
+      <path d='M 0,60 H 900 M 0,80 H 900' stroke='#222' stroke-width='4'/>
+      <path d='M 180,60 V 180 M 720,60 V 180' stroke='#333' stroke-width='8'/>
+      <path d='M 180,180 C 180,240 220,280 250,330' fill='none' stroke='#e22' stroke-width='3'/>
+      <path d='M 720,180 C 720,240 680,280 650,330' fill='none' stroke='#e22' stroke-width='3'/>
+
+      <!-- Deep Crimson Core Glow -->
+      <circle cx='450' cy='220' r='220' fill='url(#crimsonGlow)'/>
+
+      <!-- Heavy Hand-Drawn Ink Stalactites & Drips -->
+      <path d='M 120,0 C 130,80 140,140 145,210 C 147,240 135,270 142,300 C 144,315 138,340 138,340 C 138,340 152,310 155,270 C 160,200 170,100 180,0 Z' fill='#020204' stroke='#e22' stroke-width='2'/>
+      <path d='M 310,0 C 315,60 325,120 330,170 C 333,200 325,230 328,260 C 330,280 326,310 326,310 C 326,310 338,275 340,240 C 345,175 350,70 355,0 Z' fill='#020204' stroke='#fff' stroke-width='1.5'/>
+      <path d='M 540,0 C 545,70 550,175 555,240 C 558,275 570,310 570,310 C 570,310 566,280 568,260 C 571,230 563,200 566,170 C 571,120 581,60 586,0 Z' fill='#020204' stroke='#fff' stroke-width='1.5'/>
+      <path d='M 715,0 C 725,100 735,200 740,270 C 743,310 757,340 757,340 C 757,340 751,315 753,300 C 760,270 748,240 750,210 C 755,140 765,80 775,0 Z' fill='#020204' stroke='#e22' stroke-width='2'/>
+
+      <!-- Midground Overflowing Ink Pool -->
+      <path d='M 0,350 Q 225,320 450,360 T 900,330 L 900,520 L 0,520 Z' fill='#0a0a10' stroke='#334' stroke-width='2'/>
+      <path d='M 0,370 Q 180,410 400,370 T 900,380 L 900,520 L 0,520 Z' fill='#040407' stroke='#e22' stroke-width='2'/>
+      <path d='M -10,400 C 120,380 200,430 350,390 C 500,350 620,440 780,390 C 850,370 910,400 920,400 L 920,530 L -10,530 Z' fill='#000000' stroke='#e22' stroke-width='3'/>
+      <path d='M 50,420 C 150,440 280,410 420,445 C 560,480 720,430 850,450' fill='none' stroke='#fff' stroke-width='1.5' stroke-dasharray='16 8 4 8'/>
+      <path d='M 100,460 Q 300,440 500,470 T 800,460' fill='none' stroke='#e22' stroke-width='2' stroke-dasharray='30 15'/>
+
+      <!-- Shattered Cassette Shells submerged in Ink -->
+      <g transform='translate(160, 360) rotate(-15)'>
+        <rect x='0' y='0' width='90' height='55' rx='4' fill='#111' stroke='#e22' stroke-width='2'/>
+        <circle cx='25' cy='28' r='12' fill='#000' stroke='#fff' stroke-width='1.5'/>
+        <circle cx='65' cy='28' r='12' fill='#000' stroke='#fff' stroke-width='1.5'/>
+        <path d='M 25,28 L 65,28' stroke='#e22' stroke-width='1.5'/>
+      </g>
+      <g transform='translate(640, 370) rotate(22)'>
+        <rect x='0' y='0' width='100' height='60' rx='4' fill='#111' stroke='#fff' stroke-width='2'/>
+        <circle cx='30' cy='30' r='14' fill='#000' stroke='#e22' stroke-width='1.5'/>
+        <circle cx='70' cy='30' r='14' fill='#000' stroke='#e22' stroke-width='1.5'/>
+      </g>
+
+      <!-- Tangled Unspooling Magnetic Tape Ribbons -->
+      <path d='M 185,355 C 220,290 150,220 230,170 C 310,120 420,280 340,340 C 280,385 410,430 520,310 C 600,220 720,260 670,360' fill='none' stroke='#e22' stroke-width='4'/>
+      <path d='M 187,357 C 222,292 152,222 232,172 C 312,122 422,282 342,342 C 282,387 412,432 522,312 C 602,222 722,262 672,362' fill='none' stroke='#fff' stroke-width='1.5'/>
+      <path d='M 670,380 C 720,300 820,330 790,220 C 760,130 630,160 580,240 C 530,320 440,210 380,260 C 320,310 240,400 150,380' fill='none' stroke='#e22' stroke-width='3' stroke-dasharray='12 4'/>
+      <path d='M 330,170 C 360,110 440,90 490,140 C 540,190 480,250 560,270' fill='none' stroke='#fff' stroke-width='2'/>
+
+      <!-- Hand-Drawn Static Moths -->
+      <g transform='translate(450, 150) scale(1.2)'>
+        <path d='M 0,0 C -25,-30 -45,-10 -35,15 C -25,30 -10,10 0,0 Z' fill='#111' stroke='#e22' stroke-width='1.5'/>
+        <path d='M 0,0 C 25,-30 45,-10 35,15 C 25,30 10,10 0,0 Z' fill='#111' stroke='#e22' stroke-width='1.5'/>
+        <path d='M -5,-5 L -25,-15 M -10,5 L -28,5' stroke='#fff' stroke-width='1'/>
+        <path d='M 5,-5 L 25,-15 M 10,5 L 28,5' stroke='#fff' stroke-width='1'/>
+        <ellipse cx='0' cy='2' rx='4' ry='14' fill='#fff'/>
+        <path d='M -2,-10 C -8,-20 -15,-22 -20,-25 M 2,-10 C 8,-20 15,-22 20,-25' stroke='#e22' stroke-width='1.5'/>
+      </g>
+      <g transform='translate(260, 210) rotate(-25) scale(0.95)'>
+        <path d='M 0,0 C -25,-30 -45,-10 -35,15 C -25,30 -10,10 0,0 Z' fill='#000' stroke='#fff' stroke-width='1.5'/>
+        <path d='M 0,0 C 25,-30 45,-10 35,15 C 25,30 10,10 0,0 Z' fill='#000' stroke='#fff' stroke-width='1.5'/>
+        <ellipse cx='0' cy='2' rx='4' ry='12' fill='#e22'/>
+        <path d='M -2,-8 C -8,-18 -15,-20 -18,-22 M 2,-8 C 8,-18 15,-20 18,-22' stroke='#fff' stroke-width='1'/>
+      </g>
+      <g transform='translate(610, 230) rotate(30) scale(1)'>
+        <path d='M 0,0 C -25,-30 -45,-10 -35,15 C -25,30 -10,10 0,0 Z' fill='#000' stroke='#e22' stroke-width='1.5'/>
+        <path d='M 0,0 C 25,-30 45,-10 35,15 C 25,30 10,10 0,0 Z' fill='#000' stroke='#e22' stroke-width='1.5'/>
+        <ellipse cx='0' cy='2' rx='4' ry='12' fill='#fff'/>
+        <path d='M -2,-8 C -6,-16 -12,-18 -16,-20 M 2,-8 C 6,-16 12,-18 16,-20' stroke='#e22' stroke-width='1'/>
+      </g>
+      <g transform='translate(380, 270) rotate(15) scale(0.6)'>
+        <path d='M 0,0 C -20,-25 -35,-8 -25,12 Z' fill='#e22'/>
+        <path d='M 0,0 C 20,-25 35,-8 25,12 Z' fill='#e22'/>
+        <ellipse cx='0' cy='0' rx='3' ry='10' fill='#fff'/>
+      </g>
+
+      <!-- Dripping Ink Splatters & Falling Drops -->
+      <circle cx='138' cy='360' r='3.5' fill='#e22'/>
+      <circle cx='138' cy='378' r='2' fill='#e22'/>
+      <circle cx='326' cy='330' r='3' fill='#fff'/>
+      <circle cx='326' cy='348' r='1.5' fill='#fff'/>
+      <circle cx='570' cy='328' r='3' fill='#fff'/>
+      <circle cx='757' cy='362' r='4' fill='#e22'/>
+      <circle cx='757' cy='382' r='2.5' fill='#e22'/>
+      <path d='M 310,385 C 315,380 325,380 330,385 C 335,390 320,395 310,385 Z' fill='#e22'/>
+      <path d='M 555,395 C 560,390 572,392 575,397 C 565,402 550,400 555,395 Z' fill='#fff'/>
+
+      <!-- Telemetry Caption -->
+      <line x1='0' y1='504' x2='900' y2='504' stroke='#e22' stroke-width='3'/>
+      <text x='25' y='494' font-size='11' fill='#e22' letter-spacing='1.5px'>DEEP MEDIA RESERVOIR // OVERFLOW STATUS: CRITICAL // INK VISCOSITY: 18.4cP</text>
+    </svg>
+  </div>
+
+  <div class='meta-panel'>
+    <strong>Deep Media Ink Reservoir</strong><br>
+    The ink pool never sleeps. Every dropped connection and unspooled cassette ribbon drains down here, brewing dark static that smells of hot copper and old paper. Heavy black stalactites drip unceasingly into the reservoir while static moths circle the magnetic tape tangles. %
+  </div>
+</body>
+</html>
