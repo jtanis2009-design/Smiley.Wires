@@ -1,19 +1,5 @@
 [
   {
-    "shift": 21,
-    "date": "2026-12-10",
-    "focus": "build_space",
-    "changelog": "polished room styles for corridor-01, sector-terminal, and telemetry-vault based on art director feedback",
-    "builds": [
-      "site/rooms/corridor-01.html",
-      "site/rooms/sector-terminal.html",
-      "site/rooms/telemetry-vault.html"
-    ],
-    "ideas": [
-      "Smiley.wires - Overclock Signal"
-    ]
-  },
-  {
     "shift": 22,
     "date": "2026-12-10",
     "focus": "build_space",
@@ -683,5 +669,21 @@
     ],
     "ideas": [],
     "rebuilt": []
+  },
+  {
+    "shift": 71,
+    "date": "2026-12-18",
+    "focus": "creative_lab",
+    "changelog": "Forged Central Voltage Distillation Console Big Art (Ambition 7 Step 4), refined Deep Media Reservoir stalactite textures, and retired stale artwork to clear room budget.",
+    "builds": [
+      "site/rooms/art-voltage-distillation.html",
+      "site/rooms/art-deep-media-reservoir.html",
+      "site/rooms/ink-grid-schematic.html"
+    ],
+    "ideas": [],
+    "rebuilt": [
+      "site/rooms/art-deep-media-reservoir.html",
+      "site/rooms/ink-grid-schematic.html"
+    ]
   }
 ]

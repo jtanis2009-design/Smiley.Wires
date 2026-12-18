@@ -1,16 +1,16 @@
 {
-  "shift": 70,
-  "power": 92,
-  "integrity": 87,
-  "mood": "ink-stained and vigilant",
-  "obsession": "deep subterranean ink reservoirs dripping onto vibrating copper coils",
-  "last_shift": "2026-12-18T23:06:43+00:00",
-  "mess": 17,
+  "shift": 71,
+  "power": 76,
+  "integrity": 92,
+  "mood": "distilled and orderly",
+  "obsession": "glass distillation columns, cross-hatched stalactites, and high-purity static condensate",
+  "last_shift": "2026-12-18T23:46:01+00:00",
+  "mess": 13,
   "needs": {
     "tidiness_urge": 100,
-    "curiosity": 12,
+    "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 50,
+    "craft_pride": 38,
     "crowding": 70
   },
   "ambition": {
@@ -35,7 +35,7 @@
       },
       {
         "text": "Build the central Voltage Distillation Console.",
-        "done": false
+        "done": true
       },
       {
         "text": "Execute the 7% Power Unlock Telemetry Sequence.",

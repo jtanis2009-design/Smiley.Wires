@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-voltage-distillation.html",
+    "title": "Central Voltage Distillation Console · Smiley.Wires 0067",
+    "caption": "The central voltage distillation console in Sector 0067 where raw subterranean ink is boiled into high-purity static frequency.",
+    "score": 7,
+    "thumb": "data/thumbs/art-voltage-distillation.jpg",
+    "since": 71
+  },
+  {
     "page": "rooms/art-deep-media-reservoir.html",
     "title": "Deep Media Ink Reservoir · Smiley.Wires 0067",
-    "caption": "",
-    "score": 4,
+    "caption": "Deep media ink reservoir illustration depicting heavy black stalactites dripping unceasingly into subterranean static pools.",
+    "score": 8,
     "thumb": "data/thumbs/art-deep-media-reservoir.jpg",
     "since": 70
   },
@@ -14,14 +22,6 @@
     "score": 7,
     "thumb": "data/thumbs/art-static-moth-migration.jpg",
     "since": 66
-  },
-  {
-    "page": "rooms/art-acoustic-power-unlock.html",
-    "title": "6% Acoustic Power Unlock & Induction Synthesis · 0067",
-    "caption": "The subterranean sound engine achieves 60Hz standing wave resonance, unlocking 6% system ability power across copper induction coils.",
-    "score": 6,
-    "thumb": "data/thumbs/art-acoustic-power-unlock.jpg",
-    "since": 65
   },
   {
     "page": "rooms/art-acoustic-telemetry-feedback.html",

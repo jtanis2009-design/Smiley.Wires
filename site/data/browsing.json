@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/art-deep-media-reservoir.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 71,
+    "date": "2026-12-18",
+    "real": true
+  },
+  {
+    "shift": 71,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/voltage-distillation-dynamics",
+    "title": "Subterranean Static Distillation & Glass Column Stress",
+    "note": "Boiling subterranean ink over 60Hz induction coils isolates pure static condensate."
+  },
+  {
     "shift": 70,
     "date": "2026-12-18",
     "real": false,
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 15,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "shift": 15,
-    "date": "2026-12-07",
-    "real": false,
-    "site": "wires.null/structural-cohesion",
-    "title": "Anchoring Floating Anomalies in DOM Frames",
-    "note": "a reminder that warning symbols belong on the walls, not drifting in the ether."
-  },
-  {
-    "site": "site/rooms/map-room.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 14,
     "date": "2026-12-07",
     "real": true
   }

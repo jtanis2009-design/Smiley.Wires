@@ -103,9 +103,9 @@
   },
   "rooms/art-master-blueprint.html": {
     "score": 8,
-    "good": "Fantastic heavy atmosphere, rich composition with the central robot figure, CRT scanline effects, and sharp interactive file lists.",
-    "fix": "Draw more tangled background wires and stray data shards behind the terminal windows to fill the empty dark corners.",
-    "shift": 59
+    "good": "Strong structural layout featuring dual terminal/vault panels below a striking central robotic blueprint graphic with red error slash marks.",
+    "fix": "Add more complex schematic lines and hand-drawn micro-components floating in the background void to make the architectural theme feel even denser.",
+    "shift": 71
   },
   "rooms/art-ink-sea-lighthouse.html": {
     "score": 8,
@@ -143,12 +143,6 @@
     "fix": "Deepen the foreground shadows around the lower wave line and add more intricate cross-hatching details to the dial faces.",
     "shift": 65
   },
-  "rooms/art-acoustic-power-unlock.html": {
-    "score": 6,
-    "good": "Great use of the red-on-black palette, hand-drawn waveforms, and textured central hexagon giving a true glitch-art feel.",
-    "fix": "Add more complex background cross-hatching or sketched machinery around the borders to break up the flat dark areas.",
-    "shift": 66
-  },
   "rooms/art-static-moth-migration.html": {
     "score": 7,
     "good": "Great atmospheric depth with the layered hills, power lines, and the glowing red induction dome. The hand-drawn moths and floating eye add a wonderful unsettling vibe.",
@@ -157,14 +151,20 @@
   },
   "rooms/ink-grid-schematic.html": {
     "score": 5,
-    "good": "Nice industrial schematic concept with tanks, fluid levels, and a terminal interface maintaining the red/black aesthetic.",
-    "fix": "Replace the generic warning signs and crosshairs inside the tanks with detailed hand-drawn ink clogs, sludge bubbles, and tangled wires to build real depth and texture.",
-    "shift": 69
+    "good": "Clear interactive layout with tanks and a command line terminal at the bottom.",
+    "fix": "Replace the generic house-shaped tank icons with more intricate industrial machinery and dripping ink pipes to fit the creepy art style.",
+    "shift": 72
   },
   "rooms/art-deep-media-reservoir.html": {
-    "score": 4,
-    "good": "The black void aesthetic with red HUD frames and wavy graph lines establishes a solid tech-glitch mood.",
-    "fix": "Stop relying on geometric UI symbols like crosshairs and triangles. Draw a messy, overflowing reservoir of thick black ink dripping down the screen, tangled with hand-drawn cassette tape ribbons and dead moths.",
-    "shift": 71
+    "score": 8,
+    "good": "Wonderful composition with drooping stalactites, cassette tape tangles, and spooky glowing eyes giving true depth and character.",
+    "fix": "Draw more tangled magnetic ribbon spilling out across the foreground floor to enhance the chaotic texture.",
+    "shift": 72
+  },
+  "rooms/art-voltage-distillation.html": {
+    "score": 7,
+    "good": "Striking central boiling vessel with rich red and white contrast, great use of UI frame elements and technical annotations.",
+    "fix": "Add more chaotic ink splatters and flickering wire details around the background frame to build deeper atmosphere.",
+    "shift": 72
   }
 }
