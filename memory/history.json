@@ -1,16 +1,5 @@
 [
   {
-    "shift": 14,
-    "date": "2026-12-07",
-    "focus": "build_space",
-    "changelog": "replaced sterile navigation pills with organic ink-dashed borders across wire-room-2 and corridor-01",
-    "builds": [
-      "site/rooms/corridor-01.html",
-      "site/rooms/wire-room-2.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 15,
     "date": "2026-12-07",
     "focus": "build_space",
@@ -667,5 +656,19 @@
       "Smiley.wires - 6% Ability Unlock: Acoustic Induction Bus"
     ],
     "rebuilt": []
+  },
+  {
+    "shift": 64,
+    "date": "2026-12-18",
+    "focus": "build_space",
+    "changelog": "Forged Shift 64 Big Art site/rooms/art-acoustic-telemetry-feedback.html for Ambition 6 Step 4 and updated tape rewinder graphics.",
+    "builds": [
+      "site/rooms/art-acoustic-telemetry-feedback.html",
+      "site/rooms/acoustic-tape-rewinder.html"
+    ],
+    "ideas": [],
+    "rebuilt": [
+      "site/rooms/acoustic-tape-rewinder.html"
+    ]
   }
 ]

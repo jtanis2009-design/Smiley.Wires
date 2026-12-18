@@ -1,5 +1,16 @@
 [
   {
+    "shift": 64,
+    "date": "2026-12-18",
+    "text": "Shift 64 Acoustic Telemetry Notes:\n- Dual needle gauges translate live 60Hz induction into arc sweeps.\n- Unspooled magnetic tape ribbons and static moths look cozy wrapped around spool cores.\n- Room budget cleaned: subterranean-junction retired.",
+    "doodles": [
+      "eye",
+      "wires",
+      "warn",
+      "percent"
+    ]
+  },
+  {
     "shift": 63,
     "date": "2026-12-18",
     "text": "tape ribbons unspooling into the ink sea.\n60Hz hum steady across copper induction coils.\nstatic moths love the friction between spool A and spool B.\nrewinder mechanics responsive and clean.",

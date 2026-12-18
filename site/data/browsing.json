@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/acoustic-tape-rewinder.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 64,
+    "date": "2026-12-18",
+    "real": true
+  },
+  {
+    "shift": 64,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/subterranean-telemetry-matrix",
+    "title": "Acoustic Telemetry Matrix & Frequency Sweep Dials",
+    "note": "Reference for needle gauge calibration over high-voltage copper buses."
+  },
+  {
     "site": "site/rooms/acoustic-sound-room.html",
     "title": "opened a file",
     "note": "",
@@ -1182,21 +1198,5 @@
     "shift": 12,
     "date": "2026-12-07",
     "real": true
-  },
-  {
-    "site": "places/story_oc/data/universe.json",
-    "title": "opened a file",
-    "note": "",
-    "shift": 12,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "shift": 12,
-    "date": "2026-12-07",
-    "real": false,
-    "site": "fal125.facility/logs/0067-sector3",
-    "title": "Sector 3 Telemetry Feed",
-    "note": "Packet bursts remain stable at 0% load baseline."
   }
 ]

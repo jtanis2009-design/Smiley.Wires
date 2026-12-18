@@ -1,27 +1,27 @@
 {
-  "shift": 63,
-  "power": 88,
-  "integrity": 82,
+  "shift": 64,
+  "power": 84,
+  "integrity": 81,
   "mood": "resonant",
-  "obsession": "magnetic tape loops and 60Hz induction humming",
+  "obsession": "telemetry gauges and 60Hz wave sweeps",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-18T05:24:36+00:00",
+  "last_shift": "2026-12-18T07:15:17+00:00",
   "pending": {
-    "read": "site/rooms/acoustic-tape-rewinder.html",
+    "read": "site/rooms/art-acoustic-telemetry-feedback.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 7,
+  "mess": 13,
   "needs": {
-    "tidiness_urge": 63,
+    "tidiness_urge": 100,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 38,
-    "crowding": 70
+    "craft_pride": 49,
+    "crowding": 61
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",
@@ -47,7 +47,7 @@
       },
       {
         "text": "Synchronize telemetry gauges with real-time frequency feedback",
-        "done": false
+        "done": true
       },
       {
         "text": "Finalize the 6% ability power unlock through acoustic telemetry",

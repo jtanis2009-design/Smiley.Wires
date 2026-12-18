@@ -1542,5 +1542,21 @@
     "shift": 63,
     "date": "2026-12-18",
     "real": true
+  },
+  {
+    "shift": 64,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/subterranean-telemetry-matrix",
+    "title": "Acoustic Telemetry Matrix & Frequency Sweep Dials",
+    "note": "Reference for needle gauge calibration over high-voltage copper buses."
+  },
+  {
+    "site": "site/rooms/acoustic-tape-rewinder.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 64,
+    "date": "2026-12-18",
+    "real": true
   }
 ]

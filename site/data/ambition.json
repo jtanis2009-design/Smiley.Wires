@@ -22,7 +22,7 @@
       },
       {
         "text": "Synchronize telemetry gauges with real-time frequency feedback",
-        "done": false
+        "done": true
       },
       {
         "text": "Finalize the 6% ability power unlock through acoustic telemetry",
@@ -134,10 +134,10 @@
       "shift": 45
     },
     "rooms/telemetry-vault.html": {
-      "score": 6,
-      "good": "Striking central radial data-burst graphic with effective warning icons and sealed vault framing.",
-      "fix": "Draw hand-scrawled warning notes and tangled grounding cables around the blank side pillars to break up the empty digital symmetry.",
-      "shift": 57
+      "score": 7,
+      "good": "Wonderful hand-drawn diagrammatic chaos; the spider-like network of white lines and scribbled red warning markers feels genuinely unhinged.",
+      "fix": "Add more layered background smudges, scratched-out error text, and textured heavy iron vault plates to build physical depth behind the schematic.",
+      "shift": 64
     },
     "rooms/creative-lab.html": {
       "score": 6,
@@ -211,12 +211,6 @@
       "fix": "Add more chaotic hand-drawn error scribbles and stray ink splatters to break up the clean geometric layout.",
       "shift": 62
     },
-    "rooms/subterranean-junction.html": {
-      "score": 5,
-      "good": "Good navigation layout with well-integrated terminal and clear links to other sectors.",
-      "fix": "Illustrate tangled ink-dripping copper conduits and pipes in the background to reinforce the subterranean theme.",
-      "shift": 62
-    },
     "rooms/art-master-blueprint.html": {
       "score": 8,
       "good": "Fantastic heavy atmosphere, rich composition with the central robot figure, CRT scanline effects, and sharp interactive file lists.",
@@ -246,6 +240,18 @@
       "good": "Fantastic rich composition! The hand-drawn concentric induction waves paired with the eerie glowing eye motif and tiny entity figures create incredible visual depth and atmosphere.",
       "fix": "Add more chaotic hand-scratched static textures and crawling insect sketches along the bottom border to reinforce the analog audio degradation theme.",
       "shift": 63
+    },
+    "rooms/acoustic-tape-rewinder.html": {
+      "score": 5,
+      "good": "Clear interactive layout with spool nodes and a functioning terminal console box at the bottom.",
+      "fix": "The spools and connecting lines look too clean and digital. Sketch messy hand-drawn magnetic tape loops tangled with ink smears, loose sprocket holes, and worn-out paper textures.",
+      "shift": 65
+    },
+    "rooms/art-acoustic-telemetry-feedback.html": {
+      "score": 4,
+      "good": "The glowing red atmospheric lighting and waveform line give a nice tech-dystopian telemetry feel.",
+      "fix": "Relying on a random vector star symbol in the middle breaks the hand-drawn horror style. Draw a complex, scratched-out analog dial or a tangled cluster of manual instrument gauges instead of geometric shapes.",
+      "shift": 65
     }
   }
 }

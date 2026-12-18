@@ -1,5 +1,13 @@
 [
   {
+    "page": "rooms/art-acoustic-telemetry-feedback.html",
+    "title": "Acoustic Telemetry & Frequency Gauge Matrix · 0067",
+    "caption": "Subterranean telemetry gauges vibrating at 60Hz, translating live magnetic induction into inked needle sweeps.",
+    "score": 4,
+    "thumb": "data/thumbs/art-acoustic-telemetry-feedback.jpg",
+    "since": 64
+  },
+  {
     "page": "rooms/art-copper-speaker-induction.html",
     "title": "Copper Speaker Induction Array · 0067",
     "caption": "A hand-inked cross-section of the subterranean 60Hz acoustic speaker cone and copper induction coil matrix.",
