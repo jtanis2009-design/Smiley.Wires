@@ -245,10 +245,10 @@
       "shift": 61
     },
     "rooms/acoustic-sound-room.html": {
-      "score": 5,
-      "good": "Nice use of concentric speaker diagrams and interactive sound pulse options that fit the spooky vibe.",
-      "fix": "The central speaker cones look too much like clean vector circles. Draw sketchy, hand-drawn paper cones with torn edges, fluttering sound waves, and vibrating wire filaments stretching across the void.",
-      "shift": 68
+      "score": 4,
+      "good": "Clean layout with buttons, speaker cones, and a terminal prompt fitting the overall technical vibe.",
+      "fix": "Draw jagged, organic speaker membranes with tearing paper textures and chaotic soundwave scribbles instead of clean geometric radar circles, which look too sterile and rely on stock symbols.",
+      "shift": 69
     },
     "rooms/art-copper-speaker-induction.html": {
       "score": 8,
@@ -281,9 +281,9 @@
       "shift": 67
     },
     "rooms/ink-grid-schematic.html": {
-      "score": 4,
-      "good": "Clean schematic structure, sharp red/white palette on black, and an interactive terminal prompt.",
-      "fix": "Replace the generic vector icons (crosshair, target symbol, warning triangle) inside clean boxes with detailed, hand-hatched ink drawings of actual sludge tanks, organic bubbling pipes, corroded valves, and creepy background shadow textures.",
+      "score": 5,
+      "good": "Nice industrial schematic concept with tanks, fluid levels, and a terminal interface maintaining the red/black aesthetic.",
+      "fix": "Replace the generic warning signs and crosshairs inside the tanks with detailed hand-drawn ink clogs, sludge bubbles, and tangled wires to build real depth and texture.",
       "shift": 69
     }
   }

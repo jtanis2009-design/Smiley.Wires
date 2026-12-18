@@ -61,3 +61,4 @@
 - static moths unspool magnetic tape into midnight light when the voltage stays calm.  _(shift 66)_
 - a clean pipe network keeps the drafting ink from choking the static wires.  _(shift 67)_
 - a container box without drawing inside is just a symbol; real art requires hand-hatching, organic weight, and ink.  _(shift 68)_
+- a real room requires organic imperfections, tearing paper membranes, and ink that remembers the hand that drew it.  _(shift 69)_

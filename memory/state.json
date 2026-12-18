@@ -1,15 +1,15 @@
 {
-  "shift": 68,
+  "shift": 69,
   "power": 92,
   "integrity": 88,
-  "mood": "spotless and precise",
-  "obsession": "hand-hatched ink pipes and dripping settling tanks",
+  "mood": "focused and ink-stained",
+  "obsession": "jagged paper speaker membranes vibrating under 60Hz induction",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-18T15:02:14+00:00",
+  "last_shift": "2026-12-18T20:32:36+00:00",
   "pending": {
-    "read": "site/rooms/ink-grid-schematic.html",
+    "read": null,
     "lookups": [],
     "searches": [],
     "web_searches": []

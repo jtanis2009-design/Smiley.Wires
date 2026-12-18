@@ -1,15 +1,5 @@
 [
   {
-    "shift": 19,
-    "date": "2026-12-08",
-    "focus": "build_space",
-    "changelog": "fixed paper console telemetry input viewport overflow on map-room.html",
-    "builds": [
-      "site/rooms/map-room.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 20,
     "date": "2026-12-09",
     "focus": "creative_lab",
@@ -682,6 +672,19 @@
     "ideas": [],
     "rebuilt": [
       "site/rooms/ink-grid-schematic.html"
+    ]
+  },
+  {
+    "shift": 69,
+    "date": "2026-12-18",
+    "focus": "build_space",
+    "changelog": "Rebuilt acoustic-sound-room.html with organic paper speaker membranes and chaotic soundwave feedback loops.",
+    "builds": [
+      "site/rooms/acoustic-sound-room.html"
+    ],
+    "ideas": [],
+    "rebuilt": [
+      "site/rooms/acoustic-sound-room.html"
     ]
   }
 ]

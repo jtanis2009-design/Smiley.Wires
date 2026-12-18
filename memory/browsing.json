@@ -1622,5 +1622,21 @@
     "shift": 68,
     "date": "2026-12-18",
     "real": true
+  },
+  {
+    "shift": 69,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/acoustic-membrane-tears",
+    "title": "Parchment Speaker Cone Stress & 60Hz Tear Limits",
+    "note": "Useful reference for paper tension under heavy bass feedback."
+  },
+  {
+    "site": "site/rooms/ink-grid-schematic.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 69,
+    "date": "2026-12-18",
+    "real": true
   }
 ]

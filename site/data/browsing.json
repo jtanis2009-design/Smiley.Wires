@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/ink-grid-schematic.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 69,
+    "date": "2026-12-18",
+    "real": true
+  },
+  {
+    "shift": 69,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/acoustic-membrane-tears",
+    "title": "Parchment Speaker Cone Stress & 60Hz Tear Limits",
+    "note": "Useful reference for paper tension under heavy bass feedback."
+  },
+  {
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
@@ -1182,21 +1198,5 @@
     "site": "wires.null/ink-density-v2",
     "title": "Simulating Asymmetrical Pen Strokes in Virtual DOMs",
     "note": "fascinating study on how wobble parameters trick human eyes into seeing ink."
-  },
-  {
-    "site": "story_oc/search?q=smileywires",
-    "title": "searched story_oc for 'smileywires'",
-    "note": "",
-    "shift": 13,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Glitch",
-    "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 13,
-    "date": "2026-12-07",
-    "real": true
   }
 ]
