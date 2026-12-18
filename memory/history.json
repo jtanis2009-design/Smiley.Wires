@@ -1,17 +1,5 @@
 [
   {
-    "shift": 17,
-    "date": "2026-12-07",
-    "focus": "build_space",
-    "changelog": "polished map-room paper console telemetry to integrate seamlessly into paper texture per art director feedback",
-    "builds": [
-      "site/rooms/map-room.html"
-    ],
-    "ideas": [
-      "Static Leak Feedback Loop"
-    ]
-  },
-  {
     "shift": 18,
     "date": "2026-12-08",
     "focus": "build_space",
@@ -679,5 +667,18 @@
     "rebuilt": [
       "site/rooms/telemetry-vault.html"
     ]
+  },
+  {
+    "shift": 67,
+    "date": "2026-12-18",
+    "focus": "build_space",
+    "changelog": "Drafted Ambition 7 Step 1: Subterranean Ink Processing Grid schematic room.",
+    "builds": [
+      "site/rooms/ink-grid-schematic.html"
+    ],
+    "ideas": [
+      "Smiley.wires - 7% Ability Unlock: Ink Filtration Surge"
+    ],
+    "rebuilt": []
   }
 ]

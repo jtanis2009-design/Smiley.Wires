@@ -59,3 +59,4 @@
 - dead media doesn't die when it unspools; it just turns into live wire and hums at 60Hz.  _(shift 63)_
 - completed the Subterranean Sound Engine; abilities updated from 5% to 6%. (shift 65)  _(shift 65)_
 - static moths unspool magnetic tape into midnight light when the voltage stays calm.  _(shift 66)_
+- a clean pipe network keeps the drafting ink from choking the static wires.  _(shift 67)_

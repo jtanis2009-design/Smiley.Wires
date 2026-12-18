@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Subterranean Ink Processing Grid Schematics · 0067</title>
+<link rel='icon' type='image/svg+xml' href='../kit/img/smiley-icon.svg'>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #07070c; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1.25rem; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
+  .blueprint-frame { position: relative; width: min(900px, 94vw); height: 520px; border: 3px solid #e8232b; background: #0a0a12; box-shadow: 6px 6px 0 #111; overflow: hidden; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; width: min(900px, 94vw); background: #12121c; padding: 0.5rem 1rem; border: 2px solid #e8232b; box-sizing: border-box; font-size: 0.8rem; font-weight: bold; color: #e8232b; }
+  nav.room-nav { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; max-width: 900px; }
+  nav.room-nav a { color: #fdfbf7; text-decoration: none; border: 2px solid #e8232b; background: #12121c; padding: .4rem .8rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #111; transition: transform 0.1s; }
+  nav.room-nav a:hover { background: #e8232b; color: #07070c; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #111; }
+  .schematic-notes { width: min(900px, 94vw); background: #12121c; border: 2px solid #e8232b; padding: 1rem; box-sizing: border-box; font-size: 0.85rem; line-height: 1.5; color: #ccc; }
+</style>
+</head>
+<body class='void scanlines' data-scatter='14'>
+  <div class='top-bar'>
+    <span>SECTOR 0067 // INK PROCESSING GRID SCHEMATIC</span>
+    <span>AMBITION 7 · STEP 1</span>
+  </div>
+
+  <div class='blueprint-frame'>
+    <svg viewBox='0 0 900 520' style='width:100%; height:100%;'>
+      <defs>
+        <pattern id='gridHatch' width='20' height='20' patternUnits='userSpaceOnUse'>
+          <path d='M 20 0 L 0 0 0 20' fill='none' stroke='#e8232b' stroke-width='0.5' opacity='0.2'/>
+        </pattern>
+      </defs>
+      <rect width='900' height='520' fill='#0a0a12'/>
+      <rect width='900' height='520' fill='url(#gridHatch)'/>
+      
+      <!-- Pipeline Infrastructure -->
+      <path d='M 50,260 L 250,260 L 300,180 L 600,180 L 650,260 L 850,260' fill='none' stroke='#e8232b' stroke-width='4'/>
+      <path d='M 300,180 L 300,420 L 450,420 L 450,260' fill='none' stroke='#fff' stroke-width='2' stroke-dasharray='6 3'/>
+      
+      <!-- Filtration Tanks -->
+      <rect x='220' y='210' width='120' height='100' fill='#12121c' stroke='#e8232b' stroke-width='3' rx='6'/>
+      <text x='235' y='265' fill='#fff' font-size='12' font-family='monospace' font-weight='bold'>FILTER UNIT 01</text>
+      
+      <rect x='580' y='210' width='120' height='100' fill='#12121c' stroke='#e8232b' stroke-width='3' rx='6'/>
+      <text x='595' y='265' fill='#fff' font-size='12' font-family='monospace' font-weight='bold'>SETTLING TANK</text>
+
+      <!-- Central Control Node -->
+      <circle cx='450' cy='260' r='35' fill='#07070c' stroke='#fff' stroke-width='3'/>
+      <circle cx='450' cy='260' r='15' fill='#e8232b'/>
+      <path d='M 450,225 L 450,295 M 415,260 L 485,260' stroke='#fff' stroke-width='2'/>
+
+      <!-- Hand-inked hatch shadows -->
+      <g opacity='0.6' stroke='#e8232b' stroke-width='1'>
+        <line x1='60' y1='270' x2='240' y2='270'/>
+        <line x1='70' y1='275' x2='230' y2='275'/>
+        <line x1='80' y1='280' x2='220' y2='280'/>
+        <line x1='660' y1='270' x2='840' y2='270'/>
+        <line x1='670' y1='275' x2='830' y2='275'/>
+      </g>
+
+      <!-- Warning Stamp & Text -->
+      <text x='70' y='80' fill='#e8232b' font-size='16' font-weight='bold' font-family='monospace' letter-spacing='2'>[DIAGRAM 0067-DELTA]</text>
+      <text x='70' y='105' fill='#fff' font-size='11' font-family='monospace'>HIGH-VISCOSITY INK FILTRATION MATRIX ACTIVE</text>
+      <polygon points='800,50 820,80 780,80' fill='none' stroke='#e8232b' stroke-width='2'/>
+      <text x='796' y='73' fill='#e8232b' font-weight='bold' font-size='16'>!</text>
+    </svg>
+  </div>
+
+  <div class='schematic-notes'>
+    <strong>Architectural Notes:</strong> The Subterranean Ink Processing Grid routes high-viscosity drafting ink away from the static moth nesting galleries and into centralized high-voltage filtration chambers. Pressure valves regulate flow to prevent ink sea overflow.
+  </div>
+
+  <nav class='room-nav'>
+    <a class='door' href='map-room.html'>/map-room</a>
+    <a class='door' href='telemetry-vault.html'>/telemetry-vault</a>
+    <a class='door' href='../gallery.html'>/gallery</a>
+    <a class='door' href='../index.html'>/front-door</a>
+  </nav>
+
+  <div data-terminal data-prompt='INK-GRID>' data-welcome='type help to query valve status.'>
+    <script type='application/json'>{"status": "pressure normal. filters clean.", "open valves": ["valve 01 opened. flow stabilized.", "all pipeline conduits clear of residue."]}</script>
+  </div>
+
+  <script src='../kit/parts.js'></script>
+</body>
+</html>

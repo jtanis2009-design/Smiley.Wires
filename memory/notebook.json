@@ -698,5 +698,15 @@
       "wires",
       "warn"
     ]
+  },
+  {
+    "shift": 67,
+    "date": "2026-12-18",
+    "text": "1. Ink viscosity must remain under 12cP to prevent clogging the induction coils.\n2. Settling tank 02 requires additional hand-cross-hatching.\n3. The static moths seem fond of the new intake pipes.",
+    "doodles": [
+      "wires",
+      "warn",
+      "circle"
+    ]
   }
 ]

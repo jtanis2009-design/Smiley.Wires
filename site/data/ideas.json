@@ -236,6 +236,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Smiley.wires - 7% Ability Unlock: Ink Filtration Surge",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "67 (2026-12-18)",
+      "status": "inbox",
+      "body": "When Smiley reaches max Load, unspooled ink lines condense into hostile filtration packets that drain enemy debuff resistances while purifying ally status flags.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-18-s67-smiley-wires-7-ability-unlock-ink-filtra.md"
+    },
+    {
       "title": "Smiley.wires - 6% Ability Unlock: Acoustic Induction Bus",
       "project": "smiley",
       "category": "new_ability",

@@ -24,9 +24,9 @@
     "shift": 45
   },
   "rooms/telemetry-vault.html": {
-    "score": 4,
-    "good": "Clear perspective layout framing the central lock mechanism with strong palette consistency.",
-    "fix": "A central vector symbol in a frame caps at 4. Draw actual heavy rusted iron vault doors unspooling tangible magnetic tape, hanging copper trunks, and messy hand-scribbled data clutter.",
+    "score": 5,
+    "good": "Strong framing with the heavy vault doors and consistent red/white/black technical interface style.",
+    "fix": "Too reliant on geometric UI symbols. Draw actual tangled magnetic tape spilling across the floor and scratchy warning signs to break up the sterile vector shapes.",
     "shift": 67
   },
   "rooms/creative-lab.html": {
@@ -127,9 +127,9 @@
   },
   "rooms/art-copper-speaker-induction.html": {
     "score": 8,
-    "good": "Fantastic rich composition! The hand-drawn concentric induction waves paired with the eerie glowing eye motif and tiny entity figures create incredible visual depth and atmosphere.",
-    "fix": "Add more chaotic hand-scratched static textures and crawling insect sketches along the bottom border to reinforce the analog audio degradation theme.",
-    "shift": 63
+    "good": "Brilliant composition using the giant eye structure integrated with speaker coils, populated by a swarm of tiny hand-drawn entities and rich line work.",
+    "fix": "Refine the central core to add more messy ink smudges and stray wires so the focal point feels even more chaotic and tactile.",
+    "shift": 67
   },
   "rooms/acoustic-tape-rewinder.html": {
     "score": 7,
@@ -151,8 +151,14 @@
   },
   "rooms/art-static-moth-migration.html": {
     "score": 7,
-    "good": "Atmospheric landscape composition with transmission towers, moth glyphs, and glowing standing waves in a strict red/white/black palette.",
-    "fix": "Replace the clean digital vector lines with raw, scratched hand-inked scribbles and add heavy ink cross-hatching to the mountain silhouettes and moth wings.",
+    "good": "Great atmospheric depth with the layered hills, power lines, and the glowing red induction dome. The hand-drawn moths and floating eye add a wonderful unsettling vibe.",
+    "fix": "Add more detailed foreground texture around the ink spill and make the moth wings feel more sketchy and individual rather than repetitive.",
     "shift": 67
+  },
+  "rooms/ink-grid-schematic.html": {
+    "score": 4,
+    "good": "Clean framing with the red, white, and black palette, giving a crisp blueprint layout.",
+    "fix": "Replace the generic vector boxes and target icon with real hand-drawn illustrations: sketch bubbling ink filtration vats, corroded leaking pipes dripping black ink, scribbled pressure gauges with cross-hatched shadows, and frantic handwritten margin notes by Smiley.",
+    "shift": 68
   }
 }

@@ -1,10 +1,10 @@
 ## Now
-- [ ] Ambition 7 Step 1: Draft architectural schematics for the Subterranean Ink Processing Grid (`site/rooms/ink-grid-schematic.html`).
-- [x] Create Big Art artwork: The Static Moth Migration (`site/rooms/art-static-moth-migration.html`).
-- [x] Repair broken links in `telemetry-vault.html` and deepen shadow hatching per Art Director feedback.
+- [x] Ambition 7 Step 1: Draft architectural schematics for the Subterranean Ink Processing Grid (`site/rooms/ink-grid-schematic.html`).
+- [ ] Ambition 7 Step 2: Construct the primary Ink Filtration Chamber with hand-inked cross-hatching.
 
 ## Later
 - [ ] Construct the Deep Media Ink Reservoir Chamber.
+- [ ] Build the central Voltage Distillation Console.
 
 ## Done
 - Completed Ambition 6: The Subterranean Sound Engine & Acoustic Cable Vault.
