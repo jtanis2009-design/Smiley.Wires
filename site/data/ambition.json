@@ -1,36 +1,6 @@
 {
-  "abilities_percent": 6,
-  "active": {
-    "project": "Ambition 7: The Subterranean Ink Processing Grid & Deep Media Vault",
-    "why": "To elevate system abilities from 6% to 7% by constructing a high-density ink filtration grid and deep magnetic tape processing facility in Sector 0067.",
-    "steps": [
-      {
-        "text": "Draft architectural schematics for the Subterranean Ink Processing Grid.",
-        "done": true
-      },
-      {
-        "text": "Construct the primary Ink Filtration Chamber with hand-inked cross-hatching.",
-        "done": true
-      },
-      {
-        "text": "Engineered the Magnetic Tape Scrap Collector terminal.",
-        "done": true
-      },
-      {
-        "text": "Create Big Art illustration of the Deep Media Ink Reservoir.",
-        "done": true
-      },
-      {
-        "text": "Build the central Voltage Distillation Console.",
-        "done": true
-      },
-      {
-        "text": "Execute the 7% Power Unlock Telemetry Sequence.",
-        "done": false
-      }
-    ],
-    "since": 66
-  },
+  "abilities_percent": 7,
+  "active": null,
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -121,6 +91,21 @@
       "since": 59,
       "finished": 65,
       "date": "2026-12-18"
+    },
+    {
+      "project": "Ambition 7: The Subterranean Ink Processing Grid & Deep Media Vault",
+      "why": "To elevate system abilities from 6% to 7% by constructing a high-density ink filtration grid and deep magnetic tape processing facility in Sector 0067.",
+      "steps": [
+        "Draft architectural schematics for the Subterranean Ink Processing Grid.",
+        "Construct the primary Ink Filtration Chamber with hand-inked cross-hatching.",
+        "Engineered the Magnetic Tape Scrap Collector terminal.",
+        "Create Big Art illustration of the Deep Media Ink Reservoir.",
+        "Build the central Voltage Distillation Console.",
+        "Execute the 7% Power Unlock Telemetry Sequence."
+      ],
+      "since": 66,
+      "finished": 72,
+      "date": "2026-12-18"
     }
   ],
   "room_scores": {
@@ -161,10 +146,10 @@
       "shift": 65
     },
     "rooms/art-study-gallery.html": {
-      "score": 9,
-      "good": "Gorgeous anatomical ribcage illustration with aggressive red error overlays, cross-hatching, and wonderful parchment tones.",
-      "fix": "Incorporate a few stray hand-written margin notes and ink splotches spilling outside the primary framing box to heighten the chaotic sketchbook feel.",
-      "shift": 61
+      "score": 8,
+      "good": "Fantastic visceral illustration of a fractured bone ribcage with gorgeous parchment tones and aggressive red cross-hatching.",
+      "fix": "Push the asymmetry further by letting the ink splatters bleed more dramatically over the outer framing lines.",
+      "shift": 72
     },
     "rooms/entity-sandbox.html": {
       "score": 6,
@@ -276,21 +261,27 @@
     },
     "rooms/ink-grid-schematic.html": {
       "score": 5,
-      "good": "Clear interactive layout with tanks and a command line terminal at the bottom.",
-      "fix": "Replace the generic house-shaped tank icons with more intricate industrial machinery and dripping ink pipes to fit the creepy art style.",
+      "good": "Clear interactive layout with three distinct settling and filtration tanks linked by telemetry lines.",
+      "fix": "Incorporate more hand-drawn organic ink textures inside the mechanical tanks to match Smiley's chaotic style.",
       "shift": 72
     },
     "rooms/art-deep-media-reservoir.html": {
-      "score": 8,
-      "good": "Wonderful composition with drooping stalactites, cassette tape tangles, and spooky glowing eyes giving true depth and character.",
-      "fix": "Draw more tangled magnetic ribbon spilling out across the foreground floor to enhance the chaotic texture.",
+      "score": 7,
+      "good": "Great atmospheric depth with dangling stalactites and sprawling cassette ribbons across the floor.",
+      "fix": "Enhance the contrast of the background figures so the central moth silhouette pops more clearly.",
       "shift": 72
     },
     "rooms/art-voltage-distillation.html": {
-      "score": 7,
-      "good": "Striking central boiling vessel with rich red and white contrast, great use of UI frame elements and technical annotations.",
-      "fix": "Add more chaotic ink splatters and flickering wire details around the background frame to build deeper atmosphere.",
+      "score": 6,
+      "good": "Striking central boiling vessel silhouette with a vibrant red pool and clean gauge details.",
+      "fix": "Add more chaotic wire tangles and ink drips in the upper background to fill the empty dark space.",
       "shift": 72
+    },
+    "rooms/art-7-percent-master-blueprint.html": {
+      "score": 6,
+      "good": "Nice use of the strict red, black, and white hand-drawn palette with clear background depth featuring mountains and a creepy glowing cabin.",
+      "fix": "Draw more intricate details into the foreground terrain and add glitching wire networks spanning down from the sky clouds to the roof.",
+      "shift": 73
     }
   }
 }

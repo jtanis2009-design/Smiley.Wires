@@ -1,19 +1,5 @@
 [
   {
-    "shift": 22,
-    "date": "2026-12-10",
-    "focus": "build_space",
-    "changelog": "polished map-room, corridor-01, and telemetry-vault per art director feedback and finalized masterplan ambition step 6 for 1% abilities",
-    "builds": [
-      "site/rooms/map-room.html",
-      "site/rooms/corridor-01.html",
-      "site/rooms/telemetry-vault.html"
-    ],
-    "ideas": [
-      "Smiley.wires - 1% Ability Unlock: Copper Feedback"
-    ]
-  },
-  {
     "shift": 23,
     "date": "2026-12-11",
     "focus": "build_space",
@@ -685,5 +671,16 @@
       "site/rooms/art-deep-media-reservoir.html",
       "site/rooms/ink-grid-schematic.html"
     ]
+  },
+  {
+    "shift": 72,
+    "date": "2026-12-18",
+    "focus": "build_space",
+    "changelog": "Executed Ambition 7 Step 5: Forged 7% Power Unlock Master Blueprint artwork and elevated abilities to 7%.",
+    "builds": [
+      "site/rooms/art-7-percent-master-blueprint.html"
+    ],
+    "ideas": [],
+    "rebuilt": []
   }
 ]

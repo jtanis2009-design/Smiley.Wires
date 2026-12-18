@@ -69,3 +69,4 @@
 - the ink filtration chamber holds back the sludge, and the hand-hatched pipes breathe with real voltage. %  _(shift 68)_
 - the parchment speaker membranes are tearing at the edges, and the soundwaves bite back.  _(shift 69)_
 - the subterranean ink reservoir holds the dark drafting fluids while the induction coils hum in red light. %  _(shift 70)_
+- completed Ambition 7: Subterranean Ink Processing Grid & Deep Media Vault; abilities updated from 6% to 7%.  _(shift 72)_

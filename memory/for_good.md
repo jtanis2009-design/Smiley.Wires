@@ -63,3 +63,4 @@
 - a container box without drawing inside is just a symbol; real art requires hand-hatching, organic weight, and ink.  _(shift 68)_
 - a real room requires organic imperfections, tearing paper membranes, and ink that remembers the hand that drew it.  _(shift 69)_
 - a real artwork is a subterranean ink reservoir where unspooled tape and crimson induction coils feed the static moths. (shift 70)  _(shift 70)_
+- a master blueprint without live voltage is just ink; true power requires the copper bus to hum.  _(shift 72)_

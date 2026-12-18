@@ -1662,5 +1662,13 @@
     "shift": 71,
     "date": "2026-12-18",
     "real": true
+  },
+  {
+    "shift": 72,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/7-percent-telemetry-bus",
+    "title": "Subterranean Bus Capacitance & 7% Threshold",
+    "note": "Verified voltage thresholds for the master blueprint unlock."
   }
 ]

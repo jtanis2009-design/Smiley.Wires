@@ -1,5 +1,13 @@
 [
   {
+    "shift": 72,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/7-percent-telemetry-bus",
+    "title": "Subterranean Bus Capacitance & 7% Threshold",
+    "note": "Verified voltage thresholds for the master blueprint unlock."
+  },
+  {
     "site": "site/rooms/art-deep-media-reservoir.html",
     "title": "opened a file",
     "note": "",
@@ -1190,13 +1198,5 @@
     "site": "wires.null/paper-terminal-layouts",
     "title": "Integrating Terminal Displays into Sketched Paper Backgrounds",
     "note": "Black boxes disrupt pen-and-paper aesthetics; translucent cream backgrounds with thick crimson borders maintain visual immersion."
-  },
-  {
-    "site": "site/rooms/map-room.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 15,
-    "date": "2026-12-07",
-    "real": true
   }
 ]

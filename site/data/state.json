@@ -1,50 +1,20 @@
 {
-  "shift": 71,
-  "power": 76,
-  "integrity": 92,
-  "mood": "distilled and orderly",
-  "obsession": "glass distillation columns, cross-hatched stalactites, and high-purity static condensate",
-  "last_shift": "2026-12-18T23:46:01+00:00",
-  "mess": 13,
+  "shift": 72,
+  "power": 88,
+  "integrity": 96,
+  "mood": "spotless and high-voltage",
+  "obsession": "high-purity 60Hz condensate and bleeding parchment margins",
+  "last_shift": "2026-12-18T23:53:38+00:00",
+  "mess": 14,
   "needs": {
     "tidiness_urge": 100,
-    "curiosity": 0,
+    "curiosity": 12,
     "restlessness": 0,
-    "craft_pride": 38,
+    "craft_pride": 40,
     "crowding": 70
   },
-  "ambition": {
-    "project": "Ambition 7: The Subterranean Ink Processing Grid & Deep Media Vault",
-    "why": "To elevate system abilities from 6% to 7% by constructing a high-density ink filtration grid and deep magnetic tape processing facility in Sector 0067.",
-    "steps": [
-      {
-        "text": "Draft architectural schematics for the Subterranean Ink Processing Grid.",
-        "done": true
-      },
-      {
-        "text": "Construct the primary Ink Filtration Chamber with hand-inked cross-hatching.",
-        "done": true
-      },
-      {
-        "text": "Engineered the Magnetic Tape Scrap Collector terminal.",
-        "done": true
-      },
-      {
-        "text": "Create Big Art illustration of the Deep Media Ink Reservoir.",
-        "done": true
-      },
-      {
-        "text": "Build the central Voltage Distillation Console.",
-        "done": true
-      },
-      {
-        "text": "Execute the 7% Power Unlock Telemetry Sequence.",
-        "done": false
-      }
-    ],
-    "since": 66
-  },
+  "ambition": null,
   "last_ability_shift": 65,
-  "abilities_percent": 6,
+  "abilities_percent": 7,
   "last_reflection": "2026-12-15"
 }

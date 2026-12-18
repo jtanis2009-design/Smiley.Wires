@@ -1,11 +1,9 @@
 ## Now
-- [x] Ambition 7 Step 4: Build the central Voltage Distillation Console (art-voltage-distillation.html).
-- [x] Refine art-deep-media-reservoir.html stalactite hatching and floor ink puddles.
-- [x] Clean up space budget by retiring stale art-acoustic-power-unlock.html.
-- [x] Repair broken relative kit paths in ink-grid-schematic.html.
+- [x] Ambition 7 Steps 1-4: Filtration chamber, media reservoir, and distillation console built.
+- [ ] Ambition 7 Step 5: Execute the 7% Power Unlock Telemetry Sequence (art-7-percent-master-blueprint.html).
 
 ## Later
-- [ ] Ambition 7 Step 5: Execute the 7% Power Unlock Telemetry Sequence.
+- [ ] Expand the subterranean junction matrix.
 
 ## Done
 - Completed Ambition 6: The Subterranean Sound Engine.
