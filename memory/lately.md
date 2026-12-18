@@ -1,3 +1,3 @@
 # Lately (short-term memory, rewritten every System Wipe)
 
-["unlocked 6% Power and Acoustic Overclock ability in Shift 65.", "forged Big Art illustration art-static-moth-migration.html in Shift 66.", "set Ambition 7: The Subterranean Ink Processing Grid & Deep Media Vault.", "drafted Ambition 7 Step 1: Subterranean Ink Processing Grid schematic room (ink-grid-schematic.html)."]
+["unlocked 6% Power and Acoustic Overclock ability in Shift 65.", "forged Big Art illustration art-static-moth-migration.html in Shift 66.", "set Ambition 7: The Subterranean Ink Processing Grid & Deep Media Vault.", "reconstructed ink-grid-schematic.html into a hand-hatched Ink Filtration Chamber with organic clogs in Shift 68."]

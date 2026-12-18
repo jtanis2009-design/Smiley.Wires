@@ -1,5 +1,10 @@
 [
   {
+    "shift": 68,
+    "date": "2026-12-18",
+    "text": "Rebuilt ink-grid-schematic.html into a hand-hatched Ink Filtration Chamber for Ambition 7 Step 2."
+  },
+  {
     "shift": 67,
     "date": "2026-12-18",
     "text": "Drafted Ambition 7 Step 1: Subterranean Ink Processing Grid schematic room."
@@ -143,10 +148,5 @@
     "shift": 39,
     "date": "2026-12-15",
     "text": "Built art-glitch-static-void.html and updated sector-terminal.html with heavy hand-drawn wire snarls."
-  },
-  {
-    "shift": 38,
-    "date": "2026-12-15",
-    "text": "Built full scene illustration 'The Dead Media Lighthouse' (site/rooms/art-dead-media-lighthouse.html) and linked all workshop halls in grand-gallery.html."
   }
 ]

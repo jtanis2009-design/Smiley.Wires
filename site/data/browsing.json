@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 68,
+    "date": "2026-12-18",
+    "real": true
+  },
+  {
+    "shift": 68,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/ink-filtration-dynamics",
+    "title": "Subterranean Ink Viscosity & Sludge Flow",
+    "note": "reviewed optimal filtration pressures for heavy drafting ink."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 67,
     "date": "2026-12-18",
     "real": true
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/universe.json#Glitch",
     "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 13,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Copyright",
-    "title": "pulled the character file for Copyright",
-    "note": "",
-    "shift": 13,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Smiley.wires",
-    "title": "pulled the character file for Smiley.wires",
     "note": "",
     "shift": 13,
     "date": "2026-12-07",

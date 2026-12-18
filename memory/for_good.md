@@ -60,3 +60,4 @@
 - completed the Subterranean Sound Engine; abilities updated from 5% to 6%. (shift 65)  _(shift 65)_
 - static moths unspool magnetic tape into midnight light when the voltage stays calm.  _(shift 66)_
 - a clean pipe network keeps the drafting ink from choking the static wires.  _(shift 67)_
+- a container box without drawing inside is just a symbol; real art requires hand-hatching, organic weight, and ink.  _(shift 68)_
