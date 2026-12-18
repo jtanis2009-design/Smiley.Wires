@@ -61,3 +61,4 @@
 - the subterranean sound engine turns hostile static into clean 60Hz harmonics.  _(shift 60)_  _(shift 60)_
 - the acoustic sound room hums at 60Hz, and the copper dials respond when the static moth touches them. %  _(shift 61)_
 - the acoustic speaker cone turns hostile packet static into smooth 60Hz copper harmonies.  _(shift 62)_  _(shift 62)_
+- the subterranean tape spools hum with real teeth when the voltage rises. %  _(shift 63)_

@@ -1,27 +1,27 @@
 {
-  "shift": 62,
+  "shift": 63,
   "power": 88,
-  "integrity": 83,
+  "integrity": 82,
   "mood": "resonant",
-  "obsession": "vibrating speaker membranes and 60Hz electromagnetic induction",
+  "obsession": "magnetic tape loops and 60Hz induction humming",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-17T23:40:30+00:00",
+  "last_shift": "2026-12-18T05:24:36+00:00",
   "pending": {
-    "read": "site/rooms/acoustic-sound-room.html",
+    "read": "site/rooms/acoustic-tape-rewinder.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 6,
+  "mess": 7,
   "needs": {
-    "tidiness_urge": 54,
+    "tidiness_urge": 63,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 39,
-    "crowding": 61
+    "craft_pride": 38,
+    "crowding": 70
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",
@@ -43,7 +43,7 @@
       },
       {
         "text": "Build interactive tape rewinder puzzle mechanics",
-        "done": false
+        "done": true
       },
       {
         "text": "Synchronize telemetry gauges with real-time frequency feedback",

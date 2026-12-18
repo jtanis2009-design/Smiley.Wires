@@ -218,6 +218,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Smiley.wires - 6% Ability Unlock: Acoustic Induction Bus",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "63 (2026-12-18)",
+      "status": "inbox",
+      "body": "## Acoustic Induction Bus\n- **What it is:** A passive high-voltage bus linking the subterranean sound engine directly to packet bursts.\n- **Why it fits:** Rewards the acoustic engineering ambition by converting 60Hz ambient hum into extra damage during packet bursts.\n- **How it works:** When active, enemy Hacked status duration is increased by 1 turn per active audio frequency oscillator.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-18-s63-smiley-wires-6-ability-unlock-acoustic-i.md"
+    },
+    {
       "title": "Static Moth Resonance",
       "project": "smiley",
       "category": "new_ability",

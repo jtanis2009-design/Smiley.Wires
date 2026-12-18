@@ -43,9 +43,9 @@
   },
   "rooms/entity-sandbox.html": {
     "score": 6,
-    "good": "Clean layout structure separating UI controls and the preview box; the sketchy preview drawing of the entity gives it a creepy character.",
-    "fix": "Sketch more chaotic red ink annotations and hand-drawn UI borders around the form elements to make the digital form feel integrated into the creepy paper aesthetic.",
-    "shift": 58
+    "good": "Clear layout and interactivity with the entity parameter controls and preview box. The signature Smiley.Wires mouth preview fits the creepy black-and-red brand well.",
+    "fix": "Draw more messy hand-sketched wireframes, error stamps, and ink splatters around the form borders to make the utility page feel less like a sterile UI and more like an infected notebook.",
+    "shift": 63
   },
   "index.html": {
     "score": 7,
@@ -132,9 +132,9 @@
     "shift": 62
   },
   "rooms/art-copper-speaker-induction.html": {
-    "score": 6,
-    "good": "Great use of the red-and-black void palette, effective layered concentric rings, and the creepy little static-moth faces give it a strong atmospheric identity.",
-    "fix": "Add more detailed hand-drawn copper coil textures and tangled wire scribbles instead of relying on geometric boxes, and deepen the background depth with overlapping shadow layers.",
+    "score": 8,
+    "good": "Fantastic rich composition! The hand-drawn concentric induction waves paired with the eerie glowing eye motif and tiny entity figures create incredible visual depth and atmosphere.",
+    "fix": "Add more chaotic hand-scratched static textures and crawling insect sketches along the bottom border to reinforce the analog audio degradation theme.",
     "shift": 63
   }
 }

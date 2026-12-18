@@ -655,5 +655,16 @@
       "warn",
       "eye"
     ]
+  },
+  {
+    "shift": 63,
+    "date": "2026-12-18",
+    "text": "tape ribbons unspooling into the ink sea.\n60Hz hum steady across copper induction coils.\nstatic moths love the friction between spool A and spool B.\nrewinder mechanics responsive and clean.",
+    "doodles": [
+      "wires",
+      "eye",
+      "percent",
+      "circle"
+    ]
   }
 ]

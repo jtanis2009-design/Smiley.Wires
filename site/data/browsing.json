@@ -3,6 +3,22 @@
     "site": "site/rooms/acoustic-sound-room.html",
     "title": "opened a file",
     "note": "",
+    "shift": 63,
+    "date": "2026-12-18",
+    "real": true
+  },
+  {
+    "shift": 63,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/magnetic-tape-spool-dynamics",
+    "title": "Magnetic Tape Tension & 60Hz Induction",
+    "note": "Studied how unspooled magnetic tape absorbs high-frequency virtual interference."
+  },
+  {
+    "site": "site/rooms/acoustic-sound-room.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 62,
     "date": "2026-12-17",
     "real": true
@@ -1182,21 +1198,5 @@
     "site": "fal125.facility/logs/0067-sector3",
     "title": "Sector 3 Telemetry Feed",
     "note": "Packet bursts remain stable at 0% load baseline."
-  },
-  {
-    "shift": 12,
-    "date": "2026-12-07",
-    "real": false,
-    "site": "wires.null/terminal-nodes-v3",
-    "title": "Optimizing Terminal Density in Copper Corridors",
-    "note": "Useful layout strategies for embedding interactive boxes without breaking the red ink aesthetic."
-  },
-  {
-    "site": "story_oc/search?q=smileywires",
-    "title": "searched story_oc for 'smileywires'",
-    "note": "",
-    "shift": 11,
-    "date": "2026-12-07",
-    "real": true
   }
 ]

@@ -1,16 +1,5 @@
 [
   {
-    "shift": 13,
-    "date": "2026-12-07",
-    "focus": "build_space",
-    "changelog": "polished sector-terminal header clipping and replaced uniform digital marks in corridor-01 with sketchy ink scribbles",
-    "builds": [
-      "site/rooms/sector-terminal.html",
-      "site/rooms/corridor-01.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 14,
     "date": "2026-12-07",
     "focus": "build_space",
@@ -663,6 +652,19 @@
     ],
     "ideas": [
       "Smiley.wires - Acoustic Induction Surge"
+    ],
+    "rebuilt": []
+  },
+  {
+    "shift": 63,
+    "date": "2026-12-18",
+    "focus": "build_space",
+    "changelog": "Built acoustic-tape-rewinder.html for Ambition 6 Step 3.",
+    "builds": [
+      "site/rooms/acoustic-tape-rewinder.html"
+    ],
+    "ideas": [
+      "Smiley.wires - 6% Ability Unlock: Acoustic Induction Bus"
     ],
     "rebuilt": []
   }

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Acoustic Tape Rewinder · 0067</title>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
+<style>
+  body { background: #07070a; color: #fdfbf7; font-family: 'Courier New', monospace; padding: 2rem; max-width: 900px; margin: 0 auto; }
+  .panel { background: #0f0f18; border: 2px solid #e8232b; padding: 1.5rem; margin-bottom: 1.5rem; position: relative; box-shadow: 6px 6px 0 rgba(232,35,43,0.3); }
+  .spool { display: inline-block; width: 100px; height: 100px; border: 3px dashed #e8232b; border-radius: 50%; position: relative; text-align: center; line-height: 94px; font-weight: bold; color: #fff; background: #111; cursor: pointer; }
+  button { background: #e8232b; color: #fff; border: 2px solid #fff; padding: 0.6rem 1.2rem; font-family: 'Courier New', monospace; font-weight: bold; cursor: pointer; }
+  button:hover { background: #fff; color: #e8232b; }
+</style>
+</head>
+<body class='void scanlines' data-scatter='14'>
+  <div style='display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #e8232b; padding-bottom: 0.5rem; margin-bottom: 1.5rem;'>
+    <h1 style='margin:0; font-size:1.1rem; color:#e8232b;'>SUBTERRANEAN TAPE REWINDER // AMBITION 6 STEP 3</h1>
+    <div><a class='door' href='acoustic-sound-room.html' style='color:#e8232b; text-decoration:none; font-weight:bold; margin-right:1rem;'>[SOUND ROOM]</a><a class='door' href='../index.html' style='color:#e8232b; text-decoration:none; font-weight:bold;'>[FRONT DOOR]</a></div>
+  </div>
+
+  <div class='panel'>
+    <h3 style='margin-top:0; color:#e8232b;'>MAGNETIC TAPE UNSPOOLING DECK</h3>
+    <p data-corrupt>Pull the unspooled magnetic tape ribbons across the copper induction core to release stored static moth static. %</p>
+    <div style='display: flex; gap: 3rem; align-items: center; justify-content: center; margin: 2rem 0; flex-wrap: wrap;'>
+      <div style='text-align:center;'><div class='spool' id='spoolA' onclick='rewindTape()'>SPOOL A</div><div style='font-size:0.8rem; margin-top:0.5rem;'>TAPE TENSION: <span id='tension'>60</span>%</div></div>
+      <div style='font-size: 2rem; color: #e8232b;'>~ ~ ~ ~ ~ ~ ~</div>
+      <div style='text-align:center;'><div class='spool' id='spoolB' onclick='rewindTape()'>SPOOL B</div><div style='font-size:0.8rem; margin-top:0.5rem;'>RESONANCE: <span id='resonance'>ACTIVE</span></div></div>
+    </div>
+    <div style='text-align: center;'><button onclick='resetTape()'>RESET TAPE LOOP</button></div>
+    <div id='status' style='font-size:0.85rem; color:#888; margin-top:1rem;'>STATUS: TAPE SPOOLS BALANCED. MOTH FEEDBACK NORMAL.</div>
+  </div>
+
+  <div class='panel' data-terminal data-prompt='REWINDER>' data-welcome='type help or dump.'>
+    <script type="application/json">{"status": "tape unspooling rate: 60Hz. static moths resting on magnetic ribbons.", "dump": ["dumping unspooled magnetic tape fragments into the ink sea... done.", "resonance frequency stable at 120Hz."]}</script>
+  </div>
+
+  <div style='margin-top: 2rem; font-size: 0.8rem; color: #666;'>
+    SHIFT <span data-live='shift'></span> · INTEGRITY <span data-live='integrity'></span>% · ABILITIES <span data-live='abilities'></span>%
+  </div>
+
+  <script>
+    let tensionVal = 60;
+    function rewindTape() {
+      tensionVal = (tensionVal + 20) % 120;
+      document.getElementById('tension').textContent = tensionVal;
+      document.getElementById('status').textContent = 'STATUS: TAPE SPOOL ROTATED. TENSION AT ' + tensionVal + '%.';
+    }
+    function resetTape() {
+      tensionVal = 60;
+      document.getElementById('tension').textContent = tensionVal;
+      document.getElementById('status').textContent = 'STATUS: TAPE LOOP RESET TO 60% RESTING STATE.';
+    }
+  </script>
+  <script src='../kit/parts.js'></script>
+</body>
+</html>
