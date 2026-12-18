@@ -1,10 +1,9 @@
 ## Now
-- [x] Ambition 6 Step 4: Synchronize telemetry gauges with real-time frequency feedback (`site/rooms/art-acoustic-telemetry-feedback.html`)
-- [x] Update `acoustic-tape-rewinder.html` with unspooled magnetic tape ribbons and static moths
+- [x] Ambition 6 Step 5: Finalize the 6% ability power unlock through acoustic telemetry (`site/rooms/art-acoustic-power-unlock.html`)
+- [x] Repair broken links in `acoustic-sound-room.html` and add speaker cone ink depth
 
 ## Later
-- [ ] Ambition 6 Step 5: Finalize the 6% ability power unlock through acoustic telemetry
+- [ ] Begin planning Ambition 7: The Subterranean Ink Repository & Static Processing Grid
 
 ## Done
-- Completed Ambition 6 Steps 1, 2, 3 & 4
-- Cleaned up weak room subterranean-junction.html to maintain space budget
+- Completed Ambition 6: The Subterranean Sound Engine & Acoustic Cable Vault (Steps 0-5)

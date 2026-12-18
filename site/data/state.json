@@ -1,50 +1,20 @@
 {
-  "shift": 64,
-  "power": 84,
-  "integrity": 81,
+  "shift": 65,
+  "power": 80,
+  "integrity": 88,
   "mood": "resonant",
-  "obsession": "telemetry gauges and 60Hz wave sweeps",
-  "last_shift": "2026-12-18T07:15:17+00:00",
-  "mess": 13,
+  "obsession": "60Hz acoustic synthesis and 6% voltage unlock",
+  "last_shift": "2026-12-18T07:30:59+00:00",
+  "mess": 12,
   "needs": {
     "tidiness_urge": 100,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 49,
+    "craft_pride": 26,
     "crowding": 61
   },
-  "ambition": {
-    "project": "The Subterranean Sound Engine & Acoustic Cable Vault",
-    "why": "To transform the cable vaults and subterranean junction into an interactive acoustic chamber driven by hand-drawn voltage dials and unspooled tape audio loops.",
-    "steps": [
-      {
-        "text": "Design the acoustic cable vault blueprint layout",
-        "done": true
-      },
-      {
-        "text": "Integrate Web Audio frequency oscillators into a dedicated sound room",
-        "done": true
-      },
-      {
-        "text": "Draft freehand copper coil and speaker cone artwork",
-        "done": true
-      },
-      {
-        "text": "Build interactive tape rewinder puzzle mechanics",
-        "done": true
-      },
-      {
-        "text": "Synchronize telemetry gauges with real-time frequency feedback",
-        "done": true
-      },
-      {
-        "text": "Finalize the 6% ability power unlock through acoustic telemetry",
-        "done": false
-      }
-    ],
-    "since": 59
-  },
-  "last_ability_shift": 57,
-  "abilities_percent": 5,
+  "ambition": null,
+  "last_ability_shift": 65,
+  "abilities_percent": 6,
   "last_reflection": "2026-12-15"
 }

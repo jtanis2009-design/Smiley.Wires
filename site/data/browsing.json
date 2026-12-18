@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/art-acoustic-telemetry-feedback.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 65,
+    "date": "2026-12-18",
+    "real": true
+  },
+  {
+    "shift": 65,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/subterranean-6percent-induction",
+    "title": "60Hz Acoustic Overclock & Voltage Lock",
+    "note": "Acoustic resonance stabilizes packet flow across Virtual-type trunks."
+  },
+  {
     "site": "site/rooms/acoustic-tape-rewinder.html",
     "title": "opened a file",
     "note": "",
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/universe.json#Copyright",
     "title": "pulled the character file for Copyright",
-    "note": "",
-    "shift": 12,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Glitch",
-    "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 12,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Smiley.wires",
-    "title": "pulled the character file for Smiley.wires",
     "note": "",
     "shift": 12,
     "date": "2026-12-07",

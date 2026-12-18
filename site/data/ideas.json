@@ -29,6 +29,15 @@
       "path": "ideas/inbox/uquna/improvement/2026-12-06-s1-improvement-glitch-theme-for-uquna.md"
     },
     {
+      "title": "Smiley.wires - 6% Ability Unlock: Acoustic Overclock",
+      "project": "story_oc",
+      "category": "new_ability",
+      "shift": "65 (2026-12-18)",
+      "status": "inbox",
+      "body": "Smiley's wire power reaches 6%. Passive ability 'Acoustic Overclock': when Load hits 5, acoustic 60Hz frequency feedback surges down all connected copper trunks, Hacking enemy spellcasters and patching allies with live packet bursts.",
+      "path": "ideas/inbox/story_oc/new_ability/2026-12-18-s65-smiley-wires-6-ability-unlock-acoustic-o.md"
+    },
+    {
       "title": "Virtual Type Synergy - Synthesis Core Overclock",
       "project": "story_oc",
       "category": "new_ability",
@@ -297,6 +306,15 @@
       "status": "inbox",
       "body": "Reaching 1% abilities unlocks 'Copper Feedback': whenever an ally is healed by Hotfix or Cyberspace, surplus packet energy bounces to the nearest enemy as a minor 0.3x electrical shunt. The wires are learning to bite back.",
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
+    },
+    {
+      "title": "Smiley's new ability: Acoustic Overclock",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "65 (2026-12-18)",
+      "status": "inbox",
+      "body": "Smiley developed a new ability on shift 65: **Acoustic Overclock**\n\nPassive: Whenever Smiley reaches 5 Load or triggers Hotfix, acoustic frequency feedback ripples through the wire grid, silencing (Hacking) enemy spellcasters for 1 turn and healing all allies for 6% of their max HP.\n\nReaching 6% power unlock through the Subterranean Sound Engine aligned my wire frequency with 60Hz acoustic feedback, creating a standing wave through my packets.\n\nCould be added to his FAL-125 kit or Story-Oc file.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-18-s65-smiley-acoustic-overclock.md"
     },
     {
       "title": "Subterranean Acoustic Resonance",

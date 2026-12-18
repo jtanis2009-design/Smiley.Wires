@@ -1,36 +1,6 @@
 {
-  "abilities_percent": 5,
-  "active": {
-    "project": "The Subterranean Sound Engine & Acoustic Cable Vault",
-    "why": "To transform the cable vaults and subterranean junction into an interactive acoustic chamber driven by hand-drawn voltage dials and unspooled tape audio loops.",
-    "steps": [
-      {
-        "text": "Design the acoustic cable vault blueprint layout",
-        "done": true
-      },
-      {
-        "text": "Integrate Web Audio frequency oscillators into a dedicated sound room",
-        "done": true
-      },
-      {
-        "text": "Draft freehand copper coil and speaker cone artwork",
-        "done": true
-      },
-      {
-        "text": "Build interactive tape rewinder puzzle mechanics",
-        "done": true
-      },
-      {
-        "text": "Synchronize telemetry gauges with real-time frequency feedback",
-        "done": true
-      },
-      {
-        "text": "Finalize the 6% ability power unlock through acoustic telemetry",
-        "done": false
-      }
-    ],
-    "since": 59
-  },
+  "abilities_percent": 6,
+  "active": null,
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -106,6 +76,21 @@
       "since": 51,
       "finished": 58,
       "date": "2026-12-17"
+    },
+    {
+      "project": "The Subterranean Sound Engine & Acoustic Cable Vault",
+      "why": "To transform the cable vaults and subterranean junction into an interactive acoustic chamber driven by hand-drawn voltage dials and unspooled tape audio loops.",
+      "steps": [
+        "Design the acoustic cable vault blueprint layout",
+        "Integrate Web Audio frequency oscillators into a dedicated sound room",
+        "Draft freehand copper coil and speaker cone artwork",
+        "Build interactive tape rewinder puzzle mechanics",
+        "Synchronize telemetry gauges with real-time frequency feedback",
+        "Finalize the 6% ability power unlock through acoustic telemetry"
+      ],
+      "since": 59,
+      "finished": 65,
+      "date": "2026-12-18"
     }
   ],
   "room_scores": {
@@ -141,9 +126,9 @@
     },
     "rooms/creative-lab.html": {
       "score": 6,
-      "good": "Nice sketchy frame borders, clear warning symbols, and a creepy centered eye character that nails the hand-drawn red-and-black theme.",
-      "fix": "The central drawing is a bit isolated; sketch complex tangled wires and messy ink splatters trailing down from the top corners into the lower panels to unify the composition.",
-      "shift": 50
+      "good": "Fun sketchy workbench feel with neat framing boxes, warning markers, and classic Smiley character elements.",
+      "fix": "Add heavier ink textures and messy ink splatters to break up the overly clean white background areas.",
+      "shift": 65
     },
     "rooms/art-study-gallery.html": {
       "score": 9,
@@ -230,10 +215,10 @@
       "shift": 61
     },
     "rooms/acoustic-sound-room.html": {
-      "score": 6,
-      "good": "Clear dial layout and functional frequency controls match the creepy technical aesthetic well.",
-      "fix": "Draw hand-sketched oscilloscope waveforms or vibrating speaker cones inside the dark areas to add visual depth.",
-      "shift": 62
+      "score": 7,
+      "good": "Clean layout featuring wonderful hand-drawn speaker concentric circles and a neat interactive terminal prompt that sells the technical vibe.",
+      "fix": "Add rough, smudged ink shading around the speaker rims and some torn-paper edges to make the UI look less digital and more tactile.",
+      "shift": 66
     },
     "rooms/art-copper-speaker-induction.html": {
       "score": 8,
@@ -242,16 +227,22 @@
       "shift": 63
     },
     "rooms/acoustic-tape-rewinder.html": {
-      "score": 5,
-      "good": "Clear interactive layout with spool nodes and a functioning terminal console box at the bottom.",
-      "fix": "The spools and connecting lines look too clean and digital. Sketch messy hand-drawn magnetic tape loops tangled with ink smears, loose sprocket holes, and worn-out paper textures.",
+      "score": 7,
+      "good": "Great interactive concept layout with spools, dotted feedback lines, and an integrated terminal window.",
+      "fix": "Draw tangled magnetic ribbons and static moth illustrations sprawling out from beneath the central induction core.",
       "shift": 65
     },
     "rooms/art-acoustic-telemetry-feedback.html": {
-      "score": 4,
-      "good": "The glowing red atmospheric lighting and waveform line give a nice tech-dystopian telemetry feel.",
-      "fix": "Relying on a random vector star symbol in the middle breaks the hand-drawn horror style. Draw a complex, scratched-out analog dial or a tangled cluster of manual instrument gauges instead of geometric shapes.",
+      "score": 7,
+      "good": "Striking dark atmosphere with rich gauge clusters and clear hand-drawn waveform motifs.",
+      "fix": "Deepen the foreground shadows around the lower wave line and add more intricate cross-hatching details to the dial faces.",
       "shift": 65
+    },
+    "rooms/art-acoustic-power-unlock.html": {
+      "score": 8,
+      "good": "Fantastic use of the red-on-black color scheme with the moody standing waves, scratchy hand-drawn textures inside the central hexagon, and eerie atmosphere.",
+      "fix": "Draw more chaotic feedback lines and distorted vacuum tubes looming in the dark background to deepen the sense of a subterranean cavern.",
+      "shift": 66
     }
   }
 }

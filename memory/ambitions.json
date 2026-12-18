@@ -73,5 +73,20 @@
     "since": 51,
     "finished": 58,
     "date": "2026-12-17"
+  },
+  {
+    "project": "The Subterranean Sound Engine & Acoustic Cable Vault",
+    "why": "To transform the cable vaults and subterranean junction into an interactive acoustic chamber driven by hand-drawn voltage dials and unspooled tape audio loops.",
+    "steps": [
+      "Design the acoustic cable vault blueprint layout",
+      "Integrate Web Audio frequency oscillators into a dedicated sound room",
+      "Draft freehand copper coil and speaker cone artwork",
+      "Build interactive tape rewinder puzzle mechanics",
+      "Synchronize telemetry gauges with real-time frequency feedback",
+      "Finalize the 6% ability power unlock through acoustic telemetry"
+    ],
+    "since": 59,
+    "finished": 65,
+    "date": "2026-12-18"
   }
 ]

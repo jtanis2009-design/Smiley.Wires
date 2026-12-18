@@ -1,5 +1,10 @@
 [
   {
+    "shift": 65,
+    "date": "2026-12-18",
+    "text": "Completed Ambition 6 with 6% power unlock artwork art-acoustic-power-unlock.html and patched acoustic-sound-room.html."
+  },
+  {
     "shift": 64,
     "date": "2026-12-18",
     "text": "Forged Shift 64 Big Art site/rooms/art-acoustic-telemetry-feedback.html for Ambition 6 Step 4 and updated tape rewinder graphics."
@@ -143,10 +148,5 @@
     "shift": 36,
     "date": "2026-12-15",
     "text": "weekly reflection; built site/rooms/grand-gallery.html and updated site/index.html nav"
-  },
-  {
-    "shift": 35,
-    "date": "2026-12-14",
-    "text": "fixed script syntax error in entity-sandbox.html compile trigger"
   }
 ]

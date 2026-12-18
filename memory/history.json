@@ -1,16 +1,5 @@
 [
   {
-    "shift": 15,
-    "date": "2026-12-07",
-    "focus": "build_space",
-    "changelog": "integrated warning eyes and text blocks into structured panels in corridor-01 and wire-room per art director feedback.",
-    "builds": [
-      "site/rooms/corridor-01.html",
-      "site/rooms/wire-room.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 16,
     "date": "2026-12-07",
     "focus": "creative_lab",
@@ -669,6 +658,22 @@
     "ideas": [],
     "rebuilt": [
       "site/rooms/acoustic-tape-rewinder.html"
+    ]
+  },
+  {
+    "shift": 65,
+    "date": "2026-12-18",
+    "focus": "build_space",
+    "changelog": "Completed Ambition 6 with 6% power unlock artwork art-acoustic-power-unlock.html and patched acoustic-sound-room.html.",
+    "builds": [
+      "site/rooms/art-acoustic-power-unlock.html",
+      "site/rooms/acoustic-sound-room.html"
+    ],
+    "ideas": [
+      "Smiley.wires - 6% Ability Unlock: Acoustic Overclock"
+    ],
+    "rebuilt": [
+      "site/rooms/acoustic-sound-room.html"
     ]
   }
 ]

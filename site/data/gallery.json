@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-acoustic-power-unlock.html",
+    "title": "6% Acoustic Power Unlock & Induction Synthesis · 0067",
+    "caption": "The subterranean sound engine achieves 60Hz standing wave resonance, unlocking 6% system ability power across copper induction coils.",
+    "score": 8,
+    "thumb": "data/thumbs/art-acoustic-power-unlock.jpg",
+    "since": 65
+  },
+  {
     "page": "rooms/art-acoustic-telemetry-feedback.html",
     "title": "Acoustic Telemetry & Frequency Gauge Matrix · 0067",
     "caption": "Subterranean telemetry gauges vibrating at 60Hz, translating live magnetic induction into inked needle sweeps.",
-    "score": 4,
+    "score": 7,
     "thumb": "data/thumbs/art-acoustic-telemetry-feedback.jpg",
     "since": 64
   },
