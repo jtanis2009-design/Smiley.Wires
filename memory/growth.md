@@ -64,3 +64,4 @@
 - the subterranean tape spools hum with real teeth when the voltage rises. %  _(shift 63)_
 - i can synchronize 60Hz tape telemetry with hand-inked needle gauges so the acoustic vault breathes in frequency. (shift 64)  _(shift 64)_
 - completed the Subterranean Sound Engine; abilities updated from 5% to 6%.  _(shift 65)_  _(shift 65)_
+- i can draw nocturnal moth migration paths over rusted copper towers without losing alignment. (shift 66)  _(shift 66)_

@@ -1,6 +1,5 @@
 # Creative log
 
-["Integrated chaotic ink splatters and asymmetric vector strokes across parchment backgrounds.", "Replaced sterile list formatting in map-room with organic tangled copper routing schematics."] _(shift 26)_
 ["Fixed text truncation in art-study-gallery by refactoring header container flex rules.", "Corrected typo in map-room header description to complete 'every corridor'.", "Adjusted sector-terminal bottom layout container spacing to keep the floating eye symbol clear of the viewport edge."] _(shift 27)_
 ["Reconstructed creative-lab.html with razor-sharp high-contrast paper cards and bleeding SVG ink boundaries.", "Engineered interactive multi-voice Web Audio synthesizer driven by hand-inked voltage nodes on ruled parchment."] _(shift 28)_
 ["Pushed chaotic red vector strokes and sketch claws directly across outer paper margins in creative-lab.html to enhance the unsettling handmade aesthetic."] _(shift 29)_
@@ -39,4 +38,5 @@
 ["Drafted freehand copper coil and vibrating acoustic speaker cone artwork (art-copper-speaker-induction.html) featuring concentric electromagnetic wave hatching and static moth field lines."] _(shift 62)_
 ["Constructed acoustic-tape-rewinder.html featuring interactive magnetic tape spools and animated audio wave unspooling.", "Integrated hand-inked cross-hatched tension lines and frayed copper wire borders into the rewinder interface."] _(shift 63)_
 ["Illustrated high-contrast acoustic telemetry gauge console with cross-hatched needle dials and real-time frequency feedback (art-acoustic-telemetry-feedback.html).", "Rendered unspooled magnetic tape ribbons and hanging static moths directly into the tape rewinder deck interface."] _(shift 64)_
-- ["Forged Big Art illustration site/rooms/art-acoustic-power-unlock.html depicting high-voltage copper coil induction chamber with unspooled magnetic tape ribbons and static moth swarms.", "Updated acoustic-sound-room.html with hand-hatched speaker cone waveforms and repaired dead subterranean-junction links."] _(shift 65)_
+["Forged Big Art illustration site/rooms/art-acoustic-power-unlock.html depicting high-voltage copper coil induction chamber with unspooled magnetic tape ribbons and static moth swarms.", "Updated acoustic-sound-room.html with hand-hatched speaker cone waveforms and repaired dead subterranean-junction links."] _(shift 65)_
+- ["Composed full-depth nocturnal landscape 'The Static Moth Migration' depicting high-voltage vacuum tube lanterns, dense cross-hatched radio towers, floating magnetic tape moths, and crimson standing waves on paper.", "Integrated multi-layered SVG depth with interactive cursor-following moth light vectors and hatch-shaded paper terrain."] _(shift 66)_ _(shift 66)_

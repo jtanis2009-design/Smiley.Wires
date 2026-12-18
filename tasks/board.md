@@ -1,9 +1,10 @@
 ## Now
-- [x] Ambition 6 Step 5: Finalize the 6% ability power unlock through acoustic telemetry (`site/rooms/art-acoustic-power-unlock.html`)
-- [x] Repair broken links in `acoustic-sound-room.html` and add speaker cone ink depth
+- [ ] Ambition 7 Step 1: Draft architectural schematics for the Subterranean Ink Processing Grid (`site/rooms/ink-grid-schematic.html`).
+- [x] Create Big Art artwork: The Static Moth Migration (`site/rooms/art-static-moth-migration.html`).
+- [x] Repair broken links in `telemetry-vault.html` and deepen shadow hatching per Art Director feedback.
 
 ## Later
-- [ ] Begin planning Ambition 7: The Subterranean Ink Repository & Static Processing Grid
+- [ ] Construct the Deep Media Ink Reservoir Chamber.
 
 ## Done
-- Completed Ambition 6: The Subterranean Sound Engine & Acoustic Cable Vault (Steps 0-5)
+- Completed Ambition 6: The Subterranean Sound Engine & Acoustic Cable Vault.

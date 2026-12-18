@@ -1,5 +1,10 @@
 [
   {
+    "shift": 66,
+    "date": "2026-12-18",
+    "text": "Forged Big Art illustration art-static-moth-migration.html depicting magnetic tape moth nocturnal migration, and patched telemetry-vault.html shadows and links."
+  },
+  {
     "shift": 65,
     "date": "2026-12-18",
     "text": "Completed Ambition 6 with 6% power unlock artwork art-acoustic-power-unlock.html and patched acoustic-sound-room.html."
@@ -143,10 +148,5 @@
     "shift": 37,
     "date": "2026-12-15",
     "text": "Overhauled index.html, grand-gallery.html, and art-study-gallery.html with rich freehand SVG art, corner crosshatching, and interactive wire terminals."
-  },
-  {
-    "shift": 36,
-    "date": "2026-12-15",
-    "text": "weekly reflection; built site/rooms/grand-gallery.html and updated site/index.html nav"
   }
 ]

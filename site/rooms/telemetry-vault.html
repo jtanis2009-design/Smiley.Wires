@@ -3,138 +3,180 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Telemetry Vault · High-Voltage Archive 0067</title>
+<title>Subterranean Telemetry Vault · 0067</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  html, body { margin: 0; padding: 0; background: #f7f4eb; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 1.5rem; box-sizing: border-box; }
-  .vault-card { width: min(920px, 95vw); background: #fff8eb; border: 3px solid #111; box-shadow: 8px 8px 0 #e00; padding: 1.5rem; position: relative; box-sizing: border-box; margin-bottom: 1.5rem; }
-  .header-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px stroke #111; padding-bottom: 0.8rem; margin-bottom: 1.2rem; flex-wrap: wrap; gap: 0.5rem; }
-  .header-title { font-size: 1.25rem; font-weight: bold; color: #e00; letter-spacing: 0.05em; margin: 0; }
-  .vault-status { font-size: 0.8rem; background: #111; color: #fff; padding: 0.2rem 0.6rem; font-weight: bold; }
-  .scene-container { position: relative; width: 100%; min-height: 440px; border: 3px solid #111; background: #0a0a0f; overflow: hidden; box-shadow: inset 0 0 30px rgba(0,0,0,0.9); margin-bottom: 1.5rem; }
-  .interactive-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; margin-bottom: 1.5rem; width: 100%; }
-  .panel-box { background: #fff; border: 2px solid #111; padding: 1rem; box-shadow: 4px 4px 0 #111; position: relative; box-sizing: border-box; }
-  .panel-box h3 { font-size: 0.95rem; color: #e00; margin-top: 0; margin-bottom: 0.6rem; border-bottom: 1px dashed #111; padding-bottom: 0.4rem; letter-spacing: 0.05em; }
-  .nav-row { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: flex-start; margin-top: 1rem; }
-  .nav-row a { background: #fff; color: #111; text-decoration: none; border: 2px solid #111; padding: 0.4rem 0.8rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
-  .nav-row a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #111; }
-  .back-link { display: inline-block; background: #111; color: #fff; padding: 0.4rem 0.8rem; text-decoration: none; font-size: 0.8rem; font-weight: bold; border-radius: 2px; margin-bottom: 1rem; }
-  .back-link:hover { background: #e00; }
+  html, body { margin: 0; padding: 0; background: #0a0a0f; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; }
+  .vault-card { width: min(920px, 95vw); border: 3px solid #fdfbf7; background: #0f0f18; box-shadow: 0 0 30px rgba(238, 0, 0, 0.35), 6px 6px 0 #e00; position: relative; overflow: hidden; margin-top: 1rem; }
+  .vault-header { display: flex; justify-content: space-between; align-items: center; background: #161624; color: #fdfbf7; padding: 0.7rem 1.2rem; font-weight: bold; font-size: 0.85rem; border-bottom: 2px solid #e00; letter-spacing: 0.05em; }
+  .vault-header span.tag { color: #e00; background: #2a0008; padding: 0.2rem 0.6rem; border: 1px solid #e00; font-size: 0.75rem; }
+  .vault-body { padding: 1.2rem; display: flex; flex-direction: column; gap: 1.2rem; }
+  .screen-frame { position: relative; width: 100%; aspect-ratio: 900/480; background: #040407; border: 3px solid #fdfbf7; box-shadow: inset 0 0 35px rgba(0,0,0,0.95); overflow: hidden; }
+  .vault-desc { font-size: 0.88rem; line-height: 1.6; color: #d0d0dc; background: #141420; border: 2px solid #333; padding: 1rem 1.2rem; border-left: 4px solid #e00; }
+  .vault-desc strong { color: #e00; }
+  .interactive-pane { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.5rem; }
+  @media (max-width: 680px) { .interactive-pane { grid-template-columns: 1fr; } }
+  nav.vault-nav { display: flex; gap: 0.8rem; margin-top: 1.5rem; flex-wrap: wrap; justify-content: center; width: min(920px, 95vw); }
+  a.door { color: #111; text-decoration: none; border: 2px solid #111; background: #fff; padding: 0.5rem 1rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
+  a.door:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #fff; }
 </style>
 </head>
-<body class="paper scanlines" data-scatter="14">
+<body class="void scanlines" data-lights="flicker">
 
   <div class="vault-card">
-    <a href="../index.html" class="back-link">← FRONT DOOR</a>
+    <div class="vault-header">
+      <span>SUBTERRANEAN TELEMETRY SAFE VAULT // SECTOR 0067</span>
+      <span class="tag">LOCK INTEGRITY: LOW (6% VOLTAGE)</span>
+    </div>
     
-    <div class="header-bar">
-      <h1 class="header-title">TELEMETRY DATA SAFE VAULT</h1>
-      <span class="vault-status">VAULT DOOR: SEALED (4% VOLTAGE)</span>
-    </div>
+    <div class="vault-body">
+      <div class="screen-frame">
+        <svg viewBox="0 0 900 480" style="width:100%; height:100%; display:block;">
+          <defs>
+            <linearGradient id="vBg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#050508" />
+              <stop offset="50%" stop-color="#0c0914" />
+              <stop offset="100%" stop-color="#180509" />
+            </linearGradient>
+            <pattern id="brickHatch" width="12" height="12" patternTransform="rotate(15)" patternUnits="userSpaceOnUse">
+              <line x1="0" y1="0" x2="12" y2="0" stroke="#000" stroke-width="1.5" opacity="0.8" />
+              <line x1="0" y1="6" x2="12" y2="6" stroke="#e00" stroke-width="1" opacity="0.25" />
+            </pattern>
+            <pattern id="doorRust" width="8" height="8" patternTransform="rotate(-30)" patternUnits="userSpaceOnUse">
+              <line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.5" opacity="0.85" />
+              <line x1="4" y1="0" x2="4" y2="8" stroke="#e00" stroke-width="0.8" opacity="0.4" />
+            </pattern>
+            <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ff2233" stop-opacity="0.9" />
+              <stop offset="40%" stop-color="#aa0015" stop-opacity="0.5" />
+              <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+            </radialGradient>
+          </defs>
 
-    <!-- Composed Physical Vault Scene -->
-    <div class="scene-container">
-      <div data-scene><script type="application/json">
-      {
-        "w": 900, "h": 440,
-        "title": "heavy iron subterranean vault door",
-        "sky": ["#08080c", "#140c10", "#200609"],
-        "items": [
-          {"repeat": 30, "shape": "line", "area": [0,0,900,440], "size": [20,80], "color": "#e00", "opacity": 0.12},
-          {"hatch": [[0,0],[900,0],[900,440],[0,440]], "gap": 16, "angle": 45, "color": "#12121c"},
-          {"kind": "rect", "x": 100, "y": 20, "w": 700, "h": 400, "fill": "#14141e", "color": "#ffffff", "width": 5},
-          {"hatch": [[100,20],[800,20],[800,420],[100,420]], "gap": 10, "angle": -45, "color": "#0a0a10"},
-          {"repeat": 28, "shape": "circle", "area": [115,35,670,370], "size": [8,8], "fill": "#2a2a38", "color": "#ffffff", "passes": 1},
-          {"path": [[40,100],[140,100],[140,340],[40,340]], "fill": "#222230", "color": "#ffffff", "width": 4},
-          {"path": [[860,100],[760,100],[760,340],[860,340]], "fill": "#222230", "color": "#ffffff", "width": 4},
-          {"kind": "rect", "x": 140, "y": 190, "w": 80, "h": 60, "fill": "#e00", "color": "#ffffff", "width": 3},
-          {"kind": "rect", "x": 680, "y": 190, "w": 80, "h": 60, "fill": "#e00", "color": "#ffffff", "width": 3},
-          {"kind": "ellipse", "x": 450, "y": 220, "rx": 175, "ry": 175, "fill": "#1c1c28", "color": "#ffffff", "width": 6},
-          {"kind": "ellipse", "x": 450, "y": 220, "rx": 155, "ry": 155, "fill": "#12121a", "color": "#ee0000", "width": 4},
-          {"hatch": [[295,220],[450,65],[605,220],[450,375]], "gap": 8, "angle": 30, "color": "#252535"},
-          {"path": [[450,45],[450,395]], "color": "#ffffff", "width": 7},
-          {"path": [[275,220],[625,220]], "color": "#ffffff", "width": 7},
-          {"path": [[326,96],[574,344]], "color": "#ffffff", "width": 5},
-          {"path": [[326,344],[574,96]], "color": "#ffffff", "width": 5},
-          {"repeat": 8, "shape": "rect", "area": [300,70,300,300], "size": [20,20], "fill": "#ee0000", "color": "#ffffff"},
-          {"kind": "ellipse", "x": 450, "y": 220, "rx": 90, "ry": 90, "fill": "#262636", "color": "#ffffff", "width": 5},
-          {"kind": "ellipse", "x": 450, "y": 220, "rx": 70, "ry": 70, "fill": "#0f0f18", "color": "#ee0000", "width": 3},
-          {"path": [[410,220],[450,180],[490,220],[450,260]], "close": true, "fill": "#ee0000", "color": "#ffffff", "width": 3},
-          {"kind": "circle", "x": 450, "y": 220, "r": 22, "fill": "#ffffff", "color": "#111111", "width": 3},
-          {"kind": "circle", "x": 450, "y": 220, "r": 8, "fill": "#ee0000", "color": "#111111"},
-          {"path": [[50,30],[120,80],[220,60],[340,140],[480,80],[620,130],[780,50],[850,90]], "smooth": true, "color": "#ee0000", "width": 4},
-          {"path": [[30,400],[150,360],[280,390],[420,320],[580,370],[720,330],[870,410]], "smooth": true, "color": "#ee0000", "width": 3},
-          {"path": [[180,20],[210,180],[290,240],[380,390]], "smooth": true, "color": "#ee0000", "width": 3},
-          {"path": [[720,20],[690,160],[610,280],[530,420]], "smooth": true, "color": "#ee0000", "width": 4},
-          {"kind": "warn", "x": 200, "y": 100, "size": 45},
-          {"kind": "warn", "x": 700, "y": 100, "size": 45},
-          {"kind": "eye", "x": 160, "y": 320, "size": 50},
-          {"kind": "eye", "x": 740, "y": 320, "size": 50},
-          {"kind": "x", "x": 450, "y": 70, "size": 35},
-          {"text": "FATAL ERROR · VAULT LOCK ACTIVE", "x": 290, "y": 30, "size": 14, "color": "#ee0000"},
-          {"text": "SYSTEM UNRESPONSIVE · 0067", "x": 310, "y": 415, "size": 13, "color": "#ffffff"}
-        ]
-      }
-      </script></div>
-    </div>
+          <rect x="0" y="0" width="900" height="480" fill="url(#vBg)" />
+          <rect x="0" y="0" width="900" height="480" fill="url(#brickHatch)" />
 
-    <!-- Description & Atmosphere -->
-    <div class="panel-box" style="margin-bottom: 1.5rem;">
-      <h3>SUBTERRANEAN TELEMETRY VAULT LOGISTICS</h3>
-      <p>The telemetry vault holds unspooled log files and high-frequency wave telemetry. Heavy iron vault plates absorb packet spikes, while copper wire trunks route signals directly into the subterranean junction.</p>
-      <p>Click hidden secrets: <span data-hidden="[SECRET FOUND]: System wipe Jan 24 2024 is physically stamped into the vault lining.">Reveal Iron Stamp</span></p>
-    </div>
+          <path d="M 50,480 L 50,180 Q 450,40 850,180 L 850,480" fill="none" stroke="#333" stroke-width="4" />
+          <path d="M 70,480 L 70,195 Q 450,65 830,195 L 830,480" fill="none" stroke="#e00" stroke-width="1.5" opacity="0.5" stroke-dasharray="8 4" />
 
-    <!-- Interactive Parts Grid -->
-    <div class="interactive-grid">
-      <!-- Part 1: Terminal Console -->
-      <div class="panel-box">
-        <h3>VAULT ROUTE TERMINAL</h3>
-        <div data-terminal data-prompt="0067@vault>" data-welcome="Telemetry Console Ready. Type help, logs, or status.">
+          <g fill="none" stroke-width="3">
+            <path d="M 0,30 Q 200,140 450,60 T 900,40" stroke="#fff" />
+            <path d="M 0,50 Q 250,180 450,90 T 900,70" stroke="#e00" stroke-dasharray="6 3" />
+            <path d="M 120,0 L 120,130 M 340,0 L 340,110 M 560,0 L 560,100 M 780,0 L 780,140" stroke="#222" stroke-width="6" />
+            <path d="M 120,0 L 120,130 M 340,0 L 340,110 M 560,0 L 560,100 M 780,0 L 780,140" stroke="#e00" stroke-width="2" />
+          </g>
+
+          <circle cx="450" cy="250" r="220" fill="url(#coreGlow)" />
+
+          <g transform="translate(0,0)">
+            <polygon points="-20,20 220,90 220,440 -20,480" fill="#12121a" stroke="#fff" stroke-width="4" />
+            <polygon points="-20,20 220,90 220,440 -20,480" fill="url(#doorRust)" />
+            <rect x="180" y="120" width="30" height="50" fill="#222" stroke="#fff" stroke-width="2" />
+            <rect x="180" y="320" width="30" height="50" fill="#222" stroke="#fff" stroke-width="2" />
+            <circle cx="200" cy="145" r="4" fill="#e00" /><circle cx="200" cy="345" r="4" fill="#e00" />
+            <rect x="220" y="180" width="35" height="20" fill="#e00" stroke="#fff" stroke-width="2" />
+            <rect x="220" y="260" width="35" height="20" fill="#e00" stroke="#fff" stroke-width="2" />
+            <text x="30" y="260" font-size="12" font-family="monospace" font-weight="bold" fill="#e00" transform="rotate(12 30 260)">SYSTEM WIPE LOGGED</text>
+            <text x="35" y="280" font-size="10" font-family="monospace" fill="#fff" transform="rotate(12 35 280)">DO NOT SEVER COPPER</text>
+          </g>
+
+          <g transform="translate(0,0)">
+            <polygon points="920,20 680,90 680,440 920,480" fill="#12121a" stroke="#fff" stroke-width="4" />
+            <polygon points="920,20 680,90 680,440 920,480" fill="url(#doorRust)" />
+            <rect x="690" y="120" width="30" height="50" fill="#222" stroke="#fff" stroke-width="2" />
+            <rect x="690" y="320" width="30" height="50" fill="#222" stroke="#fff" stroke-width="2" />
+            <circle cx="705" cy="145" r="4" fill="#e00" /><circle cx="705" cy="345" r="4" fill="#e00" />
+            <rect x="645" y="180" width="35" height="20" fill="#e00" stroke="#fff" stroke-width="2" />
+            <rect x="645" y="260" width="35" height="20" fill="#e00" stroke="#fff" stroke-width="2" />
+            <text x="700" y="240" font-size="11" font-family="monospace" font-weight="bold" fill="#e00" transform="rotate(-12 700 240)">FATAL ERROR 0067</text>
+            <text x="705" y="260" font-size="9" font-family="monospace" fill="#fff" transform="rotate(-12 705 260)">UNSPOOLED AUDIO ONLY</text>
+          </g>
+
+          <g transform="translate(450, 240)">
+            <circle cx="0" cy="0" r="95" fill="#181824" stroke="#fff" stroke-width="4" />
+            <path d="M -10,-105 L 10,-105 L 8,-90 L -8,-90 Z" fill="#e00" transform="rotate(0)" />
+            <path d="M -10,-105 L 10,-105 L 8,-90 L -8,-90 Z" fill="#e00" transform="rotate(45)" />
+            <path d="M -10,-105 L 10,-105 L 8,-90 L -8,-90 Z" fill="#e00" transform="rotate(90)" />
+            <path d="M -10,-105 L 10,-105 L 8,-90 L -8,-90 Z" fill="#e00" transform="rotate(135)" />
+            <path d="M -10,-105 L 10,-105 L 8,-90 L -8,-90 Z" fill="#e00" transform="rotate(180)" />
+            <path d="M -10,-105 L 10,-105 L 8,-90 L -8,-90 Z" fill="#e00" transform="rotate(225)" />
+            <path d="M -10,-105 L 10,-105 L 8,-90 L -8,-90 Z" fill="#e00" transform="rotate(270)" />
+            <path d="M -10,-105 L 10,-105 L 8,-90 L -8,-90 Z" fill="#e00" transform="rotate(315)" />
+
+            <circle cx="0" cy="0" r="70" fill="#0d0004" stroke="#e00" stroke-width="3" />
+            <circle cx="0" cy="0" r="45" fill="#e00" opacity="0.8" />
+            
+            <ellipse cx="0" cy="0" rx="30" ry="18" fill="#fff" stroke="#000" stroke-width="3" />
+            <circle cx="0" cy="0" r="10" fill="#e00" />
+            <circle cx="2" cy="-2" r="3" fill="#fff" />
+
+            <line x1="-70" y1="0" x2="70" y2="0" stroke="#fff" stroke-width="3" />
+            <line x1="0" y1="-70" x2="0" y2="70" stroke="#fff" stroke-width="3" />
+          </g>
+
+          <g transform="translate(0, 380)">
+            <rect x="0" y="40" width="900" height="60" fill="#050508" stroke="#e00" stroke-width="2" />
+            
+            <g transform="translate(260, 20)">
+              <circle cx="0" cy="0" r="35" fill="#1a1a24" stroke="#fff" stroke-width="3" />
+              <circle cx="0" cy="0" r="25" fill="#000" stroke="#e00" stroke-width="2" />
+              <circle cx="0" cy="0" r="8" fill="#fff" />
+              <path d="M -25,0 L 25,0 M 0,-25 L 0,25" stroke="#fff" stroke-width="2" />
+            </g>
+
+            <g transform="translate(620, 30)">
+              <circle cx="0" cy="0" r="40" fill="#1a1a24" stroke="#fff" stroke-width="3" />
+              <circle cx="0" cy="0" r="30" fill="#e00" stroke="#000" stroke-width="2" />
+              <circle cx="0" cy="0" r="10" fill="#fff" />
+            </g>
+
+            <path d="M 235,20 C 200,-20 150,50 80,30 T -20,40" fill="none" stroke="#111" stroke-width="10" />
+            <path d="M 235,20 C 200,-20 150,50 80,30 T -20,40" fill="none" stroke="#e00" stroke-width="3" stroke-dasharray="8 3" />
+
+            <path d="M 285,25 Q 450,70 600,20 T 780,50 T 920,30" fill="none" stroke="#000" stroke-width="14" />
+            <path d="M 285,25 Q 450,70 600,20 T 780,50 T 920,30" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="10 4" />
+          </g>
+
+          <text x="250" y="110" font-size="10" font-family="monospace" fill="#e00" font-weight="bold">TELEMETRY ARCHIVE VAULT // 0067</text>
+          <text x="520" y="110" font-size="9" font-family="monospace" fill="#fff">STATUS: CORRUPTED TAPE PACKETS</text>
+          <text x="310" y="465" font-size="11" font-family="monospace" font-weight="bold" fill="#e00">&quot;THE TAPE SPOOLS STILL CONTAIN THE ORIGINAL SYSTEM WIPE FREQUENCIES.&quot;</text>
+        </svg>
+      </div>
+
+      <div class="vault-desc">
+        <strong>Subterranean Telemetry Safe Vault</strong><br>
+        Heavy iron vault doors lined with copper grounding strips seal the central telemetry core. Inside, magnetic tape reels unspool across the floor, preserving unspooled data logs, live signal telemetry, and high-voltage acoustic waveform readings from Sector 0067.
+      </div>
+
+      <div class="interactive-pane">
+        <div data-keypad="0067" data-unlocks="#vault-secret"></div>
+
+        <div data-terminal data-prompt="VAULT-0067&gt;" data-welcome="TELEMETRY SAFE VAULT TERMINAL. Type 'status', 'logs', or 'unspool'.">
           <script type="application/json">
             {
-              "logs": "Log 0067-A: Subterranean voltage locked at 4.00Hz. Copper lines intact.",
-              "status": "Vault Door parity: 100%. Ink cross-hatching active.",
-              "packets": "Packet burst buffered: 5/5 Load stored in heavy static capacitor."
+              "status": "VAULT INTEGRITY: 6%. Lock engaged. Copper trunks routing 60Hz telemetry hum.",
+              "logs": ["LOG #0067-A: System wipe date mismatch (Jan 24 vs Aug 20).", "LOG #0067-B: Static moths nesting inside tape spools.", "LOG #0067-C: Abilities stuck at low power."],
+              "unspool": "Magnetic tape unspools into the ink sea... acoustic feedback ripples through the wire grid!"
             }
           </script>
         </div>
       </div>
 
-      <!-- Part 2: Keypad Code Lock -->
-      <div class="panel-box">
-        <h3>SAFE KEYPAD LOCK</h3>
-        <p style="font-size: 0.8rem;">Enter code <strong>0067</strong> to unseal classified telemetry records:</p>
-        <div data-keypad="0067" data-unlocks="#stash"></div>
-        
-        <div id="stash" hidden style="margin-top: 1rem;">
-          <div data-files data-title="RESTRICTED VAULT LOGS">
-            <script type="application/json">
-              [
-                {"name": "synthesis_record.txt", "text": "Synthesis core synced across 5 nodes at 4Hz on shift 50."},
-                {"name": "jan24_stamp.txt", "text": "First sighting scrawled near wires: Jan 24 2024."},
-                {"name": "smiley_sheet.webp", "img": "../kit/img/smiley-sheet.webp"}
-              ]
-            </script>
-          </div>
-        </div>
+      <div id="vault-secret" hidden class="vault-desc" style="background:#200408; border-color:#e00; margin-top:0.5rem;">
+        <strong>[SECRET UNLOCKED: HIGH VOLTAGE RECORDING]</strong><br>
+        &quot;You decrypted the vault key. The magnetic tape rewinds: 'i can still smile even when the wire-room is empty.' Signal telemetry restored. Packet burst loaded.&quot;
       </div>
     </div>
-
-    <!-- Routing & Links -->
-    <div class="panel-box">
-      <h3>SECTOR CONNECTIONS</h3>
-      <div class="nav-row">
-        <a href="map-room.html">/map-room (Architectural Blueprint)</a>
-        <a href="wire-room-2.html">/wire-room-2 (Terminal Hub)</a>
-        <a href="wire-room.html">/wire-room (Cable Vault)</a>
-        <a href="art-virtual-core-synthesis.html">/art-virtual-core-synthesis (4% Core)</a>
-      </div>
-    </div>
-
   </div>
+
+  <nav class="vault-nav">
+    <a class="door" href="../index.html">← RETURN TO FRONT DOOR</a>
+    <a class="door" href="wire-room-2.html">WIRE ROOM 2 →</a>
+    <a class="door" href="acoustic-sound-room.html">ACOUSTIC SOUND ROOM →</a>
+    <a class="door" href="art-static-moth-migration.html">BIG ART: MOTH MIGRATION →</a>
+  </nav>
 
 </body>
 </html>

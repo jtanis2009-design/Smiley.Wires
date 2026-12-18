@@ -1574,5 +1574,21 @@
     "shift": 65,
     "date": "2026-12-18",
     "real": true
+  },
+  {
+    "shift": 66,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/static-moth-ecology",
+    "title": "Magnetic Tape Fauna & 60Hz Induction",
+    "note": "Documenting how unspooled tape fragments gain movement near warm vacuum tubes."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 66,
+    "date": "2026-12-18",
+    "real": true
   }
 ]

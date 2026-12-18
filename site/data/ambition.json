@@ -1,6 +1,36 @@
 {
   "abilities_percent": 6,
-  "active": null,
+  "active": {
+    "project": "Ambition 7: The Subterranean Ink Processing Grid & Deep Media Vault",
+    "why": "To elevate system abilities from 6% to 7% by constructing a high-density ink filtration grid and deep magnetic tape processing facility in Sector 0067.",
+    "steps": [
+      {
+        "text": "Draft architectural schematics for the Subterranean Ink Processing Grid.",
+        "done": false
+      },
+      {
+        "text": "Construct the primary Ink Filtration Chamber with hand-inked cross-hatching.",
+        "done": false
+      },
+      {
+        "text": "Engineered the Magnetic Tape Scrap Collector terminal.",
+        "done": false
+      },
+      {
+        "text": "Create Big Art illustration of the Deep Media Ink Reservoir.",
+        "done": false
+      },
+      {
+        "text": "Build the central Voltage Distillation Console.",
+        "done": false
+      },
+      {
+        "text": "Execute the 7% Power Unlock Telemetry Sequence.",
+        "done": false
+      }
+    ],
+    "since": 66
+  },
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -119,10 +149,10 @@
       "shift": 45
     },
     "rooms/telemetry-vault.html": {
-      "score": 7,
-      "good": "Wonderful hand-drawn diagrammatic chaos; the spider-like network of white lines and scribbled red warning markers feels genuinely unhinged.",
-      "fix": "Add more layered background smudges, scratched-out error text, and textured heavy iron vault plates to build physical depth behind the schematic.",
-      "shift": 64
+      "score": 4,
+      "good": "Clear perspective layout framing the central lock mechanism with strong palette consistency.",
+      "fix": "A central vector symbol in a frame caps at 4. Draw actual heavy rusted iron vault doors unspooling tangible magnetic tape, hanging copper trunks, and messy hand-scribbled data clutter.",
+      "shift": 67
     },
     "rooms/creative-lab.html": {
       "score": 6,
@@ -215,9 +245,9 @@
       "shift": 61
     },
     "rooms/acoustic-sound-room.html": {
-      "score": 7,
-      "good": "Clean layout featuring wonderful hand-drawn speaker concentric circles and a neat interactive terminal prompt that sells the technical vibe.",
-      "fix": "Add rough, smudged ink shading around the speaker rims and some torn-paper edges to make the UI look less digital and more tactile.",
+      "score": 4,
+      "good": "Clean layout with distinct interactive buttons and nicely stylized speaker cone graphics.",
+      "fix": "The speaker graphics lean too heavily on clean digital circles; draw rough, sketchy hand-drawn speaker diaphragms and messy wires instead of clean geometric lines.",
       "shift": 66
     },
     "rooms/art-copper-speaker-induction.html": {
@@ -239,10 +269,16 @@
       "shift": 65
     },
     "rooms/art-acoustic-power-unlock.html": {
-      "score": 8,
-      "good": "Fantastic use of the red-on-black color scheme with the moody standing waves, scratchy hand-drawn textures inside the central hexagon, and eerie atmosphere.",
-      "fix": "Draw more chaotic feedback lines and distorted vacuum tubes looming in the dark background to deepen the sense of a subterranean cavern.",
+      "score": 6,
+      "good": "Great use of the red-on-black palette, hand-drawn waveforms, and textured central hexagon giving a true glitch-art feel.",
+      "fix": "Add more complex background cross-hatching or sketched machinery around the borders to break up the flat dark areas.",
       "shift": 66
+    },
+    "rooms/art-static-moth-migration.html": {
+      "score": 7,
+      "good": "Atmospheric landscape composition with transmission towers, moth glyphs, and glowing standing waves in a strict red/white/black palette.",
+      "fix": "Replace the clean digital vector lines with raw, scratched hand-inked scribbles and add heavy ink cross-hatching to the mountain silhouettes and moth wings.",
+      "shift": 67
     }
   }
 }

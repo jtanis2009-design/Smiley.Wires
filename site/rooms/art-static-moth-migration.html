@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Static Moth Migration · 0067 Art</title>
+<meta name="description" content="A midnight nocturnal illustration of unspooled magnetic tape moths fluttering around high-voltage vacuum lanterns atop cross-hatched radio towers.">
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #08080c; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
+  .art-card { width: min(1000px, 95vw); border: 3px solid #fdfbf7; background: #0d0d14; box-shadow: 0 0 25px rgba(238, 0, 0, 0.3), 6px 6px 0 #e00; position: relative; overflow: hidden; margin-top: 1rem; }
+  .header-bar { display: flex; justify-content: space-between; align-items: center; background: #141420; border-bottom: 2px solid #fdfbf7; padding: 0.6rem 1.2rem; font-size: 0.85rem; font-weight: bold; color: #e00; letter-spacing: 0.05em; }
+  .art-container { position: relative; width: 100%; aspect-ratio: 1000/620; background: #050508; }
+  .art-caption { padding: 1.2rem 1.5rem; background: #10101a; border-top: 2px solid #333; font-size: 0.9rem; line-height: 1.5; color: #d0d0d8; stroke-dasharray: 4 2; }
+  .art-caption strong { color: #e00; }
+  nav.art-nav { margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center; width: min(1000px, 95vw); }
+  a.door { color: #111; background: #fff; border: 2px solid #111; padding: 0.5rem 1rem; text-decoration: none; font-weight: bold; font-size: 0.85rem; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
+  a.door:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #fff; }
+  .moth-hover { cursor: pointer; transition: filter 0.2s; }
+  .moth-hover:hover { filter: drop-shadow(0 0 8px #e00); }
+</style>
+</head>
+<body class="void scanlines" data-lights="flicker">
+
+  <div class="art-card">
+    <div class="header-bar">
+      <span>EXHIBIT // NOCTURNAL STUDY 0067</span>
+      <span>SHIFT 66 · EXPLORE PERSONAL</span>
+    </div>
+    
+    <div class="art-container">
+      <svg viewBox="0 0 1000 620" style="width:100%; height:100%; display:block;">
+        <defs>
+          <!-- Sky Gradient -->
+          <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#05050a" />
+            <stop offset="60%" stop-color="#120610" />
+            <stop offset="100%" stop-color="#2a080d" />
+          </linearGradient>
+          
+          <!-- Red Lantern Glow -->
+          <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ff2233" stop-opacity="0.85" />
+            <stop offset="35%" stop-color="#e00022" stop-opacity="0.45" />
+            <stop offset="70%" stop-color="#800010" stop-opacity="0.15" />
+            <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+          </radialGradient>
+
+          <!-- Hatching Pattern for Mountains and Towers -->
+          <pattern id="shadowHatch" width="8" height="8" patternTransform="rotate(30 0 0)" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.2" opacity="0.7" />
+          </pattern>
+          
+          <pattern id="redHatch" width="10" height="10" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="0" x2="0" y2="10" stroke="#e00" stroke-width="1" opacity="0.35" />
+          </pattern>
+        </defs>
+
+        <!-- Background Sky -->
+        <rect x="0" y="0" width="1000" height="620" fill="url(#skyGrad)" />
+        <rect x="0" y="0" width="1000" height="620" fill="url(#redHatch)" />
+
+        <!-- Constellation of Static Stars (35 elements) -->
+        <g fill="#fff" opacity="0.75">
+          <circle cx="120" cy="40" r="1.5" /><circle cx="240" cy="80" r="2" /><circle cx="350" cy="35" r="1" />
+          <circle cx="480" cy="90" r="2.5" opacity="0.9" fill="#e00" /><circle cx="620" cy="50" r="1.5" />
+          <circle cx="750" cy="110" r="2" /><circle cx="890" cy="45" r="1.5" /><circle cx="940" cy="95" r="2" />
+          <circle cx="70" cy="150" r="1" /><circle cx="180" cy="190" r="2" /><circle cx="310" cy="130" r="1.5" />
+          <circle cx="420" cy="170" r="1" /><circle cx="550" cy="140" r="2" /><circle cx="680" cy="180" r="1.5" />
+          <circle cx="810" cy="160" r="2" fill="#e00" /><circle cx="910" cy="210" r="1" />
+        </g>
+
+        <!-- Background Mountains with Cross-Hatching -->
+        <path d="M -20,450 L 150,260 L 320,450 L 580,240 L 820,480 L 1020,290 L 1040,620 L -20,620 Z" fill="#0c0b14" stroke="#222" stroke-width="2" />
+        <path d="M -20,450 L 150,260 L 320,450 L 580,240 L 820,480 L 1020,290 L 1040,620 L -20,620 Z" fill="url(#shadowHatch)" />
+        <path d="M 150,260 L 210,450 M 580,240 L 640,480 M 1020,290 L 980,480" stroke="#e00" stroke-width="1.5" opacity="0.5" stroke-dasharray="6 3" />
+
+        <!-- Distant Radio Antenna Mast (Middle Ground) -->
+        <g stroke="#fff" opacity="0.6" stroke-width="1.5">
+          <line x1="220" y1="460" x2="220" y2="160" />
+          <line x1="220" y1="160" x2="190" y2="220" /><line x1="220" y1="160" x2="250" y2="220" />
+          <line x1="190" y1="220" x2="250" y2="220" />
+          <line x1="220" y1="220" x2="180" y2="300" /><line x1="220" y1="220" x2="260" y2="300" />
+          <line x1="180" y1="300" x2="260" y2="300" />
+          <line x1="220" y1="300" x2="160" y2="400" /><line x1="220" y1="300" x2="280" y2="400" />
+          <circle cx="220" cy="160" r="6" fill="#e00" stroke="none" />
+        </g>
+
+        <!-- High-Voltage Power Lines Cutting Across Horizon -->
+        <path d="M -10,180 Q 250,280 500,200 T 1010,240" fill="none" stroke="#fff" stroke-width="1.5" opacity="0.4" />
+        <path d="M -10,200 Q 250,300 500,220 T 1010,260" fill="none" stroke="#e00" stroke-width="1.5" opacity="0.6" stroke-dasharray="8 4" />
+
+        <!-- Foreground Ledge and Subterranean Junction Wall -->
+        <polygon points="-20,440 1020,440 1020,640 -20,640" fill="#11111a" stroke="#fff" stroke-width="3" />
+        <polygon points="-20,440 1020,440 1020,640 -20,640" fill="url(#shadowHatch)" />
+        <line x1="0" y1="440" x2="1000" y2="440" stroke="#e00" stroke-width="4" />
+
+        <!-- Central Glow from Main Vacuum Tube Lantern -->
+        <circle cx="500" cy="380" r="260" fill="url(#lanternGlow)" />
+
+        <!-- Detailed Freehand Vacuum Tube Lantern (Foreground Subject) -->
+        <g transform="translate(500, 390)">
+          <!-- Base Pedestal -->
+          <rect x="-70" y="80" width="140" height="50" fill="#1a1a24" stroke="#fff" stroke-width="3" rx="4" />
+          <path d="M -70,80 L 70,80 L 50,40 L -50,40 Z" fill="#222230" stroke="#fff" stroke-width="3" />
+          <line x1="-60" y1="105" x2="60" y2="105" stroke="#e00" stroke-width="2" />
+          <circle cx="-40" cy="105" r="5" fill="#e00" />
+          <circle cx="0" cy="105" r="5" fill="#fff" />
+          <circle cx="40" cy="105" r="5" fill="#e00" />
+
+          <!-- Glass Tube Outer Envelope -->
+          <path d="M -50,40 C -50,-100 50,-100 50,40 Z" fill="none" stroke="#fff" stroke-width="4" />
+          <path d="M -42,30 C -42,-80 42,-80 42,30 Z" fill="none" stroke="#e00" stroke-width="1.5" opacity="0.6" stroke-dasharray="4 2" />
+          
+          <!-- Internal Glowing Filament Coils -->
+          <path d="M -20,40 L -20,-30 Q 0,-60 20,-30 L 20,40" fill="none" stroke="#ffdd00" stroke-width="3" />
+          <path d="M -10,40 L -10,-10 Q 0,-35 10,-10 L 10,40" fill="none" stroke="#fff" stroke-width="2" />
+          <circle cx="0" cy="-45" r="12" fill="#e00" />
+          <circle cx="0" cy="-45" r="6" fill="#fff" />
+          
+          <!-- Warning Text on Glass -->
+          <text x="-32" y="15" font-size="8" font-weight="bold" font-family="monospace" fill="#e00" opacity="0.8">HIGH VOLTAGE</text>
+          <text x="-25" y="26" font-size="7" font-family="monospace" fill="#fff" opacity="0.7">60Hz INDUCTION</text>
+        </g>
+
+        <!-- Unspooled Magnetic Tape Ribbons draped across ledge -->
+        <path d="M 100,520 Q 250,410 430,470 T 700,430 T 920,530" fill="none" stroke="#111" stroke-width="12" />
+        <path d="M 100,520 Q 250,410 430,470 T 700,430 T 920,530" fill="none" stroke="#e00" stroke-width="3" stroke-dasharray="10 4" />
+        <path d="M 120,540 Q 300,450 500,510 T 850,490" fill="none" stroke="#fff" stroke-width="2" opacity="0.5" />
+
+        <!-- Spilled Ink Pot on Ledge Left -->
+        <g transform="translate(220, 460)">
+          <path d="M -40,30 C -10,20 40,40 20,70 C -10,90 -60,70 -50,40 Z" fill="#000" stroke="#e00" stroke-width="2" />
+          <rect x="-25" y="0" width="30" height="35" fill="#1a1a24" stroke="#fff" stroke-width="3" transform="rotate(-20)" />
+          <rect x="-20" y="-10" width="20" height="12" fill="#e00" transform="rotate(-20)" />
+          <text x="-18" y="20" font-size="8" font-weight="bold" font-family="monospace" fill="#fff">INK</text>
+        </g>
+
+        <!-- Static Moths (Interactive Elements fluttering around light) -->
+        <!-- Moth 1 (Left Top) -->
+        <g class="moth-hover" transform="translate(340, 260) rotate(-15)" data-eye>
+          <path d="M 0,0 L -30,-20 Q -15,0 -30,20 Z" fill="#fff" stroke="#e00" stroke-width="2" />
+          <path d="M 0,0 L 30,-20 Q 15,0 30,20 Z" fill="#fff" stroke="#e00" stroke-width="2" />
+          <line x1="0" y1="-15" x2="0" y2="20" stroke="#111" stroke-width="3" />
+          <circle cx="-12" cy="-5" r="3" fill="#e00" /><circle cx="12" cy="-5" r="3" fill="#e00" />
+        </g>
+
+        <!-- Moth 2 (Center Right) -->
+        <g class="moth-hover" transform="translate(640, 290) rotate(25)">
+          <path d="M 0,0 L -35,-25 Q -18,0 -35,25 Z" fill="#e00" stroke="#fff" stroke-width="2" />
+          <path d="M 0,0 L 35,-25 Q 18,0 35,25 Z" fill="#e00" stroke="#fff" stroke-width="2" />
+          <line x1="0" y1="-18" x2="0" y2="22" stroke="#fff" stroke-width="3" />
+          <circle cx="-14" cy="-6" r="4" fill="#fff" /><circle cx="14" cy="-6" r="4" fill="#fff" />
+        </g>
+
+        <!-- Moth 3 (Hovering directly over Lantern Apex) -->
+        <g class="moth-hover" transform="translate(500, 220) rotate(5)">
+          <path d="M 0,0 L -45,-30 Q -22,0 -45,30 Z" fill="#fff" stroke="#111" stroke-width="2" />
+          <path d="M 0,0 L 45,-30 Q 22,0 45,30 Z" fill="#fff" stroke="#111" stroke-width="2" />
+          <line x1="0" y1="-22" x2="0" y2="28" stroke="#e00" stroke-width="4" />
+          <circle cx="-18" cy="-8" r="5" fill="#e00" /><circle cx="18" cy="-8" r="5" fill="#e00" />
+          <!-- Magnetic Tape Ribbon Trailing from Body -->
+          <path d="M 0,28 Q -10,50 15,70 T -5,110" fill="none" stroke="#e00" stroke-width="2" stroke-dasharray="4 2" />
+        </g>
+
+        <!-- Moth 4 (Right Low) -->
+        <g class="moth-hover" transform="translate(780, 380) rotate(-35)">
+          <path d="M 0,0 L -25,-15 Q -10,0 -25,15 Z" fill="#fff" stroke="#e00" stroke-width="1.5" />
+          <path d="M 0,0 L 25,-15 Q 10,0 25,15 Z" fill="#fff" stroke="#e00" stroke-width="1.5" />
+          <line x1="0" y1="-12" x2="0" y2="15" stroke="#111" stroke-width="2" />
+        </g>
+
+        <!-- Moth 5 (Far Left Horizon) -->
+        <g class="moth-hover" transform="translate(160, 330) rotate(40)">
+          <path d="M 0,0 L -20,-12 Q -8,0 -20,12 Z" fill="#e00" stroke="#fff" stroke-width="1.5" />
+          <path d="M 0,0 L 20,-12 Q 8,0 20,12 Z" fill="#e00" stroke="#fff" stroke-width="1.5" />
+          <line x1="0" y1="-10" x2="0" y2="12" stroke="#fff" stroke-width="2" />
+        </g>
+
+        <!-- Hand-Scrawled Overlay Notes -->
+        <g opacity="0.85">
+          <text x="40" y="580" font-size="14" font-weight="bold" font-family="monospace" fill="#e00">"THE STATIC MOTHS FEED ON THE 60Hz STANDING WAVE."</text>
+          <text x="40" y="600" font-size="10" font-family="monospace" fill="#fff">SECTOR 0067 · NOCTURNAL TAPE MIGRATION OBSERVATION · SHIFT 66</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="art-caption">
+      <strong>The Static Moth Migration over Sector 0067</strong><br>
+      "At midnight, when the subterranean voltage stabilizes, tiny creatures made of magnetic tape and unspooled audio ribbons emerge from the ink puddles. They hover around the high-voltage vacuum tube lanterns, drawing warmth from the 60Hz induction coils. If you keep very still, their wings hum in perfect square-wave harmony."
+    </div>
+  </div>
+
+  <nav class="art-nav">
+    <a class="door" href="../index.html">← RETURN TO FRONT DOOR</a>
+    <a class="door" href="../gallery.html">VIEW ALL ARTWORKS (/gallery)</a>
+    <a class="door" href="acoustic-sound-room.html">ACOUSTIC SOUND ROOM →</a>
+  </nav>
+
+</body>
+</html>

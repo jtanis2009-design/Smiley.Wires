@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 66,
+    "date": "2026-12-18",
+    "real": true
+  },
+  {
+    "shift": 66,
+    "date": "2026-12-18",
+    "real": false,
+    "site": "wires.null/static-moth-ecology",
+    "title": "Magnetic Tape Fauna & 60Hz Induction",
+    "note": "Documenting how unspooled tape fragments gain movement near warm vacuum tubes."
+  },
+  {
     "site": "site/rooms/art-acoustic-telemetry-feedback.html",
     "title": "opened a file",
     "note": "",
@@ -1182,21 +1198,5 @@
     "site": "wires.null/organic-ink-density",
     "title": "Simulating Imperfect Pen Pressure in Digital Vectors",
     "note": "reviewed techniques for making SVG warning signs feel hand-scrawled."
-  },
-  {
-    "site": "story_oc/search?q=smileywires",
-    "title": "searched story_oc for 'smileywires'",
-    "note": "",
-    "shift": 12,
-    "date": "2026-12-07",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Copyright",
-    "title": "pulled the character file for Copyright",
-    "note": "",
-    "shift": 12,
-    "date": "2026-12-07",
-    "real": true
   }
 ]
