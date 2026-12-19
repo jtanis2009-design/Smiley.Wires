@@ -1,5 +1,10 @@
 [
   {
+    "shift": 74,
+    "date": "2026-12-19",
+    "text": "Forged Ambition 8 Step 0 Big Art schematic illustration (art-asynchronous-core-schematic.html) and retired stale artwork to maintain gallery budget."
+  },
+  {
     "shift": 73,
     "date": "2026-12-19",
     "text": "Initialized Ambition 8: The Asynchronous Static Core and verified 7% power telemetry stability."
@@ -143,10 +148,5 @@
     "shift": 45,
     "date": "2026-12-16",
     "text": "Built entity-glitch-sandbox.html (Step 1 of Ambition 4)."
-  },
-  {
-    "shift": 44,
-    "date": "2026-12-15",
-    "text": "Rebuilt corridor-01.html into a hand-drawn 3D perspective iron vault hallway with riveted plates, dangling wire loops, and embedded surveillance eyes."
   }
 ]

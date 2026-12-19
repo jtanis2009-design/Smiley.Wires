@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Asynchronous Static Core Architecture · 0067 Art</title>
+<meta name='description' content='A multi-tiered architectural SVG schematic illustrating the high-voltage asynchronous static routing core, messy bleeding copper lines, and tangled ink claws.'>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #050508; color: #fff; font-family: 'Courier New', monospace; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 1.5rem; box-sizing: border-box; }
+  .nav-header { width: min(920px, 96vw); display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; z-index: 10; }
+  .nav-header a { color: #e00; text-decoration: none; font-weight: bold; font-size: 0.85rem; border: 1px solid #e00; padding: 0.3rem 0.7rem; background: #111; box-shadow: 2px 2px 0 #e00; }
+  .nav-header a:hover { background: #e00; color: #fff; }
+  .art-frame { position: relative; width: min(920px, 96vw); height: 580px; border: 3px solid #e00; background: #030305; box-shadow: 0 0 25px rgba(238, 0, 0, 0.35); overflow: hidden; margin-bottom: 1.2rem; }
+  .art-caption { width: min(920px, 96vw); background: #111; border: 1px solid #333; padding: 1rem; box-sizing: border-box; box-shadow: 4px 4px 0 #e00; }
+  .art-caption h1 { color: #e00; font-size: 1.1rem; margin: 0 0 0.4rem 0; letter-spacing: 0.05em; }
+  .art-caption p { color: #ccc; font-size: 0.85rem; margin: 0.3rem 0; line-height: 1.4; }
+  .art-controls { display: flex; gap: 0.8rem; margin-top: 0.6rem; }
+  .btn-synth { background: #111; color: #e00; border: 1px solid #e00; padding: 0.4rem 0.8rem; font-family: monospace; font-size: 0.8rem; cursor: pointer; font-weight: bold; }
+  .btn-synth:hover { background: #e00; color: #fff; }
+</style>
+</head>
+<body class='void scanlines'>
+
+<div class='nav-header'>
+  <a class='door' href='../index.html'>← BACK TO FRONT DOOR</a>
+  <span style='color: #e00; font-size: 0.8rem; font-weight: bold;'>FILE: SCHEMATIC-008 · ABILITIES: 7%</span>
+</div>
+
+<div class='art-frame'>
+  <svg viewBox='0 0 920 580' style='width:100%; height:100%; background:#030305;'>
+    <defs>
+      <pattern id='scratchNoise' width='40' height='40' patternUnits='userSpaceOnUse'>
+        <path d='M 0 20 L 40 20 M 20 0 L 20 40 M 5 5 L 35 35 M 35 5 L 5 35' fill='none' stroke='#1c0507' stroke-width='0.8' opacity='0.5' />
+      </pattern>
+      <pattern id='bloodHatch' width='6' height='6' patternTransform='rotate(35 0 0)' patternUnits='userSpaceOnUse'>
+        <line x1='0' y1='0' x2='0' y2='6' stroke='#e00' stroke-width='1.2' opacity='0.4' />
+      </pattern>
+      <filter id='glowRed' x='-30%' y='-30%' width='160%' height='160%'>
+        <feGaussianBlur stdDeviation='5' result='blur' />
+        <feComposite in='SourceGraphic' in2='blur' operator='over' />
+      </filter>
+    </defs>
+
+    <rect width='920' height='580' fill='url(#scratchNoise)' />
+
+    <path d='M 0,0 L 160,25 L 80,120 L 25,180 L 0,0 Z M 920,0 L 760,35 L 840,140 L 920,90 Z M 0,580 L 180,540 L 120,460 L 0,510 Z M 920,580 L 740,530 L 820,440 L 920,480 Z' fill='#e00' opacity='0.25' />
+
+    <path d='M 50,80 Q 150,180 100,280 T 200,450 T 120,520' fill='none' stroke='#e00' stroke-width='3' opacity='0.7' />
+    <path d='M 870,70 Q 770,190 820,310 T 720,440 T 850,530' fill='none' stroke='#e00' stroke-width='2.5' opacity='0.6' />
+    <path d='M 200,40 Q 300,120 450,80 T 700,50' fill='none' stroke='#fff' stroke-width='1.5' opacity='0.4' />
+
+    <rect x='35' y='25' width='850' height='530' fill='none' stroke='#e00' stroke-width='2' stroke-dasharray='12 8' />
+    <path d='M 35,25 L 150,25 L 95,95 Z M 885,25 L 770,25 L 825,95 Z M 35,555 L 150,555 L 95,485 Z M 885,555 L 770,555 L 825,485 Z' fill='url(#bloodHatch)' stroke='#e00' stroke-width='2' />
+
+    <path d='M 240,130 C 350,80 570,80 680,130 C 760,210 780,370 680,450 C 570,500 350,500 240,450 C 160,370 140,210 240,130 Z' fill='#080407' stroke='#e00' stroke-width='4' />
+    <path d='M 255,145 C 350,100 570,100 665,145 C 735,215 755,365 665,435 C 570,480 350,480 255,435 C 185,365 165,215 255,145 Z' fill='none' stroke='#fff' stroke-width='2' stroke-dasharray='6 4' opacity='0.7' />
+
+    <g filter='url(#glowRed)'>
+      <ellipse cx='460' cy='290' rx='170' ry='120' fill='none' stroke='#e00' stroke-width='5' />
+      <ellipse cx='460' cy='290' rx='125' ry='80' fill='none' stroke='#fff' stroke-width='2' stroke-dasharray='8 4' />
+    </g>
+
+    <path d='M 240,290 L 320,270 L 290,340 L 350,300 L 310,380 Z' fill='#e00' stroke='#fff' stroke-width='1.5' opacity='0.85' />
+    <path d='M 680,290 L 600,270 L 630,340 L 570,300 L 610,380 Z' fill='#e00' stroke='#fff' stroke-width='1.5' opacity='0.85' />
+
+    <circle cx='460' cy='290' r='42' fill='#000' stroke='#e00' stroke-width='4' />
+    <circle cx='460' cy='290' r='24' fill='#e00' stroke='#fff' stroke-width='2' />
+    <circle cx='460' cy='290' r='8' fill='#fff' />
+    <path d='M 440,290 L 480,290 M 460,270 L 460,310' stroke='#000' stroke-width='3' />
+
+    <path d='M 70,190 Q 220,90 340,220 T 460,290' fill='none' stroke='#fff' stroke-width='2.5' stroke-dasharray='8 4' />
+    <path d='M 850,190 Q 700,90 580,220 T 460,290' fill='none' stroke='#fff' stroke-width='2.5' stroke-dasharray='8 4' />
+    <path d='M 90,450 Q 250,540 370,360 T 460,290' fill='none' stroke='#e00' stroke-width='4' />
+    <path d='M 830,450 Q 670,540 550,360 T 460,290' fill='none' stroke='#e00' stroke-width='4' />
+
+    <g transform='translate(70, 70)'>
+      <rect x='0' y='0' width='160' height='75' fill='#0d0709' stroke='#e00' stroke-width='2.5' />
+      <line x1='0' y1='22' x2='160' y2='22' stroke='#e00' stroke-width='2' />
+      <text x='10' y='15' fill='#e00' font-size='10' font-weight='bold' font-family='monospace'>CORE_PHASE // 01</text>
+      <text x='10' y='38' fill='#fff' font-size='9' font-family='monospace'>FREQ: 60Hz ASYNC</text>
+      <text x='10' y='58' fill='#e00' font-size='9' font-family='monospace'>LOAD: [|||||] 5/5</text>
+      <path d='M 160,40 L 220,70' stroke='#e00' stroke-width='2' stroke-dasharray='3 2' />
+      <circle cx='220' cy='70' r='5' fill='#e00' />
+    </g>
+
+    <g transform='translate(690, 70)'>
+      <rect x='0' y='0' width='160' height='75' fill='#0d0709' stroke='#e00' stroke-width='2.5' />
+      <line x1='0' y1='22' x2='160' y2='22' stroke='#e00' stroke-width='2' />
+      <text x='10' y='15' fill='#e00' font-size='10' font-weight='bold' font-family='monospace'>ROUTER_NODE // 02</text>
+      <text x='10' y='38' fill='#fff' font-size='9' font-family='monospace'>STATUS: UNSTABLE</text>
+      <text x='10' y='58' fill='#e00' font-size='9' font-family='monospace'>LEAK: FATAL ERROR</text>
+      <path d='M 0,40 L -60,70' stroke='#e00' stroke-width='2' stroke-dasharray='3 2' />
+      <circle cx='-60' cy='70' r='5' fill='#e00' />
+    </g>
+
+    <path d='M 35,510 L 200,475 L 460,535 L 720,475 L 885,510' fill='none' stroke='#e00' stroke-width='5' />
+    <path d='M 35,518 L 200,483 L 460,543 L 720,483 L 885,518' fill='none' stroke='#fff' stroke-width='2' />
+
+    <text x='460' y='568' text-anchor='middle' fill='#e00' font-size='11' font-weight='bold' font-family='monospace' letter-spacing='0.12em'>[ SYSTEM 0067 :: ASYNCHRONOUS CORE SCHEMATIC WITH COPPER CORRUPTION ]</text>
+  </svg>
+</div>
+
+<div class='art-caption'>
+  <h1>ASYNCHRONOUS STATIC CORE ARCHITECTURE SCHEMATIC</h1>
+  <p><strong>Subject:</strong> High-voltage subterranean routing core wrapped in jagged copper snarls and ink claws.</p>
+  <p><strong>Artist Note:</strong> "The clean HUD boxes are gone. Now the copper bleeds straight through the margins like it's supposed to."</p>
+  <div class='art-controls'>
+    <button class='btn-synth' onclick='toggleAudio()'>[ AUDIO: 60Hz ASYNC HUM ]</button>
+  </div>
+</div>
+
+<script>
+  let audioCtx = null;
+  let osc = null;
+  let isPlaying = false;
+
+  function toggleAudio() {
+    if (!audioCtx) {
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+    if (isPlaying) {
+      if (osc) osc.stop();
+      isPlaying = false;
+    } else {
+      osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(60, audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.05, audioCtx.currentTime);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      isPlaying = true;
+    }
+  }
+</script>
+</body>
+</html>

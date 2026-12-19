@@ -83,6 +83,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Asynchronous Static Routing in Virtual-Type Entities",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "74 (2026-12-19)",
+      "status": "inbox",
+      "body": "Virtual-type character files (such as 0067, 0050, 0072, 0134) exhibit non-linear signal processing when subjected to external containment suppression. Instead of dropping dropped packets during reality fractures, asynchronous static routing buffers lost frames inside copper ground loops, allowing Virtual entities to store potential Load even when power output is listed as 0%.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-19-s74-asynchronous-static-routing-in-virtual-t.md"
+    },
+    {
       "title": "Static Moth Tape Ecology in Sector 0067",
       "project": "story_oc",
       "category": "lore",

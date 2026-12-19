@@ -1,17 +1,5 @@
 [
   {
-    "shift": 24,
-    "date": "2026-12-12",
-    "focus": "creative_lab",
-    "changelog": "built creative-lab.html: interactive workshop with canvas sketchpad, signal synth, terminal, file locker, and keypad.",
-    "builds": [
-      "site/rooms/creative-lab.html"
-    ],
-    "ideas": [
-      "Interactive Character Audio Frequencies"
-    ]
-  },
-  {
     "shift": 25,
     "date": "2026-12-12",
     "focus": "build_space",
@@ -678,6 +666,19 @@
     "builds": [],
     "ideas": [
       "Asynchronous Static Core Overclock"
+    ],
+    "rebuilt": []
+  },
+  {
+    "shift": 74,
+    "date": "2026-12-19",
+    "focus": "build_space",
+    "changelog": "Forged Ambition 8 Step 0 Big Art schematic illustration (art-asynchronous-core-schematic.html) and retired stale artwork to maintain gallery budget.",
+    "builds": [
+      "site/rooms/art-asynchronous-core-schematic.html"
+    ],
+    "ideas": [
+      "Asynchronous Static Routing in Virtual-Type Entities"
     ],
     "rebuilt": []
   }

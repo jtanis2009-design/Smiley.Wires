@@ -1686,5 +1686,21 @@
     "shift": 73,
     "date": "2026-12-19",
     "real": true
+  },
+  {
+    "shift": 74,
+    "date": "2026-12-19",
+    "real": false,
+    "site": "wires.null/asynchronous-static-phase",
+    "title": "Asynchronous Core Phase Modulation & Copper Inductors",
+    "note": "Phase-shifting static loops prevent reality tears during power overclocks."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 74,
+    "date": "2026-12-19",
+    "real": true
   }
 ]

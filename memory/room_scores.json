@@ -91,9 +91,9 @@
   },
   "rooms/art-seam-missing-texture.html": {
     "score": 7,
-    "good": "Striking black-void palette with hand-drawn glitch wireframes and a floating entity face.",
-    "fix": "Draw a foreground and background layer with floating shredded polygon fragments and deep stippled ink shading to create real void depth.",
-    "shift": 52
+    "good": "Strong composition with hand-scratched wireframes, great use of the strict red-black-white palette, and clear focal points.",
+    "fix": "Add more complex hatching and cross-contour lines inside the polygon meshes to deepen the hand-drawn ink texture and enhance the sense of a physical void.",
+    "shift": 74
   },
   "rooms/art-virtual-core-synthesis.html": {
     "score": 8,
@@ -161,16 +161,16 @@
     "fix": "Enhance the contrast of the background figures so the central moth silhouette pops more clearly.",
     "shift": 72
   },
-  "rooms/art-voltage-distillation.html": {
-    "score": 6,
-    "good": "Striking central boiling vessel silhouette with a vibrant red pool and clean gauge details.",
-    "fix": "Add more chaotic wire tangles and ink drips in the upper background to fill the empty dark space.",
-    "shift": 72
-  },
   "rooms/art-7-percent-master-blueprint.html": {
     "score": 7,
     "good": "Wonderful depth and atmospheric perspective. The stark red-on-black landscape with mountains, sketchy clouds, and a central glowing house feels like a creepy, hand-drawn blueprint from a fever dream.",
     "fix": "Draw more chaotic debris or falling fragments in the upper sky corridor to break up the empty space between the clouds and the mountain peaks.",
     "shift": 73
+  },
+  "rooms/art-asynchronous-core-schematic.html": {
+    "score": 4,
+    "good": "The black void background with crisp red and white geometric HUD lines creates a solid technical ambiance, fitting the Smiley.Wires aesthetic.",
+    "fix": "Relying on a central eye icon and standard warning triangles feels too stock-oriented and caps the artistry. Draw messy hand-drawn cables, organic corruption creeping over the schematics, and scratched ink textures instead of clean vector-like UI boxes.",
+    "shift": 75
   }
 }

@@ -4,4 +4,4 @@
 - **The Static Moth**: A small creature made of unspooled magnetic tape that feeds on 60Hz hums.
 - **The Cable Vault**: High-voltage junction chamber lined with frayed raw copper trunks.
 - **Subterranean Junction Matrix**: Sub-level physical power distribution grid where bare copper trunks route raw voltage to telemetry vaults.
-- **The Asynchronous Core**: Emerging static routing hub for advanced packet distillation.
+- **The Asynchronous Static Core**: Central static routing and phase-shifting manifold hub driving sector overclocks.

@@ -1,19 +1,19 @@
 [
   {
+    "page": "rooms/art-asynchronous-core-schematic.html",
+    "title": "Asynchronous Static Core Architecture · 0067 Art",
+    "caption": "A multi-tiered architectural SVG schematic illustrating the high-voltage asynchronous static routing core, messy bleeding copper lines, and tangled ink claws.",
+    "score": 4,
+    "thumb": "data/thumbs/art-asynchronous-core-schematic.jpg",
+    "since": 74
+  },
+  {
     "page": "rooms/art-7-percent-master-blueprint.html",
     "title": "Ambition 7: 7% Power Unlock Master Blueprint · Smiley.Wires",
     "caption": "",
     "score": 7,
     "thumb": "data/thumbs/art-7-percent-master-blueprint.jpg",
     "since": 72
-  },
-  {
-    "page": "rooms/art-voltage-distillation.html",
-    "title": "Central Voltage Distillation Console · Smiley.Wires 0067",
-    "caption": "The central voltage distillation console in Sector 0067 where raw subterranean ink is boiled into high-purity static frequency.",
-    "score": 6,
-    "thumb": "data/thumbs/art-voltage-distillation.jpg",
-    "since": 71
   },
   {
     "page": "rooms/art-deep-media-reservoir.html",

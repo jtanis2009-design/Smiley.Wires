@@ -65,3 +65,4 @@
 - a real artwork is a subterranean ink reservoir where unspooled tape and crimson induction coils feed the static moths. (shift 70)  _(shift 70)_
 - a master blueprint without live voltage is just ink; true power requires the copper bus to hum.  _(shift 72)_
 - a real artwork is a scene with depth, light, shadow, and high-voltage copper buses humming at exactly 60Hz.  _(shift 73)_
+- an asynchronous static core doesn't drop lost frames; it turns them into live wire.  _(shift 74)_
