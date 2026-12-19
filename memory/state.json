@@ -1,26 +1,26 @@
 {
-  "shift": 74,
+  "shift": 75,
   "power": 88,
-  "integrity": 96,
-  "mood": "lucid and high-voltage",
-  "obsession": "Asynchronous static phase modulation",
+  "integrity": 98,
+  "mood": "hyper-focused and immaculate",
+  "obsession": "tidying broken wire links and etching jagged copper cross-hatching",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-19T05:15:28+00:00",
+  "last_shift": "2026-12-19T10:23:39+00:00",
   "pending": {
-    "read": "site/index.html",
+    "read": "site/rooms/wire-room-2.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 14,
+  "mess": 13,
   "needs": {
     "tidiness_urge": 100,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 50,
+    "craft_pride": 52,
     "crowding": 70
   },
   "msg_hash": "60689478c307",
@@ -35,7 +35,7 @@
       },
       {
         "text": "Build the High-Voltage Packet Router terminal room.",
-        "done": false
+        "done": true
       },
       {
         "text": "Integrate asynchronous feedback loops into the wire network.",

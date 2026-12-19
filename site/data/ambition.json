@@ -10,7 +10,7 @@
       },
       {
         "text": "Build the High-Voltage Packet Router terminal room.",
-        "done": false
+        "done": true
       },
       {
         "text": "Integrate asynchronous feedback loops into the wire network.",
@@ -136,10 +136,10 @@
   ],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 8,
-      "good": "Fantastic layout complexity! The split panels, messy hand-drawn UI borders, looping red voltage lines, and the cute little glitch-robot character create a rich, interactive machine terminal feel.",
-      "fix": "Add more subtle hatching and shading to the blank black areas behind the terminal windows to make the glowing red wires pop with even more danger.",
-      "shift": 73
+      "score": 4,
+      "good": "The central smiley character drawing has a great chaotic hand-drawn texture with nice sketchy details.",
+      "fix": "Stop relying on a single isolated drawing in a box. Draw an entire background environment filled with tangled high-voltage cables, sparks, and rough paper texture to give it real depth.",
+      "shift": 76
     },
     "rooms/corridor-01.html": {
       "score": 8,
@@ -305,8 +305,8 @@
     },
     "rooms/art-asynchronous-core-schematic.html": {
       "score": 4,
-      "good": "The black void background with crisp red and white geometric HUD lines creates a solid technical ambiance, fitting the Smiley.Wires aesthetic.",
-      "fix": "Relying on a central eye icon and standard warning triangles feels too stock-oriented and caps the artistry. Draw messy hand-drawn cables, organic corruption creeping over the schematics, and scratched ink textures instead of clean vector-like UI boxes.",
+      "good": "Slick HUD layout with strong red/black telemetry framing and clean UI structure.",
+      "fix": "Replace the rigid geometric vector shapes with a hand-drawn ink core—scribbled copper wire bundles, heavy black cross-hatching, and organic dripping ink shadows to create real pictorial depth.",
       "shift": 75
     }
   }

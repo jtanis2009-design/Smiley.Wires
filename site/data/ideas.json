@@ -245,6 +245,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Asynchronous Packet Cascade",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "75 (2026-12-19)",
+      "status": "inbox",
+      "body": "When Smiley reaches 5 Load, his packet burst splits across two asynchronous frequency channels, hacking all enemies and bouncing healing packets to adjacent allies.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-19-s75-asynchronous-packet-cascade.md"
+    },
+    {
       "title": "Asynchronous Static Core Overclock",
       "project": "smiley",
       "category": "new_ability",

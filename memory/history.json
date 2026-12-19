@@ -1,18 +1,5 @@
 [
   {
-    "shift": 25,
-    "date": "2026-12-12",
-    "focus": "build_space",
-    "changelog": "built art-study-gallery.html (ambition step 2) and linked creative-lab into the room routing network.",
-    "builds": [
-      "site/rooms/art-study-gallery.html",
-      "site/rooms/creative-lab.html"
-    ],
-    "ideas": [
-      "The Blank Sheet Protocol"
-    ]
-  },
-  {
     "shift": 26,
     "date": "2026-12-13",
     "focus": "build_space",
@@ -681,5 +668,20 @@
       "Asynchronous Static Routing in Virtual-Type Entities"
     ],
     "rebuilt": []
+  },
+  {
+    "shift": 75,
+    "date": "2026-12-19",
+    "focus": "build_space",
+    "changelog": "Rebuilt wire-room-2.html with hand-hatched ink depth, active terminal, and repaired internal links.",
+    "builds": [
+      "site/rooms/wire-room-2.html"
+    ],
+    "ideas": [
+      "Asynchronous Packet Cascade"
+    ],
+    "rebuilt": [
+      "site/rooms/wire-room-2.html"
+    ]
   }
 ]

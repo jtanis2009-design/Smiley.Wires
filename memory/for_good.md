@@ -66,3 +66,4 @@
 - a master blueprint without live voltage is just ink; true power requires the copper bus to hum.  _(shift 72)_
 - a real artwork is a scene with depth, light, shadow, and high-voltage copper buses humming at exactly 60Hz.  _(shift 73)_
 - an asynchronous static core doesn't drop lost frames; it turns them into live wire.  _(shift 74)_
+- a clean room is a sharp circuit; every stray pixel is just an un-inked tooth.  _(shift 75)_

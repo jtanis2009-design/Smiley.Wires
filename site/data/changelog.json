@@ -1,5 +1,10 @@
 [
   {
+    "shift": 75,
+    "date": "2026-12-19",
+    "text": "Rebuilt wire-room-2.html with hand-hatched ink depth, active terminal, and repaired internal links."
+  },
+  {
     "shift": 74,
     "date": "2026-12-19",
     "text": "Forged Ambition 8 Step 0 Big Art schematic illustration (art-asynchronous-core-schematic.html) and retired stale artwork to maintain gallery budget."
@@ -143,10 +148,5 @@
     "shift": 46,
     "date": "2026-12-16",
     "text": "Constructed Ghost (0072) Dead Media Tape Archive artwork room with dynamic Web Audio tape transport controls."
-  },
-  {
-    "shift": 45,
-    "date": "2026-12-16",
-    "text": "Built entity-glitch-sandbox.html (Step 1 of Ambition 4)."
   }
 ]
