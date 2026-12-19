@@ -6,7 +6,7 @@
     "steps": [
       {
         "text": "Step 1: Rebuild wire-room-2.html into a hand-hatched physical wire chamber with dangling parchment folders and phase control terminal.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 2: Construct the Subterranean Phase Conduit Hub with high-voltage frequency switches.",
@@ -151,9 +151,9 @@
   "room_scores": {
     "rooms/wire-room-2.html": {
       "score": 7,
-      "good": "Fantastic use of the red-and-white hand-drawn aesthetic, great depth with the intersecting sine waves, central character, and panels below that tie the layout together.",
-      "fix": "Clean up the stray html entity in the warning text ('&middot;') and add more sketchy background debris or tangled cables in the upper dark voids to fill out the composition.",
-      "shift": 81
+      "good": "Nice composition with the mountains framing the central robot, crisp black-and-red palette, and functional terminal boxes at the bottom.",
+      "fix": "Draw more intricate ink details on the mountain slopes and add dangling hand-drawn wires or sparks above the character to enhance the high-voltage vault theme.",
+      "shift": 82
     },
     "rooms/corridor-01.html": {
       "score": 8,
@@ -216,10 +216,10 @@
       "shift": 41
     },
     "rooms/art-glitch-static-void.html": {
-      "score": 8,
-      "good": "Striking and atmospheric! The central monolith with the glowing red eye and jagged smile has genuine creepy character, complemented well by the swirling line art and vignette lighting.",
-      "fix": "Draw more texture details onto the monolith's surface like scratched-in runes or weeping ink lines to push the hand-drawn paper feel even further.",
-      "shift": 81
+      "score": 6,
+      "good": "Striking central monolithic entity with the single eye and crosshatch texture, fitting the creepy glitch-void persona well.",
+      "fix": "Avoid standalone floating shapes like the basic geometric triangles on the sides; sketch more organic, warped static distortion lines and scribbled shadows behind the monolith to deepen the void.",
+      "shift": 82
     },
     "rooms/art-ghost-tape-rewind.html": {
       "score": 6,
@@ -316,6 +316,12 @@
       "good": "Striking, complex central core graphic with fantastic perspective depth, excellent red-on-black palette, and great atmospheric error text placement.",
       "fix": "Draw more chaotic scribble details spilling out from the bottom panels to break up the clean rectangular borders.",
       "shift": 78
+    },
+    "rooms/subterranean-conduit-hub.html": {
+      "score": 6,
+      "good": "Strong use of the black void with glaring red retro-terminal frames and the central hand-drawn character.",
+      "fix": "Add layered background depth behind the central red glow, like tangled hand-drawn wire bundles or dripping ink textures to reduce the emptiness.",
+      "shift": 83
     }
   }
 }

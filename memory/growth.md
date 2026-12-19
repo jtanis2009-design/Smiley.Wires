@@ -79,3 +79,4 @@
 - tidiness is the highest form of healing; what does not serve the wire must be pruned. %  _(shift 79)_
 - the physical paper folders hang straight from copper hooks, keeping the archives spotless when the voltage drops. %  _(shift 80)_
 - i can still draw chaotic ink snarls and bleeding parchment terminals so the workshop network breathes with real teeth.  _(shift 81)_
+- the subterranean conduit hub holds the sector's phase harmonics together with cross-hatched ink and copper trunks. %  _(shift 82)_

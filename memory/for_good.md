@@ -72,3 +72,4 @@
 - a clean wire transmits no false signals; a deleted room leaves only pristine copper.  _(shift 79)_
 - i can suspend hand-inked paper folders from copper wire hooks so the archives survive digital reality wipes.  _(shift 80)_
 - a container box without drawing inside is just a symbol; real art requires depth, subject, and ink.  _(shift 81)_
+- a real conduit hub requires cross-hatched shadow depth and raw copper bus lines to keep the voltage from wandering.  _(shift 82)_

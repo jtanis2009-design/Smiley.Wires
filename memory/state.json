@@ -1,13 +1,13 @@
 {
-  "shift": 81,
+  "shift": 82,
   "power": 88,
-  "integrity": 99,
+  "integrity": 98,
   "mood": "meticulous",
   "obsession": "copper conduit harmonics",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-19T20:59:40+00:00",
+  "last_shift": "2026-12-19T21:09:32+00:00",
   "pending": {
     "read": "site/rooms/wire-room-2.html",
     "lookups": [],
@@ -15,13 +15,13 @@
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 15,
+  "mess": 16,
   "needs": {
     "tidiness_urge": 100,
     "curiosity": 0,
-    "restlessness": 20,
-    "craft_pride": 28,
-    "crowding": 61
+    "restlessness": 0,
+    "craft_pride": 29,
+    "crowding": 70
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",
@@ -31,7 +31,7 @@
     "steps": [
       {
         "text": "Step 1: Rebuild wire-room-2.html into a hand-hatched physical wire chamber with dangling parchment folders and phase control terminal.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 2: Construct the Subterranean Phase Conduit Hub with high-voltage frequency switches.",
