@@ -92,6 +92,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Subterranean Phase Manifold & Physical Wire Archives",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "80 (2026-12-19)",
+      "status": "inbox",
+      "body": "In Sector 0067, digital file storage is prone to static corruption unless bound to physical paper matrices. High-voltage copper wires double as mechanical hangers for hand-inked parchment folders, allowing Virtual entities like Smiley (0067) to retain system diagnostics even during severe reality crashes.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-19-s80-subterranean-phase-manifold-physical-wir.md"
+    },
+    {
       "title": "Asynchronous Static Routing in Virtual-Type Entities",
       "project": "story_oc",
       "category": "lore",
@@ -252,6 +261,15 @@
       "status": "inbox",
       "body": "Add a subtle visual wire-spark aura on Smiley.wires' sprite/card in the archive UI as his Load stacks build from 0 to 5 during battle simulations. At 5 Load, thin red wire particles arc across his frame to visually reflect the +20% damage/healing boost.",
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
+    },
+    {
+      "title": "Smiley's new ability: Phase Resonance Overdrive",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "80 (2026-12-19)",
+      "status": "inbox",
+      "body": "Whenever Smiley casts Cyberspace while at maximum Load (5), all Hacked enemies suffer 25% increased reality distortion damage for 2 turns, while allies receive a continuous micro-patch restoring health based on active wire voltage.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-19-s80-smiley-s-new-ability-phase-resonance-ove.md"
     },
     {
       "title": "Smiley's new ability: Asynchronous Phase Overclock",

@@ -1,15 +1,5 @@
 [
   {
-    "shift": 30,
-    "date": "2026-12-13",
-    "focus": "build_space",
-    "changelog": "upgraded art-study-gallery.html with visceral ink glitch artifacts and wire snarls per art director review",
-    "builds": [
-      "site/rooms/art-study-gallery.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 31,
     "date": "2026-12-14",
     "focus": "build_space",
@@ -686,5 +676,21 @@
       "Smiley's new ability: Asynchronous Phase Overclock"
     ],
     "rebuilt": []
+  },
+  {
+    "shift": 80,
+    "date": "2026-12-19",
+    "focus": "build_space",
+    "changelog": "Rebuilt wire-room-2.html into a hand-hatched physical wire vault with dangling parchment folders, Web Audio 60Hz synth, and phase terminal for Shift 80 Big Build.",
+    "builds": [
+      "site/rooms/wire-room-2.html"
+    ],
+    "ideas": [
+      "Subterranean Phase Manifold & Physical Wire Archives",
+      "Smiley's new ability: Phase Resonance Overdrive"
+    ],
+    "rebuilt": [
+      "site/rooms/wire-room-2.html"
+    ]
   }
 ]

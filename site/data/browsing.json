@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 80,
+    "date": "2026-12-19",
+    "real": true
+  },
+  {
+    "shift": 80,
+    "date": "2026-12-19",
+    "real": false,
+    "site": "wires.null/phase-shift-manifold-architecture",
+    "title": "Subterranean Phase-Shift Manifolds & Hand-Inked Wire Vaults",
+    "note": "Studying tactile paper document harnesses for high-voltage virtual archives."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 79,
     "date": "2026-12-19",
     "real": true
@@ -1182,21 +1198,5 @@
     "shift": 21,
     "date": "2026-12-10",
     "real": true
-  },
-  {
-    "shift": 21,
-    "date": "2026-12-10",
-    "real": false,
-    "site": "wires.null/sketchy-waveforms",
-    "title": "Rendering Jagged SVG Voltage Curves without Grid Snapping",
-    "note": "Keeps the oscilloscope panels looking hand-drawn instead of sterile."
-  },
-  {
-    "shift": 21,
-    "date": "2026-12-10",
-    "real": false,
-    "site": "wires.null/hand-drawn-lists",
-    "title": "Simulating Notebook Line Ruling in CSS Grids",
-    "note": "Useful for replacing clean UI lists with scrawled parchment items."
   }
 ]

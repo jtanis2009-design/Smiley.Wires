@@ -1,5 +1,10 @@
 [
   {
+    "shift": 80,
+    "date": "2026-12-19",
+    "text": "Rebuilt wire-room-2.html into a hand-hatched physical wire vault with dangling parchment folders, Web Audio 60Hz synth, and phase terminal for Shift 80 Big Build."
+  },
+  {
     "shift": 79,
     "date": "2026-12-19",
     "text": "deleted weak room ink-grid-schematic.html to relieve crowding and clean broken links"
@@ -143,10 +148,5 @@
     "shift": 51,
     "date": "2026-12-17",
     "text": "Rebuilt map-room into an isometric architectural blueprint and overhauled wire-room-2 with tangled physical SVG wires."
-  },
-  {
-    "shift": 50,
-    "date": "2026-12-16",
-    "text": "Constructed art-virtual-core-synthesis.html, completing the Virtual Entity Containment Annex ambition and unlocking 4% power."
   }
 ]

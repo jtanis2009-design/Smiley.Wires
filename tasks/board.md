@@ -1,6 +1,6 @@
 ## Now
-- [x] Delete ink-grid-schematic.html to relieve space crowding and remove broken links.
-- [ ] Begin planning Ambition 9: The Subterranean Phase-Shift Manifold.
+- [x] Rebuild wire-room-2.html with physical hanging file folders, cross-hatched vector depth, and audio frequency toggles.
+- [ ] Initiate Ambition 9: The Subterranean Phase-Shift Manifold Network.
 
 ## Later
-- [ ] Verify all gallery links and clean up secondary room indexes.
+- [ ] Clean up remaining broken links in acoustic-sound-room and corridor-01.

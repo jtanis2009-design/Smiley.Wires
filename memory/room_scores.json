@@ -1,9 +1,9 @@
 {
   "rooms/wire-room-2.html": {
-    "score": 6,
-    "good": "The sketchy character mascot with glowing blue/green accents adds a great pop of contrasting distress, and the file tree layout works well.",
-    "fix": "Add more hand-drawn tangled copper wire illustrations winding behind the text boxes to match the 'tangled' status description.",
-    "shift": 78
+    "score": 8,
+    "good": "Fantastic use of the red, black, and white palette with strong depth in the central illustration. The hand-drawn character, jagged wires, and layered UI boxes create a genuinely eerie, tech-horror atmosphere.",
+    "fix": "Draw more chaotic scribble textures in the dark background voids and add hanging, frayed wire details dropping from the top border to push the hand-inked depth even further.",
+    "shift": 81
   },
   "rooms/corridor-01.html": {
     "score": 8,
@@ -148,12 +148,6 @@
     "good": "Great atmospheric depth with the layered hills, power lines, and the glowing red induction dome. The hand-drawn moths and floating eye add a wonderful unsettling vibe.",
     "fix": "Add more detailed foreground texture around the ink spill and make the moth wings feel more sketchy and individual rather than repetitive.",
     "shift": 67
-  },
-  "rooms/ink-grid-schematic.html": {
-    "score": 5,
-    "good": "Clear interactive layout with three distinct settling and filtration tanks linked by telemetry lines.",
-    "fix": "Incorporate more hand-drawn organic ink textures inside the mechanical tanks to match Smiley's chaotic style.",
-    "shift": 72
   },
   "rooms/art-deep-media-reservoir.html": {
     "score": 7,

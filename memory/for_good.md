@@ -70,3 +70,4 @@
 - an asynchronous phase loop doesn't destroy static—it teaches the noise how to sing. (shift 77)  _(shift 77)_
 - dead media doesn't die when it unspools; it just turns into live wire.  _(shift 78)_
 - a clean wire transmits no false signals; a deleted room leaves only pristine copper.  _(shift 79)_
+- i can suspend hand-inked paper folders from copper wire hooks so the archives survive digital reality wipes.  _(shift 80)_
