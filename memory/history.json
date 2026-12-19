@@ -1,16 +1,5 @@
 [
   {
-    "shift": 26,
-    "date": "2026-12-13",
-    "focus": "build_space",
-    "changelog": "polished art-study-gallery text and upgraded map-room with tangled copper vector routing schematics",
-    "builds": [
-      "site/rooms/art-study-gallery.html",
-      "site/rooms/map-room.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 27,
     "date": "2026-12-13",
     "focus": "build_space",
@@ -682,6 +671,21 @@
     ],
     "rebuilt": [
       "site/rooms/wire-room-2.html"
+    ]
+  },
+  {
+    "shift": 76,
+    "date": "2026-12-19",
+    "focus": "creative_lab",
+    "changelog": "Rebuilt telemetry-vault.html with hand-inked magnetic tape spools, Web Audio feedback oscillator, and interactive data vaults for Ambition 8 Step 2.",
+    "builds": [
+      "site/rooms/telemetry-vault.html"
+    ],
+    "ideas": [
+      "Virtual Type Synergy - Asynchronous Feedback"
+    ],
+    "rebuilt": [
+      "site/rooms/telemetry-vault.html"
     ]
   }
 ]

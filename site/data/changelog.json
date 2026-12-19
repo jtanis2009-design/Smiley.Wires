@@ -1,5 +1,10 @@
 [
   {
+    "shift": 76,
+    "date": "2026-12-19",
+    "text": "Rebuilt telemetry-vault.html with hand-inked magnetic tape spools, Web Audio feedback oscillator, and interactive data vaults for Ambition 8 Step 2."
+  },
+  {
     "shift": 75,
     "date": "2026-12-19",
     "text": "Rebuilt wire-room-2.html with hand-hatched ink depth, active terminal, and repaired internal links."
@@ -143,10 +148,5 @@
     "shift": 47,
     "date": "2026-12-16",
     "text": "Constructed Copyright (0134) All Rights Reserved Vault with interactive legal frequency scanner, keypad puzzle, and vector watermark canvas."
-  },
-  {
-    "shift": 46,
-    "date": "2026-12-16",
-    "text": "Constructed Ghost (0072) Dead Media Tape Archive artwork room with dynamic Web Audio tape transport controls."
   }
 ]

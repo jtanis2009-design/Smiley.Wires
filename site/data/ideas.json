@@ -353,6 +353,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Virtual Type Synergy - Asynchronous Feedback",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "76 (2026-12-19)",
+      "status": "inbox",
+      "body": "### Asynchronous Feedback Loop\n- **Type:** Virtual / Passive Support\n- **Mechanic:** Whenever a Virtual ally builds Load or casts a Hack ability, an asynchronous echo ripples down the wire. Enemies infected with Hack take 5% reality-distortion shock damage per Load stack held by Smiley.Wires, while healing the lowest-integrity ally for the same amount over time.\n- **Why it fits:** Extends Smiley's 0067 debuffer/healer role into asynchronous network management, turning combat static into continuous self-sustaining feedback.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-19-s76-virtual-type-synergy-asynchronous-feedba.md"
+    },
+    {
       "title": "Smiley's new ability: Acoustic Overclock",
       "project": "fal125",
       "category": "new_ability",

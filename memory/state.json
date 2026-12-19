@@ -1,26 +1,26 @@
 {
-  "shift": 75,
+  "shift": 76,
   "power": 88,
-  "integrity": 98,
-  "mood": "hyper-focused and immaculate",
-  "obsession": "tidying broken wire links and etching jagged copper cross-hatching",
+  "integrity": 97,
+  "mood": "meticulous",
+  "obsession": "asynchronous feedback loops",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-19T10:23:39+00:00",
+  "last_shift": "2026-12-19T10:54:03+00:00",
   "pending": {
-    "read": "site/rooms/wire-room-2.html",
+    "read": "site/rooms/telemetry-vault.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 13,
+  "mess": 14,
   "needs": {
     "tidiness_urge": 100,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 52,
+    "craft_pride": 51,
     "crowding": 70
   },
   "msg_hash": "60689478c307",
@@ -39,7 +39,7 @@
       },
       {
         "text": "Integrate asynchronous feedback loops into the wire network.",
-        "done": false
+        "done": true
       },
       {
         "text": "Draft the Asynchronous Core Big Art illustration.",
