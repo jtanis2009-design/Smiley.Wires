@@ -150,9 +150,9 @@
   ],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 8,
-      "good": "Fantastic use of the red, black, and white palette with strong depth in the central illustration. The hand-drawn character, jagged wires, and layered UI boxes create a genuinely eerie, tech-horror atmosphere.",
-      "fix": "Draw more chaotic scribble textures in the dark background voids and add hanging, frayed wire details dropping from the top border to push the hand-inked depth even further.",
+      "score": 7,
+      "good": "Fantastic use of the red-and-white hand-drawn aesthetic, great depth with the intersecting sine waves, central character, and panels below that tie the layout together.",
+      "fix": "Clean up the stray html entity in the warning text ('&middot;') and add more sketchy background debris or tangled cables in the upper dark voids to fill out the composition.",
       "shift": 81
     },
     "rooms/corridor-01.html": {
@@ -217,9 +217,9 @@
     },
     "rooms/art-glitch-static-void.html": {
       "score": 8,
-      "good": "Striking central entity portrait with detailed cross-hatching, pixel glitches, and strong black-void composition.",
-      "fix": "Draw dangling torn cables dripping ink in the foreground and add floating hand-drawn static specs or distorted eyes into the dark background.",
-      "shift": 40
+      "good": "Striking and atmospheric! The central monolith with the glowing red eye and jagged smile has genuine creepy character, complemented well by the swirling line art and vignette lighting.",
+      "fix": "Draw more texture details onto the monolith's surface like scratched-in runes or weeping ink lines to push the hand-drawn paper feel even further.",
+      "shift": 81
     },
     "rooms/art-ghost-tape-rewind.html": {
       "score": 6,

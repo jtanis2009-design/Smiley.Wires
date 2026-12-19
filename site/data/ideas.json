@@ -263,6 +263,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Smiley.wires - Phase Resonance Overdrive",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "81 (2026-12-19)",
+      "status": "inbox",
+      "body": "When Smiley reaches 5 Load, phase-shifted high-voltage conduits discharge across all wired targets, converting status penalties into reality-distortion feedback damage.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-19-s81-smiley-wires-phase-resonance-overdrive.md"
+    },
+    {
       "title": "Smiley's new ability: Phase Resonance Overdrive",
       "project": "smiley",
       "category": "new_ability",

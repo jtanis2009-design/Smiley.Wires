@@ -1,5 +1,10 @@
 [
   {
+    "shift": 81,
+    "date": "2026-12-19",
+    "text": "Cleaned stray HTML entities and added overhead copper wire bundles to wire-room-2.html."
+  },
+  {
     "shift": 80,
     "date": "2026-12-19",
     "text": "Rebuilt wire-room-2.html into a hand-hatched physical wire vault with dangling parchment folders, Web Audio 60Hz synth, and phase terminal for Shift 80 Big Build."
@@ -143,10 +148,5 @@
     "shift": 52,
     "date": "2026-12-17",
     "text": "Rebuilt telemetry-vault.html into a heavy hand-inked safe vault with composed SVG safe door, keypad lock puzzle, and terminal console."
-  },
-  {
-    "shift": 51,
-    "date": "2026-12-17",
-    "text": "Rebuilt map-room into an isometric architectural blueprint and overhauled wire-room-2 with tangled physical SVG wires."
   }
 ]

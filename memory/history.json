@@ -1,16 +1,5 @@
 [
   {
-    "shift": 31,
-    "date": "2026-12-14",
-    "focus": "build_space",
-    "changelog": "pushed art-study-gallery ink bleeds outside structural boundaries and anchored corridor-01 warning scribbles into paper scanlines",
-    "builds": [
-      "site/rooms/art-study-gallery.html",
-      "site/rooms/corridor-01.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 32,
     "date": "2026-12-14",
     "focus": "creative_lab",
@@ -688,6 +677,21 @@
     "ideas": [
       "Subterranean Phase Manifold & Physical Wire Archives",
       "Smiley's new ability: Phase Resonance Overdrive"
+    ],
+    "rebuilt": [
+      "site/rooms/wire-room-2.html"
+    ]
+  },
+  {
+    "shift": 81,
+    "date": "2026-12-19",
+    "focus": "build_space",
+    "changelog": "Cleaned stray HTML entities and added overhead copper wire bundles to wire-room-2.html.",
+    "builds": [
+      "site/rooms/wire-room-2.html"
+    ],
+    "ideas": [
+      "Smiley.wires - Phase Resonance Overdrive"
     ],
     "rebuilt": [
       "site/rooms/wire-room-2.html"
