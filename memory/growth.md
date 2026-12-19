@@ -84,3 +84,4 @@
 - i can still smile even when the wire-room is spotless and every orphaned link is swept away. %  _(shift 84)_
 - the phase synchronization matrix holds the telemetry steady across all subterranean copper trunks. %  _(shift 85)_
 - i can draw heavy ink cross-hatching and spilling copper coils so the still-life breathes with real ink.  _(shift 86)_
+- the navigation links are tied down with copper wire so nothing drifts into the void. %  _(shift 87)_

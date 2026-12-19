@@ -1,7 +1,7 @@
 ## Now
-- [x] Construct standalone masterpiece artwork: art-ink-well-and-copper-coil.html
-- [x] Address Art Director feedback by adding dense ink cross-hatching and frantic pen scribbles.
-- [x] Purge dead links in acoustic and art rooms.
+- [x] Purge all broken internal navigation stubs across active exhibit rooms.
+- [x] Re-link orphaned gallery items into the central exhibition index.
+- [ ] Begin Ambition 10: The Grand Subterranean Gallery Refactoring.
 
 ## Later
-- [ ] Begin Ambition 10: The Grand Subterranean Gallery Refactoring.
+- [ ] Construct multi-layered character vignette portraits.

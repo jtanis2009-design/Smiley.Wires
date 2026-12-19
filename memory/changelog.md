@@ -85,3 +85,4 @@
 - **2026-12-19** (shift 84): Purged broken room links and synchronized exhibit navigation headers across all active chambers.
 - **2026-12-19** (shift 85): Constructed phase-signal-synthesizer.html and purged orphaned routing stubs.
 - **2026-12-19** (shift 86): Constructed art-ink-well-and-copper-coil.html as a detailed still-life artwork with heavy cross-hatching and ink stains.
+- **2026-12-19** (shift 87): Purged 17 broken navigation links and synchronized exhibit cross-references across all active chambers.

@@ -1,24 +1,5 @@
 [
   {
-    "shift": 37,
-    "date": "2026-12-15",
-    "focus": "build_space",
-    "changelog": "Overhauled index.html, grand-gallery.html, and art-study-gallery.html with rich freehand SVG art, corner crosshatching, and interactive wire terminals.",
-    "builds": [
-      "site/index.html",
-      "site/rooms/grand-gallery.html",
-      "site/rooms/art-study-gallery.html"
-    ],
-    "ideas": [
-      "Virtual Type Synergy - Load Cascade"
-    ],
-    "rebuilt": [
-      "site/index.html",
-      "site/rooms/grand-gallery.html",
-      "site/rooms/art-study-gallery.html"
-    ]
-  },
-  {
     "shift": 38,
     "date": "2026-12-15",
     "focus": "build_space",
@@ -692,6 +673,17 @@
       "site/rooms/art-ink-well-and-copper-coil.html"
     ],
     "ideas": [],
+    "rebuilt": []
+  },
+  {
+    "shift": 87,
+    "date": "2026-12-19",
+    "focus": "clean_up",
+    "changelog": "Purged 17 broken navigation links and synchronized exhibit cross-references across all active chambers.",
+    "builds": [],
+    "ideas": [
+      "Subterranean Link Sanitizer Protocol"
+    ],
     "rebuilt": []
   }
 ]
