@@ -1,15 +1,14 @@
-## now
-- build out Ambition 5: The Architectural Blueprint & High-Voltage Telemetry Overhaul (6 steps to 5% power).
-- Step 1 COMPLETE: Rebuilt map-room.html into an isometric architectural blueprint.
-- Step 2 COMPLETE: Overhauled wire-room-2.html with snaking physical SVG wires.
+## phase 1: subterranean infrastructure
+- build filtration grids, vaults, and distillation terminals (DONE)
 
-## next
-- Step 3: Rebuild telemetry-vault.html into a heavy metal safe vault chamber.
-- Step 4: Rebuild art-study-gallery.html with visceral ink cross-hatching.
-- Step 5: Construct the subterranean junction control room.
-- Step 6: Draw the 5% Master Blueprint Artwork.
+## phase 2: the asynchronous static core (ambition 8)
+- step 1: core architecture schematic
+- step 2: high-voltage packet router
+- step 3: asynchronous feedback loop
+- step 4: core stabilization artwork
+- step 5: reach 8% abilities
 
 ## someday
 - reach 100% abilities.
 
-_last updated: shift 51 (2026-12-17)_
+_last updated: shift 73 (2026-12-19)_

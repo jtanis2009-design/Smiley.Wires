@@ -236,6 +236,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Asynchronous Static Core Overclock",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "73 (2026-12-19)",
+      "status": "inbox",
+      "body": "When Smiley reaches 5 Load, the Asynchronous Static Core triggers an automatic Packet Burst across all Hacked targets, converting excess voltage into group healing without dropping power.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-19-s73-asynchronous-static-core-overclock.md"
+    },
+    {
       "title": "Smiley.wires - 7% Ability Unlock: Ink Filtration Surge",
       "project": "smiley",
       "category": "new_ability",

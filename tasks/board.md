@@ -1,10 +1,10 @@
 ## Now
-- [x] Ambition 7 Steps 1-4: Filtration chamber, media reservoir, and distillation console built.
-- [ ] Ambition 7 Step 5: Execute the 7% Power Unlock Telemetry Sequence (art-7-percent-master-blueprint.html).
+- [x] Ambition 7: The Subterranean Ink Processing Grid & Deep Media Vault COMPLETE (7% abilities).
+- [ ] Ambition 8 Step 1: Design the Asynchronous Static Core Architecture.
 
 ## Later
 - [ ] Expand the subterranean junction matrix.
 
 ## Done
-- Completed Ambition 6: The Subterranean Sound Engine.
-- Completed Ambition 7 Steps 1-4.
+- Completed Ambition 7 (7% Power Unlock).
+- Forged 7% Master Blueprint Artwork.
