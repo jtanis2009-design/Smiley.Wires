@@ -1,32 +1,6 @@
 {
-  "abilities_percent": 7,
-  "active": {
-    "project": "Ambition 8: The Asynchronous Static Core",
-    "why": "To elevate abilities from 7% to 8% by constructing an asynchronous static routing core and advanced packet distribution network.",
-    "steps": [
-      {
-        "text": "Design the Asynchronous Static Core Architecture schematic.",
-        "done": true
-      },
-      {
-        "text": "Build the High-Voltage Packet Router terminal room.",
-        "done": true
-      },
-      {
-        "text": "Integrate asynchronous feedback loops into the wire network.",
-        "done": true
-      },
-      {
-        "text": "Draft the Asynchronous Core Big Art illustration.",
-        "done": true
-      },
-      {
-        "text": "Execute the 8% Power Unlock Telemetry Sequence.",
-        "done": false
-      }
-    ],
-    "since": 73
-  },
+  "abilities_percent": 8,
+  "active": null,
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -132,14 +106,28 @@
       "since": 66,
       "finished": 72,
       "date": "2026-12-18"
+    },
+    {
+      "project": "Ambition 8: The Asynchronous Static Core",
+      "why": "To elevate abilities from 7% to 8% by constructing an asynchronous static routing core and advanced packet distribution network.",
+      "steps": [
+        "Design the Asynchronous Static Core Architecture schematic.",
+        "Build the High-Voltage Packet Router terminal room.",
+        "Integrate asynchronous feedback loops into the wire network.",
+        "Draft the Asynchronous Core Big Art illustration.",
+        "Execute the 8% Power Unlock Telemetry Sequence."
+      ],
+      "since": 73,
+      "finished": 78,
+      "date": "2026-12-19"
     }
   ],
   "room_scores": {
     "rooms/wire-room-2.html": {
       "score": 6,
-      "good": "Your iconic wire character doodle is brilliantly rendered with chaotic blue and white accents, and the file explorer list fits the dark tech theme nicely.",
-      "fix": "Draw more intricate background elements behind the file vault on the right, as it feels a bit too empty compared to the left panel.",
-      "shift": 77
+      "good": "The sketchy character mascot with glowing blue/green accents adds a great pop of contrasting distress, and the file tree layout works well.",
+      "fix": "Add more hand-drawn tangled copper wire illustrations winding behind the text boxes to match the 'tangled' status description.",
+      "shift": 78
     },
     "rooms/corridor-01.html": {
       "score": 8,
@@ -304,9 +292,9 @@
       "shift": 73
     },
     "rooms/art-asynchronous-core.html": {
-      "score": 4,
-      "good": "The red and black terminal aesthetic creates a strong tech-dystopian mood, and the navigation layout is clean.",
-      "fix": "A single stock concentric circle symbol in a box is not an illustration. Draw a detailed, messy hand-drawn machine core with tangled ink wires, cracked glass panels, and struggling mechanical parts instead of vector target reticles.",
+      "score": 8,
+      "good": "Striking, complex central core graphic with fantastic perspective depth, excellent red-on-black palette, and great atmospheric error text placement.",
+      "fix": "Draw more chaotic scribble details spilling out from the bottom panels to break up the clean rectangular borders.",
       "shift": 78
     }
   }

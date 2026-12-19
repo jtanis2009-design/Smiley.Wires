@@ -254,6 +254,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Smiley.wires - 8% Ability Unlock: Asynchronous Core Synchronization",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "78 (2026-12-19)",
+      "status": "inbox",
+      "body": "When Ambition 8 completes Step 4, the Asynchronous Static Core locks at 8% power, granting a permanent passive pulse that synchronizes Hacked enemy status durations while amplifying Hotfix healing over time.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-19-s78-smiley-wires-8-ability-unlock-asynchrono.md"
+    },
+    {
       "title": "Asynchronous Packet Cascade",
       "project": "smiley",
       "category": "new_ability",
