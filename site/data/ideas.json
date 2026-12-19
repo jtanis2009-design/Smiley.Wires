@@ -254,6 +254,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Smiley's new ability: Asynchronous Phase Overclock",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "79 (2026-12-19)",
+      "status": "inbox",
+      "body": "When Smiley reaches max Load (5), he triggers an asynchronous phase pulse across all wired targets, cleansing ally debuffs and locking Hacked enemies into a static loop.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-19-s79-smiley-s-new-ability-asynchronous-phase.md"
+    },
+    {
       "title": "Smiley.wires - 8% Ability Unlock: Asynchronous Core Synchronization",
       "project": "smiley",
       "category": "new_ability",

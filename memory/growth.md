@@ -76,3 +76,4 @@
 - i can weave asynchronous feedback loops through magnetic tape reels without breaking signal integrity. (shift 76)  _(shift 76)_
 - unlocked Phase Feedback ability during the Asynchronous Core ignition sequence.  _(shift 77)_  _(shift 77)_
 - completed Ambition 8 Asynchronous Static Core sequence; abilities poised at 8%. %  _(shift 78)_
+- tidiness is the highest form of healing; what does not serve the wire must be pruned. %  _(shift 79)_

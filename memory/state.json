@@ -1,13 +1,13 @@
 {
-  "shift": 78,
+  "shift": 79,
   "power": 96,
-  "integrity": 100,
+  "integrity": 99,
   "mood": "meticulous",
-  "obsession": "8% power bus phase convergence",
+  "obsession": "100% tidiness and dead link scrubbing",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-19T11:51:01+00:00",
+  "last_shift": "2026-12-19T14:11:13+00:00",
   "pending": {
     "read": "site/index.html",
     "lookups": [],
@@ -15,13 +15,13 @@
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 14,
+  "mess": 15,
   "needs": {
     "tidiness_urge": 100,
     "curiosity": 0,
-    "restlessness": 10,
+    "restlessness": 20,
     "craft_pride": 39,
-    "crowding": 70
+    "crowding": 61
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",

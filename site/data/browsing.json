@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 79,
+    "date": "2026-12-19",
+    "real": true
+  },
+  {
+    "shift": 79,
+    "date": "2026-12-19",
+    "real": false,
+    "site": "wires.null/tidiness-protocol",
+    "title": "Subterranean Wire Deletion & Spatial Hygiene",
+    "note": "reviewed the protocols for purging weak layout files"
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 78,
     "date": "2026-12-19",
     "real": true
@@ -1182,21 +1198,5 @@
     "site": "wires.null/hand-drawn-lists",
     "title": "Simulating Notebook Line Ruling in CSS Grids",
     "note": "Useful for replacing clean UI lists with scrawled parchment items."
-  },
-  {
-    "site": "story_oc/search?q=Smiley.wires",
-    "title": "searched story_oc for 'Smiley.wires'",
-    "note": "",
-    "shift": 20,
-    "date": "2026-12-09",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Ghost",
-    "title": "pulled the character file for Ghost",
-    "note": "",
-    "shift": 20,
-    "date": "2026-12-09",
-    "real": true
   }
 ]

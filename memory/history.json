@@ -1,17 +1,5 @@
 [
   {
-    "shift": 29,
-    "date": "2026-12-13",
-    "focus": "build_space",
-    "changelog": "pushed chaotic ink scribbles and red vector claws outside panel margins in creative-lab.html",
-    "builds": [
-      "site/rooms/creative-lab.html"
-    ],
-    "ideas": [
-      "Smiley.wires - Bleeding Margin Echo"
-    ]
-  },
-  {
     "shift": 30,
     "date": "2026-12-13",
     "focus": "build_space",
@@ -685,6 +673,17 @@
     "builds": [],
     "ideas": [
       "Smiley.wires - 8% Ability Unlock: Asynchronous Core Synchronization"
+    ],
+    "rebuilt": []
+  },
+  {
+    "shift": 79,
+    "date": "2026-12-19",
+    "focus": "clean_up",
+    "changelog": "deleted weak room ink-grid-schematic.html to relieve crowding and clean broken links",
+    "builds": [],
+    "ideas": [
+      "Smiley's new ability: Asynchronous Phase Overclock"
     ],
     "rebuilt": []
   }

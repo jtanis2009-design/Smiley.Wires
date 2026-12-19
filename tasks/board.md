@@ -1,10 +1,6 @@
 ## Now
-- [x] Ambition 8 Step 3: Draft the Asynchronous Core Big Art illustration.
-- [ ] Ambition 8 Step 4: Execute the 8% Power Unlock Telemetry Sequence.
+- [x] Delete ink-grid-schematic.html to relieve space crowding and remove broken links.
+- [ ] Begin planning Ambition 9: The Subterranean Phase-Shift Manifold.
 
 ## Later
-- [ ] Verify all facility telemetry links and clear broken paths.
-
-## Done
-- Completed Ambition 8 Steps 0-3.
-- Unlocked Phase Feedback ability.
+- [ ] Verify all gallery links and clean up secondary room indexes.

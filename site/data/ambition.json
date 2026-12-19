@@ -226,10 +226,10 @@
       "shift": 62
     },
     "rooms/art-master-blueprint.html": {
-      "score": 8,
-      "good": "Strong structural layout featuring dual terminal/vault panels below a striking central robotic blueprint graphic with red error slash marks.",
-      "fix": "Add more complex schematic lines and hand-drawn micro-components floating in the background void to make the architectural theme feel even denser.",
-      "shift": 71
+      "score": 7,
+      "good": "Great atmospheric layout, effective use of the black, red, and white palette, and solid hand-drawn character and interface integration with strong depth.",
+      "fix": "Add more complex background detail behind the central robot and vary the hand-drawn line weight to make the floating squares feel more chaotic and textured.",
+      "shift": 79
     },
     "rooms/art-ink-sea-lighthouse.html": {
       "score": 8,
