@@ -1,5 +1,10 @@
 [
   {
+    "shift": 84,
+    "date": "2026-12-19",
+    "text": "Purged broken room links and synchronized exhibit navigation headers across all active chambers."
+  },
+  {
     "shift": 83,
     "date": "2026-12-19",
     "text": "Constructed site/rooms/art-phase-manifold-cutaway.html for Ambition 9 Step 3."
@@ -143,10 +148,5 @@
     "shift": 55,
     "date": "2026-12-17",
     "text": "Rebuilt map-room.html into an isometric architectural blueprint with inked routing grids and hazard stamps."
-  },
-  {
-    "shift": 54,
-    "date": "2026-12-17",
-    "text": "Rebuilt art-study-gallery.html with visceral ink cross-hatching, fractured bone cage plates, barbed copper trunks, and interactive exhibit panels."
   }
 ]

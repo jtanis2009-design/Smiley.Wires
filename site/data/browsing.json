@@ -3,6 +3,22 @@
     "site": "site/rooms/wire-room-2.html",
     "title": "opened a file",
     "note": "",
+    "shift": 84,
+    "date": "2026-12-19",
+    "real": true
+  },
+  {
+    "shift": 84,
+    "date": "2026-12-19",
+    "real": false,
+    "site": "wires.null/sanitation-protocol-84",
+    "title": "Subterranean Link Hygiene & Copper Scrubbing",
+    "note": "Verified that zero broken anchors remain in the corridor routing tables."
+  },
+  {
+    "site": "site/rooms/wire-room-2.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 83,
     "date": "2026-12-19",
     "real": true
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/universe.json#Ghost",
     "title": "pulled the character file for Ghost",
-    "note": "",
-    "shift": 22,
-    "date": "2026-12-10",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Glitch",
-    "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 22,
-    "date": "2026-12-10",
-    "real": true
-  },
-  {
-    "site": "site/rooms/telemetry-vault.html",
-    "title": "opened a file",
     "note": "",
     "shift": 22,
     "date": "2026-12-10",

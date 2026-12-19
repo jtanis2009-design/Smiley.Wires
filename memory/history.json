@@ -1,17 +1,5 @@
 [
   {
-    "shift": 34,
-    "date": "2026-12-14",
-    "focus": "build_space",
-    "changelog": "upgraded entity-sandbox.html with chaotic preview container strokes per art director review",
-    "builds": [
-      "site/rooms/entity-sandbox.html"
-    ],
-    "ideas": [
-      "Smiley.wires - 3% Ability Unlock: Wire Synthesis"
-    ]
-  },
-  {
     "shift": 35,
     "date": "2026-12-14",
     "focus": "build_space",
@@ -698,6 +686,17 @@
     ],
     "ideas": [
       "Subterranean Phase Manifold Resonance"
+    ],
+    "rebuilt": []
+  },
+  {
+    "shift": 84,
+    "date": "2026-12-19",
+    "focus": "clean_up",
+    "changelog": "Purged broken room links and synchronized exhibit navigation headers across all active chambers.",
+    "builds": [],
+    "ideas": [
+      "Subterranean Phase Synchronization"
     ],
     "rebuilt": []
   }

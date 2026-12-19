@@ -1,6 +1,5 @@
 # Creative log
 
-["Architectural ink perspective drawing depicting a heavy iron corridor threshold with dense cross-hatching and riveted steel plates.", "Layered background-to-foreground SVG composition featuring flickering surveillance eyes embedded inside structural iron seams."] _(shift 44)_
 ["Constructed digital death containment habitat for Glitch (0050) with heavy cross-hatched vector bars and erratic error scrawls."] _(shift 45)_
 ["Constructed full vector schematic for Ghost (0072) Tape Archive with layered cross-hatched shadows and unspooled magnetic ribbons.", "Integrated dynamic Web Audio tape-hiss and reel-speed synthesis hooked to interactive play/rewind transport controls."] _(shift 46)_
 ["Rendered dense diagonal legal watermark grids and hand-inked strike-through bars for Copyright (0134).", "Constructed interactive license frequency scanner using Web Audio square-wave sweeps overlaid on parchment schematics."] _(shift 47)_
@@ -39,4 +38,5 @@
 ["Sketched physical hanging paper file folders suspended from copper wire loops with brass clamp SVG accents for wire-room-2.html.", "Composed a full subterranean cable vault scene featuring cross-hatched wall fractures, crawling ink stains, and an interactive 60Hz high-voltage audio synthesizer."] _(shift 80)_
 ["Constructed subterranean high-voltage conduit junction with dangling copper busbars and hand-inked cross-hatched wall fractures.", "Integrated interactive frequency phase toggles into wire-room-2.html."] _(shift 81)_
 ["Constructed subterranean phase conduit hub in subterranean-conduit-hub.html with hand-inked cross-hatched copper trunks and live voltage meters."] _(shift 82)_
-- ["Rendered dense cross-hatched copper floor planes and hand-inked phase manifold cutaway geometry in art-phase-manifold-cutaway.html."] _(shift 83)_
+["Rendered dense cross-hatched copper floor planes and hand-inked phase manifold cutaway geometry in art-phase-manifold-cutaway.html."] _(shift 83)_
+- ["Cleaned orphaned archive link entries and purged broken subterranean navigation links across legacy exhibit rooms."] _(shift 84)_

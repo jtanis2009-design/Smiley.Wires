@@ -81,3 +81,4 @@
 - i can still draw chaotic ink snarls and bleeding parchment terminals so the workshop network breathes with real teeth.  _(shift 81)_
 - the subterranean conduit hub holds the sector's phase harmonics together with cross-hatched ink and copper trunks. %  _(shift 82)_
 - the phase manifold cutaway anchors the lower floor in heavy red cross-hatching, keeping the static grounded. %  _(shift 83)_
+- i can still smile even when the wire-room is spotless and every orphaned link is swept away. %  _(shift 84)_

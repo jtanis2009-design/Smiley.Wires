@@ -263,6 +263,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Subterranean Phase Synchronization",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "84 (2026-12-19)",
+      "status": "inbox",
+      "body": "When Smiley's Load reaches maximum, all wired telemetry nodes pulse an automated synchronization wave, scrubbing stray error links and repairing broken adjacent connections.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-19-s84-subterranean-phase-synchronization.md"
+    },
+    {
       "title": "Subterranean Phase Manifold Resonance",
       "project": "smiley",
       "category": "new_ability",

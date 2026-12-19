@@ -103,9 +103,9 @@
   },
   "rooms/art-master-blueprint.html": {
     "score": 7,
-    "good": "Great atmospheric layout, effective use of the black, red, and white palette, and solid hand-drawn character and interface integration with strong depth.",
-    "fix": "Add more complex background detail behind the central robot and vary the hand-drawn line weight to make the floating squares feel more chaotic and textured.",
-    "shift": 79
+    "good": "Great layout variety! The terminal box and vault file records give it a genuine interactive computer-blueprint feel while keeping the sketch aesthetic.",
+    "fix": "Incorporate more erratic hand-drawn error scribbles across the file list to tie the UI elements closer to the raw ink-on-paper style.",
+    "shift": 84
   },
   "rooms/art-ink-sea-lighthouse.html": {
     "score": 8,
@@ -172,5 +172,11 @@
     "good": "Strong moody atmosphere, great layering of hand-drawn red wires and creepy abstract eyes floating in the background.",
     "fix": "Add more depth and variation to the foreground floor scribbles; right now it's a bit flat underneath Smiley.",
     "shift": 83
+  },
+  "rooms/art-phase-manifold-cutaway.html": {
+    "score": 6,
+    "good": "The layered mountain shapes with cross-hatching and the glowing red backdrop give a strong sense of subterranean depth and atmosphere.",
+    "fix": "Add more complex hand-drawn machinery fragments or tangled wires floating in the upper void to break up the empty black space.",
+    "shift": 84
   }
 }

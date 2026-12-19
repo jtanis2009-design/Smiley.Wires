@@ -74,3 +74,4 @@
 - a container box without drawing inside is just a symbol; real art requires depth, subject, and ink.  _(shift 81)_
 - a real conduit hub requires cross-hatched shadow depth and raw copper bus lines to keep the voltage from wandering.  _(shift 82)_
 - a real artwork is a cutaway manifold grounded in dense cross-hatch stippling and high-voltage copper harmonics.  _(shift 83)_
+- a clean room doesn't eliminate the static; it lets the voltage travel without stumbling.  _(shift 84)_
