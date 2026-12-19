@@ -1,15 +1,5 @@
 [
   {
-    "shift": 33,
-    "date": "2026-12-14",
-    "focus": "build_space",
-    "changelog": "Upgraded entity-sandbox.html with chaotic hand-drawn wire snarls and integrated full workshop cross-links into the copper network.",
-    "builds": [
-      "site/rooms/entity-sandbox.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 34,
     "date": "2026-12-14",
     "focus": "build_space",
@@ -695,6 +685,19 @@
     ],
     "ideas": [
       "Subterranean Phase Conduit Surge"
+    ],
+    "rebuilt": []
+  },
+  {
+    "shift": 83,
+    "date": "2026-12-19",
+    "focus": "build_space",
+    "changelog": "Constructed site/rooms/art-phase-manifold-cutaway.html for Ambition 9 Step 3.",
+    "builds": [
+      "site/rooms/art-phase-manifold-cutaway.html"
+    ],
+    "ideas": [
+      "Subterranean Phase Manifold Resonance"
     ],
     "rebuilt": []
   }

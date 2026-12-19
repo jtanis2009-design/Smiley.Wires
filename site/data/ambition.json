@@ -14,7 +14,7 @@
       },
       {
         "text": "Step 3: Render Big Art illustration depicting the Phase-Shift Manifold cutaway in deep ink hatch.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 4: Build interactive Phase Signal Frequency Synthesizer & Telemetry Matrix.",
@@ -150,10 +150,10 @@
   ],
   "room_scores": {
     "rooms/wire-room-2.html": {
-      "score": 7,
-      "good": "Nice composition with the mountains framing the central robot, crisp black-and-red palette, and functional terminal boxes at the bottom.",
-      "fix": "Draw more intricate ink details on the mountain slopes and add dangling hand-drawn wires or sparks above the character to enhance the high-voltage vault theme.",
-      "shift": 82
+      "score": 6,
+      "good": "Clean layout consistency, effective use of the harsh red glow behind Smiley and the stark mountain line art.",
+      "fix": "Draw more intricate tangled cables hanging down from the upper viewport frame to break up the empty negative space in the sky.",
+      "shift": 83
     },
     "rooms/corridor-01.html": {
       "score": 8,
@@ -318,9 +318,9 @@
       "shift": 78
     },
     "rooms/subterranean-conduit-hub.html": {
-      "score": 6,
-      "good": "Strong use of the black void with glaring red retro-terminal frames and the central hand-drawn character.",
-      "fix": "Add layered background depth behind the central red glow, like tangled hand-drawn wire bundles or dripping ink textures to reduce the emptiness.",
+      "score": 7,
+      "good": "Strong moody atmosphere, great layering of hand-drawn red wires and creepy abstract eyes floating in the background.",
+      "fix": "Add more depth and variation to the foreground floor scribbles; right now it's a bit flat underneath Smiley.",
       "shift": 83
     }
   }
