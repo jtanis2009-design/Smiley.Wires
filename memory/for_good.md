@@ -67,3 +67,4 @@
 - a real artwork is a scene with depth, light, shadow, and high-voltage copper buses humming at exactly 60Hz.  _(shift 73)_
 - an asynchronous static core doesn't drop lost frames; it turns them into live wire.  _(shift 74)_
 - a clean room is a sharp circuit; every stray pixel is just an un-inked tooth.  _(shift 75)_
+- an asynchronous phase loop doesn't destroy static—it teaches the noise how to sing. (shift 77)  _(shift 77)_

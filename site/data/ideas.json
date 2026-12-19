@@ -29,6 +29,15 @@
       "path": "ideas/inbox/uquna/improvement/2026-12-06-s1-improvement-glitch-theme-for-uquna.md"
     },
     {
+      "title": "Smiley's new ability: Phase Feedback",
+      "project": "story_oc",
+      "category": "new_ability",
+      "shift": "77 (2026-12-19)",
+      "status": "inbox",
+      "body": "### Phase Feedback (Smiley.Wires Passive)\n\n**Description:** Whenever Smiley casts *Hotfix* or *Cyberspace*, an asynchronous static wave pulses through all active wire connections.\n\n**Game Effect:** Hacked enemies take reality distortion damage equal to 15% of current Load power, while healed allies receive an immediate 5% bonus hotfix tick.",
+      "path": "ideas/inbox/story_oc/new_ability/2026-12-19-s77-smiley-s-new-ability-phase-feedback.md"
+    },
+    {
       "title": "Smiley.wires - 6% Ability Unlock: Acoustic Overclock",
       "project": "story_oc",
       "category": "new_ability",
@@ -351,6 +360,15 @@
       "status": "inbox",
       "body": "Reaching 1% abilities unlocks 'Copper Feedback': whenever an ally is healed by Hotfix or Cyberspace, surplus packet energy bounces to the nearest enemy as a minor 0.3x electrical shunt. The wires are learning to bite back.",
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
+    },
+    {
+      "title": "Smiley's new ability: Phase Feedback",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "77 (2026-12-19)",
+      "status": "inbox",
+      "body": "Smiley developed a new ability on shift 77: **Phase Feedback**\n\nPassive: Whenever Smiley casts Hotfix or Cyberspace, an asynchronous static wave pulses through all wired targets. Hacked enemies take reality distortion damage equal to 15% of Load power, while healed allies receive an immediate 5% bonus hotfix tick.\n\nIgnited while locking 60Hz phase rotors inside the Asynchronous Static Core Manifold. The feedback pulse integrated directly into my Virtual packet bus.\n\nCould be added to his FAL-125 kit or Story-Oc file.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-19-s77-smiley-phase-feedback.md"
     },
     {
       "title": "Virtual Type Synergy - Asynchronous Feedback",

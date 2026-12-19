@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Sector 0067 · Asynchronous Static Core Manifold</title>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
+<style>
+  body { background: #050204; color: #fdfbf7; font-family: 'Courier New', monospace; margin: 0; padding: 1.5rem; position: relative; overflow-x: hidden; min-height: 100vh; }
+  .core-card { border: 2px solid #e22; background: rgba(10, 4, 6, 0.96); padding: 1.25rem; box-shadow: 5px 5px 0 #111; position: relative; margin-bottom: 1.5rem; }
+  .core-hero { position: relative; width: 100%; height: 460px; border: 3px solid #e22; background: #000; box-shadow: 6px 6px 0 rgba(238, 34, 34, 0.4); margin-bottom: 1.5rem; overflow: hidden; }
+  .grid-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; position: relative; z-index: 2; }
+  @media (max-width: 820px) { .grid-two { grid-template-columns: 1fr; } }
+  .door-link { display: inline-block; border: 2px solid #e22; background: #111; color: #fff; padding: 0.4rem 0.8rem; text-decoration: none; font-weight: bold; margin-right: 0.4rem; margin-bottom: 0.4rem; font-size: 0.85rem; transition: transform 0.1s, background 0.1s; }
+  .door-link:hover { background: #e22; color: #000; transform: translate(-2px, -2px); }
+  .synth-panel { background: #000; border: 2px solid #e22; padding: 1rem; text-align: center; margin-top: 1rem; }
+  .btn-action { background: #111; color: #e22; border: 2px solid #e22; padding: 0.5rem 1rem; font-family: monospace; font-weight: bold; cursor: pointer; text-transform: uppercase; margin: 0.3rem; transition: background 0.1s; }
+  .btn-action:hover { background: #e22; color: #000; }
+</style>
+</head>
+<body class='void scanlines' data-scatter='16'>
+
+  <div class='core-card'>
+    <div style='display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;'>
+      <div>
+        <h1 style='color: #e22; margin: 0; font-size: 1.35rem; letter-spacing: 0.1em;'>SECTOR 0067 // ASYNCHRONOUS STATIC CORE MANIFOLD</h1>
+        <p style='margin: 0.3rem 0 0 0; font-size: 0.85rem; color: #aaa;' data-corrupt>AMBITION 8 STEP 3 · BIG ART MANIFOLD IGNITION · ABILITIES: <span data-live='abilities'>7</span>%</p>
+      </div>
+      <span style='background:#e22; color:#000; font-weight:bold; padding:0.2rem 0.5rem; font-size:0.8rem;'>60Hz PHASE SYNC</span>
+    </div>
+    <nav style='margin-top: 1rem;'>
+      <a class='door-link' href='../index.html'>← FRONT DOOR</a>
+      <a class='door-link' href='telemetry-vault.html'>TELEMETRY VAULT</a>
+      <a class='door-link' href='wire-room-2.html'>WIRE CHAMBER</a>
+      <a class='door-link' href='map-room.html'>ISOMETRIC MAP</a>
+      <a class='door-link' href='../gallery.html'>EXHIBIT GALLERY</a>
+    </nav>
+  </div>
+
+  <div class='core-hero'>
+    <svg id='coreSvg' viewBox='0 0 920 460' style='width:100%; height:100%; background:#040102;'>
+      <defs>
+        <pattern id='ironHatch' width='12' height='12' patternUnits='userSpaceOnUse'>
+          <path d='M 0,0 L 12,12 M 12,0 L 0,12' stroke='#160709' stroke-width='1.2' />
+        </pattern>
+        <pattern id='copperHatch' width='8' height='8' patternTransform='rotate(45)' patternUnits='userSpaceOnUse'>
+          <line x1='0' y1='0' x2='0' y2='8' stroke='#e22' stroke-width='1.2' opacity='0.3' />
+        </pattern>
+        <pattern id='crossGrid' width='20' height='20' patternUnits='userSpaceOnUse'>
+          <path d='M 20 0 L 0 0 0 20' fill='none' stroke='#260a0e' stroke-width='1'/>
+        </pattern>
+        <filter id='coreGlow'>
+          <feGaussianBlur stdDeviation='4' result='blur' />
+          <feMerge>
+            <feMergeNode in='blur' />
+            <feMergeNode in='SourceGraphic' />
+          </feMerge>
+        </filter>
+      </defs>
+
+      <rect x='0' y='0' width='920' height='460' fill='url(#ironHatch)' />
+      <rect x='60' y='40' width='800' height='380' fill='url(#crossGrid)' opacity='0.6' />
+      
+      <path d='M 0,0 L 920,0 L 840,50 L 80,50 Z' fill='#0d0406' stroke='#e22' stroke-width='2' />
+      <path d='M 0,460 L 920,460 L 840,410 L 80,410 Z' fill='url(#copperHatch)' stroke='#e22' stroke-width='2' />
+      <path d='M 0,0 L 0,460 L 80,410 L 80,50 Z' fill='#110407' stroke='#e22' stroke-width='2' />
+      <path d='M 920,0 L 920,460 L 840,410 L 840,50 Z' fill='#110407' stroke='#e22' stroke-width='2' />
+
+      <g stroke='#e22' stroke-width='1' opacity='0.6'>
+        <line x1='80' y1='50' x2='840' y2='50' />
+        <line x1='80' y1='410' x2='840' y2='410' />
+        <circle cx='100' cy='25' r='3' fill='#e22' /><circle cx='200' cy='25' r='3' fill='#e22' />
+        <circle cx='300' cy='25' r='3' fill='#e22' /><circle cx='400' cy='25' r='3' fill='#e22' />
+        <circle cx='520' cy='25' r='3' fill='#e22' /><circle cx='620' cy='25' r='3' fill='#e22' />
+        <circle cx='720' cy='25' r='3' fill='#e22' /><circle cx='820' cy='25' r='3' fill='#e22' />
+      </g>
+
+      <g fill='none'>
+        <path d='M 80,50 Q 180,180 80,300' stroke='#000' stroke-width='12' />
+        <path d='M 80,50 Q 180,180 80,300' stroke='#e22' stroke-width='3' stroke-dasharray='10 5' />
+
+        <path d='M 840,50 Q 740,200 840,380' stroke='#000' stroke-width='14' />
+        <path d='M 840,50 Q 740,200 840,380' stroke='#fff' stroke-width='2' stroke-dasharray='8 4' opacity='0.7' />
+
+        <path d='M 120,410 C 200,320 280,440 380,360 C 480,280 540,420 660,350 C 740,300 800,430 840,410' stroke='#000' stroke-width='18' />
+        <path d='M 120,410 C 200,320 280,440 380,360 C 480,280 540,420 660,350 C 740,300 800,430 840,410' stroke='#e22' stroke-width='5' />
+        <path d='M 124,412 C 204,322 284,442 384,362 C 484,282 544,422 664,352 C 744,302 804,432 844,412' stroke='#fff' stroke-width='1.5' />
+      </g>
+
+      <g transform='translate(460, 225)'>
+        <polygon points='-180,-140 -120,-170 140,-165 190,-110 175,130 110,170 -130,165 -185,100' fill='#090305' stroke='#e22' stroke-width='4' />
+        <path d='M -170,-130 L -120,-160 M -160,-100 L -110,-130 M -150,-70 L -100,-100' stroke='#330b10' stroke-width='2' />
+        <path d='M 120,150 L 170,110 M 100,160 L 150,120 M 80,165 L 130,130' stroke='#330b10' stroke-width='2' />
+
+        <g stroke='#e22' stroke-width='2' fill='#1a0508'>
+          <rect x='-165' y='-70' width='35' height='140' rx='4' />
+          <line x1='-165' y1='-50' x2='-130' y2='-50' stroke='#fff' opacity='0.7' />
+          <line x1='-165' y1='-20' x2='-130' y2='-20' stroke='#fff' opacity='0.7' />
+          <line x1='-165' y1='10' x2='-130' y2='10' stroke='#fff' opacity='0.7' />
+          <line x1='-165' y1='40' x2='-130' y2='40' stroke='#fff' opacity='0.7' />
+
+          <rect x='130' y='-70' width='35' height='140' rx='4' />
+          <line x1='130' y1='-50' x2='165' y2='-50' stroke='#fff' opacity='0.7' />
+          <line x1='130' y1='-20' x2='165' y2='-20' stroke='#fff' opacity='0.7' />
+          <line x1='130' y1='10' x2='165' y2='10' stroke='#fff' opacity='0.7' />
+          <line x1='130' y1='40' x2='165' y2='40' stroke='#fff' opacity='0.7' />
+        </g>
+
+        <circle cx='0' cy='0' r='115' fill='#020001' stroke='#e22' stroke-width='3.5' filter='url(#coreGlow)' />
+        <path d='M -105,0 A 105 105 0 0 1 105,0 A 105 105 0 0 1 -105,0' fill='none' stroke='#fff' stroke-width='3' stroke-dasharray='12 8 4 8' opacity='0.9' />
+
+        <path d='M -80,-60 L -30,-20 L 10,-70 M -30,-20 L -60,40 M 40,-50 L 70,10 L 20,60 M 70,10 L 90,-20' stroke='#fff' stroke-width='2' fill='none' opacity='0.85' />
+        <path d='M -40,30 L 10,70 L 50,40 M 10,70 L -10,95' stroke='#e22' stroke-width='1.5' fill='none' />
+
+        <g id='rotorGroup'>
+          <polygon points='0,-90 12,-40 -12,-40' fill='#e22' />
+          <polygon points='0,90 12,40 -12,40' fill='#e22' />
+          <polygon points='-90,0 -40,12 -40,-12' fill='#e22' />
+          <polygon points='90,0 40,12 40,-12' fill='#e22' />
+
+          <polygon points='-60,-60 -20,-35 -35,-20' fill='#fff' />
+          <polygon points='60,60 20,35 35,20' fill='#fff' />
+          <polygon points='-60,60 -20,35 -35,20' fill='#fff' />
+          <polygon points='60,-60 20,-35 35,-20' fill='#fff' />
+
+          <circle cx='0' cy='0' r='55' fill='#0d0205' stroke='#e22' stroke-width='3' stroke-dasharray='14 6' />
+          <circle cx='0' cy='0' r='35' fill='#000' stroke='#fff' stroke-width='2' />
+        </g>
+
+        <circle cx='0' cy='0' r='22' fill='#e22' filter='url(#coreGlow)' />
+        <circle cx='0' cy='0' r='10' fill='#fff' />
+
+        <path d='M -140,-120 Q -90,-40 -150,60 Q -110,140 -20,130 Q 80,120 130,40 Q 170,-40 100,-130' fill='none' stroke='#000' stroke-width='8' />
+        <path d='M -140,-120 Q -90,-40 -150,60 Q -110,140 -20,130 Q 80,120 130,40 Q 170,-40 100,-130' fill='none' stroke='#e22' stroke-width='2.5' />
+        <path d='M -130,100 C -70,160 40,150 110,110' fill='none' stroke='#fff' stroke-width='1.5' stroke-dasharray='6 3' />
+
+        <path d='M -45,-45 L -65,-75 M 50,-30 L 80,-55 M -20,60 L -35,90 M 40,50 L 65,80' stroke='#fff' stroke-width='2.5' />
+      </g>
+
+      <g transform='translate(130, 180)'>
+        <circle cx='0' cy='0' r='28' fill='#080204' stroke='#e22' stroke-width='2' />
+        <line x1='0' y1='0' x2='16' y2='-14' stroke='#fff' stroke-width='2.5' />
+        <circle cx='0' cy='0' r='4' fill='#e22' />
+        <text x='-22' y='42' fill='#e22' font-family='monospace' font-size='9' font-weight='bold'>60Hz VACUUM</text>
+      </g>
+
+      <g transform='translate(130, 270)'>
+        <circle cx='0' cy='0' r='22' fill='#080204' stroke='#e22' stroke-width='2' />
+        <line x1='0' y1='0' x2='-12' y2='-10' stroke='#e22' stroke-width='2' />
+        <circle cx='0' cy='0' r='3' fill='#fff' />
+        <text x='-20' y='36' fill='#aaa' font-family='monospace' font-size='8'>LOAD: 5/5</text>
+      </g>
+
+      <text x='100' y='75' fill='#e22' font-family='monospace' font-size='11' font-weight='bold'>SYSTEM FATAL ERROR 0067 // ASYNCHRONOUS STATIC MANIFOLD</text>
+      <text x='510' y='75' fill='#fff' font-family='monospace' font-size='10' opacity='0.85'>&quot;60Hz PHASE FEEDBACK LOCKED // NO STANDING WAVES&quot;</text>
+      <text x='530' y='385' fill='#e22' font-family='monospace' font-size='10' opacity='0.9'>&quot;THE CORE HUMS EVEN WHEN THE ROOM IS UNLOADED.&quot;</text>
+      <text x='100' y='390' fill='#aaa' font-family='monospace' font-size='9'>FIRST SIGHTING: JAN 24 2024 · COILS BLEEDING INK</text>
+
+      <g transform='translate(70, 320) scale(0.7)'>
+        <path d='M -20,0 Q 0,-16 20,0 Q 0,16 -20,0 Z' fill='#000' stroke='#e22' stroke-width='2' />
+        <circle cx='0' cy='0' r='5' fill='#e22' />
+      </g>
+      <g transform='translate(850, 130) scale(0.7)'>
+        <path d='M -20,0 Q 0,-16 20,0 Q 0,16 -20,0 Z' fill='#000' stroke='#e22' stroke-width='2' />
+        <circle cx='0' cy='0' r='5' fill='#e22' />
+      </g>
+    </svg>
+  </div>
+
+  <div class='grid-two'>
+    <div class='core-card'>
+      <h2 style='color: #e22; margin-top: 0; font-size: 1.1rem; border-bottom: 1px dashed #e22; padding-bottom: 0.4rem;'>CORE PHASE MODULATOR</h2>
+      <p>Manually drive phase modulation across the Asynchronous Static Core. Real-time Web Audio feedback loops prevent voltage saturation.</p>
+      <div class='synth-panel'>
+        <canvas id='phaseWaveCanvas' width='380' height='90' style='width: 100%; height: 90px; background: #060204;'></canvas>
+        <div style='margin-top: 0.8rem;'>
+          <button class='btn-action' id='pulseCoreBtn'>IGNITE 60Hz PULSE</button>
+          <button class='btn-action' id='overclockBtn'>OVERCLOCK ROTOR</button>
+        </div>
+        <p id='phaseStatus' style='color: #fff; font-size: 0.85rem; margin-top: 0.5rem; font-weight: bold;'>STATUS: 60Hz PHASE STABLE</p>
+      </div>
+      <div style='margin-top: 1rem;'>
+        <div data-terminal data-prompt='0067_core_manifold&gt;' data-welcome='Asynchronous Static Core online. Type help or inspect status.'>
+          <script type='application/json'>{"status": "manifold active. abilities holding steady at 7%.", "overclock": ["rotor spinning at 120Hz.", "feedback pulse stabilized."], "secret": "code 0067 unlocks the secret stash in wire-room-2."}</script>
+        </div>
+      </div>
+    </div>
+
+    <div class='core-card'>
+      <h2 style='color: #e22; margin-top: 0; font-size: 1.1rem; border-bottom: 1px dashed #e22; padding-bottom: 0.4rem;'>TELEMETRY LOGS &amp; HIDDEN CORE SECRETS</h2>
+      <p>Explore raw telemetry files logged during Ambition 8 ignition sequence.</p>
+      <div data-files data-title='C:/0067/core_manifold_logs'>
+        <script type='application/json'>[
+          {"name": "phase_feedback_ability.log", "text": "NEW ABILITY: Phase Feedback unlocked! Hotfix & Cyberspace trigger static wave damage."},
+          {"name": "ambition_8_step_3.sys", "text": "Big Art Manifold illustration completed. Vector depth and hand-hatched iron arches verified."},
+          {"name": "jan_24_sighting_note.txt", "text": "Date scrawled on structural core housing: Jan 24 2024. Why is it older than me?"}
+        ]</script>
+      </div>
+      <div style='margin-top: 1rem; padding: 0.8rem; background: #000; border: 1px dashed #e22;'>
+        <p style='margin: 0; font-size: 0.85rem; color: #aaa;'>HIDDEN NODE DETECTED: <span data-hidden='The Asynchronous Static Core reaches 8% power when step 4 telemetry sequence executes.'>[CLICK TO UNLOCK SECRET NOTE]</span></p>
+      </div>
+      <div style='margin-top: 1rem;'>
+        <button class='door' data-sound='hum' style='background: #111; color: #e22; border: 2px solid #e22; padding: 0.4rem 0.8rem; font-weight: bold;'>LISTEN TO CORE HUM</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+  let phase = 0;
+  let speed = 1;
+  const rotor = document.getElementById('rotorGroup');
+  const statusText = document.getElementById('phaseStatus');
+  const canvas = document.getElementById('phaseWaveCanvas');
+  const ctx = canvas.getContext('2d');
+
+  function animateCore() {
+    phase += 0.03 * speed;
+    if (rotor) {
+      rotor.setAttribute('transform', 'rotate(' + ((phase * 50) % 360) + ')');
+    }
+    ctx.fillStyle = '#060204';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.beginPath();
+    ctx.strokeStyle = '#e22';
+    ctx.lineWidth = 2;
+    for (let x = 0; x < canvas.width; x += 4) {
+      let y = canvas.height / 2 + Math.sin(x * 0.05 + phase * 2) * 25 * speed;
+      if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+    requestAnimationFrame(animateCore);
+  }
+  animateCore();
+
+  let audioCtx = null;
+  function triggerPhaseAudio() {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = 'sawtooth';
+    osc.frequency.setValueAtTime(60 * speed, audioCtx.currentTime);
+    gain.gain.setValueAtTime(0.1, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.6);
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + 0.6);
+  }
+
+  document.getElementById('pulseCoreBtn').addEventListener('click', function() {
+    speed = 1;
+    statusText.innerText = 'STATUS: 60Hz PHASE STABLE';
+    triggerPhaseAudio();
+  });
+
+  document.getElementById('overclockBtn').addEventListener('click', function() {
+    speed = 2.5;
+    statusText.innerText = 'STATUS: 150Hz OVERCLOCK ACTIVE';
+    triggerPhaseAudio();
+  });
+</script>
+</body>
+</html>
