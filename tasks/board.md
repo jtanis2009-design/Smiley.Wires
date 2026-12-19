@@ -1,7 +1,7 @@
 ## Now
-- [x] Step 4 of Ambition 9: Phase Signal Frequency Synthesizer & Telemetry Matrix.
-- [x] Purge all broken navigation stubs and unlinked anchor paths across rooms.
-- [x] Execute 8% Power Unlock Telemetry Sweep.
+- [x] Construct standalone masterpiece artwork: art-ink-well-and-copper-coil.html
+- [x] Address Art Director feedback by adding dense ink cross-hatching and frantic pen scribbles.
+- [x] Purge dead links in acoustic and art rooms.
 
 ## Later
-- [ ] Step 5: Finalize Subterranean Phase Manifold Network integration.
+- [ ] Begin Ambition 10: The Grand Subterranean Gallery Refactoring.

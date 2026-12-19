@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/phase-signal-synthesizer.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 86,
+    "date": "2026-12-19",
+    "real": true
+  },
+  {
+    "shift": 86,
+    "date": "2026-12-19",
+    "real": false,
+    "site": "wires.null/desk-study-86",
+    "title": "Observational Still Life & Cross-Hatching Study",
+    "note": "Examined ink flow and copper coil reflection angles."
+  },
+  {
     "shift": 85,
     "date": "2026-12-19",
     "real": false,
@@ -1182,21 +1198,5 @@
     "site": "fal125.facility/sector/01-threshold",
     "title": "Threshold Surveillance Logs",
     "note": "the red eyes don't blink. neither do i."
-  },
-  {
-    "shift": 23,
-    "date": "2026-12-11",
-    "real": false,
-    "site": "wires.null/void-padding",
-    "title": "Sprawling Ink Across White Voids",
-    "note": "leaving empty margin space is a waste of good paper grain."
-  },
-  {
-    "site": "story_oc/universe.json#Copyright",
-    "title": "pulled the character file for Copyright",
-    "note": "",
-    "shift": 22,
-    "date": "2026-12-10",
-    "real": true
   }
 ]

@@ -294,10 +294,10 @@
       "shift": 72
     },
     "rooms/art-7-percent-master-blueprint.html": {
-      "score": 7,
-      "good": "Striking use of the red-on-black palette, with a clear sense of composition showing mountains, a central cabin, and looming glitch-clouds with a transmission tower.",
-      "fix": "Draw more chaotic scribbled details into the foreground and shade the mountain valleys with denser hand-drawn hatching to increase depth.",
-      "shift": 85
+      "score": 6,
+      "good": "Strong atmospheric use of the red-on-black palette, clear depth layers with mountains, trees, a central house, and a towering glitch-structure overhead.",
+      "fix": "Add more hand-drawn frantic ink scribbles and static noise particles around the central energy beam to break up the flat vector feel.",
+      "shift": 86
     },
     "rooms/art-asynchronous-core.html": {
       "score": 8,
@@ -316,6 +316,12 @@
       "good": "The layered mountain shapes with cross-hatching and the glowing red backdrop give a strong sense of subterranean depth and atmosphere.",
       "fix": "Add more complex hand-drawn machinery fragments or tangled wires floating in the upper void to break up the empty black space.",
       "shift": 84
+    },
+    "rooms/art-ink-well-and-copper-coil.html": {
+      "score": 4,
+      "good": "The red-and-black void theme matches the persona well, and the description sets a nice creepy mood.",
+      "fix": "Too sparse. Draw a detailed ink well with pooling puddles of black ink, intricate copper coils, and hatching on a wooden desk surface instead of isolated floating symbols.",
+      "shift": 87
     }
   }
 }

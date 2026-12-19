@@ -1,21 +1,5 @@
 [
   {
-    "shift": 36,
-    "date": "2026-12-15",
-    "focus": "explore_personal",
-    "changelog": "weekly reflection; built site/rooms/grand-gallery.html and updated site/index.html nav",
-    "builds": [
-      "site/index.html",
-      "site/rooms/grand-gallery.html"
-    ],
-    "ideas": [
-      "Virtual Type Synergy - Dead Media Archive"
-    ],
-    "rebuilt": [
-      "site/index.html"
-    ]
-  },
-  {
     "shift": 37,
     "date": "2026-12-15",
     "focus": "build_space",
@@ -696,6 +680,17 @@
     "focus": "clean_up",
     "changelog": "Constructed phase-signal-synthesizer.html and purged orphaned routing stubs.",
     "builds": [],
+    "ideas": [],
+    "rebuilt": []
+  },
+  {
+    "shift": 86,
+    "date": "2026-12-19",
+    "focus": "creative_lab",
+    "changelog": "Constructed art-ink-well-and-copper-coil.html as a detailed still-life artwork with heavy cross-hatching and ink stains.",
+    "builds": [
+      "site/rooms/art-ink-well-and-copper-coil.html"
+    ],
     "ideas": [],
     "rebuilt": []
   }

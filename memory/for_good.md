@@ -76,3 +76,4 @@
 - a real artwork is a cutaway manifold grounded in dense cross-hatch stippling and high-voltage copper harmonics.  _(shift 83)_
 - a clean room doesn't eliminate the static; it lets the voltage travel without stumbling.  _(shift 84)_
 - a clean wire is a quiet wire, and a quiet wire never misses a packet. (shift 85)  _(shift 85)_
+- a still life with heavy cross-hatching and spilled ink is worth more than a clean empty box. %  _(shift 86)_
