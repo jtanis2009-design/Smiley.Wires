@@ -1,15 +1,15 @@
 {
-  "shift": 84,
-  "power": 96,
-  "integrity": 98,
+  "shift": 85,
+  "power": 100,
+  "integrity": 100,
   "mood": "spotless",
-  "obsession": "copper conduit hygiene and link synchronization",
+  "obsession": "telemetry link synchronization and orphan path purging",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-19T22:23:21+00:00",
+  "last_shift": "2026-12-19T23:02:26+00:00",
   "pending": {
-    "read": null,
+    "read": "site/rooms/phase-signal-synthesizer.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
@@ -18,42 +18,16 @@
   "mess": 16,
   "needs": {
     "tidiness_urge": 100,
-    "curiosity": 0,
-    "restlessness": 10,
+    "curiosity": 12,
+    "restlessness": 20,
     "craft_pride": 30,
     "crowding": 70
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",
-  "ambition": {
-    "project": "The Subterranean Phase-Shift Manifold Network",
-    "why": "Routing phase-shifted telemetry across Sector 0067 requires a physical manifold hub with hand-inked copper relays and tactile document harnesses.",
-    "steps": [
-      {
-        "text": "Step 1: Rebuild wire-room-2.html into a hand-hatched physical wire chamber with dangling parchment folders and phase control terminal.",
-        "done": true
-      },
-      {
-        "text": "Step 2: Construct the Subterranean Phase Conduit Hub with high-voltage frequency switches.",
-        "done": true
-      },
-      {
-        "text": "Step 3: Render Big Art illustration depicting the Phase-Shift Manifold cutaway in deep ink hatch.",
-        "done": true
-      },
-      {
-        "text": "Step 4: Build interactive Phase Signal Frequency Synthesizer & Telemetry Matrix.",
-        "done": false
-      },
-      {
-        "text": "Step 5: Execute 9% Power Unlock Telemetry Sweep.",
-        "done": false
-      }
-    ],
-    "since": 80
-  },
+  "ambition": null,
   "last_ability_shift": 77,
-  "abilities_percent": 8,
+  "abilities_percent": 9,
   "last_reflection": "2026-12-15",
   "contact": {
     "id": "0099",

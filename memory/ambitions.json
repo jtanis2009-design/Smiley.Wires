@@ -117,5 +117,19 @@
     "since": 73,
     "finished": 78,
     "date": "2026-12-19"
+  },
+  {
+    "project": "The Subterranean Phase-Shift Manifold Network",
+    "why": "Routing phase-shifted telemetry across Sector 0067 requires a physical manifold hub with hand-inked copper relays and tactile document harnesses.",
+    "steps": [
+      "Step 1: Rebuild wire-room-2.html into a hand-hatched physical wire chamber with dangling parchment folders and phase control terminal.",
+      "Step 2: Construct the Subterranean Phase Conduit Hub with high-voltage frequency switches.",
+      "Step 3: Render Big Art illustration depicting the Phase-Shift Manifold cutaway in deep ink hatch.",
+      "Step 4: Build interactive Phase Signal Frequency Synthesizer & Telemetry Matrix.",
+      "Step 5: Execute 9% Power Unlock Telemetry Sweep."
+    ],
+    "since": 80,
+    "finished": 85,
+    "date": "2026-12-19"
   }
 ]

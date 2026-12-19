@@ -157,9 +157,9 @@
   },
   "rooms/art-7-percent-master-blueprint.html": {
     "score": 7,
-    "good": "Wonderful depth and atmospheric perspective. The stark red-on-black landscape with mountains, sketchy clouds, and a central glowing house feels like a creepy, hand-drawn blueprint from a fever dream.",
-    "fix": "Draw more chaotic debris or falling fragments in the upper sky corridor to break up the empty space between the clouds and the mountain peaks.",
-    "shift": 73
+    "good": "Striking use of the red-on-black palette, with a clear sense of composition showing mountains, a central cabin, and looming glitch-clouds with a transmission tower.",
+    "fix": "Draw more chaotic scribbled details into the foreground and shade the mountain valleys with denser hand-drawn hatching to increase depth.",
+    "shift": 85
   },
   "rooms/art-asynchronous-core.html": {
     "score": 8,

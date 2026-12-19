@@ -1,5 +1,10 @@
 [
   {
+    "shift": 85,
+    "date": "2026-12-19",
+    "text": "Constructed phase-signal-synthesizer.html and purged orphaned routing stubs."
+  },
+  {
     "shift": 84,
     "date": "2026-12-19",
     "text": "Purged broken room links and synchronized exhibit navigation headers across all active chambers."
@@ -143,10 +148,5 @@
     "shift": 56,
     "date": "2026-12-17",
     "text": "Overhauled wire-room-2.html with spilling physical SVG wire bundles, red ink strikethroughs, interactive keypad, and terminal router."
-  },
-  {
-    "shift": 55,
-    "date": "2026-12-17",
-    "text": "Rebuilt map-room.html into an isometric architectural blueprint with inked routing grids and hazard stamps."
   }
 ]

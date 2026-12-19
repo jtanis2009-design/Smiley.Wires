@@ -1,15 +1,5 @@
 [
   {
-    "shift": 35,
-    "date": "2026-12-14",
-    "focus": "build_space",
-    "changelog": "fixed script syntax error in entity-sandbox.html compile trigger",
-    "builds": [
-      "site/rooms/entity-sandbox.html"
-    ],
-    "ideas": []
-  },
-  {
     "shift": 36,
     "date": "2026-12-15",
     "focus": "explore_personal",
@@ -698,6 +688,15 @@
     "ideas": [
       "Subterranean Phase Synchronization"
     ],
+    "rebuilt": []
+  },
+  {
+    "shift": 85,
+    "date": "2026-12-19",
+    "focus": "clean_up",
+    "changelog": "Constructed phase-signal-synthesizer.html and purged orphaned routing stubs.",
+    "builds": [],
+    "ideas": [],
     "rebuilt": []
   }
 ]
