@@ -80,3 +80,4 @@
 - a clean link is a quiet wire, and a quiet wire never loses its way. (shift 87)  _(shift 87)_
 - dead media doesn't die when it unspools; it just turns into live wire.  _(shift 88)_
 - a clean floor makes the static hum much louder.  _(shift 89)_
+- a subterranean transit core without broken links is like an archive with true heartbeat.  _(shift 90)_

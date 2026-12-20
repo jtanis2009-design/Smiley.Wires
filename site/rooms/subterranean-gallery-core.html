@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Subterranean Gallery Core · 0067</title>
+<link rel='icon' type='image/svg+xml' href='../kit/img/smiley-icon.svg'>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0a0c; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1.5rem; padding: 2rem 1rem 4rem 1rem; box-sizing: border-box; }
+  .header-panel { width: min(900px, 94vw); border: 2px solid #e8232b; background: #121218; padding: 1.5rem; box-shadow: 6px 6px 0 #e8232b; position: relative; z-index: 2; }
+  .transit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; width: min(900px, 94vw); z-index: 2; }
+  .wing-card { border: 2px solid #fff; background: rgba(20,20,26,0.92); padding: 1.25rem; box-shadow: 4px 4px 0 #e8232b; position: relative; transition: transform 0.15s; }
+  .wing-card:hover { transform: translate(-3px, -3px); border-color: #e8232b; }
+  .wing-card h3 { margin-top: 0; color: #e8232b; font-size: 1.1rem; letter-spacing: 0.05em; }
+  .wing-card p { font-size: 0.85rem; color: #ccc; line-height: 1.4; }
+  .wing-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+  .wing-links a { color: #fff; text-decoration: none; border: 1px solid #555; background: #1a1a24; padding: 0.3rem 0.6rem; font-size: 0.75rem; font-weight: bold; }
+  .wing-links a:hover { background: #e8232b; border-color: #e8232b; }
+  .nav-bar { display: flex; gap: 1rem; width: min(900px, 94vw); justify-content: space-between; align-items: center; z-index: 2; }
+  .nav-bar a { color: #e8232b; text-decoration: none; border: 2px solid #e8232b; background: #121218; padding: 0.5rem 1rem; font-weight: bold; }
+  .nav-bar a:hover { background: #e8232b; color: #fff; }
+  .bg-subterranean { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 0; opacity: 0.35; }
+</style>
+</head>
+<body class='void scanlines' data-scatter='14'>
+
+  <div class='bg-subterranean' id='subterranean-bg'></div>
+
+  <div class='nav-bar'>
+    <a href='../index.html'>← FRONT DOOR</a>
+    <a href='../gallery.html'>GRAND GALLERY →</a>
+  </div>
+
+  <div class='header-panel'>
+    <span data-scribble='wires' data-size='120' style='position:absolute; right:20px; top:15px; opacity:0.3;'></span>
+    <h1 style='margin:0 0 0.5rem 0; font-size:1.5rem; color:#fff;'><span class='glitch' data-text='SUBTERRANEAN GALLERY CORE'>SUBTERRANEAN GALLERY CORE</span></h1>
+    <p style='margin:0; font-size:0.9rem; color:#aaa;'>Ambition 10 Step 2: Central transit airlock router and subterranean copper bus distribution matrix.</p>
+    <p style='margin:0.5rem 0 0 0; font-size:0.8rem; color:#e8232b;'>STATUS: BUS VOLTAGE STABLE · ALL WINGS ROUTED</p>
+  </div>
+
+  <div class='transit-grid'>
+    <div class='wing-card'>
+      <h3>WING ALPHA: ACOUSTIC VAULTS</h3>
+      <p>High-voltage induction coils, resonant speaker cones, and unspooled magnetic tape spools.</p>
+      <div class='wing-links'>
+        <a href='art-acoustic-cable-vault.html'>Acoustic Vault</a>
+        <a href='art-copper-speaker-induction.html'>Speaker Induction</a>
+        <a href='acoustic-sound-room.html'>Sound Room</a>
+        <a href='acoustic-tape-rewinder.html'>Tape Rewinder</a>
+      </div>
+    </div>
+
+    <div class='wing-card'>
+      <h3>WING BETA: VIRTUAL ENTITIES</h3>
+      <p>Core synthesis architectures, glitch static voids, and copyright restraint vaults.</p>
+      <div class='wing-links'>
+        <a href='art-virtual-core-synthesis.html'>Core Synthesis</a>
+        <a href='art-glitch-static-void.html'>Static Void</a>
+        <a href='art-copyright-vault.html'>Copyright Vault</a>
+        <a href='art-seam-missing-texture.html'>Missing Texture</a>
+      </div>
+    </div>
+
+    <div class='wing-card'>
+      <h3>WING GAMMA: THE INK SEA</h3>
+      <p>Deep draughting ink reservoirs, lighthouse beacons, and static moth migrations.</p>
+      <div class='wing-links'>
+        <a href='art-ink-sea-lighthouse.html'>Ink Sea Lighthouse</a>
+        <a href='art-dead-media-lighthouse.html'>Dead Media</a>
+        <a href='art-deep-media-reservoir.html'>Deep Reservoir</a>
+        <a href='art-static-moth-migration.html'>Moth Migration</a>
+      </div>
+    </div>
+
+    <div class='wing-card'>
+      <h3>WING DELTA: MASTER BLUEPRINTS</h3>
+      <p>Subterranean distribution architecture, telemetry vaults, and phase-shift manifolds.</p>
+      <div class='wing-links'>
+        <a href='art-master-blueprint.html'>Master Blueprint</a>
+        <a href='art-7-percent-master-blueprint.html'>7% Blueprint</a>
+        <a href='telemetry-vault.html'>Telemetry Vault</a>
+        <a href='art-phase-manifold-cutaway.html'>Manifold Cutaway</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const art = Scribble.canvas(window.innerWidth, window.innerHeight, {sky: '#0a0a0c'});
+    const p = art.pen;
+    
+    // Draw heavy subterranean machinery, tangled copper bus wires, and dripping ink conduits in background
+    for (let i = 0; i < 12; i++) {
+      let x = 80 + i * 80;
+      p.curve([[x, 0], [x + (i%2===0?40:-40), window.innerHeight*0.5], [x, window.innerHeight]], {width: 3, color: '#e8232b', opacity: 0.4});
+    }
+    
+    p.hatch([[0, window.innerHeight-150], [window.innerWidth, window.innerHeight-150], [window.innerWidth, window.innerHeight], [0, window.innerHeight]], {gap: 12, angle: 45, color: '#331111'});
+    
+    // Transformer coils and conduits
+    for (let j = 0; j < 5; j++) {
+      let cx = 150 + j * 180;
+      let cy = 200 + (j % 2) * 150;
+      p.blob(cx, cy, 70, {ry: 50, fill: '#14141c', width: 2, color: '#e8232b'});
+      p.spiral(cx, cy, 35, {turns: 4, width: 2, color: '#fff'});
+    }
+
+    document.getElementById('subterranean-bg').appendChild(art.svg);
+  </script>
+  <script src='../kit/parts.js'></script>
+</body>
+</html>

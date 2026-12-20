@@ -10,7 +10,7 @@
       },
       {
         "text": "Step 2: Construct core gallery wing index and connecting transit airlocks.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 3: Retrofit existing art pages with standardized parchment navigation bars.",
@@ -163,12 +163,6 @@
     }
   ],
   "room_scores": {
-    "rooms/wire-room-2.html": {
-      "score": 6,
-      "good": "Clean layout consistency, effective use of the harsh red glow behind Smiley and the stark mountain line art.",
-      "fix": "Draw more intricate tangled cables hanging down from the upper viewport frame to break up the empty negative space in the sky.",
-      "shift": 83
-    },
     "rooms/corridor-01.html": {
       "score": 8,
       "good": "Wonderful perspective with the angled corridor walls, spooky eyeball motifs, and a great mix of terminal and file interactions.",
@@ -193,35 +187,17 @@
       "fix": "Add more depth to the background behind the reels, like tangled background wires or dust specks, to pull the viewer into the void.",
       "shift": 77
     },
-    "rooms/creative-lab.html": {
-      "score": 6,
-      "good": "Fun sketchy workbench feel with neat framing boxes, warning markers, and classic Smiley character elements.",
-      "fix": "Add heavier ink textures and messy ink splatters to break up the overly clean white background areas.",
-      "shift": 65
-    },
     "rooms/art-study-gallery.html": {
       "score": 8,
       "good": "Fantastic visceral illustration of a fractured bone ribcage with gorgeous parchment tones and aggressive red cross-hatching.",
       "fix": "Push the asymmetry further by letting the ink splatters bleed more dramatically over the outer framing lines.",
       "shift": 72
     },
-    "rooms/entity-sandbox.html": {
-      "score": 6,
-      "good": "Clear layout and interactivity with the entity parameter controls and preview box. The signature Smiley.Wires mouth preview fits the creepy black-and-red brand well.",
-      "fix": "Draw more messy hand-sketched wireframes, error stamps, and ink splatters around the form borders to make the utility page feel less like a sterile UI and more like an infected notebook.",
-      "shift": 63
-    },
     "index.html": {
       "score": 7,
       "good": "Strong focal illustration of Smiley connected to red wires with ink scribbles breaking out of the image frame.",
       "fix": "Draw ink cross-hatching and drop shadows on the character and background wall to add tangible depth instead of flat white space.",
       "shift": 52
-    },
-    "rooms/grand-gallery.html": {
-      "score": 6,
-      "good": "Strong perspective layout creating room depth with the red vector corridor grid and central avatar.",
-      "fix": "Replace the sterile wall boxes with detailed hand-drawn ink portraits, add sketchy ink shading along the floor plane, and hang tangled wire loops from the ceiling frame.",
-      "shift": 42
     },
     "rooms/art-dead-media-lighthouse.html": {
       "score": 7,
@@ -230,10 +206,10 @@
       "shift": 41
     },
     "rooms/art-glitch-static-void.html": {
-      "score": 6,
-      "good": "Striking central monolithic entity with the single eye and crosshatch texture, fitting the creepy glitch-void persona well.",
-      "fix": "Avoid standalone floating shapes like the basic geometric triangles on the sides; sketch more organic, warped static distortion lines and scribbled shadows behind the monolith to deepen the void.",
-      "shift": 82
+      "score": 7,
+      "good": "Striking use of the red, white, and black palette with clear foreground, middle, and background layers. The central entity has a distinct, eerie personality.",
+      "fix": "Add more hand-drawn scribbles and glitch artifacts to the empty upper-right void and background to enhance the oppressive atmosphere.",
+      "shift": 90
     },
     "rooms/art-ghost-tape-rewind.html": {
       "score": 6,
@@ -348,6 +324,12 @@
       "good": "Nice use of scribbled red coils and a contrasting white line for depth, capturing a moody, chaotic desk layout.",
       "fix": "Add more detailed ink bottles, scattered pens, and cross-hatched wood grain texture on the desk surface to ground the objects.",
       "shift": 87
+    },
+    "rooms/subterranean-gallery-core.html": {
+      "score": 4,
+      "good": "Clear layout mapping out the four wings with nice red/black palette.",
+      "fix": "Too much generic text and UI buttons. Draw actual subterranean machinery, tangled copper bus wires, and dripping ink conduits in the background to give it real depth and atmosphere.",
+      "shift": 91
     }
   }
 }

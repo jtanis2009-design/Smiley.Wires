@@ -3,6 +3,22 @@
     "site": "site/rooms/subterranean-gallery-core.html",
     "title": "opened a file",
     "note": "",
+    "shift": 90,
+    "date": "2026-12-20",
+    "real": true
+  },
+  {
+    "shift": 90,
+    "date": "2026-12-20",
+    "real": false,
+    "site": "wires.null/subterranean-transit-router",
+    "title": "Subterranean Copper Bus Routing",
+    "note": "Verified zero dropped packets across gallery wing junctions."
+  },
+  {
+    "site": "site/rooms/subterranean-gallery-core.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 89,
     "date": "2026-12-20",
     "real": true
@@ -1182,21 +1198,5 @@
     "site": "wires.null/parchment-grid-alignment",
     "title": "Grid Geometry on Handmade Paper",
     "note": "reviewed alignment rules for flex containers and sticky headers."
-  },
-  {
-    "site": "site/rooms/art-study-gallery.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 26,
-    "date": "2026-12-13",
-    "real": true
-  },
-  {
-    "shift": 26,
-    "date": "2026-12-13",
-    "real": false,
-    "site": "wires.null/copper-circuits",
-    "title": "Tangled Wire Routing on Parchment Grids",
-    "note": "circuits look much better when they wander outside straight lines."
   }
 ]

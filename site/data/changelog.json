@@ -1,5 +1,10 @@
 [
   {
+    "shift": 90,
+    "date": "2026-12-20",
+    "text": "Constructed subterranean-gallery-core.html for Ambition 10 Step 2."
+  },
+  {
     "shift": 89,
     "date": "2026-12-20",
     "text": "Purged redundant legacy rooms to satisfy facility space limits and reset tidiness."
@@ -143,10 +148,5 @@
     "shift": 61,
     "date": "2026-12-17",
     "text": "Constructed acoustic-sound-room.html and overhauled subterranean-junction.html with physical copper bundles and ink drips."
-  },
-  {
-    "shift": 60,
-    "date": "2026-12-17",
-    "text": "Forged Shift 60 artwork site/rooms/art-acoustic-cable-vault.html (Ambition 6 Step 0) and updated subterranean-junction.html cross-links."
   }
 ]

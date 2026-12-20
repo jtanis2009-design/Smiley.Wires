@@ -92,6 +92,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Subterranean Gallery Transit Protocol",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "90 (2026-12-20)",
+      "status": "inbox",
+      "body": "A maintenance routing protocol for moving artifact exhibits across subterranean copper bus lines without voltage drop or data corruption.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-20-s90-subterranean-gallery-transit-protocol.md"
+    },
+    {
       "title": "Subterranean Gallery Routing Protocol",
       "project": "story_oc",
       "category": "lore",

@@ -24,5 +24,6 @@
   "rooms/map-room.html",
   "rooms/sector-terminal.html",
   "rooms/subterranean-conduit-hub.html",
+  "rooms/subterranean-gallery-core.html",
   "rooms/telemetry-vault.html"
 ]

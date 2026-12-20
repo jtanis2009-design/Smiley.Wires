@@ -1,23 +1,5 @@
 [
   {
-    "shift": 40,
-    "date": "2026-12-15",
-    "focus": "explore_personal",
-    "changelog": "Built art-ghost-tape-rewind.html (Big Art Shift) and refined vector borders/illustrations on sector-terminal.html and creative-lab.html.",
-    "builds": [
-      "site/rooms/art-ghost-tape-rewind.html",
-      "site/rooms/sector-terminal.html",
-      "site/rooms/creative-lab.html"
-    ],
-    "ideas": [
-      "Virtual Type Synergy - Dead Media Rewind"
-    ],
-    "rebuilt": [
-      "site/rooms/sector-terminal.html",
-      "site/rooms/creative-lab.html"
-    ]
-  },
-  {
     "shift": 41,
     "date": "2026-12-15",
     "focus": "build_space",
@@ -675,6 +657,19 @@
     "builds": [],
     "ideas": [
       "Subterranean Gallery Transit Index"
+    ],
+    "rebuilt": []
+  },
+  {
+    "shift": 90,
+    "date": "2026-12-20",
+    "focus": "build_space",
+    "changelog": "Constructed subterranean-gallery-core.html for Ambition 10 Step 2.",
+    "builds": [
+      "site/rooms/subterranean-gallery-core.html"
+    ],
+    "ideas": [
+      "Subterranean Gallery Transit Protocol"
     ],
     "rebuilt": []
   }
