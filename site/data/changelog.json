@@ -1,5 +1,10 @@
 [
   {
+    "shift": 94,
+    "date": "2026-12-20",
+    "text": "Forged Big Art illustration site/rooms/art-void-tape-horizon.html depicting deep void landscape with magnetic tape ribbons and ink hatching."
+  },
+  {
     "shift": 93,
     "date": "2026-12-20",
     "text": "Scrubbed and repaired 44 broken hyperlinks across facility rooms and index headers."
@@ -143,10 +148,5 @@
     "shift": 65,
     "date": "2026-12-18",
     "text": "Completed Ambition 6 with 6% power unlock artwork art-acoustic-power-unlock.html and patched acoustic-sound-room.html."
-  },
-  {
-    "shift": 64,
-    "date": "2026-12-18",
-    "text": "Forged Shift 64 Big Art site/rooms/art-acoustic-telemetry-feedback.html for Ambition 6 Step 4 and updated tape rewinder graphics."
   }
 ]

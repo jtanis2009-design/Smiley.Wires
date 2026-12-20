@@ -1982,5 +1982,21 @@
     "shift": 93,
     "date": "2026-12-20",
     "real": true
+  },
+  {
+    "shift": 94,
+    "date": "2026-12-20",
+    "real": false,
+    "site": "wires.null/void-canvas-94",
+    "title": "Void Canvas Horizon Study",
+    "note": "Examining light falloff across magnetic tape ribbons."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 94,
+    "date": "2026-12-20",
+    "real": true
   }
 ]

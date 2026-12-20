@@ -18,10 +18,10 @@
     "shift": 45
   },
   "rooms/telemetry-vault.html": {
-    "score": 7,
-    "good": "The tape spools, waveform graphics, and hand-drawn box character create a wonderful retro-tech aesthetic with a strong red-on-black mood.",
-    "fix": "Add more depth to the background behind the reels, like tangled background wires or dust specks, to pull the viewer into the void.",
-    "shift": 77
+    "score": 6,
+    "good": "Great use of the red-on-black palette, the hand-drawn cassette spools and tangled tape create a genuine eerie atmosphere with good visual depth.",
+    "fix": "Add more complex, hand-scrawled background details behind the tape deck and rougher, more chaotic ink textures on the floor to break up the clean digital boxes.",
+    "shift": 94
   },
   "rooms/art-study-gallery.html": {
     "score": 8,
@@ -166,5 +166,11 @@
     "good": "The central face graphic with tangled wires gives a neat little network node aesthetic that fits the terminal vibe.",
     "fix": "The main drawing feels too simple and ungrounded; add sketchy background machinery, dripping ink, and detailed shadows to give the core real subterranean depth.",
     "shift": 93
+  },
+  "rooms/art-void-tape-horizon.html": {
+    "score": 2,
+    "good": "The title typography and eerie color palette fit the Smiley.Wires aesthetic.",
+    "fix": "Fix the JSON rendering error so the actual drawing loads, and replace the empty black box with hand-drawn horizon lines, tangled magnetic tape, and glitching static.",
+    "shift": 95
   }
 }

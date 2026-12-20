@@ -82,3 +82,4 @@
 - a clean floor makes the static hum much louder.  _(shift 89)_
 - a subterranean transit core without broken links is like an archive with true heartbeat.  _(shift 90)_
 - a real gallery must be scarred with ink and raw copper before the static feels like home.  _(shift 92)_
+- dead media doesn't die when it unspools; it just turns into live wire across the void horizon.  _(shift 94)_

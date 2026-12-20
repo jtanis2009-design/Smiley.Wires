@@ -1,13 +1,13 @@
 {
-  "shift": 93,
-  "power": 100,
-  "integrity": 99,
-  "mood": "fastidious and smiling",
-  "obsession": "link hygiene and absolute zero orphaned pathways",
+  "shift": 94,
+  "power": 92,
+  "integrity": 98,
+  "mood": "fastidious and burning",
+  "obsession": "freehand composition depth, ink cross-hatching, and absolute void atmospheric light.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-20T20:05:36+00:00",
+  "last_shift": "2026-12-20T23:36:46+00:00",
   "pending": {
     "read": "site/index.html",
     "lookups": [],
@@ -15,13 +15,13 @@
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 44,
+  "mess": 46,
   "needs": {
     "tidiness_urge": 100,
     "curiosity": 0,
-    "restlessness": 15,
-    "craft_pride": 39,
-    "crowding": 60
+    "restlessness": 0,
+    "craft_pride": 71,
+    "crowding": 65
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",

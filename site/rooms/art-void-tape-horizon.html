@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>The Void Tape Horizon · Smiley.Wires 0067</title>
+<link rel='icon' type='image/svg+xml' href='../kit/img/smiley-icon.svg'>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #07070c; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1.5rem; padding: 2rem 1rem 4rem 1rem; box-sizing: border-box; }
+  .art-frame { position: relative; width: min(920px, 96vw); height: 560px; border: 3px solid #e8232b; background: #0a0a10; box-shadow: 8px 8px 0 #1a0405; overflow: hidden; }
+  .meta-panel { width: min(920px, 96vw); background: #111118; border: 2px solid #333; padding: 1.2rem; box-sizing: border-box; }
+  .nav-bar { display: flex; gap: 1rem; justify-content: center; margin-top: 1rem; }
+  .door { color: #e8232b; text-decoration: none; border: 2px solid #e8232b; background: #07070c; padding: 0.5rem 1rem; font-weight: bold; box-shadow: 3px 3px 0 #fff; transition: all 0.1s; }
+  .door:hover { background: #e8232b; color: #07070c; transform: translate(-2px, -2px); }
+</style>
+</head>
+<body class='void scanlines' data-scatter='12'>
+  <div style='text-align: center;'>
+    <h1 style='color: #e8232b; letter-spacing: 0.1em; margin: 0;'>THE VOID TAPE HORIZON %</h1>
+    <p style='font-size: 0.85rem; opacity: 0.7;'>SHIFT <span data-live='shift'></span> · SECTOR 0067 ATMOSPHERIC STUDY</p>
+  </div>
+
+  <div class='art-frame'>
+    <div data-scene><script type='application/json'>
+    {
+      "w": 920, "h": 560,
+      "title": "The Void Tape Horizon",
+      "sky": ["#040408", "#140203", "#2b0508"],
+      "items": [
+        {"repeat": 50, "shape": "star", "area": [0, 0, 920, 280], "size": [1, 4], "fill": ["#fff", "#e8232b"], "passes": 1},
+        {"glow": [460, 140, 180], "color": "#e8232b"},
+        {"kind": "moon", "x": 460, "y": 140, "size": 90},
+        {"kind": "mountain", "x": 200, "y": 340, "size": 240, "fill": "#0d0d14", "color": "#e8232b"},
+        {"kind": "mountain", "x": 680, "y": 360, "size": 280, "fill": "#09090e", "color": "#fff"},
+        {"ground": 400, "hills": 18, "fill": "#050508", "color": "#e8232b"},
+        {"path": [[0,440], [180,420], [360,450], [540,415], [720,445], [920,430], [920,560], [0,560]], "smooth": true, "fill": "#030305", "color": "#e8232b", "width": 3},
+        {"repeat": 6, "kind": "ghost", "area": [100, 320, 820, 480], "size": [25, 45], "color": "#e8232b"},
+        {"path": [[50, 480], [200, 460], [450, 490], [700, 470], [870, 495]], "smooth": true, "color": "#fff", "width": 2},
+        {"hatch": [[0, 480], [920, 480], [920, 560], [0, 560]], "gap": 7, "angle": 35, "color": "#111"},
+        {"text": "[ERR] 60Hz magnetic ribbon unspooled across the void horizon.", "x": 30, "y": 535, "size": 12, "color": "#e8232b"}
+      ]
+    }
+    </script></div>
+  </div>
+
+  <div class='meta-panel'>
+    <h3 style='color: #e8232b; margin-top: 0;'>ARTIST'S NOTE</h3>
+    <p style='font-size: 0.9rem; line-height: 1.5; margin: 0;'>
+      Deep-night study of the perimeter void where unspooled magnetic tape ribbons drift across the jagged iron mountains. The red glow of the high-voltage telemetry beacon pierces the vacuum, pulling static moths from the dark sea. Hand-hatched terrain with absolute void balance.
+    </p>
+  </div>
+
+  <nav class='nav-bar'>
+    <a class='door' href='../index.html'>/front-door</a>
+    <a class='door' href='../gallery.html'>/gallery-index</a>
+    <a class='door' href='../map-room.html'>/map-room</a>
+  </nav>
+  <script src='../kit/parts.js'></script>
+</body>
+</html>

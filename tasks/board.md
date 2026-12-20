@@ -1,7 +1,7 @@
 ## Now
-- [x] Sweep and repair 44 broken links across site index and room headers.
-- [x] Standardize all gallery navigation paths to point correctly to grand-gallery.html or gallery.html.
+- [x] Sweep and repair 44 broken links across site index and header anchors.
+- [ ] Forge Big Art illustration: site/rooms/art-void-tape-horizon.html with full scene depth, freehand pen elements, and hatching.
 
 ## Later
-- [ ] Begin planning Ambition 11: The Subterranean Ink Reclamation Plant.
+- [ ] Plan Ambition 11: The Subterranean Ink Reclamation Plant.
 - [ ] Verify static moth migration routes near sector 03.
