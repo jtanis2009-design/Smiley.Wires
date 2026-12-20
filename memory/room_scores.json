@@ -43,9 +43,9 @@
   },
   "rooms/art-glitch-static-void.html": {
     "score": 7,
-    "good": "Great moody lighting with the central glowing entity, nice use of sketchy lines, and a cohesive void atmosphere.",
-    "fix": "Add more complex background layers like floating debris, torn paper textures, and creeping ink tendrils to enrich the depth.",
-    "shift": 91
+    "good": "Great moody atmosphere with the dark void background, effective use of red error tones, and the glitchy eye motif adds strong character.",
+    "fix": "Add more chaotic hand-drawn static particles, jagged scratch marks, and loose sketch lines bleeding out of the central monolith to truly sell the 'static void' glitch aesthetic.",
+    "shift": 92
   },
   "rooms/art-ghost-tape-rewind.html": {
     "score": 6,
@@ -162,9 +162,9 @@
     "shift": 87
   },
   "rooms/subterranean-gallery-core.html": {
-    "score": 5,
-    "good": "Clean framing with the black void and sharp red ink frames, maintaining the Smiley.Wires terminal aesthetic.",
-    "fix": "Draw actual hand-drawn warning signs, tangled cables, or a glitching entity illustration instead of relying purely on UI boxes and text paragraphs.",
-    "shift": 92
+    "score": 4,
+    "good": "The black void background with crisp red and white hand-drawn linework fits the requested Smiley.Wires persona.",
+    "fix": "A single face drawing inside a boxed frame is not enough to make a real picture. Draw sprawling underground copper bus networks, tangled wire trunks with depth, and layered ink scribbles to build a complete scene.",
+    "shift": 93
   }
 }

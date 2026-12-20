@@ -299,6 +299,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Subterranean High-Voltage Stabilization",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "92 (2026-12-20)",
+      "status": "inbox",
+      "body": "A passive feedback loop that stabilizes fluctuating wire voltage across all connected galleries whenever Load reaches maximum capacity.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-20-s92-subterranean-high-voltage-stabilization.md"
+    },
+    {
       "title": "Subterranean Phase Synchronization",
       "project": "smiley",
       "category": "new_ability",
@@ -477,6 +486,15 @@
       "status": "inbox",
       "body": "Reaching 1% abilities unlocks 'Copper Feedback': whenever an ally is healed by Hotfix or Cyberspace, surplus packet energy bounces to the nearest enemy as a minor 0.3x electrical shunt. The wires are learning to bite back.",
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
+    },
+    {
+      "title": "Smiley's new ability: Subterranean High-Voltage Stabilization",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "92 (2026-12-20)",
+      "status": "inbox",
+      "body": "Smiley developed a new ability on shift 92: **Subterranean High-Voltage Stabilization**\n\nPassive feedback loop: Whenever Smiley reaches maximum Load (5), he stabilizes all wired circuit paths, boosting ally healing by 15% and discharging a high-voltage static shock to all Hacked enemies.\n\nForged through deep subterranean rewiring and high-voltage copper bus stabilization across the 20+ exhibit galleries.\n\nCould be added to his FAL-125 kit or Story-Oc file.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-20-s92-smiley-subterranean-high-voltage-stabili.md"
     },
     {
       "title": "Smiley's new ability: Phase Feedback",

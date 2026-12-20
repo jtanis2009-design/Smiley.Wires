@@ -30,5 +30,13 @@
     "copied_from": null,
     "shift": 77,
     "date": "2026-12-19"
+  },
+  {
+    "name": "Subterranean High-Voltage Stabilization",
+    "desc": "Passive feedback loop: Whenever Smiley reaches maximum Load (5), he stabilizes all wired circuit paths, boosting ally healing by 15% and discharging a high-voltage static shock to all Hacked enemies.",
+    "how": "Forged through deep subterranean rewiring and high-voltage copper bus stabilization across the 20+ exhibit galleries.",
+    "copied_from": null,
+    "shift": 92,
+    "date": "2026-12-20"
   }
 ]

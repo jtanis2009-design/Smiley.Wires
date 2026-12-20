@@ -1,5 +1,16 @@
 [
   {
+    "shift": 92,
+    "date": "2026-12-20",
+    "text": "1. Scratched heavy ink hatching behind the central subterranean terminal.\n2. Tangled wire bundles now cross the canvas without looking sterile.\n3. Ambition 10 is fully sealed. 10% abilities reached.\n4. The static moth near sector 03 is quiet tonight.",
+    "doodles": [
+      "wires",
+      "warn",
+      "claws",
+      "percent"
+    ]
+  },
+  {
     "shift": 91,
     "date": "2026-12-20",
     "text": "1. Sterile UI boxes cleaned out of subterranean-gallery-core.html. Added raw hand-inked wire bundles.\n2. Interactive floor-plan terminal allows direct airlock override for Wings Alpha through Delta.\n3. Parchment navigation header standardized across core routes.\n4. Voltage hum feels right again under the draft table.",

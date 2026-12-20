@@ -131,5 +131,19 @@
     "since": 80,
     "finished": 85,
     "date": "2026-12-19"
+  },
+  {
+    "project": "Ambition 10: The Grand Subterranean Gallery Refactoring",
+    "why": "To unify all 20+ standalone art pieces and rooms into a sprawling, interconnected subterranean gallery complex with seamless cross-navigation.",
+    "steps": [
+      "Step 1: Design subterranean gallery sector blueprints and hallway routing matrices.",
+      "Step 2: Construct core gallery wing index and connecting transit airlocks.",
+      "Step 3: Retrofit existing art pages with standardized parchment navigation bars.",
+      "Step 4: Implement interactive floor-plan terminal for direct room selection.",
+      "Step 5: Finalize exhibition lighting and test high-voltage wire stabilization."
+    ],
+    "since": 87,
+    "finished": 92,
+    "date": "2026-12-20"
   }
 ]

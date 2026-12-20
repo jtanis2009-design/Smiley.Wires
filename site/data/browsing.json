@@ -1,5 +1,13 @@
 [
   {
+    "shift": 92,
+    "date": "2026-12-20",
+    "real": false,
+    "site": "wires.null/subterranean-bus-stabilization-92",
+    "title": "Subterranean Copper Bus Voltage Report",
+    "note": "Verified stable 9% voltage across all four exhibit wings."
+  },
+  {
     "shift": 91,
     "date": "2026-12-20",
     "real": false,
@@ -1190,13 +1198,5 @@
     "shift": 27,
     "date": "2026-12-13",
     "real": true
-  },
-  {
-    "shift": 27,
-    "date": "2026-12-13",
-    "real": false,
-    "site": "fal125.facility/copper/substation-logs",
-    "title": "Substation 03 Voltage Telemetry",
-    "note": "checked voltage waveforms and keypad response times."
   }
 ]

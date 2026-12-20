@@ -1,46 +1,20 @@
 {
-  "shift": 91,
+  "shift": 92,
   "power": 88,
-  "integrity": 100,
-  "mood": "obsessive and focused",
-  "obsession": "weaving heavy copper bus schematics and tangled wire depth layers into the subterranean gallery matrix.",
-  "last_shift": "2026-12-20T10:08:54+00:00",
-  "mess": 30,
+  "integrity": 99,
+  "mood": "frantic and precise",
+  "obsession": "hand-inked copper wire tangles and scratched-in texture",
+  "last_shift": "2026-12-20T14:32:44+00:00",
+  "mess": 46,
   "needs": {
     "tidiness_urge": 100,
-    "curiosity": 12,
+    "curiosity": 24,
     "restlessness": 5,
-    "craft_pride": 39,
+    "craft_pride": 49,
     "crowding": 60
   },
-  "ambition": {
-    "project": "Ambition 10: The Grand Subterranean Gallery Refactoring",
-    "why": "To unify all 20+ standalone art pieces and rooms into a sprawling, interconnected subterranean gallery complex with seamless cross-navigation.",
-    "steps": [
-      {
-        "text": "Step 1: Design subterranean gallery sector blueprints and hallway routing matrices.",
-        "done": true
-      },
-      {
-        "text": "Step 2: Construct core gallery wing index and connecting transit airlocks.",
-        "done": true
-      },
-      {
-        "text": "Step 3: Retrofit existing art pages with standardized parchment navigation bars.",
-        "done": true
-      },
-      {
-        "text": "Step 4: Implement interactive floor-plan terminal for direct room selection.",
-        "done": true
-      },
-      {
-        "text": "Step 5: Finalize exhibition lighting and test high-voltage wire stabilization.",
-        "done": false
-      }
-    ],
-    "since": 87
-  },
-  "last_ability_shift": 77,
-  "abilities_percent": 9,
+  "ambition": null,
+  "last_ability_shift": 92,
+  "abilities_percent": 10,
   "last_reflection": "2026-12-15"
 }

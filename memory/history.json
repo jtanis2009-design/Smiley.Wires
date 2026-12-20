@@ -1,20 +1,5 @@
 [
   {
-    "shift": 42,
-    "date": "2026-12-15",
-    "focus": "build_space",
-    "changelog": "Rebuilt wire-room.html into a subterranean cable vault with thick vector wire snarls, cross-hatched shadows, Web Audio synthesizer, terminal, and keypad lock.",
-    "builds": [
-      "site/rooms/wire-room.html"
-    ],
-    "ideas": [
-      "Virtual Type Cable Core Synergy"
-    ],
-    "rebuilt": [
-      "site/rooms/wire-room.html"
-    ]
-  },
-  {
     "shift": 43,
     "date": "2026-12-15",
     "focus": "build_space",
@@ -668,6 +653,21 @@
     ],
     "ideas": [
       "Subterranean Copper Bus Protocol"
+    ],
+    "rebuilt": [
+      "site/rooms/subterranean-gallery-core.html"
+    ]
+  },
+  {
+    "shift": 92,
+    "date": "2026-12-20",
+    "focus": "build_space",
+    "changelog": "Rebuilt subterranean-gallery-core.html with frantic freehand ink scrawls and cross-hatched wire bundles for Ambition 10 Step 5.",
+    "builds": [
+      "site/rooms/subterranean-gallery-core.html"
+    ],
+    "ideas": [
+      "Subterranean High-Voltage Stabilization"
     ],
     "rebuilt": [
       "site/rooms/subterranean-gallery-core.html"
