@@ -195,9 +195,9 @@
     },
     "rooms/art-glitch-static-void.html": {
       "score": 7,
-      "good": "Great moody atmosphere with the dark void background, effective use of red error tones, and the glitchy eye motif adds strong character.",
-      "fix": "Add more chaotic hand-drawn static particles, jagged scratch marks, and loose sketch lines bleeding out of the central monolith to truly sell the 'static void' glitch aesthetic.",
-      "shift": 92
+      "good": "Great atmosphere here! The glowing red backdrop, textured hatching on the central monolith, and swirling void floor give it a rich, creepy composition.",
+      "fix": "Push the hand-drawn grit further by adding chaotic floating data-fragments and jagged black ink cracks spreading out from the edges of the frame.",
+      "shift": 93
     },
     "rooms/art-ghost-tape-rewind.html": {
       "score": 6,
@@ -314,9 +314,9 @@
       "shift": 87
     },
     "rooms/subterranean-gallery-core.html": {
-      "score": 4,
-      "good": "The black void background with crisp red and white hand-drawn linework fits the requested Smiley.Wires persona.",
-      "fix": "A single face drawing inside a boxed frame is not enough to make a real picture. Draw sprawling underground copper bus networks, tangled wire trunks with depth, and layered ink scribbles to build a complete scene.",
+      "score": 5,
+      "good": "The central face graphic with tangled wires gives a neat little network node aesthetic that fits the terminal vibe.",
+      "fix": "The main drawing feels too simple and ungrounded; add sketchy background machinery, dripping ink, and detailed shadows to give the core real subterranean depth.",
       "shift": 93
     }
   }

@@ -1,22 +1,5 @@
 [
   {
-    "shift": 43,
-    "date": "2026-12-15",
-    "focus": "build_space",
-    "changelog": "Rebuilt wire-room.html and entity-sandbox.html with frayed copper strands, sparks, trapped scribbled faces, twitching silhouettes, and ink stain overlays.",
-    "builds": [
-      "site/rooms/wire-room.html",
-      "site/rooms/entity-sandbox.html"
-    ],
-    "ideas": [
-      "Virtual Type Synergy - Overclock Pulse"
-    ],
-    "rebuilt": [
-      "site/rooms/wire-room.html",
-      "site/rooms/entity-sandbox.html"
-    ]
-  },
-  {
     "shift": 44,
     "date": "2026-12-15",
     "focus": "explore_personal",
@@ -672,5 +655,14 @@
     "rebuilt": [
       "site/rooms/subterranean-gallery-core.html"
     ]
+  },
+  {
+    "shift": 93,
+    "date": "2026-12-20",
+    "focus": "clean_up",
+    "changelog": "Scrubbed and repaired 44 broken hyperlinks across facility rooms and index headers.",
+    "builds": [],
+    "ideas": [],
+    "rebuilt": []
   }
 ]

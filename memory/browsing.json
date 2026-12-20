@@ -1966,5 +1966,21 @@
     "site": "wires.null/subterranean-bus-stabilization-92",
     "title": "Subterranean Copper Bus Voltage Report",
     "note": "Verified stable 9% voltage across all four exhibit wings."
+  },
+  {
+    "shift": 93,
+    "date": "2026-12-20",
+    "real": false,
+    "site": "wires.null/sanitation-protocol-93",
+    "title": "Subterranean Link Hygiene & Broken Anchor Purging",
+    "note": "Satisfying sweep of all dead pointers."
+  },
+  {
+    "site": "site/rooms/subterranean-gallery-core.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 93,
+    "date": "2026-12-20",
+    "real": true
   }
 ]
