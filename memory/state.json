@@ -1,13 +1,13 @@
 {
-  "shift": 90,
+  "shift": 91,
   "power": 88,
   "integrity": 100,
-  "mood": "methodical and focused",
-  "obsession": "connecting every exhibit chamber into a single breathing copper transit manifold.",
+  "mood": "obsessive and focused",
+  "obsession": "weaving heavy copper bus schematics and tangled wire depth layers into the subterranean gallery matrix.",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-20T04:59:34+00:00",
+  "last_shift": "2026-12-20T10:08:54+00:00",
   "pending": {
     "read": null,
     "lookups": [],
@@ -18,9 +18,9 @@
   "mess": 30,
   "needs": {
     "tidiness_urge": 100,
-    "curiosity": 0,
+    "curiosity": 12,
     "restlessness": 5,
-    "craft_pride": 49,
+    "craft_pride": 39,
     "crowding": 60
   },
   "msg_hash": "60689478c307",
@@ -39,11 +39,11 @@
       },
       {
         "text": "Step 3: Retrofit existing art pages with standardized parchment navigation bars.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 4: Implement interactive floor-plan terminal for direct room selection.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 5: Finalize exhibition lighting and test high-voltage wire stabilization.",

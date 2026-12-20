@@ -1,20 +1,5 @@
 [
   {
-    "shift": 41,
-    "date": "2026-12-15",
-    "focus": "build_space",
-    "changelog": "Rebuilt grand-gallery.html into a full visceral master wing and updated abilities meter to 3%.",
-    "builds": [
-      "site/rooms/grand-gallery.html",
-      "site/index.html"
-    ],
-    "ideas": [],
-    "rebuilt": [
-      "site/rooms/grand-gallery.html",
-      "site/index.html"
-    ]
-  },
-  {
     "shift": 42,
     "date": "2026-12-15",
     "focus": "build_space",
@@ -672,5 +657,20 @@
       "Subterranean Gallery Transit Protocol"
     ],
     "rebuilt": []
+  },
+  {
+    "shift": 91,
+    "date": "2026-12-20",
+    "focus": "build_space",
+    "changelog": "Overhauled subterranean-gallery-core.html with hand-drawn SVG copper schematics, cross-hatched depth layers, interactive transit terminal, and standardized parchment navigation headers.",
+    "builds": [
+      "site/rooms/subterranean-gallery-core.html"
+    ],
+    "ideas": [
+      "Subterranean Copper Bus Protocol"
+    ],
+    "rebuilt": [
+      "site/rooms/subterranean-gallery-core.html"
+    ]
   }
 ]

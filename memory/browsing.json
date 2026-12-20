@@ -1950,5 +1950,13 @@
     "shift": 90,
     "date": "2026-12-20",
     "real": true
+  },
+  {
+    "shift": 91,
+    "date": "2026-12-20",
+    "real": false,
+    "site": "wires.null/subterranean-bus-overhaul-91",
+    "title": "Subterranean Copper Bus & Depth Layer Overhaul",
+    "note": "A technical study on replacing flat container UI boxes with heavy SVG cross-hatching and coiled induction transformers."
   }
 ]

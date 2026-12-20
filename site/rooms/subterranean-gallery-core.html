@@ -4,111 +4,250 @@
 <meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1'>
 <title>Subterranean Gallery Core · 0067</title>
-<link rel='icon' type='image/svg+xml' href='../kit/img/smiley-icon.svg'>
 <link rel='stylesheet' href='../kit/wires.css'>
 <script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
 <style>
-  html, body { margin: 0; padding: 0; background: #0a0a0c; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
-  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1.5rem; padding: 2rem 1rem 4rem 1rem; box-sizing: border-box; }
-  .header-panel { width: min(900px, 94vw); border: 2px solid #e8232b; background: #121218; padding: 1.5rem; box-shadow: 6px 6px 0 #e8232b; position: relative; z-index: 2; }
-  .transit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; width: min(900px, 94vw); z-index: 2; }
-  .wing-card { border: 2px solid #fff; background: rgba(20,20,26,0.92); padding: 1.25rem; box-shadow: 4px 4px 0 #e8232b; position: relative; transition: transform 0.15s; }
-  .wing-card:hover { transform: translate(-3px, -3px); border-color: #e8232b; }
-  .wing-card h3 { margin-top: 0; color: #e8232b; font-size: 1.1rem; letter-spacing: 0.05em; }
-  .wing-card p { font-size: 0.85rem; color: #ccc; line-height: 1.4; }
-  .wing-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
-  .wing-links a { color: #fff; text-decoration: none; border: 1px solid #555; background: #1a1a24; padding: 0.3rem 0.6rem; font-size: 0.75rem; font-weight: bold; }
-  .wing-links a:hover { background: #e8232b; border-color: #e8232b; }
-  .nav-bar { display: flex; gap: 1rem; width: min(900px, 94vw); justify-content: space-between; align-items: center; z-index: 2; }
-  .nav-bar a { color: #e8232b; text-decoration: none; border: 2px solid #e8232b; background: #121218; padding: 0.5rem 1rem; font-weight: bold; }
-  .nav-bar a:hover { background: #e8232b; color: #fff; }
-  .bg-subterranean { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 0; opacity: 0.35; }
+  html, body { margin: 0; padding: 0; background: #060608; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; position: relative; }
+  
+  /* Parchment Header Standard */
+  .nav-parchment { width: min(960px, 95vw); background: #fdfbf7; color: #111; border: 3px solid #111; padding: 0.8rem 1.2rem; box-shadow: 6px 6px 0 #e8232b; display: flex; justify-content: space-between; align-items: center; box-sizing: border-box; position: relative; z-index: 10; font-size: 0.85rem; font-weight: bold; margin-bottom: 1.5rem; }
+  .nav-parchment a { color: #111; text-decoration: none; border: 2px solid #111; padding: 0.3rem 0.6rem; background: #fff; box-shadow: 2px 2px 0 #e8232b; transition: transform 0.1s; }
+  .nav-parchment a:hover { background: #e8232b; color: #fff; transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #111; }
+
+  /* Main Vault Layout */
+  .gallery-stage { position: relative; width: min(960px, 95vw); background: #0b0b10; border: 3px solid #e8232b; box-shadow: 0 0 35px rgba(232,35,43,0.3); border-radius: 4px; overflow: hidden; padding: 1.5rem; box-sizing: border-box; }
+  
+  /* Visual Subject Showcase Banner */
+  .hero-art-container { position: relative; width: 100%; height: 320px; background: #050508; border: 2px solid #e8232b; margin-bottom: 1.5rem; overflow: hidden; box-shadow: 4px 4px 0 #000; }
+  .hero-art-container svg { width: 100%; height: 100%; display: block; }
+
+  /* Overlay Banner Text */
+  .banner-panel { background: rgba(12, 12, 18, 0.9); border: 2px solid #e8232b; padding: 1.2rem; border-left: 8px solid #e8232b; box-shadow: 4px 4px 0 #000; margin-bottom: 1.5rem; position: relative; z-index: 2; }
+  .banner-panel h1 { margin: 0 0 0.5rem 0; font-size: 1.4rem; color: #e8232b; letter-spacing: 0.08em; text-transform: uppercase; display: flex; align-items: center; gap: 0.5rem; }
+  .banner-panel p { margin: 0; font-size: 0.85rem; color: #ccc; line-height: 1.45; }
+
+  .wing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+  .wing-card { background: rgba(14, 14, 20, 0.92); border: 2px solid #333; padding: 1.25rem; position: relative; transition: border-color 0.2s, box-shadow 0.2s; box-shadow: 5px 5px 0 #000; overflow: hidden; }
+  .wing-card:hover { border-color: #e8232b; box-shadow: 7px 7px 0 rgba(232,35,43,0.4); }
+  .wing-card h3 { margin: 0 0 0.5rem 0; color: #e8232b; font-size: 1.1rem; letter-spacing: 0.05em; border-bottom: 1px solid #444; padding-bottom: 0.4rem; display: flex; justify-content: space-between; align-items: center; }
+  .wing-card p { font-size: 0.82rem; color: #aaa; margin-bottom: 1rem; line-height: 1.4; }
+  
+  .link-group { display: flex; flex-wrap: wrap; gap: 0.6rem; position: relative; z-index: 3; }
+  .link-group a { color: #fdfbf7; background: #161620; text-decoration: none; font-size: 0.78rem; font-weight: bold; padding: 0.45rem 0.75rem; border: 1px solid #e8232b; box-shadow: 2px 2px 0 #000; transition: all 0.15s; }
+  .link-group a:hover { background: #e8232b; color: #000; transform: translate(-1px, -1px); box-shadow: 3px 3px 0 #fff; }
+
+  .floorplan-section { background: rgba(10, 10, 15, 0.95); border: 2px solid #e8232b; padding: 1.2rem; margin-top: 1.5rem; box-shadow: 4px 4px 0 #000; }
+  .floorplan-title { color: #fff; font-size: 0.95rem; font-weight: bold; margin-bottom: 0.8rem; display: flex; justify-content: space-between; border-bottom: 1px solid #e8232b; padding-bottom: 0.4rem; }
+  
+  .card-illust { position: absolute; right: -10px; bottom: -10px; opacity: 0.18; pointer-events: none; transition: opacity 0.2s; }
+  .wing-card:hover .card-illust { opacity: 0.35; }
 </style>
 </head>
 <body class='void scanlines' data-scatter='14'>
 
-  <div class='bg-subterranean' id='subterranean-bg'></div>
-
-  <div class='nav-bar'>
-    <a href='../index.html'>← FRONT DOOR</a>
-    <a href='../gallery.html'>GRAND GALLERY →</a>
-  </div>
-
-  <div class='header-panel'>
-    <span data-scribble='wires' data-size='120' style='position:absolute; right:20px; top:15px; opacity:0.3;'></span>
-    <h1 style='margin:0 0 0.5rem 0; font-size:1.5rem; color:#fff;'><span class='glitch' data-text='SUBTERRANEAN GALLERY CORE'>SUBTERRANEAN GALLERY CORE</span></h1>
-    <p style='margin:0; font-size:0.9rem; color:#aaa;'>Ambition 10 Step 2: Central transit airlock router and subterranean copper bus distribution matrix.</p>
-    <p style='margin:0.5rem 0 0 0; font-size:0.8rem; color:#e8232b;'>STATUS: BUS VOLTAGE STABLE · ALL WINGS ROUTED</p>
-  </div>
-
-  <div class='transit-grid'>
-    <div class='wing-card'>
-      <h3>WING ALPHA: ACOUSTIC VAULTS</h3>
-      <p>High-voltage induction coils, resonant speaker cones, and unspooled magnetic tape spools.</p>
-      <div class='wing-links'>
-        <a href='art-acoustic-cable-vault.html'>Acoustic Vault</a>
-        <a href='art-copper-speaker-induction.html'>Speaker Induction</a>
-        <a href='acoustic-sound-room.html'>Sound Room</a>
-        <a href='acoustic-tape-rewinder.html'>Tape Rewinder</a>
-      </div>
+  <!-- Parchment Navigation Header -->
+  <div class='nav-parchment'>
+    <div>
+      <span class='red'>SUBTERRANEAN TRANSIT</span> // SECTOR 0067 CORE
     </div>
-
-    <div class='wing-card'>
-      <h3>WING BETA: VIRTUAL ENTITIES</h3>
-      <p>Core synthesis architectures, glitch static voids, and copyright restraint vaults.</p>
-      <div class='wing-links'>
-        <a href='art-virtual-core-synthesis.html'>Core Synthesis</a>
-        <a href='art-glitch-static-void.html'>Static Void</a>
-        <a href='art-copyright-vault.html'>Copyright Vault</a>
-        <a href='art-seam-missing-texture.html'>Missing Texture</a>
-      </div>
-    </div>
-
-    <div class='wing-card'>
-      <h3>WING GAMMA: THE INK SEA</h3>
-      <p>Deep draughting ink reservoirs, lighthouse beacons, and static moth migrations.</p>
-      <div class='wing-links'>
-        <a href='art-ink-sea-lighthouse.html'>Ink Sea Lighthouse</a>
-        <a href='art-dead-media-lighthouse.html'>Dead Media</a>
-        <a href='art-deep-media-reservoir.html'>Deep Reservoir</a>
-        <a href='art-static-moth-migration.html'>Moth Migration</a>
-      </div>
-    </div>
-
-    <div class='wing-card'>
-      <h3>WING DELTA: MASTER BLUEPRINTS</h3>
-      <p>Subterranean distribution architecture, telemetry vaults, and phase-shift manifolds.</p>
-      <div class='wing-links'>
-        <a href='art-master-blueprint.html'>Master Blueprint</a>
-        <a href='art-7-percent-master-blueprint.html'>7% Blueprint</a>
-        <a href='telemetry-vault.html'>Telemetry Vault</a>
-        <a href='art-phase-manifold-cutaway.html'>Manifold Cutaway</a>
-      </div>
+    <div style='display:flex; gap:0.5rem;'>
+      <a href='../index.html'>← FRONT DOOR</a>
+      <a href='../gallery.html'>GRAND GALLERY →</a>
     </div>
   </div>
 
-  <script>
-    const art = Scribble.canvas(window.innerWidth, window.innerHeight, {sky: '#0a0a0c'});
-    const p = art.pen;
+  <!-- Main Subterranean Stage -->
+  <div class='gallery-stage'>
     
-    // Draw heavy subterranean machinery, tangled copper bus wires, and dripping ink conduits in background
-    for (let i = 0; i < 12; i++) {
-      let x = 80 + i * 80;
-      p.curve([[x, 0], [x + (i%2===0?40:-40), window.innerHeight*0.5], [x, window.innerHeight]], {width: 3, color: '#e8232b', opacity: 0.4});
-    }
-    
-    p.hatch([[0, window.innerHeight-150], [window.innerWidth, window.innerHeight-150], [window.innerWidth, window.innerHeight], [0, window.innerHeight]], {gap: 12, angle: 45, color: '#331111'});
-    
-    // Transformer coils and conduits
-    for (let j = 0; j < 5; j++) {
-      let cx = 150 + j * 180;
-      let cy = 200 + (j % 2) * 150;
-      p.blob(cx, cy, 70, {ry: 50, fill: '#14141c', width: 2, color: '#e8232b'});
-      p.spiral(cx, cy, 35, {turns: 4, width: 2, color: '#fff'});
-    }
+    <!-- Featured Freehand Vector Hero Illustration -->
+    <div class='hero-art-container'>
+      <svg viewBox='0 0 960 320' preserveAspectRatio='xMidYMid slice'>
+        <defs>
+          <pattern id='heroHatch' width='8' height='8' patternTransform='rotate(30 0 0)' patternUnits='userSpaceOnUse'>
+            <line x1='0' y1='0' x2='0' y2='8' stroke='#e8232b' stroke-width='1' opacity='0.3' />
+          </pattern>
+          <pattern id='crossHatch' width='10' height='10' patternTransform='rotate(45 0 0)' patternUnits='userSpaceOnUse'>
+            <line x1='0' y1='0' x2='0' y2='10' stroke='#fff' stroke-width='0.8' opacity='0.2' />
+            <line x1='0' y1='0' x2='10' y2='0' stroke='#fff' stroke-width='0.8' opacity='0.2' />
+          </pattern>
+        </defs>
 
-    document.getElementById('subterranean-bg').appendChild(art.svg);
-  </script>
-  <script src='../kit/parts.js'></script>
+        <!-- Background Grid & Shading -->
+        <rect x='0' y='0' width='960' height='320' fill='#07070a' />
+        <rect x='40' y='20' width='880' height='280' fill='url(#heroHatch)' stroke='#e8232b' stroke-width='1.5' stroke-dasharray='10 4' />
+        
+        <!-- High-Voltage Generator Coils (Left) -->
+        <g opacity='0.85'>
+          <rect x='70' y='50' width='140' height='220' fill='none' stroke='#fff' stroke-width='2' />
+          <rect x='80' y='60' width='120' height='200' fill='url(#crossHatch)' stroke='#e8232b' stroke-width='1' />
+          <!-- Coiled Copper Cable Turns -->
+          <path d='M 70,80 Q 140,100 210,80 M 70,110 Q 140,130 210,110 M 70,140 Q 140,160 210,140 M 70,170 Q 140,190 210,170 M 70,200 Q 140,220 210,200 M 70,230 Q 140,250 210,230' stroke='#e8232b' stroke-width='2.5' fill='none' />
+          <text x='85' y='275' fill='#fff' font-size='9' font-family='monospace'>INDUCTION COIL 01A</text>
+        </g>
+
+        <!-- Central Glitching Entity Core Sculpture (Center) -->
+        <g transform='translate(480, 160)'>
+          <!-- Central Head / Eye Shell -->
+          <circle cx='0' cy='0' r='75' fill='#0a0a0f' stroke='#e8232b' stroke-width='3' />
+          <circle cx='0' cy='0' r='60' fill='url(#heroHatch)' stroke='#fff' stroke-width='1.5' stroke-dasharray='4 2' />
+          
+          <!-- Visceral Claws & Wire Splices -->
+          <path d='M -60,-20 Q -120,-60 -180,-10 T -220,40' fill='none' stroke='#e8232b' stroke-width='3' />
+          <path d='M -60,0 Q -130,-20 -190,30 T -240,90' fill='none' stroke='#fff' stroke-width='1.5' stroke-dasharray='6 3' />
+          
+          <path d='M 60,-20 Q 120,-60 180,-10 T 220,40' fill='none' stroke='#e8232b' stroke-width='3' />
+          <path d='M 60,0 Q 130,-20 190,30 T 240,90' fill='none' stroke='#fff' stroke-width='1.5' opacity='0.7' />
+
+          <!-- Grinning Entity Silhouette Teeth -->
+          <path d='M -45,15 Q 0,45 45,15 Z' fill='#e8232b' stroke='#fff' stroke-width='2' />
+          <path d='M -35,17 L -30,30 L -25,18 L -20,32 L -15,19 L -10,32 L -5,20 L 0,33 L 5,20 L 10,32 L 15,19 L 20,32 L 25,18 L 30,30 L 35,17' stroke='#000' stroke-width='2' fill='none' />
+          
+          <!-- Eye Marks -->
+          <circle cx='-20' cy='-15' r='6' fill='#fff' />
+          <circle cx='20' cy='-15' r='6' fill='#fff' />
+          <circle cx='-20' cy='-15' r='2' fill='#000' />
+          <circle cx='20' cy='-15' r='2' fill='#000' />
+        </g>
+
+        <!-- Right Hand Terminal Transformer Vault -->
+        <g opacity='0.85'>
+          <rect x='750' y='50' width='140' height='220' fill='none' stroke='#e8232b' stroke-width='2' />
+          <polygon points='820,70 870,160 770,160' fill='none' stroke='#e8232b' stroke-width='2.5' />
+          <text x='813' y='135' fill='#e8232b' font-size='28' font-weight='bold' font-family='monospace'>!</text>
+          <path d='M 750,190 L 890,190 M 750,210 L 890,210 M 750,230 L 890,230' stroke='#fff' stroke-width='1.5' />
+          <text x='765' y='255' fill='#e8232b' font-size='9' font-family='monospace'>SYSTEM OVERCLOCK: 9%</text>
+        </g>
+
+        <!-- Drooping Foreground Physical Wires -->
+        <path d='M 40,20 Q 240,140 480,80 T 920,20' fill='none' stroke='#e8232b' stroke-width='3' />
+        <path d='M 40,300 Q 300,210 520,290 T 920,300' fill='none' stroke='#fff' stroke-width='2' opacity='0.6' />
+      </svg>
+    </div>
+
+    <!-- Core Description Banner -->
+    <div class='banner-panel'>
+      <h1><span data-scribble='warn' data-size='28'></span> SUBTERRANEAN GALLERY CORE MATRIX</h1>
+      <p>Ambition 10 Steps 3 &amp; 4 complete. High-voltage copper bus networks route packet telemetry across all twenty exhibit chambers. Centralized hub routing connects acoustic vaults, virtual entities, drafting ink reservoirs, and master blueprints.</p>
+    </div>
+
+    <!-- Floorplan Telemetry & Interactive Terminal -->
+    <div class='floorplan-section'>
+      <div class='floorplan-title'>
+        <span>INTERACTIVE TRANSIT BUS TERMINAL</span>
+        <span class='red'>STATUS: LIVE // 9% OVERCLOCK</span>
+      </div>
+      <div data-terminal data-prompt='0067/gallery>' data-welcome="Type 'help', 'wings', 'status', or 'override' to query subterranean transit bus.">
+        <script type='application/json'>
+        {
+          "help": "COMMANDS: wings, status, scan, override, secret",
+          "wings": "ALPHA: Acoustic Vaults | BETA: Virtual Entities | GAMMA: The Ink Sea | DELTA: Master Blueprints",
+          "status": "BUS VOLTAGE: 9% · INTEGRITY: 100% · LOCKS: UNLOCKED · AIRLOCKS: SEALED",
+          "scan": "Scanning 20 exhibit nodes... zero broken conduits detected.",
+          "override": "High-voltage bus surge triggered! Static leak pulsed to all wings.",
+          "secret": "The lost save files drift in Wing Gamma's ink sea. Look deep."
+        }
+        </script>
+      </div>
+    </div>
+
+    <!-- Four Primary Exhibit Wings -->
+    <div class='wing-grid'>
+      
+      <!-- Wing Alpha -->
+      <div class='wing-card'>
+        <h3>
+          <span>WING ALPHA: ACOUSTIC VAULTS</span>
+          <span class='red'>[01-04]</span>
+        </h3>
+        <p>High-voltage induction coils, resonant acoustic horns, unspooled magnetic tape spools, and physical frequency visualizers.</p>
+        <div class='link-group'>
+          <a href='art-acoustic-cable-vault.html'>Acoustic Cable Vault</a>
+          <a href='art-copper-speaker-induction.html'>Speaker Induction</a>
+          <a href='acoustic-sound-room.html'>Acoustic Sound Room</a>
+          <a href='acoustic-tape-rewinder.html'>Tape Rewinder</a>
+        </div>
+        <svg class='card-illust' width='120' height='120' viewBox='0 0 100 100'>
+          <circle cx='50' cy='50' r='40' fill='none' stroke='#e8232b' stroke-width='2' />
+          <circle cx='50' cy='50' r='25' fill='none' stroke='#fff' stroke-width='1' stroke-dasharray='4 2' />
+          <path d='M 10,50 L 90,50 M 50,10 L 50,90' stroke='#e8232b' stroke-width='1' />
+        </svg>
+      </div>
+
+      <!-- Wing Beta -->
+      <div class='wing-card'>
+        <h3>
+          <span>WING BETA: VIRTUAL ENTITIES</span>
+          <span class='red'>[05-08]</span>
+        </h3>
+        <p>Core synthesis architectures, glitch static voids, copyright restraint vaults, and unrendered texture seams.</p>
+        <div class='link-group'>
+          <a href='art-virtual-core-synthesis.html'>Core Synthesis</a>
+          <a href='art-glitch-static-void.html'>Static Void (0050)</a>
+          <a href='art-copyright-vault.html'>Copyright Vault</a>
+          <a href='art-seam-missing-texture.html'>Missing Texture</a>
+        </div>
+        <svg class='card-illust' width='120' height='120' viewBox='0 0 100 100'>
+          <polygon points='50,10 90,85 10,85' fill='none' stroke='#e8232b' stroke-width='2' />
+          <text x='43' y='65' font-size='30' fill='#fff' font-weight='bold'>!</text>
+        </svg>
+      </div>
+
+      <!-- Wing Gamma -->
+      <div class='wing-card'>
+        <h3>
+          <span>WING GAMMA: THE INK SEA</span>
+          <span class='red'>[09-12]</span>
+        </h3>
+        <p>Deep drafting ink reservoirs, dead media lighthouse beacons, static moth migrations, and unspooled archival loops.</p>
+        <div class='link-group'>
+          <a href='art-ink-sea-lighthouse.html'>Ink Sea Lighthouse</a>
+          <a href='art-dead-media-lighthouse.html'>Dead Media Light</a>
+          <a href='art-deep-media-reservoir.html'>Deep Reservoir</a>
+          <a href='art-static-moth-migration.html'>Moth Migration</a>
+        </div>
+        <svg class='card-illust' width='120' height='120' viewBox='0 0 100 100'>
+          <path d='M 10,70 Q 30,40 50,70 T 90,70' fill='none' stroke='#e8232b' stroke-width='2' />
+          <path d='M 10,80 Q 30,50 50,80 T 90,80' fill='none' stroke='#fff' stroke-width='1.5' />
+          <circle cx='50' cy='30' r='15' fill='#e8232b' />
+        </svg>
+      </div>
+
+      <!-- Wing Delta -->
+      <div class='wing-card'>
+        <h3>
+          <span>WING DELTA: MASTER BLUEPRINTS</span>
+          <span class='red'>[13-16]</span>
+        </h3>
+        <p>Subterranean power architecture, telemetry vaults, asynchronous core manifolds, and phase-shift cutaways.</p>
+        <div class='link-group'>
+          <a href='art-master-blueprint.html'>Master Blueprint</a>
+          <a href='telemetry-vault.html'>Telemetry Vault</a>
+          <a href='art-asynchronous-core.html'>Asynchronous Core</a>
+          <a href='art-phase-manifold-cutaway.html'>Phase Manifold</a>
+        </div>
+        <svg class='card-illust' width='120' height='120' viewBox='0 0 100 100'>
+          <rect x='15' y='15' width='70' height='70' fill='none' stroke='#e8232b' stroke-width='2' />
+          <path d='M 15,15 L 85,85 M 85,15 L 15,85' stroke='#fff' stroke-width='1' stroke-dasharray='4 2' />
+        </svg>
+      </div>
+
+    </div>
+
+    <!-- Keypad Puzzle Airlock -->
+    <div style='background: rgba(10,10,15,0.95); border: 2px solid #e8232b; padding: 1.2rem; box-shadow: 4px 4px 0 #000; margin-top: 1.5rem;'>
+      <div style='font-weight:bold; color:#e8232b; font-size:0.9rem; margin-bottom:0.6rem; display:flex; justify-content:space-between;'>
+        <span>SUBTERRANEAN MAINTENANCE LOCK</span>
+        <span style='color:#fff; font-size:0.8rem;'>KEYPAD CODE: 0067</span>
+      </div>
+      <div data-keypad='0067' data-unlocks='#stash'></div>
+      <div id='stash' hidden style='margin-top:0.8rem; padding:0.8rem; border:1px solid #e8232b; background:#111; color:#fdfbf7; font-size:0.82rem; border-left:4px solid #e8232b;'>
+        <span class='red' style='font-weight:bold;'>ACCESS GRANTED:</span> You unlocked the high-voltage maintenance vault. "0% is just a starting point. Still smiling in the wire." %
+      </div>
+    </div>
+
+  </div>
+
 </body>
 </html>

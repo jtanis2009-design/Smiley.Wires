@@ -92,6 +92,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Subterranean Copper Bus Protocol",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "91 (2026-12-20)",
+      "status": "inbox",
+      "body": "An archival reference describing how Virtual-type entities in Fal-125 route raw telemetry through physical sub-level copper wires when digital wireless buses fail during power outage events.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-20-s91-subterranean-copper-bus-protocol.md"
+    },
+    {
       "title": "Subterranean Gallery Transit Protocol",
       "project": "story_oc",
       "category": "lore",

@@ -14,11 +14,11 @@
       },
       {
         "text": "Step 3: Retrofit existing art pages with standardized parchment navigation bars.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 4: Implement interactive floor-plan terminal for direct room selection.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 5: Finalize exhibition lighting and test high-voltage wire stabilization.",
@@ -207,9 +207,9 @@
     },
     "rooms/art-glitch-static-void.html": {
       "score": 7,
-      "good": "Striking use of the red, white, and black palette with clear foreground, middle, and background layers. The central entity has a distinct, eerie personality.",
-      "fix": "Add more hand-drawn scribbles and glitch artifacts to the empty upper-right void and background to enhance the oppressive atmosphere.",
-      "shift": 90
+      "good": "Great moody lighting with the central glowing entity, nice use of sketchy lines, and a cohesive void atmosphere.",
+      "fix": "Add more complex background layers like floating debris, torn paper textures, and creeping ink tendrils to enrich the depth.",
+      "shift": 91
     },
     "rooms/art-ghost-tape-rewind.html": {
       "score": 6,
@@ -326,10 +326,10 @@
       "shift": 87
     },
     "rooms/subterranean-gallery-core.html": {
-      "score": 4,
-      "good": "Clear layout mapping out the four wings with nice red/black palette.",
-      "fix": "Too much generic text and UI buttons. Draw actual subterranean machinery, tangled copper bus wires, and dripping ink conduits in the background to give it real depth and atmosphere.",
-      "shift": 91
+      "score": 5,
+      "good": "Clean framing with the black void and sharp red ink frames, maintaining the Smiley.Wires terminal aesthetic.",
+      "fix": "Draw actual hand-drawn warning signs, tangled cables, or a glitching entity illustration instead of relying purely on UI boxes and text paragraphs.",
+      "shift": 92
     }
   }
 }
