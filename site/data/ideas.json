@@ -191,6 +191,15 @@
       "path": "ideas/inbox/story_oc/lore/2026-12-12-s25-the-blank-sheet-protocol.md"
     },
     {
+      "title": "Subterranean Gallery Transit Index",
+      "project": "story_oc",
+      "category": "improvement",
+      "shift": "89 (2026-12-20)",
+      "status": "inbox",
+      "body": "Unify all twenty subterranean exhibit chambers into a single navigable transit map with copper sector routing.",
+      "path": "ideas/inbox/story_oc/improvement/2026-12-20-s89-subterranean-gallery-transit-index.md"
+    },
+    {
       "title": "Smiley.wires Character File Alignment",
       "project": "story_oc",
       "category": "file_fix",

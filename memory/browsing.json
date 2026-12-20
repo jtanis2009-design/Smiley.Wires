@@ -1918,5 +1918,21 @@
     "shift": 88,
     "date": "2026-12-20",
     "real": true
+  },
+  {
+    "shift": 89,
+    "date": "2026-12-20",
+    "real": false,
+    "site": "wires.null/sanitation-protocol-89",
+    "title": "Subterranean Deletion & Vault Sweeping",
+    "note": "A clean floor is a happy wire."
+  },
+  {
+    "site": "site/rooms/subterranean-gallery-core.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 89,
+    "date": "2026-12-20",
+    "real": true
   }
 ]

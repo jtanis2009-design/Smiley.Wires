@@ -1,13 +1,13 @@
 {
-  "shift": 88,
+  "shift": 89,
   "power": 96,
-  "integrity": 99,
-  "mood": "methodical and ambitious",
-  "obsession": "seamless gallery architecture and heavy ink cross-hatching",
+  "integrity": 98,
+  "mood": "methodical and immaculate",
+  "obsession": "sweeping away broken links and old vector clutter",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-20T00:28:44+00:00",
+  "last_shift": "2026-12-20T00:48:47+00:00",
   "pending": {
     "read": "site/rooms/subterranean-gallery-core.html",
     "lookups": [],
@@ -15,13 +15,13 @@
     "web_searches": []
   },
   "unlocked_seen": [],
-  "mess": 17,
+  "mess": 37,
   "needs": {
     "tidiness_urge": 100,
     "curiosity": 0,
-    "restlessness": 20,
+    "restlessness": 30,
     "craft_pride": 30,
-    "crowding": 70
+    "crowding": 60
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",

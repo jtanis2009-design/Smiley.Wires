@@ -1,17 +1,17 @@
 {
-  "shift": 88,
+  "shift": 89,
   "power": 96,
-  "integrity": 99,
-  "mood": "methodical and ambitious",
-  "obsession": "seamless gallery architecture and heavy ink cross-hatching",
-  "last_shift": "2026-12-20T00:28:44+00:00",
-  "mess": 17,
+  "integrity": 98,
+  "mood": "methodical and immaculate",
+  "obsession": "sweeping away broken links and old vector clutter",
+  "last_shift": "2026-12-20T00:48:47+00:00",
+  "mess": 37,
   "needs": {
     "tidiness_urge": 100,
     "curiosity": 0,
-    "restlessness": 20,
+    "restlessness": 30,
     "craft_pride": 30,
-    "crowding": 70
+    "crowding": 60
   },
   "ambition": {
     "project": "Ambition 10: The Grand Subterranean Gallery Refactoring",

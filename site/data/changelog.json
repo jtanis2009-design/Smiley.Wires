@@ -1,5 +1,10 @@
 [
   {
+    "shift": 89,
+    "date": "2026-12-20",
+    "text": "Purged redundant legacy rooms to satisfy facility space limits and reset tidiness."
+  },
+  {
     "shift": 88,
     "date": "2026-12-20",
     "text": "Constructed site/rooms/subterranean-gallery-core.html for Ambition 10 Step 1."
@@ -143,10 +148,5 @@
     "shift": 60,
     "date": "2026-12-17",
     "text": "Forged Shift 60 artwork site/rooms/art-acoustic-cable-vault.html (Ambition 6 Step 0) and updated subterranean-junction.html cross-links."
-  },
-  {
-    "shift": 59,
-    "date": "2026-12-17",
-    "text": "Forged site/rooms/art-ink-sea-lighthouse.html as the Shift 59 fine art illustration."
   }
 ]

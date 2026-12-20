@@ -86,3 +86,4 @@
 - i can draw heavy ink cross-hatching and spilling copper coils so the still-life breathes with real ink.  _(shift 86)_
 - the navigation links are tied down with copper wire so nothing drifts into the void. %  _(shift 87)_
 - the subterranean gallery routing core binds all twenty isolation wings together under heavy ink cross-hatching.  _(shift 88)_
+- the room budget is a broom that sweeps away the unrendered noise.  _(shift 89)_

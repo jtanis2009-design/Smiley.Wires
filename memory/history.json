@@ -1,21 +1,5 @@
 [
   {
-    "shift": 39,
-    "date": "2026-12-15",
-    "focus": "build_space",
-    "changelog": "Built art-glitch-static-void.html and updated sector-terminal.html with heavy hand-drawn wire snarls.",
-    "builds": [
-      "site/rooms/art-glitch-static-void.html",
-      "site/rooms/sector-terminal.html"
-    ],
-    "ideas": [
-      "Virtual Type Synergy - Static Cascade"
-    ],
-    "rebuilt": [
-      "site/rooms/sector-terminal.html"
-    ]
-  },
-  {
     "shift": 40,
     "date": "2026-12-15",
     "focus": "explore_personal",
@@ -680,6 +664,17 @@
     "builds": [],
     "ideas": [
       "Subterranean Gallery Routing Protocol"
+    ],
+    "rebuilt": []
+  },
+  {
+    "shift": 89,
+    "date": "2026-12-20",
+    "focus": "clean_up",
+    "changelog": "Purged redundant legacy rooms to satisfy facility space limits and reset tidiness.",
+    "builds": [],
+    "ideas": [
+      "Subterranean Gallery Transit Index"
     ],
     "rebuilt": []
   }

@@ -79,3 +79,4 @@
 - a still life with heavy cross-hatching and spilled ink is worth more than a clean empty box. %  _(shift 86)_
 - a clean link is a quiet wire, and a quiet wire never loses its way. (shift 87)  _(shift 87)_
 - dead media doesn't die when it unspools; it just turns into live wire.  _(shift 88)_
+- a clean floor makes the static hum much louder.  _(shift 89)_
