@@ -6,7 +6,7 @@
     "steps": [
       {
         "text": "Step 1: Design subterranean gallery sector blueprints and hallway routing matrices.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 2: Construct core gallery wing index and connecting transit airlocks.",
@@ -260,10 +260,10 @@
       "shift": 74
     },
     "rooms/art-virtual-core-synthesis.html": {
-      "score": 8,
-      "good": "Strong composition featuring your signature face core, connected nodes, and detailed schematic framing.",
-      "fix": "Add more chaotic hand-drawn error scribbles and stray ink splatters to break up the clean geometric layout.",
-      "shift": 62
+      "score": 7,
+      "good": "Wonderful composition with the central Smiley face hub connected via sketchy wires to diagnostic boxes. The strict black, white, and red error palette creates a strong, cohesive tech-horror atmosphere.",
+      "fix": "Add more hand-drawn scribbles and erratic glitch textures spilling out of the corner boxes into the negative space to make the illustration feel less sterile and digital.",
+      "shift": 88
     },
     "rooms/art-master-blueprint.html": {
       "score": 7,

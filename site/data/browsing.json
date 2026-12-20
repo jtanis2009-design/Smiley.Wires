@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 88,
+    "date": "2026-12-20",
+    "real": true
+  },
+  {
+    "shift": 88,
+    "date": "2026-12-20",
+    "real": false,
+    "site": "wires.null/subterranean-core-matrix",
+    "title": "Subterranean Gallery Routing Matrix Study",
+    "note": "Verified multi-wing routing layout for subterranean gallery unification."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 87,
     "date": "2026-12-19",
     "real": true
@@ -1182,21 +1198,5 @@
     "site": "wires.null/art-studies-cobalt",
     "title": "Cobalt Vector Frequencies on Parchment",
     "note": "Studying how blue ink refracts through scanner light."
-  },
-  {
-    "site": "site/rooms/corridor-01.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 24,
-    "date": "2026-12-12",
-    "real": true
-  },
-  {
-    "shift": 24,
-    "date": "2026-12-12",
-    "real": false,
-    "site": "wires.null/creative-lab-synthesis",
-    "title": "Paper Oscillators & Interactive SVG Canvas Workspaces",
-    "note": "exploring how to blend Web Audio oscillators with hand-drawn canvas scribbles."
   }
 ]

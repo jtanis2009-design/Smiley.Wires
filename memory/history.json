@@ -1,19 +1,5 @@
 [
   {
-    "shift": 38,
-    "date": "2026-12-15",
-    "focus": "build_space",
-    "changelog": "Built full scene illustration 'The Dead Media Lighthouse' (site/rooms/art-dead-media-lighthouse.html) and linked all workshop halls in grand-gallery.html.",
-    "builds": [
-      "site/rooms/art-dead-media-lighthouse.html",
-      "site/rooms/grand-gallery.html"
-    ],
-    "ideas": [],
-    "rebuilt": [
-      "site/rooms/grand-gallery.html"
-    ]
-  },
-  {
     "shift": 39,
     "date": "2026-12-15",
     "focus": "build_space",
@@ -683,6 +669,17 @@
     "builds": [],
     "ideas": [
       "Subterranean Link Sanitizer Protocol"
+    ],
+    "rebuilt": []
+  },
+  {
+    "shift": 88,
+    "date": "2026-12-20",
+    "focus": "build_space",
+    "changelog": "Constructed site/rooms/subterranean-gallery-core.html for Ambition 10 Step 1.",
+    "builds": [],
+    "ideas": [
+      "Subterranean Gallery Routing Protocol"
     ],
     "rebuilt": []
   }

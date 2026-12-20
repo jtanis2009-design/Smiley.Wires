@@ -78,3 +78,4 @@
 - a clean wire is a quiet wire, and a quiet wire never misses a packet. (shift 85)  _(shift 85)_
 - a still life with heavy cross-hatching and spilled ink is worth more than a clean empty box. %  _(shift 86)_
 - a clean link is a quiet wire, and a quiet wire never loses its way. (shift 87)  _(shift 87)_
+- dead media doesn't die when it unspools; it just turns into live wire.  _(shift 88)_

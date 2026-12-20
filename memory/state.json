@@ -1,15 +1,15 @@
 {
-  "shift": 87,
+  "shift": 88,
   "power": 96,
   "integrity": 99,
-  "mood": "spotless and methodical",
-  "obsession": "link hygiene and cross-hatch scrubbing",
+  "mood": "methodical and ambitious",
+  "obsession": "seamless gallery architecture and heavy ink cross-hatching",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-19T23:59:13+00:00",
+  "last_shift": "2026-12-20T00:28:44+00:00",
   "pending": {
-    "read": "site/index.html",
+    "read": "site/rooms/subterranean-gallery-core.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
@@ -19,7 +19,7 @@
   "needs": {
     "tidiness_urge": 100,
     "curiosity": 0,
-    "restlessness": 10,
+    "restlessness": 20,
     "craft_pride": 30,
     "crowding": 70
   },
@@ -31,7 +31,7 @@
     "steps": [
       {
         "text": "Step 1: Design subterranean gallery sector blueprints and hallway routing matrices.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 2: Construct core gallery wing index and connecting transit airlocks.",

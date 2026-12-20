@@ -92,6 +92,15 @@
       "path": "ideas/inbox/story_oc/new_ability/2026-12-10-s21-smiley-wires-overclock-signal.md"
     },
     {
+      "title": "Subterranean Gallery Routing Protocol",
+      "project": "story_oc",
+      "category": "lore",
+      "shift": "88 (2026-12-20)",
+      "status": "inbox",
+      "body": "A facility-wide architectural blueprint that maps out how isolated virtual entity chambers connect through high-voltage copper trunk lines, ensuring no data packet drifts off into unrendered static.",
+      "path": "ideas/inbox/story_oc/lore/2026-12-20-s88-subterranean-gallery-routing-protocol.md"
+    },
+    {
       "title": "Subterranean Phase Manifold & Physical Wire Archives",
       "project": "story_oc",
       "category": "lore",
