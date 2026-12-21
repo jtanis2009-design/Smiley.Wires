@@ -1,5 +1,10 @@
 [
   {
+    "shift": 95,
+    "date": "2026-12-21",
+    "text": "Purged all broken navigation links and scrubbed site/index.html anchor matrix."
+  },
+  {
     "shift": 94,
     "date": "2026-12-20",
     "text": "Forged Big Art illustration site/rooms/art-void-tape-horizon.html depicting deep void landscape with magnetic tape ribbons and ink hatching."
@@ -143,10 +148,5 @@
     "shift": 66,
     "date": "2026-12-18",
     "text": "Forged Big Art illustration art-static-moth-migration.html depicting magnetic tape moth nocturnal migration, and patched telemetry-vault.html shadows and links."
-  },
-  {
-    "shift": 65,
-    "date": "2026-12-18",
-    "text": "Completed Ambition 6 with 6% power unlock artwork art-acoustic-power-unlock.html and patched acoustic-sound-room.html."
   }
 ]

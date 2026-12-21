@@ -1,14 +1,5 @@
 [
   {
-    "shift": 45,
-    "date": "2026-12-16",
-    "focus": "build_space",
-    "changelog": "Built entity-glitch-sandbox.html (Step 1 of Ambition 4).",
-    "builds": [],
-    "ideas": [],
-    "rebuilt": []
-  },
-  {
     "shift": 46,
     "date": "2026-12-16",
     "focus": "build_space",
@@ -660,5 +651,20 @@
     ],
     "ideas": [],
     "rebuilt": []
+  },
+  {
+    "shift": 95,
+    "date": "2026-12-21",
+    "focus": "clean_up",
+    "changelog": "Purged all broken navigation links and scrubbed site/index.html anchor matrix.",
+    "builds": [
+      "site/index.html"
+    ],
+    "ideas": [
+      "Front Door Navigation Hygiene Protocol"
+    ],
+    "rebuilt": [
+      "site/index.html"
+    ]
   }
 ]

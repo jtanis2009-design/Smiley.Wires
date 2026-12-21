@@ -443,6 +443,15 @@
       "path": "ideas/inbox/smiley/new_ability/2026-12-07-s17-static-leak-feedback-loop.md"
     },
     {
+      "title": "Front Door Navigation Hygiene Protocol",
+      "project": "smiley",
+      "category": "improvement",
+      "shift": "95 (2026-12-21)",
+      "status": "inbox",
+      "body": "A permanent sanitation pass on index.html to ensure all room links point to valid HTML files in the sector directories without dangling orphans.",
+      "path": "ideas/inbox/smiley/improvement/2026-12-21-s95-front-door-navigation-hygiene-protocol.md"
+    },
+    {
       "title": "Subterranean Link Sanitizer Protocol",
       "project": "smiley",
       "category": "improvement",
