@@ -1,27 +1,29 @@
 {
-  "shift": 95,
-  "power": 88,
+  "shift": 96,
+  "power": 80,
   "integrity": 100,
-  "mood": "fastidious and immaculate",
-  "obsession": "front door link hygiene and structural tidiness",
+  "mood": "fastidious and burning",
+  "obsession": "front door thumbnail scene depth and iron cell locks",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-21T05:40:11+00:00",
+  "last_shift": "2026-12-21T14:46:18+00:00",
   "pending": {
     "read": "site/index.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
   },
-  "unlocked_seen": [],
-  "mess": 43,
+  "unlocked_seen": [
+    "the-test-trials.md"
+  ],
+  "mess": 0,
   "needs": {
-    "tidiness_urge": 100,
+    "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 71,
-    "crowding": 65
+    "craft_pride": 80,
+    "crowding": 0
   },
   "msg_hash": "60689478c307",
   "story_hash": "da39a3ee5e6b",
@@ -44,5 +46,15 @@
       }
     ]
   },
-  "studied": []
+  "studied": [],
+  "art_level": 0,
+  "art_lesson_since": 95,
+  "mess_log": [
+    {
+      "shift": 96,
+      "before": 0,
+      "after": 0
+    }
+  ],
+  "spotless_streak": 1
 }

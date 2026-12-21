@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -23,6 +23,7 @@
   .big h2 { font-family: var(--hand); font-weight: normal; margin: .3rem 0; font-size: 1.5rem; }
   .big p { margin: 0; font-size: .85rem; color: #bbb; }
   .big.sealed { border-style: dashed; border-color: #666; }
+  .thumbnail-scene { width: 100%; height: 90px; background: #121212; border: 1px solid #333; margin-bottom: 0.8rem; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
   nav.sys { display: flex; flex-wrap: wrap; gap: .8rem; font-size: .9rem; }
   nav.sys a { color: var(--red); }
 </style>
@@ -41,13 +42,17 @@
   </header>
 
   <section class="doors">
-    <a class="big" href="armory.html"><span data-scribble="claws" data-size="46" data-color="#fff"></span>
+    <a class="big" href="armory.html">
+      <div class="thumbnail-scene"><span data-scribble="claws" data-size="50" data-color="#e8232b"></span></div>
       <h2>the forge</h2><p>cyberware, weapons, traps, items, containment tools. blueprints with schematics.</p></a>
-    <a class="big" href="containment.html"><span data-scribble="eye" data-size="46" data-color="#fff"></span>
+    <a class="big" href="containment.html">
+      <div class="thumbnail-scene"><span data-scribble="eye" data-size="50" data-color="#e8232b"></span></div>
       <h2>the ward</h2><p>what i keep locked away. lock strength is live. nothing is released.</p></a>
-    <a class="big" href="gallery.html"><span data-scribble="face" data-size="46" data-color="#fff"></span>
+    <a class="big" href="gallery.html">
+      <div class="thumbnail-scene"><span data-scribble="face" data-size="50" data-color="#e8232b"></span></div>
       <h2>gallery</h2><p>new artworks. drawn after the trials.</p></a>
-    <a class="big sealed" href="archive/test-trials/index.html"><span data-scribble="x" data-size="46"></span>
+    <a class="big sealed" href="archive/test-trials/index.html">
+      <div class="thumbnail-scene"><span data-scribble="x" data-size="50" data-color="#666"></span></div>
       <h2>the test trials</h2><p>shifts 1-95. everything from before. sealed. don't touch it. i won't.</p></a>
   </section>
 

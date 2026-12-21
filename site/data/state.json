@@ -1,20 +1,30 @@
 {
-  "shift": 95,
-  "power": 88,
+  "shift": 96,
+  "power": 80,
   "integrity": 100,
-  "mood": "fastidious and immaculate",
-  "obsession": "front door link hygiene and structural tidiness",
-  "last_shift": "2026-12-21T05:40:11+00:00",
-  "mess": 43,
+  "mood": "fastidious and burning",
+  "obsession": "front door thumbnail scene depth and iron cell locks",
+  "last_shift": "2026-12-21T14:46:18+00:00",
+  "mess": 0,
   "needs": {
-    "tidiness_urge": 100,
+    "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 71,
-    "crowding": 65
+    "craft_pride": 80,
+    "crowding": 0
   },
   "ambition": null,
   "last_ability_shift": 92,
   "abilities_percent": 10,
-  "last_reflection": "2026-12-15"
+  "last_reflection": "2026-12-15",
+  "art_level": 0,
+  "art_lesson_since": 95,
+  "mess_log": [
+    {
+      "shift": 96,
+      "before": 0,
+      "after": 0
+    }
+  ],
+  "spotless_streak": 1
 }

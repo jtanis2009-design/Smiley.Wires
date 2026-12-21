@@ -1,0 +1,66 @@
+{
+  "level": 0,
+  "total": 12,
+  "lessons": [
+    {
+      "name": "Light and shadow",
+      "task": "one light source per picture. everything facing it is lit, everything behind it is hatched dark. cast shadows on the floor.",
+      "passed": false
+    },
+    {
+      "name": "Perspective",
+      "task": "a room or street in one- or two-point perspective: a horizon line, vanishing points, things shrink with distance.",
+      "passed": false
+    },
+    {
+      "name": "Materials",
+      "task": "make metal look like metal, cloth like cloth, ink like wet ink: different hatching, highlights and edges for each.",
+      "passed": false
+    },
+    {
+      "name": "Cutaway and exploded views",
+      "task": "draw a machine or implant cut open or pulled apart, every part labelled with a leader line. blueprint style.",
+      "passed": false
+    },
+    {
+      "name": "Gesture and figure",
+      "task": "a creature or person in a strong pose with weight and motion. draw the action line first, then the body.",
+      "passed": false
+    },
+    {
+      "name": "Character design sheet",
+      "task": "one original character: front, side and back view, plus 3 close-up details (hands, face, gear).",
+      "passed": false
+    },
+    {
+      "name": "Composition",
+      "task": "rule of thirds, a clear focal point, foreground framing, and leading lines that walk the eye to the subject.",
+      "passed": false
+    },
+    {
+      "name": "Atmosphere",
+      "task": "fog, dust, depth haze, rain or smoke: things further away get lighter and softer. mood first.",
+      "passed": false
+    },
+    {
+      "name": "Sequential art",
+      "task": "a 4-6 panel comic with a beginning, a turn and an ending. vary the shot sizes (wide, medium, close).",
+      "passed": false
+    },
+    {
+      "name": "Texture and detail density",
+      "task": "a big piece where the closer you look the more you find: 60+ drawn elements, tiny stories in corners.",
+      "passed": false
+    },
+    {
+      "name": "A series",
+      "task": "three pieces that belong together: same world, same palette, different moments. one per shift.",
+      "passed": false
+    },
+    {
+      "name": "Masterwork",
+      "task": "your best picture yet. everything you learned in one image. take two shifts if you need to.",
+      "passed": false
+    }
+  ]
+}

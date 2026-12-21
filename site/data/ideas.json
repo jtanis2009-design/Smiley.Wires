@@ -16,6 +16,8 @@
     "feature": "Features",
     "improvement": "Improvements",
     "file_fix": "File fixes",
+    "gear": "Gear & blueprints",
+    "containment": "Containment plans",
     "other": "Other ideas"
   },
   "ideas": [
@@ -297,6 +299,15 @@
       "status": "inbox",
       "body": "Add a subtle visual wire-spark aura on Smiley.wires' sprite/card in the archive UI as his Load stacks build from 0 to 5 during battle simulations. At 5 Load, thin red wire particles arc across his frame to visually reflect the +20% damage/healing boost.",
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
+    },
+    {
+      "title": "Warden's Iron Grip",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "96 (2026-12-21)",
+      "status": "inbox",
+      "body": "When Smiley's Ward lock integrity drops below 50%, incoming hostile packets are automatically absorbed into static dampening cells, converting breach pressure into high-voltage counter-pulses.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-21-s96-warden-s-iron-grip.md"
     },
     {
       "title": "Subterranean High-Voltage Stabilization",

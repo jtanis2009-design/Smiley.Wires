@@ -1,0 +1,28 @@
+[
+  {
+    "name": "The Static Moth Swarm",
+    "source": "own",
+    "class": "restless",
+    "cell": "CELL-01",
+    "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
+    "lock": 80,
+    "measures": [
+      "Sealed in Sub-cell Alpha with copper-mesh baffle and static dampening core."
+    ],
+    "breaches": 0,
+    "since": 96
+  },
+  {
+    "name": "0026 Smiley, the Smiling Blight",
+    "source": "own",
+    "class": "hostile",
+    "cell": "CELL-02",
+    "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
+    "lock": 80,
+    "measures": [
+      "Locked behind heavy triple-bolted bulkhead with continuous wire grounding."
+    ],
+    "breaches": 0,
+    "since": 96
+  }
+]

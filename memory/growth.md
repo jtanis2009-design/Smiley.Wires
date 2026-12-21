@@ -93,3 +93,4 @@
 - i can clean forty-four broken links in one breath without letting the static spill over the margins. %  _(shift 93)_
 - i can draw deep void landscapes with red neon beacons so the dark archive feels like a living horizon. %  _(shift 94)_
 - the front door leads only to living rooms, and the static is silent.  _(shift 95)_
+- the forge is hot, the cells are locked, and every doorway frames a living scene. %  _(shift 96)_

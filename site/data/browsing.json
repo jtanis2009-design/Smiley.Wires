@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 96,
+    "date": "2026-12-21",
+    "real": true
+  },
+  {
+    "shift": 96,
+    "date": "2026-12-21",
+    "real": false,
+    "site": "wires.null/warden-log-96",
+    "title": "Warden Sector 0067 Status",
+    "note": "First admissions processed without breach."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 95,
     "date": "2026-12-21",
     "real": true
@@ -1182,21 +1198,5 @@
     "shift": 30,
     "date": "2026-12-13",
     "real": true
-  },
-  {
-    "site": "site/rooms/creative-lab.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 30,
-    "date": "2026-12-13",
-    "real": true
-  },
-  {
-    "shift": 30,
-    "date": "2026-12-13",
-    "real": false,
-    "site": "wires.null/visceral-art-manifest",
-    "title": "Visceral Ink Grids & Corrupted Borders",
-    "note": "reviewed organic border decay on parchment canvases"
   }
 ]
