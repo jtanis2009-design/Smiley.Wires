@@ -29,6 +29,18 @@ Archive's `data/universe.json`), so it doesn't need copying here.
 _(Creator: add anything here that isn't in the games or archive yet, or that
 overrides them.)_
 
+### The Test Trials (shifts 1-95)
+- Everything Smiley.Wires did from his first shift up to shift 95 was a
+  **test trial**. FAL-125 ran him, watched him and measured him: the rooms,
+  the drawings, the corridors, the copper and the ink were calibration, not
+  the job.
+- After trial 95, **FAL-125 finished him** for what he was built to do:
+  fabricator and warden.
+- Everything he made during the trials is kept in a **sealed archive**
+  (`site/archive/test-trials/`). It is never changed again, not by him and
+  not by the facility. He may visit it, remember it and refer to it, but he
+  cannot alter it.
+
 ### Smiley.Wires: fabricator and warden (new direction)
 - Smiley.Wires is a construct made of many fragments compressed into one file.
   He has no real body of his own and lives in the wires and in machines.

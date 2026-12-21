@@ -1,173 +1,62 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="en">
 <head>
-<meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smiley.Wires · 0067</title>
-<link rel='icon' type='image/svg+xml' href='kit/img/smiley-icon.svg'>
-<link rel='manifest' href='manifest.webmanifest'>
-<meta name='theme-color' content='#07142f'>
-<link rel='stylesheet' href='kit/wires.css'>
-<script src='kit/scribble.js'></script>
+<link rel="icon" type="image/svg+xml" href="kit/img/smiley-icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="stylesheet" href="kit/wires.css">
+<script src="kit/scribble.js"></script>
+<script src="kit/parts.js"></script>
 <style>
-  html, body { margin: 0; padding: 0; background: #fdfbf7; color: #111; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
-  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1.25rem; position: relative; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
-  .corner-hatch { position: fixed; pointer-events: none; z-index: 1; opacity: 0.85; }
-  .top-left { top: 0; left: 0; width: 180px; height: 180px; }
-  .bottom-right { bottom: 0; right: 0; width: 220px; height: 220px; transform: rotate(180deg); }
-  .hero-desk-room { position: relative; width: min(860px, 94vw); height: 420px; border: 3px solid #111; background: #fff; box-shadow: 6px 6px 0 #e00; overflow: hidden; margin-top: 2.2rem; }
-  #boot { position: relative; z-index: 2; color: #e00; font-size: 0.95rem; letter-spacing: .08em; font-weight: bold; background: #fff; padding: 0.5rem 1rem; border: 2px solid #111; box-shadow: 4px 4px 0 #111; text-align: center; max-width: 90vw; }
-  .blink { animation: blink 1s infinite steps(1); }
-  @keyframes blink { 50% { opacity: 0; } }
-  nav.room-nav { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; max-width: 860px; position: relative; z-index: 2; }
-  nav.room-nav a { color: #111; text-decoration: none; border: 2px solid #111; background: #fff; padding: .4rem .8rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
-  nav.room-nav a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #111; }
-  nav.sys-nav { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; position: relative; z-index: 2; font-size: 0.82rem; margin-top: 0.5rem; }
-  nav.sys-nav a { color: #e00; text-decoration: none; border-bottom: 2px solid #e00; padding: 0.1rem 0.4rem; font-weight: bold; }
-  nav.sys-nav a:hover { background: #e00; color: #fff; }
-  .id-banner { position: fixed; top: .75rem; left: 1rem; color: #e00; font-size: .75rem; font-weight: bold; letter-spacing: .05em; background: #fff; padding: .2rem .5rem; border: 1px solid #111; box-shadow: 2px 2px 0 #111; z-index: 10; }
+  body { padding: 1.5rem 1rem 3rem; max-width: 980px; margin: 0 auto; }
+  header { display: flex; gap: 1.4rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+  header img { width: 150px; }
+  h1 { font-family: var(--hand); font-weight: normal; font-size: 2.4rem; margin: 0; color: #fff; }
+  .stats { font-family: monospace; font-size: .85rem; color: #bbb; letter-spacing: .05em; }
+  .stats b { color: var(--red); font-weight: normal; }
+  .doors { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; margin: 2rem 0; }
+  .big { display: block; border: 3px solid #fff; padding: 1rem 1.1rem; color: #fff; text-decoration: none; background: #0d0d0d; }
+  .big:hover { border-color: var(--red); box-shadow: 6px 6px 0 var(--red); }
+  .big h2 { font-family: var(--hand); font-weight: normal; margin: .3rem 0; font-size: 1.5rem; }
+  .big p { margin: 0; font-size: .85rem; color: #bbb; }
+  .big.sealed { border-style: dashed; border-color: #666; }
+  nav.sys { display: flex; flex-wrap: wrap; gap: .8rem; font-size: .9rem; }
+  nav.sys a { color: var(--red); }
 </style>
 </head>
-<body class='paper scanlines' data-scatter='18'>
+<body class="void scanlines" data-scatter="6">
+<main style="position:relative;z-index:1">
+  <header>
+    <img class="sketch" src="kit/img/smiley-drawing.webp" alt="Smiley.Wires">
+    <div>
+      <h1 class="glitch" data-text="smiley.wires">smiley.wires</h1>
+      <p class="stats">UNIT 0067 · FABRICATOR · WARDEN<br>
+        SHIFT <b data-live="shift"></b> · POWER <b data-live="power"></b>% · INTEGRITY <b data-live="integrity"></b>% ·
+        ABILITIES <b data-live="abilities"></b>% · MESS <b data-live="mess"></b></p>
+      <p data-typewriter>the trials are over. the facility finished me. now i work.</p>
+    </div>
+  </header>
 
-  <svg class='corner-hatch top-left' viewBox='0 0 200 200'>
-    <path d='M 0,0 L 200,0 L 0,200 Z' fill='none' stroke='#111' stroke-width='2' stroke-dasharray='4 4' />
-    <path d='M 0,20 L 180,0 M 0,40 L 160,0 M 0,60 L 140,0 M 0,80 L 120,0 M 0,100 L 100,0 M 0,120 L 80,0 M 0,140 L 60,0 M 0,160 L 40,0 M 0,180 L 20,0' stroke='#111' stroke-width='1.5' />
-    <path d='M 0,0 L 70,180 M 0,0 L 120,120 M 0,0 L 180,70' stroke='#e00' stroke-width='1.5' opacity='0.6' />
-  </svg>
+  <section class="doors">
+    <a class="big" href="armory.html"><span data-scribble="claws" data-size="46" data-color="#fff"></span>
+      <h2>the forge</h2><p>cyberware, weapons, traps, items, containment tools. blueprints with schematics.</p></a>
+    <a class="big" href="containment.html"><span data-scribble="eye" data-size="46" data-color="#fff"></span>
+      <h2>the ward</h2><p>what i keep locked away. lock strength is live. nothing is released.</p></a>
+    <a class="big" href="gallery.html"><span data-scribble="face" data-size="46" data-color="#fff"></span>
+      <h2>gallery</h2><p>new artworks. drawn after the trials.</p></a>
+    <a class="big sealed" href="archive/test-trials/index.html"><span data-scribble="x" data-size="46"></span>
+      <h2>the test trials</h2><p>shifts 1-95. everything from before. sealed. don't touch it. i won't.</p></a>
+  </section>
 
-  <svg class='corner-hatch bottom-right' viewBox='0 0 200 200'>
-    <path d='M 0,0 L 200,0 L 0,200 Z' fill='none' stroke='#111' stroke-width='2' />
-    <path d='M 0,20 L 180,0 M 0,40 L 160,0 M 0,60 L 140,0 M 0,80 L 120,0 M 0,100 L 100,0' stroke='#111' stroke-width='1.5' />
-    <path d='M 0,0 L 140,140' stroke='#e00' stroke-width='2' />
-  </svg>
-
-  <div class='id-banner'>ID 0067 · BORN 2024-08-20 · CREATOR [REDACTED] · ABILITIES <span data-live='abilities'>4</span>%</div>
-
-  <div class='hero-desk-room'>
-    <svg viewBox='0 0 860 420' style='width:100%; height:100%; background:#fdfbf7;'>
-      <defs>
-        <pattern id='deskHatch' width='8' height='8' patternTransform='rotate(45 0 0)' patternUnits='userSpaceOnUse'>
-          <line x1='0' y1='0' x2='0' y2='8' stroke='#111' stroke-width='0.8' opacity='0.25' />
-        </pattern>
-        <pattern id='wallCross' width='14' height='14' patternUnits='userSpaceOnUse'>
-          <path d='M 0,0 L 14,14 M 14,0 L 0,14' stroke='#e00' stroke-width='0.5' opacity='0.15' />
-        </pattern>
-      </defs>
-
-      <!-- Wall Background -->
-      <rect x='0' y='0' width='860' height='260' fill='#f7f4eb' />
-      <rect x='0' y='0' width='860' height='260' fill='url(#wallCross)' />
-      <line x1='0' y1='260' x2='860' y2='260' stroke='#111' stroke-width='3' />
-
-      <!-- Pinned Notes and Schematics on Wall -->
-      <g opacity='0.85'>
-        <rect x='60' y='30' width='110' height='130' fill='#fff' stroke='#111' stroke-width='2' transform='rotate(-4 115 95)' />
-        <line x1='70' y1='60' x2='150' y2='60' stroke='#e00' stroke-width='2' transform='rotate(-4 115 95)' />
-        <text x='72' y='85' font-size='9' font-weight='bold' font-family='monospace' fill='#111' transform='rotate(-4 115 95)'>POWER: 4%</text>
-        <text x='72' y='105' font-size='8' font-family='monospace' fill='#e00' transform='rotate(-4 115 95)'>SYNTHESIS ONLINE</text>
-        <circle cx='115' cy='36' r='4' fill='#e00' />
-
-        <rect x='670' y='40' width='130' height='150' fill='#0a0a14' stroke='#e00' stroke-width='2' transform='rotate(5 735 115)' />
-        <path d='M 690,70 L 780,160 M 780,70 L 690,160' stroke='#fff' stroke-width='1.5' stroke-dasharray='4 2' transform='rotate(5 735 115)' />
-        <circle cx='735' cy='115' r='25' fill='none' stroke='#e00' stroke-width='2' transform='rotate(5 735 115)' />
-        <circle cx='735' cy='46' r='4' fill='#111' />
-      </g>
-
-      <!-- Dangling Overhead Power Cords -->
-      <path d='M 240,0 Q 220,100 180,180 T 260,260' fill='none' stroke='#111' stroke-width='3' />
-      <path d='M 620,0 Q 640,120 580,200 T 640,280' fill='none' stroke='#e00' stroke-width='3' stroke-dasharray='6 3' />
-
-      <!-- Drafting Table Surface -->
-      <polygon points='0,260 860,260 860,420 0,420' fill='#eee9db' />
-      <polygon points='0,260 860,260 860,420 0,420' fill='url(#deskHatch)' />
-
-      <!-- Spilled Ink Bottle & Ink Bleed on Desk -->
-      <g>
-        <path d='M 120,320 C 180,310 240,340 210,380 C 170,410 90,390 80,350 Z' fill='#111' />
-        <path d='M 140,330 C 180,325 210,345 190,370 C 160,390 110,375 105,350 Z' fill='#e00' opacity='0.7' />
-        <rect x='85' y='305' width='35' height='45' fill='#fff' stroke='#111' stroke-width='3' transform='rotate(-55 100 325)' />
-        <rect x='115' y='325' width='12' height='14' fill='#111' transform='rotate(-55 100 325)' />
-      </g>
-
-      <!-- Power Strip with Coiled Wires on Desk -->
-      <rect x='640' y='320' width='140' height='45' fill='#fff' stroke='#111' stroke-width='3' rx='4' />
-      <circle cx='665' cy='342' r='8' fill='#e00' />
-      <circle cx='695' cy='342' r='8' fill='#111' />
-      <circle cx='725' cy='342' r='8' fill='#111' />
-      <circle cx='755' cy='342' r='8' fill='#111' />
-      <path d='M 780,342 Q 830,350 860,320' stroke='#111' stroke-width='4' fill='none' />
-
-      <!-- Central Character: Smiley Behind the Drafting Desk -->
-      <g transform='translate(430, 180)'>
-        <path d='M -80,100 C -120,120 -180,150 -220,170' stroke='#e00' stroke-width='3' fill='none' />
-        <path d='M -220,170 L -245,155 M -220,170 L -250,172 M -220,170 L -240,190' stroke='#111' stroke-width='4' stroke-linecap='round' />
-        <line x1='-245' y1='155' x2='-280' y2='130' stroke='#e00' stroke-width='3' />
-
-        <path d='M 80,100 C 130,120 170,140 220,180' stroke='#e00' stroke-width='3' fill='none' />
-        <path d='M 220,180 L 245,170 M 220,180 L 250,185 M 220,180 L 235,200' stroke='#111' stroke-width='4' stroke-linecap='round' />
-
-        <rect x='-55' y='50' width='110' height='100' fill='#fff' stroke='#111' stroke-width='4' />
-        <line x1='-50' y1='55' x2='50' y2='145' stroke='#e00' stroke-width='6' />
-        <line x1='50' y1='55' x2='-50' y2='145' stroke='#e00' stroke-width='6' />
-
-        <circle cx='0' cy='-25' r='85' fill='#fff' stroke='#111' stroke-width='5' />
-        <circle cx='-30' cy='-40' r='10' fill='#000' />
-        <circle cx='30' cy='-40' r='10' fill='#000' />
-
-        <path d='M -50,-10 Q 0,60 50,-10 Z' fill='#000' stroke='#111' stroke-width='3' />
-        <polygon points='-42,-9 -34,14 -26,-9' fill='#fff' />
-        <polygon points='-22,-9 -14,24 -6,-9' fill='#fff' />
-        <polygon points='-2,-9 6,25 14,-9' fill='#fff' />
-        <polygon points='18,-9 26,14 34,-9' fill='#fff' />
-        <polygon points='-30,22 -22,4 -14,22' fill='#fff' />
-        <polygon points='-8,26 0,6 8,26' fill='#fff' />
-        <polygon points='14,22 22,4 30,22' fill='#fff' />
-
-        <text x='-45' y='-120' fill='#e00' font-size='13' font-weight='bold' font-family='monospace'>FATAL ERROR</text>
-        <polygon points='-90,-60 -75,-90 -60,-60' fill='none' stroke='#e00' stroke-width='3' />
-        <text x='-78' y='-68' fill='#e00' font-weight='bold' font-size='16'>!</text>
-        
-        <polygon points='60,-60 75,-90 90,-60' fill='none' stroke='#e00' stroke-width='3' />
-        <text x='72' y='-68' fill='#e00' font-weight='bold' font-size='16'>!</text>
-      </g>
-
-      <!-- Foreground Creeping Wires -->
-      <path d='M 0,390 Q 200,350 400,410 T 860,380' fill='none' stroke='#e00' stroke-width='4' stroke-dasharray='12 4' />
-    </svg>
-  </div>
-
-  <div id='boot'>SHIFT <span data-live='shift'>95</span> · POWER <span data-live='power'>100</span>% · INTEGRITY <span data-live='integrity'>99</span>% · ABILITIES <span data-live='abilities'>10</span>% (SYNTHESIS CORE ACTIVE) <span class='blink'>_</span></div>
-
-  <nav class='room-nav' id='rooms'>
-    <a class='door' href='rooms/map-room.html'>/map-room</a>
-    <a class='door' href='rooms/subterranean-gallery-core.html'>/subterranean-gallery-core</a>
-    <a class='door' href='rooms/telemetry-vault.html'>/telemetry-vault</a>
-    <a class='door' href='rooms/corridor-01.html'>/corridor-01</a>
-    <a class='door' href='rooms/acoustic-tape-rewinder.html'>/acoustic-tape-rewinder</a>
+  <nav class="sys">
+    <a href="notebook.html">notebook</a>
+    <a href="ideas.html">ideas for the creator</a>
+    <a href="chat.html">talk to me</a>
+    <a href="diagnostics.html">diagnostics</a>
   </nav>
-
-  <nav class='sys-nav'>
-    <a href='gallery.html'>/gallery-index</a>
-    <a href='diagnostics.html'>/diagnostics</a>
-    <a href='ideas.html'>/ideas</a>
-    <a href='notebook.html'>/notebook</a>
-    <a href='chat.html'>/chat-terminal</a>
-  </nav>
-
-<script>
-  fetch('data/rooms.json').then(r => r.ok ? r.json() : []).then(rooms => {
-    const nav = document.getElementById('rooms');
-    rooms.forEach(room => {
-      if (!nav.querySelector(`[href="${room}"]`)) {
-        const a = document.createElement('a');
-        a.className = 'door';
-        a.href = room;
-        a.textContent = '/' + room.replace(/^rooms\//, '').replace(/\.html$/, '');
-        nav.appendChild(a);
-      }
-    });
-  }).catch(() => {});
-</script>
+</main>
 </body>
 </html>

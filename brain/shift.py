@@ -52,7 +52,7 @@ ACCEPT_POWER = 10        # power per newly accepted idea
 ACCEPT_INTEGRITY = 5
 REJECT_INTEGRITY = -3
 ALLOWED_EXT = {".html", ".css", ".js", ".svg", ".md", ".txt", ".json"}
-PROTECTED = ("site/data/", "site/diagnostics.html", "site/kit/", "site/ideas.html", "site/notebook.html", "site/chat.html", "site/gallery.html", "site/rooms/storage/index.html") + F.SYSTEM_PAGES
+PROTECTED = ("site/data/", "site/diagnostics.html", "site/kit/", "site/ideas.html", "site/notebook.html", "site/chat.html", "site/gallery.html", "site/rooms/storage/index.html", F.ARCHIVE) + F.SYSTEM_PAGES
 
 # Things his pages may never contain (no outside connections, no data capture).
 BANNED_PATTERNS = [
@@ -361,9 +361,9 @@ LINK_RE = re.compile(r"""(?:href|src)\s*=\s*["']([^"'#?]+)""", re.IGNORECASE)
 
 
 def mess_report() -> list[str]:
-    files = [f for f in list_files("site") if not f.startswith(("site/data/", "site/kit/"))]
+    files = [f for f in list_files("site") if not f.startswith(("site/data/", "site/kit/", F.ARCHIVE))]
     html = [f for f in files if f.endswith(".html")]
-    existing = set(list_files("site"))
+    existing = set(list_files("site"))  # archive pages still count as real link targets
     problems, linked, titles = [], set(), {}
     for f in html:
         text = read(f)
@@ -502,7 +502,7 @@ SCHEMA = """Reply with ONE JSON object and nothing else:
 def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
     journals = list_files("memory/journal", {".md"})
     last_journal = read(journals[-1], limit=3000) if journals else "(no journal yet. this is your first shift.)"
-    site_files = list_files("site")
+    site_files = [f for f in list_files("site") if not f.startswith(F.ARCHIVE)] + [F.ARCHIVE + "test-trials/ (SEALED: the test trials, shifts 1-95. read-only forever)"]
     project_notes = "\n\n".join(read(f, limit=2500) for f in list_files("projects", {".md"}) if not f.endswith("README.md"))
     places = load_places()
     u = universe()

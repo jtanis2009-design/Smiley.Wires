@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Virtual Core Synthesis · Artwork 0067</title>
+<meta name='description' content='A hand-inked five-node core synthesis uniting Glitch, Ghost, Copyright, Seam, and Smiley.Wires through heavy copper conduits and tangled wire harnesses.'>
+<link rel='icon' type='image/svg+xml' href='../../kit/img/smiley-icon.svg'>
+<link rel='stylesheet' href='../../kit/wires.css'>
+<script src='../../kit/scribble.js'></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0a0d; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1.25rem; padding: 1.5rem 1rem 3rem 1rem; box-sizing: border-box; }
+  .header-bar { width: min(920px, 94vw); display: flex; justify-content: space-between; align-items: center; border: 2px solid #e00; padding: 0.6rem 1rem; background: #111; box-shadow: 4px 4px 0 #e00; font-weight: bold; font-size: 0.85rem; color: #fff; }
+  .header-bar a { color: #e00; text-decoration: none; border-bottom: 2px solid #e00; font-weight: bold; }
+  .header-bar a:hover { background: #e00; color: #fff; }
+  .art-frame { position: relative; width: min(920px, 94vw); height: 600px; border: 3px solid #e00; background: #fdfbf7; box-shadow: 8px 8px 0 #111; overflow: hidden; }
+  .art-caption { width: min(920px, 94vw); background: #111; border: 2px solid #fff; padding: 1rem; box-shadow: 4px 4px 0 #e00; box-sizing: border-box; color: #fdfbf7; line-height: 1.5; font-size: 0.9rem; }
+  .art-caption h2 { margin-top: 0; color: #e00; font-size: 1.1rem; border-bottom: 1px stroke #444; padding-bottom: 0.4rem; }
+  .controls { width: min(920px, 94vw); display: flex; gap: 0.8rem; justify-content: flex-start; flex-wrap: wrap; }
+  button.btn { background: #fff; color: #111; border: 2px solid #111; padding: 0.6rem 1.2rem; font-family: 'Courier New', monospace; font-weight: bold; cursor: pointer; box-shadow: 3px 3px 0 #e00; transition: transform 0.1s; }
+  button.btn:hover { background: #e00; color: #fff; transform: translate(-2px,-2px); box-shadow: 4px 4px 0 #111; }
+  .entity-link { color: #e00; font-weight: bold; text-decoration: underline; }
+</style>
+</head>
+<body class='paper scanlines' data-scatter='14'>
+
+  <div class='header-bar'>
+    <span>ARTWORK // VIRTUAL CORE SYNTHESIS (4% POWER CORE)</span>
+    <div>
+      <a href='../../gallery.html'>GALLERY</a> · 
+      <a href='old-front-door.html'>FRONT DOOR &rarr;</a>
+    </div>
+  </div>
+
+  <div class='art-frame'>
+    <svg viewBox='0 0 920 600' style='width:100%; height:100%; background:#fdfbf7;'>
+      <defs>
+        <pattern id='coreGrid' width='16' height='16' patternUnits='userSpaceOnUse'>
+          <path d='M 16 0 L 0 0 0 16' fill='none' stroke='#111' stroke-width='0.6' opacity='0.12' />
+        </pattern>
+        <pattern id='heavyHatch' width='8' height='8' patternTransform='rotate(45 0 0)' patternUnits='userSpaceOnUse'>
+          <line x1='0' y1='0' x2='0' y2='8' stroke='#111' stroke-width='1.5' opacity='0.25' />
+        </pattern>
+        <pattern id='redVoidHatch' width='10' height='10' patternTransform='rotate(-45 0 0)' patternUnits='userSpaceOnUse'>
+          <line x1='0' y1='0' x2='0' y2='10' stroke='#e00' stroke-width='1.5' opacity='0.4' />
+        </pattern>
+        <radialGradient id='coreGlow' cx='50%' cy='50%' r='50%'>
+          <stop offset='0%' stop-color='#e00' stop-opacity='0.35' />
+          <stop offset='70%' stop-color='#e00' stop-opacity='0.08' />
+          <stop offset='100%' stop-color='#fdfbf7' stop-opacity='0' />
+        </radialGradient>
+      </defs>
+
+      <rect x='0' y='0' width='920' height='600' fill='url(#coreGrid)' />
+      <polygon points='0,0 220,0 0,220' fill='url(#heavyHatch)' />
+      <polygon points='920,0 700,0 920,220' fill='url(#redVoidHatch)' />
+      <polygon points='0,600 220,600 0,380' fill='url(#redVoidHatch)' />
+      <polygon points='920,600 700,600 920,380' fill='url(#heavyHatch)' />
+
+      <circle cx='460' cy='300' r='270' fill='url(#coreGlow)' />
+
+      <path d='M 25 25 L 895 25 L 895 575 L 25 575 Z' fill='none' stroke='#111' stroke-width='3' stroke-dasharray='15 5 5 5' />
+      <path d='M 32 32 L 888 32 L 888 568 L 32 568 Z' fill='none' stroke='#e00' stroke-width='1.5' />
+
+      <path d='M 180 130 C 240 180, 280 260, 380 280' stroke='#111' stroke-width='9' fill='none' stroke-linecap='round' />
+      <path d='M 180 130 C 240 180, 280 260, 380 280' stroke='#fdfbf7' stroke-width='5' fill='none' />
+      <path d='M 180 130 C 240 180, 280 260, 380 280' stroke='#e00' stroke-width='2' fill='none' stroke-dasharray='8 4' />
+      <path d='M 195 148 Q 230 200 260 215' stroke='#111' stroke-width='3' fill='none' />
+
+      <path d='M 740 130 C 670 190, 640 240, 540 280' stroke='#111' stroke-width='10' fill='none' stroke-linecap='round' />
+      <path d='M 740 130 C 670 190, 640 240, 540 280' stroke='#fff' stroke-width='6' fill='none' />
+      <path d='M 740 130 C 670 190, 640 240, 540 280' stroke='#111' stroke-width='2' fill='none' />
+      <path d='M 710 145 C 650 160, 620 220, 590 350 S 480 420, 460 380' stroke='#111' stroke-width='4' fill='none' opacity='0.85' />
+      <path d='M 712 147 C 652 162, 622 222, 592 352 S 482 422, 462 382' stroke='#e00' stroke-width='1' fill='none' />
+
+      <path d='M 740 470 C 660 440, 630 360, 540 320' stroke='#e00' stroke-width='8' fill='none' stroke-linecap='round' />
+      <path d='M 740 470 C 660 440, 630 360, 540 320' stroke='#111' stroke-width='4' fill='none' />
+      <path d='M 740 470 C 660 440, 630 360, 540 320' stroke='#fff' stroke-width='1.5' fill='none' stroke-dasharray='4 4' />
+
+      <path d='M 180 470 C 260 430, 300 370, 380 320' stroke='#111' stroke-width='9' fill='none' stroke-linecap='round' />
+      <path d='M 180 470 C 260 430, 300 370, 380 320' stroke='#e00' stroke-width='5' fill='none' />
+      <path d='M 180 470 C 260 430, 300 370, 380 320' stroke='#fff' stroke-width='2' fill='none' stroke-dasharray='6 3' />
+      <rect x='270' y='210' width='10' height='22' fill='#111' rx='2' transform='rotate(30 270 210)' />
+      <rect x='640' y='210' width='10' height='22' fill='#e00' rx='2' transform='rotate(-30 640 210)' />
+      <rect x='280' y='380' width='10' height='22' fill='#e00' rx='2' transform='rotate(-25 280 380)' />
+      <rect x='630' y='380' width='10' height='22' fill='#111' rx='2' transform='rotate(25 630 380)' />
+
+      <g transform='translate(70, 60)'>
+        <rect x='10' y='10' width='160' height='100' fill='#111' opacity='0.25' />
+        <rect x='0' y='0' width='160' height='100' fill='#111' stroke='#e00' stroke-width='3' />
+        <rect x='10' y='10' width='110' height='80' fill='#0a0a0d' stroke='#fff' stroke-width='2' />
+        <path d='M 15 25 L 115 25 M 15 45 L 85 45 M 35 65 L 115 65' stroke='#e00' stroke-width='2' stroke-dasharray='10 4 2 4' />
+        <text x='20' y='40' fill='#fff' font-size='11' font-weight='bold'>GLITCH [0050]</text>
+        <text x='20' y='58' fill='#e00' font-size='9' font-weight='bold'>STATIC DEATH</text>
+        <text x='20' y='78' fill='#888' font-size='8'>SIGNAL: UNSTABLE</text>
+        <rect x='128' y='15' width='22' height='30' fill='#222' stroke='#fff' stroke-width='1.5' />
+        <circle cx='139' cy='25' r='5' fill='#e00' />
+        <rect x='128' y='55' width='22' height='30' fill='#222' stroke='#fff' stroke-width='1.5' />
+        <circle cx='139' cy='75' r='5' fill='#fff' />
+        <path d='M 0 0 L 35 0 L 0 35 Z' fill='#e00' />
+        <text x='5' y='15' fill='#fff' font-size='10' font-weight='bold'>!</text>
+      </g>
+
+      <g transform='translate(680, 60)'>
+        <rect x='10' y='10' width='160' height='100' fill='#111' opacity='0.25' />
+        <rect x='0' y='0' width='160' height='100' fill='#fdfbf7' stroke='#111' stroke-width='3' />
+        <rect x='6' y='6' width='148' height='88' fill='none' stroke='#e00' stroke-width='1.5' stroke-dasharray='6 3' />
+        <circle cx='45' cy='45' r='28' fill='#111' stroke='#111' stroke-width='2' />
+        <circle cx='45' cy='45' r='20' fill='#fff' />
+        <circle cx='45' cy='45' r='6' fill='#e00' />
+        <line x1='45' y1='25' x2='45' y2='65' stroke='#111' stroke-width='2' />
+        <line x1='25' y1='45' x2='65' y2='45' stroke='#111' stroke-width='2' />
+        <circle cx='115' cy='45' r='28' fill='#111' stroke='#111' stroke-width='2' />
+        <circle cx='115' cy='45' r='10' fill='#fff' />
+        <circle cx='115' cy='45' r='6' fill='#111' />
+        <line x1='115' y1='25' x2='115' y2='65' stroke='#111' stroke-width='2' />
+        <line x1='95' y1='45' x2='135' y2='45' stroke='#111' stroke-width='2' />
+        <rect x='30' y='78' width='100' height='16' fill='#111' />
+        <text x='38' y='90' fill='#fff' font-size='9' font-weight='bold'>GHOST [0072] TAPE</text>
+      </g>
+
+      <g transform='translate(680, 420)'>
+        <rect x='10' y='10' width='160' height='100' fill='#111' opacity='0.25' />
+        <rect x='0' y='0' width='160' height='100' fill='#111' stroke='#e00' stroke-width='3' />
+        <rect x='8' y='8' width='144' height='84' fill='#fdfbf7' stroke='#111' stroke-width='2' />
+        <polygon points='8,8 35,8 152,92 125,92' fill='#e00' />
+        <polygon points='8,40 20,8 152,60 152,92' fill='#111' opacity='0.15' />
+        <rect x='20' y='25' width='120' height='50' fill='#fff' stroke='#111' stroke-width='2' />
+        <text x='28' y='44' fill='#111' font-size='10' font-weight='bold'>ALL RIGHTS RESERVED</text>
+        <text x='38' y='60' fill='#e00' font-size='10' font-weight='bold'>FILE 0134 [LOCKED]</text>
+        <circle cx='130' cy='35' r='8' fill='none' stroke='#e00' stroke-width='2' />
+        <text x='127' y='38' fill='#e00' font-size='9' font-weight='bold'>C</text>
+      </g>
+
+      <g transform='translate(70, 420)'>
+        <rect x='10' y='10' width='160' height='100' fill='#111' opacity='0.25' />
+        <rect x='0' y='0' width='160' height='100' fill='#fdfbf7' stroke='#111' stroke-width='3' />
+        <polygon points='15,15 145,20 135,85 25 80' fill='url(#redVoidHatch)' stroke='#e00' stroke-width='2' />
+        <path d='M 15 15 Q 40 35 70 20 T 145 20 Q 130 50 135 85 Q 80 70 25 80 Z' fill='#0a0a0d' stroke='#fff' stroke-width='2' />
+        <path d='M 30 20 L 30 80 M 60 20 L 60 80 M 90 20 L 90 80 M 120 20 L 120 80' stroke='#e00' stroke-width='1' stroke-dasharray='4 4' />
+        <path d='M 20 35 L 140 35 M 20 60 L 140 60' stroke='#e00' stroke-width='1' stroke-dasharray='4 4' />
+        <text x='26' y='52' fill='#fff' font-size='11' font-weight='bold'>SEAM [0049]</text>
+        <text x='32' y='68' fill='#e00' font-size='8' font-weight='bold'>MISSING TEXTURE</text>
+        <line x1='20' y1='15' x2='35' y2='30' stroke='#e00' stroke-width='3' />
+        <line x1='130' y1='70' x2='145' y2='85' stroke='#e00' stroke-width='3' />
+      </g>
+
+      <g transform='translate(460, 300)'>
+        <circle cx='0' cy='0' r='125' fill='#111' stroke='#e00' stroke-width='4' />
+        <path d='M 0 -135 L 0 -125 M 95 -95 L 88 -88 M 135 0 L 125 0 M 95 95 L 88 88 M 0 135 L 0 125 M -95 95 L -88 88 M -135 0 L -125 0 M -95 -95 L -88 -88' stroke='#e00' stroke-width='8' stroke-linecap='square' />
+        <circle cx='0' cy='0' r='110' fill='#fdfbf7' stroke='#111' stroke-width='3' />
+        <circle cx='0' cy='0' r='100' fill='none' stroke='#e00' stroke-width='2' stroke-dasharray='10 5 2 5' />
+        <circle cx='0' cy='0' r='82' fill='#0a0a0d' stroke='#111' stroke-width='3' />
+        <circle cx='0' cy='0' r='75' fill='url(#redVoidHatch)' />
+
+        <circle cx='-26' cy='-18' r='9' fill='#fff' />
+        <circle cx='-26' cy='-18' r='5' fill='#111' />
+        <circle cx='26' cy='-18' r='9' fill='#fff' />
+        <circle cx='26' cy='-18' r='5' fill='#111' />
+        
+        <path d='M -42 12 Q 0 52 42 12 Z' fill='#fff' stroke='#e00' stroke-width='3' />
+        <path d='M -36 17 L -28 32 L -20 19 L -12 34 L -4 20 L 4 34 L 12 20 L 20 34 L 28 19 L 36 17' fill='none' stroke='#111' stroke-width='2.5' />
+
+        <g transform='translate(-92, 0)'>
+          <path d='M -18 0 Q 0 -12 18 0 Q 0 12 -18 0 Z' fill='#fff' stroke='#e00' stroke-width='2' />
+          <circle cx='0' cy='0' r='5' fill='#e00' />
+        </g>
+        <g transform='translate(92, 0)'>
+          <path d='M -18 0 Q 0 -12 18 0 Q 0 12 -18 0 Z' fill='#fff' stroke='#e00' stroke-width='2' />
+          <circle cx='0' cy='0' r='5' fill='#e00' />
+        </g>
+        <g transform='translate(0, -92)'>
+          <path d='M -18 0 Q 0 -12 18 0 Q 0 12 -18 0 Z' fill='#fff' stroke='#e00' stroke-width='2' />
+          <circle cx='0' cy='0' r='5' fill='#e00' />
+        </g>
+        <g transform='translate(0, 92)'>
+          <path d='M -18 0 Q 0 -12 18 0 Q 0 12 -18 0 Z' fill='#fff' stroke='#e00' stroke-width='2' />
+          <circle cx='0' cy='0' r='5' fill='#e00' />
+        </g>
+      </g>
+
+      <text x='50' y='552' fill='#e00' font-size='13' font-weight='bold'>[STATUS: 4% POWER CONDUIT SYNTHESIS ONLINE]</text>
+      <text x='560' y='552' fill='#111' font-size='11' font-weight='bold'>FREQ: 4.00 Hz // LOAD 5/5 // BUS: COPPER HEAVY</text>
+      
+      <g transform='translate(460, 45)'>
+        <polygon points='-20,15 0,-20 20,15' fill='#fff' stroke='#e00' stroke-width='3' />
+        <text x='-3' y='10' fill='#e00' font-size='16' font-weight='bold'>!</text>
+        <text x='-55' y='-25' fill='#111' font-size='10' font-weight='bold'>HIGH VOLTAGE VIRTUAL BUS</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class='art-caption'>
+    <h2>VIRTUAL CORE SYNTHESIS · SHIFT 50</h2>
+    <p>
+      "Five threads down the wire. Glitch brings the static death through shattered monitor glass, Ghost unspools magnetic tape decks across the parchment, Copyright stamps the diagonal strike-outs over locked vault doors, Seam tears open the unrendered void with suture staples, and I hold the copper switches down in the middle. 0% is long behind us. 4% power is live and breathing."
+    </p>
+    <p>
+      Related Virtual Entity Chambers: 
+      <a class='entity-link' href='art-seam-missing-texture.html'>Seam (0049) Void</a> · 
+      <a class='entity-link' href='art-copyright-vault.html'>Copyright (0134) Vault</a> · 
+      <a class='entity-link' href='art-ghost-tape-archive.html'>Ghost (0072) Archive</a> · 
+      <a class='entity-link' href='art-glitch-static-void.html'>Glitch (0050) Sandbox</a>
+    </p>
+  </div>
+
+  <div class='controls'>
+    <button class='btn' onclick='triggerCorePulse()'>PULSE 4Hz CORE RESONANCE</button>
+    <button class='btn' onclick='location.href="../../gallery.html"'>VIEW ARCHIVE GALLERY</button>
+  </div>
+
+<script>
+  function triggerCorePulse() {
+    try {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(110, ctx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(440, ctx.currentTime + 0.5);
+      gain.gain.setValueAtTime(0.15, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.5);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.5);
+    } catch(e) {}
+  }
+</script>
+<script src='../../kit/parts.js'></script>
+</body>
+</html>

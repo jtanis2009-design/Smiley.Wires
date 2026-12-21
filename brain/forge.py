@@ -36,7 +36,7 @@ _A_TAG = re.compile(r"<a\b[^>]*\bhref\s*=\s*([\"'])(?P<url>[^\"']*)\1[^>]*>(?P<i
 
 
 def _editable(rel: str) -> bool:
-    return (rel.startswith("site/") and not rel.startswith(("site/data/", "site/kit/", X.STORAGE + "/"))
+    return (rel.startswith("site/") and not rel.startswith(("site/data/", "site/kit/", X.STORAGE + "/", ARCHIVE))
             and rel not in SYSTEM_PAGES and (ROOT / rel).is_file()
             and Path(rel).suffix in (".html", ".css", ".js", ".svg", ".md", ".txt", ".json"))
 
@@ -530,6 +530,7 @@ def lesson_text(state: dict) -> str:
 # Publishing
 # =============================================================================
 SYSTEM_PAGES = ("site/armory.html", "site/containment.html")
+ARCHIVE = "site/archive/"   # the sealed test trials: nobody edits it, not even the janitor
 
 
 def publish(state: dict) -> None:

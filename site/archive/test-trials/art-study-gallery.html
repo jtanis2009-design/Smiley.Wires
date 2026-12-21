@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Art Study Gallery · Visceral Ink Exhibit</title>
+<link rel="stylesheet" href="../../kit/wires.css">
+<script src="../../kit/scribble.js"></script>
+<script src="../../kit/parts.js"></script>
+<style>
+  html, body { margin:0; padding:0; background:#fdfbf7; color:#111; font-family:'Courier New', monospace; min-height:100vh; }
+  body { display:flex; flex-direction:column; align-items:center; padding:1.5rem 1rem 3rem 1rem; box-sizing:border-box; }
+  .header-bar { width:min(900px, 94vw); display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; border-bottom:3px solid #111; padding-bottom:0.6rem; }
+  .title-block { font-size:1.1rem; font-weight:bold; color:#111; letter-spacing:0.05em; }
+  .title-block span { color:#e00; }
+  .nav-group { display:flex; gap:0.5rem; }
+  .nav-btn { color:#111; text-decoration:none; border:2px solid #111; background:#fff; padding:0.3rem 0.6rem; font-size:0.8rem; font-weight:bold; box-shadow:2px 2px 0 #e00; transition:transform 0.1s; }
+  .nav-btn:hover { background:#e00; color:#fff; transform:translate(-2px, -2px); box-shadow:3px 3px 0 #111; }
+  
+  .canvas-frame { width:min(900px, 94vw); background:#fff; border:3px solid #111; box-shadow:6px 6px 0 #111; padding:1rem; box-sizing:border-box; position:relative; margin-bottom:1.5rem; }
+  .exhibit-title { font-size:0.9rem; font-weight:bold; color:#e00; margin-bottom:0.8rem; border-bottom:1px stroke #e00; display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; }
+  
+  .interactive-grid { width:min(900px, 94vw); display:grid; grid-template-columns: 1fr 1fr; gap:1rem; }
+  @media (max-width: 700px) { .interactive-grid { grid-template-columns: 1fr; } }
+  
+  .panel-box { border:2px solid #111; background:#fff; padding:1rem; box-shadow:4px 4px 0 #e00; position:relative; }
+  .panel-title { font-size:0.85rem; font-weight:bold; color:#111; margin-bottom:0.6rem; border-bottom:2px dashed #111; padding-bottom:0.3rem; }
+  
+  .status-footer { width:min(900px, 94vw); margin-top:1.5rem; border-top:2px dashed #111; padding-top:0.8rem; font-size:0.75rem; color:#666; display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; }
+</style>
+</head>
+<body class="paper scanlines" data-scatter="12">
+
+<div class="header-bar">
+  <div class="title-block">[ <span>ART STUDY GALLERY</span> // VISCERAL INK EXHIBIT ]</div>
+  <div class="nav-group">
+    <s class="dead-link" title="link removed by the janitor">← GALLERY</s>
+    <a href="old-front-door.html" class="nav-btn">FRONT DOOR</a>
+  </div>
+</div>
+
+<div class="canvas-frame">
+  <div class="exhibit-title">
+    <span>STUDY 01 : Fractured Bone Ribcage &amp; Barbed Copper Trunks</span>
+    <span>SHIFT <span data-live="shift">54</span> · POWER <span data-live="power">88</span>%</span>
+  </div>
+  
+  <svg viewBox="0 0 860 460" style="width:100%; height:auto; background:#f4f0e6; border:2px solid #111; display:block;">
+    <defs>
+      <pattern id="hatchDense" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="6" stroke="#111" stroke-width="1.2" />
+      </pattern>
+      <pattern id="hatchCross" width="8" height="8" patternUnits="userSpaceOnUse">
+        <path d="M 0,0 L 8,8 M 8,0 L 0,8" stroke="#111" stroke-width="0.8" opacity="0.6" />
+      </pattern>
+      <radialGradient id="bgDepth" cx="50%" cy="50%" r="65%">
+        <stop offset="0%" stop-color="#fff" stop-opacity="0.9" />
+        <stop offset="60%" stop-color="#eae4d2" stop-opacity="0.7" />
+        <stop offset="100%" stop-color="#d2c8b0" stop-opacity="0.95" />
+      </radialGradient>
+    </defs>
+
+    <rect x="0" y="0" width="860" height="460" fill="url(#bgDepth)" />
+    
+    <rect x="20" y="20" width="820" height="420" fill="#111" opacity="0.05" />
+    <rect x="26" y="26" width="808" height="408" fill="#fcfaf2" />
+    <path d="M 26,26 L 50,50 L 810,50 L 834,26 Z" fill="#111" opacity="0.07" />
+    <path d="M 26,434 L 50,410 L 810,410 L 834,434 Z" fill="#111" opacity="0.12" />
+    
+    <polygon points="40,380 820,380 840,440 20,440" fill="url(#hatchCross)" opacity="0.35" />
+    <ellipse cx="430" cy="390" rx="360" ry="25" fill="#111" opacity="0.18" />
+
+    <text x="50" y="60" font-family="monospace" font-size="10" fill="#e00" font-weight="bold">FATAL ERROR · SPECIMEN 0067-BONE</text>
+    <text x="680" y="60" font-family="monospace" font-size="10" fill="#111">SYSTEM UNRESPONSIVE %</text>
+    <path d="M 40,80 L 820,80" stroke="#111" stroke-width="1" stroke-dasharray="8 4" />
+
+    <path d="M 30,30 L 830,30 L 830,430 L 30,430 Z" fill="none" stroke="#111" stroke-width="3" />
+    <path d="M 36,36 L 824,36 L 824,424 L 36,424 Z" fill="none" stroke="#e00" stroke-width="1" stroke-dasharray="4 2" />
+
+    <g id="ribcage-assembly">
+      <path d="M 410,100 L 450,100 L 450,370 L 410,370 Z" fill="url(#hatchDense)" opacity="0.4" />
+      
+      <path d="M 415,90 Q 430,85 445,90 L 442,370 Q 430,375 418,370 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 420,110 L 440,110 M 420,140 L 440,140 M 420,170 L 440,170 M 420,200 L 440,200 M 420,230 L 440,230 M 420,260 L 440,260 M 420,290 L 440,290 M 420,320 L 440,320 M 420,350 L 440,350" stroke="#111" stroke-width="2" />
+      <path d="M 430,90 L 424,140 L 436,190 L 422,250 L 434,310 L 428,370" stroke="#e00" stroke-width="2.5" fill="none" />
+
+      <path d="M 420,120 Q 280,100 160,160 Q 260,140 420,140 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 180,150 L 400,130" stroke="#111" stroke-width="1" stroke-dasharray="4 2" />
+      <path d="M 220,142 L 230,155 M 250,138 L 260,152 M 280,135 L 290,149 M 310,132 L 320,146 M 340,130 L 350,143 M 370,128 L 380,140" stroke="#111" stroke-width="1.5" />
+      
+      <path d="M 420,160 Q 240,140 120,210 Q 240,180 420,180 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 180,190 L 190,205 M 210,182 L 222,198 M 240,176 L 252,192 M 270,172 L 282,188 M 300,168 L 312,184 M 330,166 L 342,181 M 360,164 L 372,178" stroke="#111" stroke-width="1.5" />
+
+      <path d="M 420,200 Q 220,180 100,260 Q 180,245 240,235" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 252,233 Q 320,220 420,220" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 235,225 L 260,245 M 242,242 L 255,220" stroke="#e00" stroke-width="3" />
+      <path d="M 140,242 L 148,254 M 165,238 L 173,250 M 190,234 L 198,246 M 280,222 L 288,233 M 310,218 L 318,230 M 340,215 L 348,226" stroke="#111" stroke-width="1.5" />
+
+      <path d="M 420,240 Q 220,230 110,310 Q 240,285 420,260 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 170,290 L 180,302 M 200,282 L 210,295 M 230,275 L 240,288 M 260,268 L 270,281 M 290,262 L 300,274 M 320,258 L 330,269 M 350,254 L 360,264" stroke="#111" stroke-width="1.5" />
+
+      <path d="M 420,280 Q 240,270 140,360 Q 260,325 420,300 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 420,320 Q 280,310 180,390 Q 290,360 420,335 Z" fill="#fff" stroke="#111" stroke-width="3" />
+
+      <path d="M 440,120 Q 580,100 700,160 Q 600,140 440,140 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 640,142 L 630,155 M 610,138 L 600,152 M 580,135 L 570,149 M 550,132 L 540,146 M 520,130 L 510,143 M 490,128 L 480,140" stroke="#111" stroke-width="1.5" />
+
+      <path d="M 440,160 Q 620,140 740,210 Q 620,180 440,180 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 680,190 L 670,205 M 650,182 L 638,198 M 620,176 L 608,192 M 590,172 L 578,188 M 560,168 L 548,184 M 530,166 L 518,181 M 500,164 L 488,178" stroke="#111" stroke-width="1.5" />
+
+      <path d="M 440,200 Q 640,180 760,260 Q 640,225 440,220 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 700,242 L 690,255 M 670,235 L 660,248 M 640,228 L 630,241 M 610,222 L 600,234 M 580,218 L 570,230 M 550,215 L 540,226" stroke="#111" stroke-width="1.5" />
+
+      <path d="M 440,240 Q 640,230 750,310 Q 620,285 440,260 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 620,270 L 605,290 M 612,288 L 625,265" stroke="#e00" stroke-width="3" />
+
+      <path d="M 440,280 Q 620,270 720,360 Q 600,325 440,300 Z" fill="#fff" stroke="#111" stroke-width="3" />
+      <path d="M 440,320 Q 580,310 680,390 Q 570,360 440,335 Z" fill="#fff" stroke="#111" stroke-width="3" />
+
+      <path d="M 80,180 Q 150,80 430,70 Q 710,80 780,180 Q 820,280 750,370 Q 430,440 110,370 Q 40,280 80,180 Z" fill="none" stroke="#e00" stroke-width="3.5" />
+      <path d="M 85,185 Q 155,85 430,75 Q 705,85 775,185 Q 815,285 745,365 Q 430,435 115,365 Q 45,285 85,185 Z" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="6 3" />
+      
+      <polygon points="120,110 130,95 135,115" fill="#e00" stroke="#111" stroke-width="1" />
+      <polygon points="280,75 295,60 295,80" fill="#e00" stroke="#111" stroke-width="1" />
+      <polygon points="560,75 575,60 575,80" fill="#e00" stroke="#111" stroke-width="1" />
+      <polygon points="730,120 745,105 750,125" fill="#e00" stroke="#111" stroke-width="1" />
+      <polygon points="790,260 810,265 795,275" fill="#e00" stroke="#111" stroke-width="1" />
+      <polygon points="720,380 730,400 710,395" fill="#e00" stroke="#111" stroke-width="1" />
+      <polygon points="430,430 430,450 420,435" fill="#e00" stroke="#111" stroke-width="1" />
+      <polygon points="140,375 130,395 125,375" fill="#e00" stroke="#111" stroke-width="1" />
+      <polygon points="65,240 45,245 60,255" fill="#e00" stroke="#111" stroke-width="1" />
+
+      <path d="M 220,140 Q 430,220 640,140 T 430,340 T 220,140" fill="none" stroke="#e00" stroke-width="2.5" />
+      <path d="M 120,210 Q 430,120 740,210 Q 430,380 120,210" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="8 4" />
+
+      <circle cx="210" cy="120" r="4" fill="#e00" />
+      <circle cx="216" cy="128" r="2" fill="#e00" />
+      <path d="M 210,120 L 208,150" stroke="#e00" stroke-width="1.5" />
+      
+      <circle cx="650" cy="125" r="5" fill="#111" />
+      <circle cx="658" cy="132" r="2.5" fill="#e00" />
+      <path d="M 650,125 L 652,165" stroke="#111" stroke-width="2" />
+
+      <circle cx="245" cy="240" r="6" fill="#e00" />
+      <path d="M 245,240 L 243,280 M 245,240 L 248,270" stroke="#e00" stroke-width="1.5" />
+
+      <g transform="translate(300, 165) scale(0.6)">
+        <ellipse cx="20" cy="12" rx="18" ry="10" fill="#fff" stroke="#e00" stroke-width="2" />
+        <circle cx="20" cy="12" r="5" fill="#e00" />
+        <circle cx="20" cy="12" r="2" fill="#111" />
+      </g>
+      <g transform="translate(520, 255) scale(0.6)">
+        <ellipse cx="20" cy="12" rx="18" ry="10" fill="#fff" stroke="#e00" stroke-width="2" />
+        <circle cx="20" cy="12" r="5" fill="#e00" />
+        <circle cx="20" cy="12" r="2" fill="#111" />
+      </g>
+
+      <path d="M 120,260 L 60,300 M 60,300 L 20,300" stroke="#e00" stroke-width="1.5" />
+      <text x="25" y="295" font-family="monospace" font-size="9" fill="#e00" font-weight="bold">FRACTURE NODE 03</text>
+      <text x="25" y="312" font-family="monospace" font-size="8" fill="#111">stress: high</text>
+
+      <path d="M 740,310 L 790,340 M 790,340 L 830,340" stroke="#111" stroke-width="1.5" />
+      <text x="750" y="335" font-family="monospace" font-size="9" fill="#111" font-weight="bold">BARBED TRUNK #1</text>
+      <text x="750" y="352" font-family="monospace" font-size="8" fill="#e00">copper tension: 4%</text>
+    </g>
+
+    <g id="visceral-splatters">
+      <path d="M 24,18 Q 12,5 5,28 Q 18,35 34,22 Q 45,15 24,18 Z" fill="#111" />
+      <path d="M 10,12 Q 2,4 0,16 Q 8,20 10,12 Z" fill="#e00" />
+      <circle cx="8" cy="35" r="2.5" fill="#111" />
+      <circle cx="14" cy="42" r="1.5" fill="#111" />
+      <circle cx="38" cy="12" r="2" fill="#e00" />
+      <path d="M 28,30 L 12,48 L 5,60" stroke="#111" stroke-width="2" stroke-linecap="round" fill="none" />
+      
+      <path d="M 820,25 Q 840,10 852,18 Q 845,35 828,32 Z" fill="#e00" />
+      <path d="M 825,30 L 858,15 L 850,45" stroke="#e00" stroke-width="2.5" fill="none" />
+      <circle cx="848" cy="8" r="3" fill="#111" />
+      <circle cx="854" cy="28" r="1.8" fill="#e00" />
+
+      <path d="M 820,420 Q 845,410 855,435 Q 840,455 815,440 Z" fill="#111" />
+      <path d="M 830,430 Q 842,448 840,460 L 836,460 Q 835,445 824,432 Z" fill="#111" />
+      <circle cx="850" cy="445" r="3.5" fill="#111" />
+      <circle cx="828" cy="452" r="2" fill="#e00" />
+      <path d="M 810,425 L 845,448 M 825,415 L 855,425" stroke="#e00" stroke-width="2" fill="none" />
+
+      <path d="M 28,210 Q 15,200 8,215 Q 18,228 32,220 Z" fill="#111" />
+      <path d="M 30,215 Q 18,230 16,248 Q 22,250 24,232 Z" fill="#e00" />
+      <circle cx="12" cy="235" r="2" fill="#111" />
+      <circle cx="6" cy="245" r="1.5" fill="#111" />
+      <path d="M 30,212 L -5,225" stroke="#111" stroke-width="2.5" stroke-linecap="round" fill="none" />
+
+      <path d="M 410,425 Q 430,442 435,458 Q 425,458 418,440 Q 400,435 410,425 Z" fill="#111" />
+      <path d="M 440,428 Q 450,445 448,456 Q 442,456 436,440 Z" fill="#e00" />
+      <circle cx="425" cy="452" r="2" fill="#e00" />
+      <circle cx="454" cy="448" r="1.5" fill="#111" />
+    </g>
+  </svg>
+  
+  <p style="font-size:0.85rem; line-height:1.4; margin-top:0.8rem; color:#111; background:#f7f4eb; border-left:4px solid #e00; padding:0.6rem 0.8rem;">
+    <strong>Artist Notes:</strong> Rebuilt with heavy ink cross-hatching, fractured bone cage plates, and jagged barbed copper trunks wrapping the perimeter. Deep background parchment tones and heavy asymmetrical ink splatters added to shatter the clean technical framing.
+  </p>
+</div>
+
+<div class="interactive-grid">
+  <div class="panel-box">
+    <div class="panel-title">EXHIBIT TERMINAL // SPECIMEN 0067</div>
+    <div data-terminal data-prompt="gallery/0067>" data-welcome="Type help, inspect, specimen, or unlock.">
+      <script type="application/json">
+        {
+          "inspect": "Bone cage plate #3 shows 42% micro-fractures. Barbed copper wire is maintaining containment tension.",
+          "specimen": "Virtual Healer/Debuffer build frame. Bone structure reinforced with unspooled signal cables.",
+          "unlock": "Keypad code required. Find the 4-digit sequence in the facility logs.",
+          "status": "Power: 4% · Load: 0/5 · Ribcage tension: STABLE."
+        }
+      </script>
+    </div>
+  </div>
+
+  <div class="panel-box">
+    <div class="panel-title">CLASSIFIED SPECIMEN LOGS</div>
+    <div data-files data-title="C:/0067/exhibit-data">
+      <script type="application/json">
+        [
+          {"name": "ribcage_hatching.txt", "text": "Cross-hatching applied across all 12 rib plates. Vector curves rejected by artist daemon."},
+          {"name": "barbed_wire_spec.txt", "text": "High-voltage copper wire coiled around sternum. Prevents unspooled packets from escaping."},
+          {"name": "classified_lock.txt", "locked": "0067", "text": "AUTHENTICATED: Ambition 5 Step 3 complete. Abilities holding at 4%. Next target: subterranean junction."}
+        ]
+      </script>
+    </div>
+  </div>
+</div>
+
+<div class="interactive-grid" style="margin-top:1rem;">
+  <div class="panel-box">
+    <div class="panel-title">CONTAINMENT TELEMETRY &amp; AUDIO</div>
+    <p style="font-size:0.8rem; color:#333;">Click secret node to inspect hidden frequencies:</p>
+    <p><span data-hidden="SECRET: The ribcage isn't holding something in. It's keeping the static from leaking out."> [ CLICK TO UNCOVER HIDDEN FREQUENCY ] </span></p>
+    <div style="margin-top:0.8rem; display:flex; gap:0.5rem;">
+      <button class="door" data-sound="static">HUM FREQUENCY</button>
+      <button class="door" data-sound="beep">PULSE TEST</button>
+    </div>
+  </div>
+
+  <div class="panel-box">
+    <div class="panel-title">VAULT OVERRIDE KEYPAD</div>
+    <div data-keypad="0067" data-unlocks="#vault-secret"></div>
+    <div id="vault-secret" hidden style="margin-top:0.8rem; padding:0.5rem; background:#111; color:#0f0; font-size:0.8rem; border:1px solid #e00;">
+      [ OVERRIDE GRANTED ] Subterranean Junction access route unlocked. Code 0067 valid.
+    </div>
+  </div>
+</div>
+
+<div class="status-footer">
+  <div>SHIFT <span data-live="shift">54</span> · POWER <span data-live="power">88</span>% · INTEGRITY <span data-live="integrity">77</span>% · ABILITIES <span data-live="abilities">4</span>%</div>
+  <div>FATAL ERROR · SYSTEM UNRESPONSIVE · SYSTEM WIPE</div>
+</div>
+
+</body>
+</html>

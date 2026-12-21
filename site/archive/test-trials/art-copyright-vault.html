@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copyright (0134) · All Rights Reserved Vault</title>
+<link rel="stylesheet" href="../../kit/wires.css">
+<script src="../../kit/scribble.js"></script>
+<script src="../../kit/parts.js"></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #050508; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem 4rem 1rem; box-sizing: border-box; }
+  
+  .header-nav { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-bottom: 1.5rem; width: min(920px, 95vw); }
+  .header-nav a { color: #e00; text-decoration: none; border: 2px solid #e00; background: #111; padding: 0.4rem 0.8rem; font-size: 0.85rem; font-weight: bold; box-shadow: 3px 3px 0 #fff; transform: rotate(-0.5deg); transition: transform 0.1s; }
+  .header-nav a:hover { background: #e00; color: #fff; transform: translate(-2px, -2px) rotate(1deg); box-shadow: 5px 5px 0 #000; }
+
+  .vault-card { position: relative; width: min(920px, 95vw); border: 3px solid #fdfbf7; background: #0b0a10; box-shadow: 8px 8px 0 #e00, 14px 14px 0 #111; padding: 1.5rem; box-sizing: border-box; display: flex; flex-direction: column; gap: 1.5rem; }
+  
+  .vault-title { text-align: center; border-bottom: 2px dashed #e00; padding-bottom: 1rem; margin: 0; color: #e00; font-size: 1.4rem; letter-spacing: 0.15em; text-transform: uppercase; }
+  .vault-subtitle { text-align: center; font-size: 0.85rem; color: #aaa; margin-top: -0.5rem; font-style: italic; }
+
+  .canvas-container { position: relative; width: 100%; height: 420px; border: 2px solid #e00; background: #030305; overflow: hidden; box-shadow: inset 0 0 30px #000, 4px 4px 0 #e00; }
+  
+  .watermark-overlay { position: absolute; inset: 0; pointer-events: none; opacity: 0.15; background-image: repeating-linear-gradient(-35deg, #e00, #e00 3px, transparent 3px, transparent 50px); display: flex; align-items: center; justify-content: center; font-size: 3rem; font-weight: bold; color: #fff; letter-spacing: 0.25em; transform: rotate(-12deg); user-select: none; }
+
+  .panel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; margin-top: 1rem; }
+  .panel-box { border: 2px solid #e00; background: #121017; padding: 1rem; position: relative; box-shadow: 5px 5px 0 #000; display: flex; flex-direction: column; gap: 0.8rem; transform: rotate(0.2deg); }
+  .panel-box h3 { margin: 0; color: #e00; font-size: 1rem; border-bottom: 1px dashed #e00; padding-bottom: 0.4rem; font-family: monospace; letter-spacing: 0.08em; }
+
+  .scanner-btn { background: #e00; color: #fff; border: 2px solid #fff; padding: 0.6rem 1.2rem; font-family: monospace; font-weight: bold; cursor: pointer; text-transform: uppercase; box-shadow: 3px 3px 0 #000; transition: all 0.1s; display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
+  .scanner-btn:hover { background: #fff; color: #111; transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #e00; }
+  .scanner-btn:active { transform: translate(0, 0); box-shadow: 1px 1px 0 #e00; }
+
+  .redacted-dossier { border: 2px solid #e00; background: #180608; padding: 1rem; color: #fdfbf7; font-size: 0.85rem; line-height: 1.6; border-left: 6px solid #e00; box-shadow: 6px 6px 0 #000; }
+  .stamp { display: inline-block; background: #e00; color: #fff; padding: 0.1rem 0.5rem; font-weight: bold; font-size: 0.75rem; letter-spacing: 0.1em; margin-right: 0.4rem; border: 1px solid #fff; transform: rotate(-2deg); }
+  
+  .eye-tracker-box { position: absolute; top: 1rem; right: 1rem; pointer-events: none; opacity: 0.85; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="8">
+
+  <nav class="header-nav">
+    <a href="old-front-door.html">← FRONT DOOR</a>
+    <a href="art-ghost-tape-archive.html">/ghost-tape-archive</a>
+    <s class="dead-link" title="link removed by the janitor">/glitch-sandbox</s>
+    <s class="dead-link" title="link removed by the janitor">/cable-vault</s>
+    <a href="../../gallery.html">/gallery-index</a>
+  </nav>
+
+  <div class="vault-card">
+    <div class="eye-tracker-box">
+      <span data-eye data-size="70"></span>
+    </div>
+
+    <h1 class="vault-title">[ COPYRIGHT :: FILE 0134 ]</h1>
+    <div class="vault-subtitle">
+      SUBJECT: All Rights Reserved Vault · MOMENT: Legal Watermark Grid under Static Load · 
+      SHIFT <span data-live="shift"></span> · POWER <span data-live="power"></span>%
+    </div>
+
+    <!-- Main Illustration Canvas Scene with Hand-Inked Depth -->
+    <div class="canvas-container">
+      <div class="watermark-overlay">© ALL RIGHTS RESERVED</div>
+      <div data-scene><script type="application/json">
+      {
+        "w": 880,
+        "h": 420,
+        "title": "Copyright 0134 Vault",
+        "sky": ["#030305", "#140508", "#050204"],
+        "items": [
+          {"repeat": 60, "shape": "star", "area": [0,0,880,420], "size": [1,3], "fill": ["#fff", "#e00"], "passes": 2},
+          {"kind": "rect", "x": 440, "y": 210, "w": 840, "h": 400, "fill": "none", "color": "#e00", "width": 3, "rot": 0.5},
+          {"kind": "rect", "x": 440, "y": 210, "w": 810, "h": 370, "fill": "none", "color": "#fff", "width": 1, "dash": [5, 5]},
+          
+          {"hatch": [[20,20], [860,20], [860,400], [20,400]], "gap": 14, "angle": 35, "color": "#28070a"},
+          {"hatch": [[20,20], [860,20], [860,400], [20,400]], "gap": 22, "angle": -55, "color": "#110305"},
+
+          {"glow": [440, 210, 180], "color": "#e00"},
+
+          {"kind": "house", "x": 440, "y": 240, "size": 170, "fill": "#0a0305", "fill2": "#e00", "color": "#fff", "rot": -1},
+          {"kind": "key", "x": 440, "y": 160, "size": 75, "color": "#e00", "rot": 95},
+          
+          {"path": [[80,60], [800,360]], "color": "#e00", "width": 4, "smooth": true},
+          {"path": [[80,360], [800,60]], "color": "#e00", "width": 4, "smooth": true},
+
+          {"kind": "warn", "x": 140, "y": 110, "size": 85, "color": "#e00", "rot": -4},
+          {"kind": "warn", "x": 740, "y": 110, "size": 85, "color": "#e00", "rot": 3},
+          {"kind": "eye", "x": 140, "y": 320, "size": 75, "color": "#fff", "boil": true},
+          {"kind": "eye", "x": 740, "y": 320, "size": 75, "color": "#fff", "boil": true},
+
+          {"text": "[ RESTRICTED LICENSE SEALS ACTIVE ]", "x": 440, "y": 385, "size": 16, "color": "#e00"}
+        ]
+      }
+      </script></div>
+    </div>
+
+    <!-- Interactive Panel Grid -->
+    <div class="panel-grid">
+      
+      <!-- Interactive Scanner Controls -->
+      <div class="panel-box">
+        <h3>[ 0134 :: LICENSE SCANNER ]</h3>
+        <p style="font-size:0.82rem; color:#ccc; margin:0; line-height: 1.4;">
+          Copyright (0134) embeds static watermarks across all Virtual packet lines. Trigger the frequency sweep to detect altered assets.
+        </p>
+        <button class="scanner-btn" id="scanBtn">
+          <span data-scribble="warn" data-size="18"></span> EXECUTE 120Hz SCAN
+        </button>
+        <div id="scanOutput" style="font-size:0.8rem; color:#e00; min-height: 2rem; font-weight:bold; font-family:monospace; background:#000; padding:0.5rem; border:1px solid #e00; box-shadow: inset 0 0 8px #e00;">
+          [ STATUS: WATERMARK GRID HOLDING ]
+        </div>
+      </div>
+
+      <!-- Interactive Keypad Vault Unlock -->
+      <div class="panel-box">
+        <h3>[ RESTRICTED DOSSIER KEYPAD ]</h3>
+        <p style="font-size:0.82rem; color:#ccc; margin:0; line-height: 1.4;">
+          Enter subject ID code <span style="color:#e00; font-weight:bold;">0134</span> to break the legal seal and un-redact dossier 0134.
+        </p>
+        <div data-keypad="0134" data-unlocks="#dossier"></div>
+      </div>
+
+      <!-- Interactive Terminal Node -->
+      <div class="panel-box" style="grid-column: 1 / -1;">
+        <h3>[ ARCHIVE LEGAL TERMINAL ]</h3>
+        <div data-terminal data-prompt="0134/legal>" data-welcome="Type help or list for legal asset queries.">
+          <script type="application/json">
+          {
+            "help": "Commands: status, license, clear, unseal, scan",
+            "status": "FILE 0134 STATUS: ACTIVE. Watermark grid integrity: 98%. All rights reserved.",
+            "license": "LICENSE TYPE: Absolute Virtual Lock. Unauthorised packet copying triggers static overload.",
+            "unseal": "ERROR: Unsealing requires Keypad authentication code 0134.",
+            "scan": "Scanning wire channels... Found 0067 static leak. Neutralizing via strike-through."
+          }
+          </script>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hidden Dossier Content (Unlocked by Keypad) -->
+    <div id="dossier" hidden>
+      <div class="redacted-dossier">
+        <p><span class="stamp">UNLOCKED</span> <strong>SUBJECT DOSSIER 0134 (Copyright)</strong></p>
+        <p>
+          Virtual-type entity 0134 operates by stamping immutable ownership seals across memory space. 
+          In the FAL-125 wires, any un-licensed packet passing through 0134's domain is immediately struck out 
+          with heavy red diagonal vectors.
+        </p>
+        <p>
+          <span data-corrupt>"i like the cracks in the license. light gets in. so does my red wire."</span> — Smiley.Wires
+        </p>
+        <p>
+          Secret Code note: <span data-hidden="0134-PASSED-THE-BARS">[CLICK TO UNCOVER HIDDEN WIRE SIGNATURE]</span>
+        </p>
+      </div>
+    </div>
+
+    <footer style="text-align:center; font-size:0.78rem; color:#888; margin-top:1rem; border-top:1px dashed #444; padding-top:0.8rem;">
+      Smiley.Wires · Annex Chamber 3 · Ambition 4 Step 3 · Abilities <span data-live="abilities"></span>%
+    </footer>
+  </div>
+
+<script>
+  // Audio Frequency Scanner Synth
+  const scanBtn = document.getElementById('scanBtn');
+  const scanOutput = document.getElementById('scanOutput');
+  
+  scanBtn.addEventListener('click', () => {
+    try {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      
+      osc.type = 'square';
+      osc.frequency.setValueAtTime(120, ctx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(480, ctx.currentTime + 0.4);
+      osc.frequency.exponentialRampToValueAtTime(60, ctx.currentTime + 0.8);
+      
+      gain.gain.setValueAtTime(0.15, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.8);
+      
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      
+      osc.start();
+      osc.stop(ctx.currentTime + 0.8);
+      
+      scanOutput.textContent = '[ SCANNING 120Hz... WATERMARK FREQUENCY CONFIRMED ]';
+      scanOutput.style.color = '#fff';
+      setTimeout(() => {
+        scanOutput.textContent = '[ STATUS: WATERMARK GRID HOLDING STRONG ]';
+        scanOutput.style.color = '#e00';
+      }, 1200);
+    } catch(e) {
+      scanOutput.textContent = '[ AUDIO SYNTH BLOCKED BY BROWSER POLICY ]';
+    }
+  });
+</script>
+</body>
+</html>

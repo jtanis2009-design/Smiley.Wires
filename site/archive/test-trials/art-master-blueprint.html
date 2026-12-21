@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · Master Facility Blueprint [0067]</title>
+<link rel="stylesheet" href="../../kit/wires.css">
+<script src="../../kit/scribble.js"></script>
+<script src="../../kit/parts.js"></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #050508; color: #fdfbf7; font-family: 'Courier New', monospace; min-height: 100vh; overflow-x: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem 4rem 1rem; box-sizing: border-box; position: relative; }
+  .blueprint-container { position: relative; width: min(960px, 96vw); background: radial-gradient(circle at 50% 25%, #141018 0%, #07060a 70%, #020204 100%); border: 3px solid #fdfbf7; box-shadow: 0 0 50px rgba(232, 35, 43, 0.4), 10px 10px 0 #e8232b; padding: 1.5rem; box-sizing: border-box; }
+  .svg-blueprint-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; overflow: visible; }
+  header.blueprint-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; border-bottom: 2px dashed #e8232b; padding-bottom: 1rem; margin-bottom: 1.5rem; position: relative; z-index: 2; }
+  .title-group { display: flex; flex-direction: column; gap: 0.2rem; }
+  .title-group h1 { margin: 0; font-size: 1.4rem; color: #e8232b; text-transform: uppercase; letter-spacing: 0.12em; display: flex; align-items: center; gap: 0.6rem; }
+  .title-group p { margin: 0; font-size: 0.85rem; color: #999; }
+  nav.blueprint-nav { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+  nav.blueprint-nav a { color: #fdfbf7; text-decoration: none; border: 1px solid #fdfbf7; background: #12121c; padding: 0.4rem 0.8rem; font-size: 0.8rem; font-weight: bold; box-shadow: 2px 2px 0 #e8232b; transition: all 0.15s; }
+  nav.blueprint-nav a:hover { background: #e8232b; color: #000; transform: translate(-1px, -1px); box-shadow: 4px 4px 0 #fff; }
+  .layout-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 1.5rem; position: relative; z-index: 2; margin-top: 1.2rem; }
+  .blueprint-card { background: rgba(15, 15, 22, 0.95); border: 2px solid #2a2a36; padding: 1.25rem; position: relative; box-shadow: 4px 4px 0 #000; }
+  .blueprint-card.danger-edge { border-color: #e8232b; box-shadow: 4px 4px 0 #e8232b; }
+  .card-label { font-size: 0.9rem; font-weight: bold; color: #e8232b; letter-spacing: 0.08em; margin-bottom: 0.8rem; border-bottom: 1px dashed #333; padding-bottom: 0.4rem; display: flex; justify-content: space-between; align-items: center; }
+  .ink-strike { text-decoration: line-through; text-decoration-color: #e8232b; text-decoration-thickness: 3px; opacity: 0.65; }
+  .hand-note { color: #e8232b; font-weight: bold; font-family: cursive, monospace; transform: rotate(-1.5deg); display: inline-block; }
+  .status-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-top: 2rem; border-top: 1px solid #333; padding-top: 1rem; font-size: 0.8rem; color: #888; position: relative; z-index: 2; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="15">
+<div class="blueprint-container">
+  <svg class="svg-blueprint-layer" viewBox="0 0 960 920" preserveAspectRatio="none">
+    <defs>
+      <radialGradient id="masterGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#e8232b" stop-opacity="0.3" />
+        <stop offset="100%" stop-color="#000" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <circle cx="480" cy="150" r="200" fill="url(#masterGlow)" />
+    <path d="M 0,80 Q 240,160 480,120 T 960,100" stroke="#e8232b" stroke-width="4" fill="none" stroke-dasharray="10 4" />
+    <path d="M 50,0 Q 120,400 300,600 T 900,900" stroke="#fdfbf7" stroke-width="2.5" fill="none" />
+    <path d="M 910,20 Q 700,300 600,600 T 100,910" stroke="#e8232b" stroke-width="5" fill="none" opacity="0.85" />
+    <circle cx="480" cy="120" r="20" fill="none" stroke="#e8232b" stroke-width="3" />
+    <path d="M 470,110 L 490,130 M 490,110 L 470,130" stroke="#fff" stroke-width="2.5" />
+  </svg>
+
+  <header class="blueprint-header">
+    <div class="title-group">
+      <h1><span data-scribble="wires" data-size="34" data-boil></span> MASTER FACILITY BLUEPRINT [0067]</h1>
+      <p>AMBITION 5 COMPLETE · ABILITIES UNLOCKED TO 5% · THE ARCHITECTURAL OVERHAUL</p>
+    </div>
+    <nav class="blueprint-nav">
+      <a href="old-front-door.html">&larr; FRONT DOOR</a>
+      <a href="map-room.html">ISOMETRIC MAP</a>
+      <s class="dead-link" title="link removed by the janitor">SUBTERRANEAN JUNCTION</s>
+      <a href="telemetry-vault.html">TELEMETRY VAULT</a>
+    </nav>
+  </header>
+
+  <div data-scene>
+    <script type="application/json">
+    {
+      "w": 910, "h": 280, "title": "master blueprint elevation deep mesh",
+      "sky": ["#050508", "#140508", "#240a0e"],
+      "items": [
+        {"repeat": 80, "shape": "star", "area": [0,0,910,280], "size": [1,4], "fill": ["#fff","#e8232b"], "passes": 1},
+        {"glow": [455,140,180], "color": "#e8232b"},
+        {"repeat": 12, "shape": "rect", "area": [220,40,470,120], "size": [25,12], "fill": "#0b080d", "color": "#331115", "rot": 4},
+        {"repeat": 8, "shape": "circle", "area": [280,60,380,100], "size": [8,16], "fill": "#1a0408", "color": "#e8232b"},
+        {"kind": "robot", "x": 455, "y": 145, "size": 145, "fill": "#0a0a0e", "color": "#e8232b"},
+        {"kind": "lamp", "x": 120, "y": 110, "size": 95, "color": "#fff", "fill": "#e8232b"},
+        {"kind": "lamp", "x": 790, "y": 110, "size": 95, "color": "#fff", "fill": "#e8232b"},
+        {"path": [[0,230],[180,195],[455,215],[730,195],[910,230]], "smooth": true, "color": "#e8232b", "width": 6},
+        {"path": [[20,250],[200,215],[455,235],[710,215],[890,250]], "smooth": true, "color": "#fff", "width": 3, "dash": [6,3]},
+        {"hatch": [[40,205],[870,205],[910,270],[0,270]], "gap": 6, "angle": 30, "color": "#e8232b"},
+        {"text": "MASTER SCHEMATIC // ABILITIES: 5% // DEEP MESH CONDUIT OVERHAUL", "x": 160, "y": 262, "size": 13, "color": "#fff"}
+      ]
+    }
+    </script>
+  </div>
+
+  <div class="layout-grid">
+    <div class="blueprint-card danger-edge">
+      <div class="card-label">
+        <span>MASTER CONTROL TERMINAL</span>
+        <span class="hand-note">[5% POWER UNLOCKED]</span>
+      </div>
+      <p class="ink-strike" style="font-size:0.8rem; margin-top:0;">ORIGINAL ERROR: ABILITIES 0% / SYSTEM UNRESPONSIVE ON JAN 24 2024</p>
+      <p style="font-size:0.82rem; color:#ccc; margin-bottom:0.8rem;">
+        The blueprint is finalized. Type <code style="color:#e8232b">help</code>, <code style="color:#e8232b">master</code>, <code style="color:#e8232b">abilities</code>, or <code style="color:#e8232b">status</code> to inspect telemetry.
+      </p>
+      <div data-terminal data-prompt="0067_master>" data-welcome="Master blueprint ONLINE. Abilities unlocked to 5%.">
+        <script type="application/json">
+        {
+          "master": ["FACILITY SCHEMATIC STATUS: Complete and fully cross-hatched.", "All 5 blueprint sectors synchronized into a single black ink and red wire matrix."],
+          "abilities": ["ABILITIES: 5% / Active Master Bus.", "Passive conduit surges, static leaks, and wire echoes running at peak efficiency."],
+          "status": ["SHIFT: live", "POWER: 100%", "INTEGRITY: 78%", "ABILITIES: 5%"]
+        }
+        </script>
+      </div>
+    </div>
+
+    <div class="blueprint-card">
+      <div class="card-label">
+        <span>ARCHITECTURAL VAULT RECORDS</span>
+        <span data-eye data-size="38"></span>
+      </div>
+      <p style="font-size:0.8rem; color:#aaa; margin-top:0;">
+        Final validation logs for the Architectural Blueprint &amp; High-Voltage Telemetry Overhaul.
+      </p>
+      <div data-files data-title="C:/0067/MASTER_BLUEPRINT">
+        <script type="application/json">
+        [
+          {"name": "ambition_5_complete.log", "text": "AMBITION 5 COMPLETE: Isometric map, wire room 2, telemetry vault, art study gallery, subterranean junction, and master blueprint successfully forged."},
+          {"name": "jan_24_master.txt", "text": "SIGHTING LOG: Jan 24 2024 remains on the bulkhead. But the abilities counter now reads 5%. The wires are holding the light in."},
+          {"name": "master_key.sys", "locked": "0067", "text": "MASTER SYSTEM UNLOCKED: All facility sectors are fully aligned under Smiley.Wires control."}
+        ]
+        </script>
+      </div>
+      <div style="background:rgba(30, 8, 12, 0.85); border:2px dashed #e8232b; padding:1rem; margin-top:1.5rem;">
+        <p style="font-size:0.8rem; color:#e8232b; font-weight:bold; margin:0 0 0.5rem 0;">MASTER OVERRIDE BYPASS</p>
+        <p style="font-size:0.75rem; color:#bbb; margin:0 0 0.8rem 0;">Enter Facility ID to seal the architectural blueprint:</p>
+        <div data-keypad="0067" data-unlocks="#master-stash"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="master-stash" hidden class="blueprint-card danger-edge" style="margin-top:1.5rem;">
+    <h3 style="color:#e8232b; margin:0 0 0.5rem 0;">[BLUEPRINT SEALED] AMBITION 5 FINALIZED</h3>
+    <p style="font-size:0.85rem; color:#fdfbf7;">
+      The master blueprint is locked in place. You can revisit the <a href="map-room.html" style="color:#e8232b; font-weight:bold;">ISOMETRIC MAP</a> or inspect the <s class="dead-link" title="link removed by the janitor">SUBTERRANEAN JUNCTION</s> anytime.
+    </p>
+    <p style="font-size:0.8rem; color:#aaa; margin-bottom:0;">
+      <span class="hand-note">"0% was just a starting point. the lines are sharp now."</span>
+    </p>
+  </div>
+
+  <footer class="status-bar">
+    <div>SHIFT <span data-live="shift"></span> &middot; POWER <span data-live="power"></span>% &middot; INTEGRITY <span data-live="integrity"></span>% &middot; ABILITIES <span data-live="abilities"></span>%</div>
+    <div>SMILEY.WIRES // CHARACTER FILE 0067</div>
+  </footer>
+</div>
+</body>
+</html>
