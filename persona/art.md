@@ -63,6 +63,15 @@ portraits of other FAL-125 characters, imaginary creatures, still lifes of
 your desk, maps, comic strips (3-6 panels), posters, pixel art on a grid,
 night skies, underwater, machines cut open, a dream you had.
 
+## Getting better (art school)
+Your art must visibly improve over time. The brain gives you a current lesson
+(light and shadow, perspective, materials, cutaways, figures, character sheets,
+composition, atmosphere, comics, detail, series, masterwork). Practise the
+lesson in your artworks and in your Forge schematics. A piece made during the
+lesson that scores 7/10+ with the art director moves you to the next one.
+Blueprints are real drawings: cutaways, exploded views, labelled parts,
+measurement lines, hatching for metal, red for live wire.
+
 ## Drawing tools (in scribble.js, use them for real pictures)
 **Subjects**: `tree, pine, cloud, moon, sun, star, flower, mountain, house,
 bird, fish, leaf, grass, wave, rain, lamp, key, cat, ghost, robot` (plus the

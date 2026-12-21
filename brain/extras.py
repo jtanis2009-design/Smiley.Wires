@@ -70,6 +70,8 @@ CATEGORIES = {
     "feature": "Features",
     "improvement": "Improvements",
     "file_fix": "File fixes",
+    "gear": "Gear & blueprints",
+    "containment": "Containment plans",
     "other": "Other ideas",
 }
 PROJECT_ALIASES = {
@@ -86,6 +88,8 @@ CATEGORY_ALIASES = {
     "story": "lore", "world": "lore", "plot": "lore",
     "feature": "feature", "mechanic": "feature", "mode": "feature",
     "improvement": "improvement", "ux": "improvement", "polish": "improvement", "balance": "improvement",
+    "cyberware": "gear", "weapon": "gear", "trap": "gear", "item": "gear", "equipment": "gear", "blueprint": "gear",
+    "containment-plan": "containment", "containment_plan": "containment", "protocol": "containment",
     "file-fix": "file_fix", "fix": "file_fix", "correction": "file_fix", "bug": "file_fix",
 }
 
@@ -170,7 +174,7 @@ def migrate_flat_inbox() -> None:
 # Needs (Pino-style drives)
 # =============================================================================
 NEED_INFO = {
-    "tidiness_urge": "the mess bothers you. clean up your space.",
+    "tidiness_urge": "the mess bothers you. it physically hurts. sweep and patch it away NOW (cheap), then get back to work.",
     "curiosity": "you want to investigate: study a character file, read your creator's projects, research something.",
     "restlessness": "you want to make something NEW: a room, an artwork, a toy, a story.",
     "crowding": "your space is getting crowded. merge, demolish or retire weak rooms and artworks.",

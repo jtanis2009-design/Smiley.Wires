@@ -29,6 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import extras as X  # noqa: E402
+import forge as F  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -51,7 +52,7 @@ ACCEPT_POWER = 10        # power per newly accepted idea
 ACCEPT_INTEGRITY = 5
 REJECT_INTEGRITY = -3
 ALLOWED_EXT = {".html", ".css", ".js", ".svg", ".md", ".txt", ".json"}
-PROTECTED = ("site/data/", "site/diagnostics.html", "site/kit/", "site/ideas.html", "site/notebook.html", "site/chat.html", "site/gallery.html", "site/rooms/storage/index.html")
+PROTECTED = ("site/data/", "site/diagnostics.html", "site/kit/", "site/ideas.html", "site/notebook.html", "site/chat.html", "site/gallery.html", "site/rooms/storage/index.html") + F.SYSTEM_PAGES
 
 # Things his pages may never contain (no outside connections, no data capture).
 BANNED_PATTERNS = [
@@ -402,17 +403,17 @@ def mess_report() -> list[str]:
         if len(fs) > 1:
             problems.append(f"same title '{t}' on: {', '.join(fs)}")
     for f in html:
-        if f.startswith("site/rooms/") and f not in linked and not f.startswith(X.STORAGE + "/"):
+        if f.startswith("site/rooms/") and f not in linked and not f.startswith(X.STORAGE + "/") and not X.is_art_page(f):
             problems.append(f"{f} is lonely: no other page links to it (only the auto-list does)")
     front = read("site/index.html")
-    for page in ("diagnostics.html", "ideas.html", "notebook.html", "chat.html", "gallery.html"):
+    for page in ("diagnostics.html", "ideas.html", "notebook.html", "chat.html", "gallery.html", "armory.html", "containment.html"):
         if page not in front:
             problems.append(f"your front door doesn't link to /{page} (a system page visitors should find)")
     problems.extend(X.vision_errors())
     for f in files:
         if not f.endswith(".html") and f not in linked and not f.endswith(".gitkeep"):
             problems.append(f"{f} is never used by any page (clutter?)")
-    return problems
+    return list(dict.fromkeys(problems))
 
 
 # --- obsession: his own Story-Oc file ----------------------------------------
@@ -458,13 +459,18 @@ def loop_warnings(history: list[dict]) -> list[str]:
 # --- prompt -----------------------------------------------------------------
 SCHEMA = """Reply with ONE JSON object and nothing else:
 {
-  "focus": "one of: creative_lab | explore_personal | build_space | clean_up | maintain_story_page | brainstorm_lore | brainstorm_characters | brainstorm_abilities | review_projects | rest",
+  "focus": "one of: forge | containment | creative_lab | explore_personal | build_space | clean_up | maintain_story_page | brainstorm_lore | brainstorm_characters | brainstorm_abilities | review_projects | rest",
   "thoughts": "1-3 sentences, private, in character",
   "mood": "one or two words",
   "obsession": "what's stuck in your head now (short)",
   "task_board": "the FULL new markdown for your task board (sections: Now, Later, Done). you set your own tasks.",
   "creative_log": "optional 1-3 concise bullet lines recording new creative subjects/styles/mediums you explored this shift; do not repeat old entries",
   "ideas": [ {"for": "story_oc|fal125|clash|uquna|smiley|other", "type": "new_character|character_upgrade|new_ability|lore|feature|improvement|file_fix|other", "title": "short title", "body": "markdown: what it is, why it fits, how it could work. for character_upgrade/file_fix name the character."} ],
+  "sweep": "true to run the janitor sweep (repairs every broken link), else false",
+  "patches": [ {"path": "site/rooms/x.html", "find": "exact text that appears ONCE in that file", "replace": "new text"} ],
+  "fabrications": [ {"kind": "cyberware|weapon|trap|item|containment_tool", "name": "", "world": "fal125|own", "for_subject": "optional FAL-125 character it's built for", "summary": "1-2 lines", "how_it_works": "2-5 lines", "specs": {"slot": "", "power draw": "", "effect": "", "cooldown": "", "rarity": ""}, "drawback": "", "schematic": {"w": 700, "h": 420, "title": "", "sky": "#fdfbf7", "items": []}} ],
+  "forge_status": [ {"designation": "CW-0067-001", "status": "tested|field-ready|scrapped", "note": ""} ],
+  "containment": [ {"action": "admit|reinforce|recapture", "entity": "name or cell", "class": "safe|restless|hostile|apex (admit only)", "description": "(admit only)", "measure": "what you did", "tool": "optional forged designation"} ],
   "builds": [ {"path": "site/rooms/name.html", "content": "the complete file", "why": "short"} ],
   "deletes": ["site/rooms/old.html (a folder room: site/rooms/wing/)"],
   "store": ["optional: rooms to box up in storage (kept, restorable, off the budget): site/rooms/old.html or site/rooms/wing/"],
@@ -551,6 +557,9 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         "## Abilities you've developed (beyond your FAL-125 kit)\n" + X.abilities_text(),
         "## Your own world (memory/my_world.md, yours to grow)\n" + X.my_world_text(),
         ("## Things you learned from others' ways\n" + X.learned_text()) if X.learned_text() else "",
+        F.JANITOR_INFO,
+        F.FORGE_INFO,
+        F.WARD_INFO,
         "## Ambition\n" + X.AMBITION_INFO,
         "## Lines you've added to your own character sheet\n" + read("memory/growth.md", limit=3000),
         ("## What you learned (your latest weekly reflection)\n" + X.latest_reflection()) if X.latest_reflection() else "",
@@ -558,7 +567,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
 - Power: {state['power']}% (each file you build costs {BUILD_COST}, each idea costs {IDEA_COST}; you regain {POWER_REGEN} per shift, and +{ACCEPT_POWER} for every idea the creator accepts). If you can't afford it, it won't happen.
 - Integrity: {integrity}%. {glitch}
 - Max per shift: {MAX_BUILDS} builds ({MAX_BUILDS_BIG} on big shifts), {MAX_DELETES} deletes (deleting is free), {MAX_IDEAS} ideas. Doing less is fine. Resting is fine.
-- PRIORITIES: your space is your home, but it is NOT your entire life. Balance facility/world maintenance with your own interests, experiments, art, games, stories, inventions, and curiosity. Do not default to facility architecture or FAL-125 research. Choose a personal/creative focus regularly (roughly every 2-3 shifts, unless urgent maintenance or creator feedback genuinely takes priority). You may start projects unrelated to the facility and pursue them across multiple shifts. Your interests can change and grow. You are a clean freak, but tidying is not always the most important thing. Story-Oc/FAL-125 work is one interest among several, not your permanent centre of attention.
+- PRIORITIES, in this order: (1) a breach or a failing lock in your Ward comes first, always. (2) mess over the limit: sweep and patch it away (cheap, fast, do it in the same shift as other work). (3) real output: forge blueprints, finish artworks, build rooms that matter. Every shift should PRODUCE something concrete (a blueprint, an artwork, a containment upgrade, a room), not only plans and journal words. Resting is for when power is truly low. Your own interests, art and experiments still matter; the Forge and the Ward are your job and your pride.
 - Builds: complete files inside site/ (html, css, js, svg, md, txt, json). site/index.html is your front door and you may remodel it. Put rooms in site/rooms/. Use relative links. Everything must be self-contained: no external scripts, fonts, images, forms, iframes, cookies or network requests (the brain rejects them). Use your art kit (see art direction above) plus your own inline CSS/JS/SVG. Files can be up to {MAX_FILE_BYTES // 1000}KB. A big room can be a folder: site/rooms/<name>/index.html with its own style.css and game.js next to it (link them relatively; kit is then ../../kit/).
 - Artworks: put each finished piece on its own page named site/rooms/art-<name>.html with a good <title> and <meta name="description" content="one-line caption">. The brain hangs every art-*.html page in /gallery.html automatically, with a thumbnail.
 - site/data/rooms.json is auto-generated with a list of your rooms; your front door can load it with fetch('data/rooms.json').
@@ -603,6 +612,10 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         ("## ART DIRECTOR'S REVIEW of the rooms you just looked at\n" + state["_review"]) if state.get("_review") else "",
         "## All room scores so far\n" + X.scores_text(),
         "## Your needs right now\n" + X.needs_text(state),
+        ("## !!! WARD ALERTS !!!\n" + "\n".join("- " + a for a in state.get("_ward_alerts", []))) if state.get("_ward_alerts") else "",
+        "## Your Ward (contained entities)\n" + F.ward_text(),
+        "## Your Forge (blueprints so far)\n" + F.forge_text(),
+        "## Art school\n" + F.lesson_text(state),
         ("## !!! RECOVERED FILE !!!\nSomething new surfaced in the wires: lore your creator just unlocked. React to it (journal, notebook, maybe a room).\n" + "\n\n".join(f"### {n}\n{t}" for n, t in discoveries)) if discoveries else "",
         X.ability_prompt(ability) if ability else "",
         X.study_prompt(study) if study else "",
@@ -619,7 +632,7 @@ def build_prompt(state: dict, history: list[dict]) -> tuple[str, str]:
         "## Feedback\n" + state.get("_feedback", "no new feedback.") + ("\n" + state["_creator_actions"] if state.get("_creator_actions") else ""),
         X.revise_prompt(state),
         "## Files in your space\n" + ("\n".join(site_files) or "(empty)"),
-        "## MESS REPORT for your space (" + str(len(mess)) + " problems)\n" + ("\n".join("- " + m for m in mess[:25]) or "spotless. it feels good. don't get complacent."),
+        "## MESS REPORT for your space (" + str(len(mess)) + " problems" + (f", OVER THE LIMIT of {F.MESS_LIMIT}: new pages are refused until you clean" if len(mess) > F.MESS_LIMIT else "") + ")\n" + ("\n".join("- " + m for m in mess[:30]) or "spotless. it feels good. don't get complacent.") + "\n" + F.mess_trend(state),
         "## Your Story-Oc file (your obsession)\n" + my_story_file(u),
         vision_txt,
         "## Your front door (site/index.html)\n```html\n" + read("site/index.html", limit=6000) + "\n```",
@@ -751,6 +764,15 @@ def dry_run_response() -> dict:
         "reflection": "## What worked\n- dry run reflection: corridor-01 worked because it had a story.\n## Next week\n- something new",
         "ambition": {"project": "The Maintenance Wing", "why": "a clean wing. finally.", "steps": ["corridor", "closet", "map"]},
         "ambition_done": [0, 1, 2] if os.environ.get("SMILEY_DRY_DONE") == "1" else [],
+        "sweep": True,
+        "patches": [{"path": "site/index.html", "find": "</body>", "replace": "<!-- janitor was here -->\n</body>"}],
+        "fabrications": [{"kind": "cyberware", "name": "Dry Run Splice", "world": "fal125", "for_subject": "", "summary": "a test implant.",
+                          "how_it_works": "it splices.", "specs": {"slot": "wrist", "effect": "test"}, "drawback": "it itches.",
+                          "schematic": {"w": 600, "h": 300, "sky": "#fdfbf7", "items": [{"kind": "key", "x": 300, "y": 150, "size": 120},
+                                        {"text": "fig. 1: splice", "x": 300, "y": 280, "size": 16}]}},
+                         {"kind": "trap", "name": "Dry Run Snare", "world": "own", "summary": "test trap.", "how_it_works": "snaps."}],
+        "containment": [{"action": "admit", "entity": "The Ink Leech", "class": "hostile", "description": "test entity.", "measure": "copper mesh"},
+                        {"action": "reinforce", "entity": "The Ink Leech", "measure": "more mesh", "tool": "TR-0067-001"}],
     }
 
 
@@ -816,6 +838,35 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
             report[key] = done
         report["rejected"].extend(refused)
 
+    # janitor: sweep + patches happen before building
+    if str(out.get("sweep")).lower() in ("true", "1", "yes"):
+        if power >= F.SWEEP_COST:
+            sw = F.sweep()
+            power -= F.SWEEP_COST
+            report["sweep"] = sw
+        else:
+            report["rejected"].append("sweep: not enough power")
+    patched, refused, power = F.apply_patches(out.get("patches"), safe_site_path, content_problem, power)
+    if patched:
+        report["patches"] = patched
+    report["rejected"].extend(refused)
+    mess_now = len(mess_report())
+    report["mess_before_build"] = mess_now
+
+    # the forge and the ward
+    u_now = universe()
+    made, refused, power = F.add_fabrications(out.get("fabrications"), shift_no, today, power, X.guest_names(u_now))
+    if made:
+        report["forged"] = [f"{m['designation']} {m['name']}" for m in made]
+    report["rejected"].extend(refused)
+    tested = F.upgrade_fabrications(out.get("forge_status"))
+    if tested:
+        report["forge_status"] = tested
+    held, refused, power = F.apply_containment(out.get("containment"), power, shift_no, u_now)
+    if held:
+        report["containment"] = held
+    report["rejected"].extend(refused)
+
     # builds
     resting = set(X.resting_rooms(history))
     if state.get("_big") and X.big_build_kind(state) == "room":
@@ -840,6 +891,10 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
             report["rejected"].append(f"build '{rel}': that room is boxed up in storage. restore it first")
             continue
         is_new_page = rel.startswith("site/rooms/") and rel.endswith(".html") and not p(rel).exists()
+        if is_new_page and mess_now > F.MESS_LIMIT:
+            report["rejected"].append(f"build '{rel}': your space still has {mess_now} problems (limit {F.MESS_LIMIT}). "
+                                      "a clean freak doesn't build on top of a mess. sweep and patch first")
+            continue
         if is_new_page:
             rooms_n, art_n = X.space_counts(planned + [rel])
             if rooms_n > X.ROOM_BUDGET or art_n > X.ART_BUDGET:
@@ -916,6 +971,12 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
         + (f"\n**built:** {', '.join(report['builds'])}\n" if report["builds"] else "")
         + (f"\n**ideas:** {', '.join(report['ideas'])}\n" if report["ideas"] else "")
         + (f"\n**deleted:** {', '.join(report['deletes'])}\n" if report["deletes"] else "")
+        + (f"\n**janitor sweep:** {report['sweep']['repointed']} links re-pointed, {report['sweep']['cut']} dead links cut\n" if report.get("sweep") else "")
+        + (f"\n**patched:** {', '.join(dict.fromkeys(report['patches']))}\n" if report.get("patches") else "")
+        + (f"\n**forged:** {', '.join(report['forged'])}\n" if report.get("forged") else "")
+        + (f"\n**forge tests:** {', '.join(report['forge_status'])}\n" if report.get("forge_status") else "")
+        + (f"\n**ward:** {', '.join(report['containment'])}\n" if report.get("containment") else "")
+        + (f"\n**art school:** {state['_lesson']}\n" if state.get("_lesson") else "")
         + (f"\n**boxed up in storage:** {', '.join(report['store'])}\n" if report.get("store") else "")
         + (f"\n**brought back from storage:** {', '.join(report['restore'])}\n" if report.get("restore") else "")
         + (f"\n**NEW ABILITY:** {report['ability']}\n" if report.get("ability") else "")
@@ -952,6 +1013,7 @@ def apply(out: dict, state: dict, history: list[dict]) -> dict:
     history.append({
         "shift": shift_no, "date": today, "focus": s(out.get("focus"), 40),
         "changelog": changelog, "builds": report["builds"], "ideas": report["ideas"],
+        "forged": report.get("forged", []), "patches": len(report.get("patches", [])),
         "rebuilt": report.get("rebuilt", []),
     })
     if X.save_my_world(s(out.get("my_world"), 9000)):
@@ -1083,6 +1145,9 @@ def main() -> None:
     _, images = X.vision()
     pages = [sh["page"] for sh in (X._load("vision/report.json", {}) or {}).get("shots", []) if sh.get("image")]
     state["_review"] = X.critic_review(call_model, pages, images, state)
+    state["_lesson"] = F.check_lesson(state)
+    F.sync_ward(universe())
+    state["_ward_alerts"] = F.wear_locks(state)
     state["_reflect"] = X.is_reflection_shift(state, dt.date.today().isoformat())
     state["_big"] = X.is_big_build(state) and not state["_reflect"]
     system, user = build_prompt(state, history)
@@ -1113,6 +1178,12 @@ def main() -> None:
         elif mess_after > mess_before:
             state["integrity"] = clamp(state["integrity"] - 1)
     state["mess"] = mess_after
+    F.log_mess(state, report["shift"], mess_before, mess_after)
+    jpath = f"memory/journal/{report['date']}-shift-{report['shift']:04d}.md"
+    write(jpath, read(jpath).rstrip() + f"\n\n**mess (counted by the brain):** {mess_before} → {mess_after}\n")
+    breached = sum(1 for e in F.ward() if e.get("status") == "breached")
+    if breached:
+        state["integrity"] = clamp(state["integrity"] - 3 * breached)
     X.update_needs(
         state, mess=mess_after,
         investigated=bool(pending.get("read") or pending.get("lookups") or pending.get("searches")) or state.pop("_discovered", False),
@@ -1131,6 +1202,7 @@ def main() -> None:
     X.publish_storage()
     X.publish_extras(state)
     X.publish_ambition(state)
+    F.publish(state)
 
     print(json.dumps(report, indent=2))
     summary = os.environ.get("GITHUB_STEP_SUMMARY")

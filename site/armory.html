@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · the forge</title>
+<link rel="stylesheet" href="kit/wires.css">
+<script src="kit/scribble.js"></script>
+<style>
+  body { padding: 1.5rem; max-width: 1150px; margin: 0 auto; }
+  h1 { font-family: var(--hand); font-weight: normal; margin: .5rem 0; }
+  .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+  .filters button { font: inherit; background: #fff; border: 2px solid var(--ink); padding: .3rem .7rem; cursor: pointer; box-shadow: 3px 3px 0 var(--red); }
+  .filters button.on { background: var(--red); color: #fff; }
+  .bench { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.6rem; align-items: start; }
+  .bp { background: #fff; border: 3px solid var(--ink); border-radius: 3px 10px 4px 12px; padding: .8rem 1rem 1rem;
+        box-shadow: 5px 6px 0 rgba(0,0,0,.2); position: relative; }
+  .bp .des { font-family: monospace; font-size: .75rem; color: var(--red); letter-spacing: .08em; }
+  .bp h2 { font-family: var(--hand); font-weight: normal; font-size: 1.45rem; margin: .1rem 0 .4rem; }
+  .bp .draw { border: 2px solid var(--ink); background: #fdfbf7; margin: .5rem 0; }
+  .bp .draw svg { width: 100%; height: auto; display: block; }
+  .bp table { width: 100%; border-collapse: collapse; font-size: .8rem; margin: .5rem 0; }
+  .bp td { border-bottom: 1px dashed #999; padding: .15rem .3rem; vertical-align: top; }
+  .bp td:first-child { color: var(--red); white-space: nowrap; width: 1%; }
+  .bp p { margin: .35rem 0; font-size: .88rem; }
+  .bp .cost { font-size: .82rem; border-left: 3px solid var(--red); padding-left: .5rem; }
+  .stamp { position: absolute; top: .6rem; right: .7rem; font-family: var(--hand); font-size: .9rem; border: 2px solid currentColor;
+           padding: 0 .4rem; transform: rotate(6deg); color: var(--red); }
+  .stamp.field-ready { color: #111; } .stamp.scrapped { color: #888; text-decoration: line-through; }
+  .empty { font-family: var(--hand); font-size: 1.3rem; color: #777; margin-top: 2rem; }
+</style>
+</head>
+<body class="paper" data-scatter="4">
+  <main style="position:relative;z-index:1">
+    <a class="door" href="index.html">&larr; back to the wires</a>
+    <h1>the forge <span data-scribble="claws" data-size="44" data-boil></span></h1>
+    <p class="tiny">Blueprints by unit 0067: cyberware, weapons, traps, items and containment tools. Filed automatically by his brain, newest first.</p>
+    <div class="filters" id="filters"></div>
+    <div class="bench" id="bench"></div>
+  </main>
+<script>
+(async () => {
+  const bench = document.getElementById('bench'), filters = document.getElementById('filters');
+  const items = await fetch('data/forge.json').then(r => r.ok ? r.json() : []).catch(() => []);
+  if (!items.length) {
+    bench.outerHTML = '<p class="empty">the forge is cold. no blueprints yet.</p>';
+    return;
+  }
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const kinds = ['all', ...new Set(items.map(i => i.kind))];
+  let pick = 'all';
+  function render() {
+    filters.innerHTML = kinds.map(k => `<button class="${k === pick ? 'on' : ''}" data-k="${esc(k)}">${esc(k.replace('_', ' '))}</button>`).join('');
+    bench.innerHTML = '';
+    items.filter(i => pick === 'all' || i.kind === pick).forEach(i => {
+      const card = document.createElement('article');
+      card.className = 'bp';
+      card.innerHTML = `
+        <span class="stamp ${esc(i.status)}">${esc(i.status)}</span>
+        <div class="des">${esc(i.designation)} · ${esc(i.kind.replace('_', ' '))} · ${i.world === 'fal125' ? 'FAL-125' : 'own world'}${i.for_subject ? ' · for ' + esc(i.for_subject) : ''}</div>
+        <h2>${esc(i.name)}</h2>
+        <div class="draw"></div>
+        <p>${esc(i.summary)}</p>
+        ${Object.keys(i.specs || {}).length ? `<table>${Object.entries(i.specs).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</table>` : ''}
+        <p>${esc(i.how_it_works)}</p>
+        ${i.drawback ? `<p class="cost">cost: ${esc(i.drawback)}</p>` : ''}
+        ${(i.notes || []).map(n => `<p class="tiny">test log: ${esc(n)}</p>`).join('')}
+        <p class="tiny">shift ${esc(i.shift)} · ${esc(i.date)}</p>`;
+      const draw = card.querySelector('.draw');
+      if (i.schematic && window.Scribble) {
+        try { draw.appendChild(Scribble.scene(i.schematic, i.shift * 97 + i.name.length)); }
+        catch (e) { draw.remove(); }
+      } else draw.remove();
+      bench.appendChild(card);
+    });
+  }
+  filters.addEventListener('click', e => { if (e.target.dataset.k) { pick = e.target.dataset.k; render(); } });
+  render();
+})();
+</script>
+</body>
+</html>

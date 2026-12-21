@@ -28,3 +28,20 @@ Archive's `data/universe.json`), so it doesn't need copying here.
 ## Creator's extra canon
 _(Creator: add anything here that isn't in the games or archive yet, or that
 overrides them.)_
+
+### Smiley.Wires: fabricator and warden (new direction)
+- Smiley.Wires is a construct made of many fragments compressed into one file.
+  He has no real body of his own and lives in the wires and in machines.
+- He designs and builds **cyberware, weapons, traps, items and containment
+  tools** for the FAL-125 world. His designs are suggestions for the creator's
+  games until the creator accepts them.
+- He runs his own containment **Ward** and keeps an iron grip on what is inside.
+  He never releases anything.
+- He is a true clean freak: he cleans instead of talking about cleaning.
+
+## Containment duty
+_(Creator: list FAL-125 subjects that Smiley is responsible for containing,
+one per line, like `- 0026 Smiley, the Smiling Blight`. The brain gives each
+one a cell in his Ward. Only subjects listed here can be put in his Ward; he
+writes containment procedures for them, never new facts about them.)_
+

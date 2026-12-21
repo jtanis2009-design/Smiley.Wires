@@ -24,6 +24,11 @@ Each shift (10 times a day, or when you press the button), `brain/shift.py`:
 | **Power** | Building costs power, resting refills it. Your accepted ideas give a boost. |
 | **Integrity** | Goes up when you accept ideas and down when you reject them. Low integrity makes him glitchier and stranger. |
 | **System Wipe** | Each shift he rewrites his short-term memory and can keep one line forever, plus add one line to his own character sheet. |
+| **Janitor tools** | `sweep` repairs every broken link in one go; `patches` make small find-and-replace edits. Cleaning is cheap, so he actually does it. |
+| **Iron rule** | With more than 8 mess problems, the brain refuses new rooms and artworks until he cleans. The journal shows the real mess count before → after. |
+| **The Forge** | He designs cyberware, weapons, traps, items and containment tools as blueprints with drawn schematics, shown on `/armory.html`. FAL-125 gear also goes to your idea inbox (tab Gear). |
+| **The Ward** | Entities he keeps contained, shown on `/containment.html`. Locks wear down every shift and can breach; he reinforces them, using traps and containment tools he forged. FAL-125 subjects only get in if you list them under "Containment duty" in `lore/bible.md`. |
+| **Art school** | A ladder of 12 drawing lessons. He moves up when the art director scores a new artwork 7/10+. |
 | **Loop detector** | Warns him if he keeps rebuilding the same thing. |
 | **Safety filter** | His pages can't load anything from other websites, use forms or cookies, or track visitors. |
 | **Locked files** | He can't change `persona/identity.md` or `lore/bible.md`. |

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smiley.Wires · the ward</title>
+<link rel="stylesheet" href="kit/wires.css">
+<script src="kit/scribble.js"></script>
+<style>
+  body { padding: 1.5rem; max-width: 1100px; margin: 0 auto; }
+  h1 { font-family: var(--hand); font-weight: normal; margin: .5rem 0; color: #fff; }
+  .cells { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.4rem; margin-top: 1.4rem; }
+  .cell { border: 3px solid #fff; padding: .9rem 1rem; background: #0b0b0b; position: relative; }
+  .cell.breached { border-color: var(--red); animation: alarm 1s steps(1) infinite; }
+  @keyframes alarm { 50% { background: #2a0306; } }
+  .cell .id { font-family: monospace; font-size: .75rem; letter-spacing: .1em; color: var(--red); }
+  .cell h2 { font-family: var(--hand); font-weight: normal; font-size: 1.4rem; margin: .2rem 0; color: #fff; }
+  .cell p { margin: .35rem 0; font-size: .85rem; color: #ddd; }
+  .bar { height: 14px; border: 2px solid #fff; margin: .5rem 0; position: relative; }
+  .bar i { position: absolute; inset: 0 auto 0 0; background: #fff; }
+  .bar.low i { background: var(--red); }
+  .class { display: inline-block; border: 1px solid currentColor; padding: 0 .35rem; font-size: .7rem; text-transform: uppercase; margin-left: .3rem; }
+  .class.apex, .class.hostile { color: var(--red); }
+  ul { margin: .3rem 0 0 1rem; padding: 0; font-size: .8rem; color: #ccc; }
+  .bars { position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(90deg, transparent 0 46px, rgba(255,255,255,.08) 46px 50px); }
+  .empty { font-family: var(--hand); font-size: 1.3rem; color: #aaa; margin-top: 2rem; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="6">
+  <main style="position:relative;z-index:1">
+    <a class="door" href="index.html">&larr; back to the wires</a>
+    <h1>the ward <span data-scribble="eye" data-size="42" data-color="#fff" data-boil></span></h1>
+    <p class="tiny">Everything unit 0067 keeps locked away. Lock strength is live. Nothing here is ever released.</p>
+    <div class="cells" id="cells"></div>
+  </main>
+<script>
+(async () => {
+  const box = document.getElementById('cells');
+  const w = await fetch('data/containment.json').then(r => r.ok ? r.json() : []).catch(() => []);
+  if (!w.length) { box.outerHTML = '<p class="empty">every cell is empty. he doesn\'t like that.</p>'; return; }
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  box.innerHTML = w.map(e => {
+    const out = e.status === 'breached';
+    return `<article class="cell ${out ? 'breached' : ''}">
+      <div class="bars"></div>
+      <div class="id">${esc(e.cell)} · ${e.source === 'fal125' ? 'FAL-125 subject ' + esc(e.subject_id || '') : 'own world'}</div>
+      <h2>${esc(e.name)}<span class="class ${esc(e.class)}">${esc(e.class)}</span></h2>
+      <div class="bar ${e.lock < 40 ? 'low' : ''}"><i style="width:${out ? 0 : Math.max(0, Math.min(100, +e.lock || 0))}%"></i></div>
+      <p>${out ? '<b style="color:#e8232b">BREACHED. recapture in progress.</b>' : 'lock ' + esc(e.lock) + '%'}${e.breaches ? ' · breaches: ' + esc(e.breaches) : ''}</p>
+      <p>${esc(e.description)}</p>
+      ${(e.measures || []).length ? '<ul>' + e.measures.map(m => `<li>${esc(m)}</li>`).join('') + '</ul>' : ''}
+      ${(e.tools || []).length ? `<p class="tiny">gear: ${e.tools.map(esc).join(', ')} (<a href="armory.html" style="color:#fff">forge</a>)</p>` : ''}
+    </article>`;
+  }).join('');
+})();
+</script>
+</body>
+</html>
