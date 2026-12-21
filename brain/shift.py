@@ -673,7 +673,8 @@ def call_model(system: str, user: str, images: list[str] | None = None, critic: 
     if big:
         body["max_tokens"] = 60000  # room for a large, detailed room
     last_err = None
-    attempts = 6
+    attempts = 4 if critic else 10
+    busy = False   # every model said "busy / out of quota" (not our fault)
     for attempt in range(attempts):
         req = urllib.request.Request(
             base + "/chat/completions",
@@ -709,19 +710,29 @@ def call_model(system: str, user: str, images: list[str] | None = None, critic: 
             elif e.code == 400 and images and not critic:
                 body["messages"][1]["content"] = user
                 images = None
-            elif e.code in (429, 500, 502, 503, 504) and body["model"] in chain and chain.index(body["model"]) + 1 < len(chain):
-                # Out of quota or busy: try the next model (it has its own quota).
-                body["model"] = chain[chain.index(body["model"]) + 1]
+            elif e.code in (429, 500, 502, 503, 504):
+                # Out of quota or busy: rotate to the next model (each has its own quota),
+                # and after a full round wait longer before trying them all again.
+                busy = True
+                i = chain.index(body["model"]) if body["model"] in chain else -1
+                body["model"] = chain[(i + 1) % len(chain)]
                 print(f"switching to {body['model']}", file=sys.stderr)
-                continue
+                if (i + 1) < len(chain):
+                    continue
         except (ValueError, KeyError, urllib.error.URLError, TimeoutError) as e:
             last_err = repr(e)
         print(f"attempt {attempt + 1}/{attempts} failed: {last_err}", file=sys.stderr)
         if attempt + 1 < attempts:
             # Back off for transient provider outages and malformed generations.
             import time
-            time.sleep(min(2 ** attempt, 20))
+            time.sleep(min(15 * (attempt + 1), 75) if busy else min(2 ** attempt, 20))
+    if busy and not critic:
+        raise ModelsBusy(last_err)
     sys.exit(f"model call failed after {attempts} attempts: {last_err}")
+
+
+class ModelsBusy(SystemExit):
+    """Every model stayed busy or out of quota. Not a bug: the shift is skipped."""
 
 def parse_json(text: str) -> dict:
     text = text.strip()
@@ -1146,13 +1157,29 @@ def main() -> None:
     pages = [sh["page"] for sh in (X._load("vision/report.json", {}) or {}).get("shots", []) if sh.get("image")]
     state["_review"] = X.critic_review(call_model, pages, images, state)
     state["_lesson"] = F.check_lesson(state)
+    ward_before = p("memory/containment.json").read_text(encoding="utf-8") if p("memory/containment.json").is_file() else None
     F.sync_ward(universe())
     state["_ward_alerts"] = F.wear_locks(state)
     state["_reflect"] = X.is_reflection_shift(state, dt.date.today().isoformat())
     state["_big"] = X.is_big_build(state) and not state["_reflect"]
     system, user = build_prompt(state, history)
     mess_before = state.pop("_mess", 0)
-    out = call_model(system, user, state.pop("_images", []), big=state["_big"])
+    try:
+        out = call_model(system, user, state.pop("_images", []), big=state["_big"])
+    except ModelsBusy as e:
+        # Google's servers were overloaded for the whole retry window. Skip this
+        # shift quietly (no red X); the next scheduled shift tries again.
+        msg = f"power outage: every AI model was busy or out of quota, so shift {state['shift'] + 1} was skipped. ({str(e)[:200]})"
+        print(msg)
+        if ward_before is None:   # a skipped shift doesn't wear the locks down
+            p("memory/containment.json").unlink(missing_ok=True)
+        else:
+            write("memory/containment.json", ward_before)
+        summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary:
+            with open(summary, "a", encoding="utf-8") as fh:
+                fh.write(f"## Smiley shift skipped\n\n{msg}\n")
+        return
     report = apply(out, state, history)
     ct = state.get("contact")
     msg = s(out.get("contact_message"), 800).strip()
