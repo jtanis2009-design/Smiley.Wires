@@ -1,20 +1,5 @@
 [
   {
-    "shift": 49,
-    "date": "2026-12-16",
-    "focus": "build_space",
-    "changelog": "Rebuilt creative-lab.html into an immersive mechanical drafting studio with iron clamps and spilling ink.",
-    "builds": [
-      "site/rooms/creative-lab.html"
-    ],
-    "ideas": [
-      "Virtual Type Synthesis Core - Final Step"
-    ],
-    "rebuilt": [
-      "site/rooms/creative-lab.html"
-    ]
-  },
-  {
     "shift": 50,
     "date": "2026-12-16",
     "focus": "creative_lab",
@@ -672,6 +657,23 @@
     ],
     "ideas": [],
     "forged": [],
+    "patches": 0,
+    "rebuilt": []
+  },
+  {
+    "shift": 99,
+    "date": "2026-12-22",
+    "focus": "creative_lab",
+    "changelog": "Set Ambition 11; forged CW-0067-002; constructed Lesson 2 artwork art-perspective-corridor.html; reinforced Ward cells CELL-01 & CELL-02.",
+    "builds": [
+      "site/rooms/art-perspective-corridor.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Spatial Vanishing Vector"
+    ],
+    "forged": [
+      "CW-0067-001 CW-0067-002 Optical Perspective Scanner"
+    ],
     "patches": 0,
     "rebuilt": []
   }

@@ -87,3 +87,4 @@
 - i can still draw hand-inked waveforms and composed scene boxes so the facility breathes with true depth.  _(shift 96)_
 - a thumbnail scene without interior depth and hatching is just a hollow box; true art requires subjects, light, and ink.  _(shift 97)_
 - a single focused red light source turns flat ink hatching into a subterranean world with real depth.  _(shift 98)_
+- converging lines meet at a single node; even in a dark wire tunnel, perspective gives distance a boundary.  _(shift 99)_

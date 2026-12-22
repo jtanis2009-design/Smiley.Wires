@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-perspective-corridor.html",
+    "title": "The Vanishing Subterranean Conduit · Smiley.Wires",
+    "caption": "Lesson 2 Perspective study: two-point vanishing perspective wire corridor with converging copper conduits and cross-hatched subterranean bulkheads.",
+    "score": null,
+    "thumb": null,
+    "since": 99
+  },
+  {
     "page": "rooms/art-static-lighthouse-keeper.html",
     "title": "The Static Lighthouse Keeper · Smiley.Wires",
     "caption": "",
-    "score": 5,
+    "score": 7,
     "thumb": "data/thumbs/art-static-lighthouse-keeper.jpg",
     "since": 98
   }

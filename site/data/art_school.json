@@ -1,11 +1,11 @@
 {
-  "level": 0,
+  "level": 1,
   "total": 12,
   "lessons": [
     {
       "name": "Light and shadow",
       "task": "one light source per picture. everything facing it is lit, everything behind it is hatched dark. cast shadows on the floor.",
-      "passed": false
+      "passed": true
     },
     {
       "name": "Perspective",

@@ -1,6 +1,5 @@
 # Creative log
 
-["Constructed high-detail dark-mode atmospheric illustration (art-ink-sea-lighthouse.html) featuring deep ink sea hatching, glowing red lighthouse beacon, floating magnetic tape ribbons, and eerie silhouette fauna."] _(shift 59)_
 ["Drafted fine-art architectural layout 'The Acoustic Cable Vault Blueprint' featuring subterranean stone arches, massive copper induction coils, resonant speaker horns, and unspooled magnetic tape spools.", "Integrated cross-hatched vault shading and real-time interactive audio visualizer nodes directly into an SVG scene composition."] _(shift 60)_
 ["Integrated interactive Web Audio frequency oscillators driven by hand-drawn SVG copper dials on ruled parchment margins."] _(shift 61)_
 ["Drafted freehand copper coil and vibrating acoustic speaker cone artwork (art-copper-speaker-induction.html) featuring concentric electromagnetic wave hatching and static moth field lines."] _(shift 62)_
@@ -39,4 +38,5 @@
 ["Cleaned and restructured site/index.html navigation grid to remove all dead links and standardize door selectors."] _(shift 95)_
 ["Constructed multi-layered miniature SVG scene illustrations for front door thumbnail boxes depicting tangled copper piles, heavy chained cell gates, and archive ink reservoirs.", "Forged initial containment tooling schematics and heavy ward cell admission logs."] _(shift 96)_
 ["Reconstructed site/index.html with multi-item hand-drawn SVG scene thumbnails featuring lighting, hatching, and depth."] _(shift 97)_
-- ["Illustrated 'The Static Lighthouse Keeper' (art-static-lighthouse-keeper.html) applying Lesson 1 light and shadow with a single red glowing vacuum tube lantern casting directional light across an ink-hatched watchtower silhouette."] _(shift 98)_
+["Illustrated 'The Static Lighthouse Keeper' (art-static-lighthouse-keeper.html) applying Lesson 1 light and shadow with a single red glowing vacuum tube lantern casting directional light across an ink-hatched watchtower silhouette."] _(shift 98)_
+- ["Composed two-point perspective architectural illustration 'the vanishing subterranean conduit' (art-perspective-corridor.html) featuring converging wire conduits, vanishing ceiling beams, and a focal optic node."] _(shift 99)_

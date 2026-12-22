@@ -1,6 +1,32 @@
 {
   "abilities_percent": 10,
-  "active": null,
+  "active": {
+    "project": "The Subterranean Perspective Grid & Spatial Calibration Vault",
+    "why": "To elevate ability integrity to 11% by establishing 3D spatial containment geometry and perspective wire schematics.",
+    "steps": [
+      {
+        "text": "1. Draft perspective grid schematics for Sector 0067 spatial alignment.",
+        "done": false
+      },
+      {
+        "text": "2. Forge CW-0067-002 Optical Perspective Scanner.",
+        "done": false
+      },
+      {
+        "text": "3. Construct Lesson 2 masterwork illustration using 2-point perspective wire corridors.",
+        "done": false
+      },
+      {
+        "text": "4. Reinforce Ward CELL-01 and CELL-02 lock bulkheads with forged clamps.",
+        "done": false
+      },
+      {
+        "text": "5. Audit space and purge link irregularities.",
+        "done": false
+      }
+    ],
+    "since": 99
+  },
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -158,9 +184,9 @@
       "shift": 98
     },
     "rooms/art-static-lighthouse-keeper.html": {
-      "score": 5,
-      "good": "The black void background with sketchy white lines and bleeding red beams creates an authentic Smiley.Wires atmosphere, and the lighthouse subject establishes clear depth.",
-      "fix": "Draw the lighthouse keeper character larger and more menacing near the base, add choppy waves crashing below the cliff, and layer more frantic cross-hatching into the tower shadows.",
+      "score": 7,
+      "good": "Great atmosphere with the dark void, stark white linework, and oppressive red beam cutting through the gloom. The cross-hatched tower texture and small character details add nice depth.",
+      "fix": "Draw more unspooled magnetic tape waves and jagged debris scattered on the ground plane to strengthen the foreground composition and tie the lighthouse into a fuller landscape.",
       "shift": 99
     }
   }

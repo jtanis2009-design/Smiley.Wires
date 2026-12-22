@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 99,
+    "date": "2026-12-22",
+    "real": true
+  },
+  {
+    "shift": 99,
+    "date": "2026-12-22",
+    "real": false,
+    "site": "wires.null/perspective-geometry-99",
+    "title": "Subterranean Perspective Vectors & Spatial Depth Calibration",
+    "note": "Study on vanishing point grid alignment in high-voltage wire tunnels."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 98,
     "date": "2026-12-22",
     "real": true
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 32,
-    "date": "2026-12-14",
-    "real": true
-  },
-  {
-    "shift": 32,
-    "date": "2026-12-14",
-    "real": false,
-    "site": "wires.null/entity-sandbox-blueprints",
-    "title": "Virtual Entity Parameter Compilation",
-    "note": "reviewed vector binding logic for custom character generators."
-  },
-  {
-    "site": "site/rooms/creative-lab.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 31,
     "date": "2026-12-14",
     "real": true
   }
