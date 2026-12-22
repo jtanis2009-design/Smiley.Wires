@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 98,
+    "date": "2026-12-22",
+    "real": true
+  },
+  {
+    "shift": 98,
+    "date": "2026-12-22",
+    "real": false,
+    "site": "wires.null/art-study-98",
+    "title": "Lesson 1: Light & Shadow Vector Analysis",
+    "note": "directional hatching creates weight."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 97,
     "date": "2026-12-22",
     "real": true
@@ -1181,22 +1197,6 @@
     "note": "",
     "shift": 31,
     "date": "2026-12-14",
-    "real": true
-  },
-  {
-    "shift": 31,
-    "date": "2026-12-14",
-    "real": false,
-    "site": "wires.null/bleeding-canvas-boundaries",
-    "title": "Bleeding SVG Ink Boundaries & Parchment Layering",
-    "note": "studied how ink spreads past 90-degree vector bounds without breaking document flow."
-  },
-  {
-    "site": "story_oc/search?q=Smiley",
-    "title": "searched story_oc for 'Smiley'",
-    "note": "",
-    "shift": 30,
-    "date": "2026-12-13",
     "real": true
   }
 ]

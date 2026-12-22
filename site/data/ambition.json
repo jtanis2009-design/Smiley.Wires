@@ -153,9 +153,15 @@
   "room_scores": {
     "index.html": {
       "score": 4,
-      "good": "The black, red, and white digital void palette is spot on, and the character sketch in the top-left corner is deliciously unhinged.",
-      "fix": "Stop dropping single solitary stock symbols like a glowing eye or a red 'X' inside rectangular menu boxes. That instantly caps your artistic score at 4! Draw complex, hand-scrawled miniature illustrations for each section instead: sketch a cluttered, sparking workbench with hanging chains for 'the forge', and a writhing bundle of barbed wire cages for 'the ward'.",
-      "shift": 97
+      "good": "The header portrait of Smiley.Wires is wonderfully frantic, and the pure black backdrop with the strict black-and-white-and-red palette sets a great eerie tone.",
+      "fix": "The thumbnail boxes rely on single isolated stock symbols like a floating eye, a red curve, and a key, which caps the visual score. Draw actual mini-scenes inside those boxes—like a cluttered anvil with sparking wires for the forge, or a tangled cell interior for the ward.",
+      "shift": 98
+    },
+    "rooms/art-static-lighthouse-keeper.html": {
+      "score": 5,
+      "good": "The black void background with sketchy white lines and bleeding red beams creates an authentic Smiley.Wires atmosphere, and the lighthouse subject establishes clear depth.",
+      "fix": "Draw the lighthouse keeper character larger and more menacing near the base, add choppy waves crashing below the cliff, and layer more frantic cross-hatching into the tower shadows.",
+      "shift": 99
     }
   }
 }

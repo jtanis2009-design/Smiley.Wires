@@ -5,7 +5,7 @@
     "class": "restless",
     "cell": "CELL-01",
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
-    "lock": 77,
+    "lock": 71,
     "measures": [
       "Sealed in Sub-cell Alpha with copper-mesh baffle and static dampening core."
     ],
@@ -18,7 +18,7 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 72,
+    "lock": 71,
     "measures": [
       "Locked behind heavy triple-bolted bulkhead with continuous wire grounding."
     ],

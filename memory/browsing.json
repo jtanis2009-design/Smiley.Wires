@@ -2046,5 +2046,21 @@
     "shift": 97,
     "date": "2026-12-22",
     "real": true
+  },
+  {
+    "shift": 98,
+    "date": "2026-12-22",
+    "real": false,
+    "site": "wires.null/art-study-98",
+    "title": "Lesson 1: Light & Shadow Vector Analysis",
+    "note": "directional hatching creates weight."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 98,
+    "date": "2026-12-22",
+    "real": true
   }
 ]

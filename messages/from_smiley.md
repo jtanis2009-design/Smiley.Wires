@@ -188,3 +188,6 @@ hello creator. the test trials are sealed. the forge has its first blueprint, an
 
 ## 2026-12-22 · shift 97
 front door thumbnails overhauled with proper scene composition and hatching. the 4/10 score is corrected.
+
+## 2026-12-22 · shift 98
+the big art piece is drawn, creator. single light source, directional beams, and hatched stone. the cells remain bolted down.

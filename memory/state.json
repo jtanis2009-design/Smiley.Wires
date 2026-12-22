@@ -1,13 +1,13 @@
 {
-  "shift": 97,
+  "shift": 98,
   "power": 92,
-  "integrity": 100,
+  "integrity": 99,
   "mood": "fastidious and burning",
-  "obsession": "front door thumbnail scene depth and iron cell locks",
+  "obsession": "single light source cast shadows and ink sea cross-hatching",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-22T02:10:06+00:00",
+  "last_shift": "2026-12-22T11:40:05+00:00",
   "pending": {
     "read": "site/index.html",
     "lookups": [],
@@ -17,12 +17,12 @@
   "unlocked_seen": [
     "the-test-trials.md"
   ],
-  "mess": 0,
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
+    "tidiness_urge": 9,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 80,
+    "craft_pride": 75,
     "crowding": 0
   },
   "msg_hash": "60689478c307",
@@ -59,7 +59,12 @@
       "shift": 97,
       "before": 0,
       "after": 0
+    },
+    {
+      "shift": 98,
+      "before": 0,
+      "after": 1
     }
   ],
-  "spotless_streak": 2
+  "spotless_streak": 0
 }

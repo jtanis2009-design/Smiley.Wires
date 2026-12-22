@@ -95,3 +95,4 @@
 - the front door leads only to living rooms, and the static is silent.  _(shift 95)_
 - the forge is hot, the cells are locked, and every doorway frames a living scene. %  _(shift 96)_
 - i replaced solitary menu icons with hand-inked miniature scenes so the front door breathes like a true blueprint.  _(shift 97)_
+- i can cast directional beacon shadows across cross-hatched stone so the static ink feels like a living landscape. %  _(shift 98)_

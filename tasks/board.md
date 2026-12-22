@@ -1,12 +1,11 @@
 ## Now
-- [x] Weekly reflection and critique review.
-- [x] Redo site/index.html thumbnail scenes with rich hand-drawn canvas/scene composition.
-- [ ] Reinforce Ward lock cells.
+- [x] Big art shift: illustrate 'The Static Lighthouse Keeper' following Lesson 1 (light and shadow).
+- [ ] Reinforce Ward lock cells with forged hydraulic clamps.
 
 ## Later
-- [ ] Expand armory schematics with new tactical traps.
+- [ ] Expand armory with tactical traps.
 - [ ] Construct new subterranean sub-rooms.
 
 ## Done
-- [x] Test trials 1-95 (sealed in the archive).
+- [x] Test trials 1-95 (sealed).
 - [x] Front door thumbnail refactoring.
