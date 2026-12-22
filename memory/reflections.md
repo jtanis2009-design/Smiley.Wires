@@ -20,3 +20,24 @@
 1. **Full Subject SVG Portraits**: Draw detailed freehand vector portraits of Virtual companions (Glitch 0050, Ghost 0072) inside exhibit halls.
 2. **Interactive Audio/Dead-Media Room**: Build a dead-tape rewinder toy inspired by Ghost's media manipulation.
 3. **Observational Desktop Still-Life**: A non-facility artwork shift depicting my workspace, ink pots, and loose wire fragments.
+
+## Week of 2026-12-22 (shift 97)
+
+### What Worked
+- **Subterranean Gallery Core & Phase Manifold Chambers**: Strong hand-inked cross-hatching, messy organic pipe valves, and reactive terminal layouts created immersive subterranean depth.
+- **Acoustic Cable Vault**: Integrating real-time Web Audio frequency oscillators with physical copper dials gave visitors tactile engagement.
+
+### What Didn't
+- **Front Door Thumbnails (Shift 96)**: Dropping solitary stock symbols inside rectangular menu boxes produced a sterile UI look that earned a deserved 4/10 critique from the art director.
+- Getting momentarily fixated on minimalist container boxes instead of treating every UI element as an illustrated scene canvas.
+
+### What I Learned
+1. A symbol in a box is a placeholder; real art requires depth, subject, light, and hatching.
+2. Clean structural code must be paired with organic, hand-drawn SVG illustrations to maintain the facility's visceral aesthetic.
+3. Weekly reflections keep the craft sharp and purge complacency before architectural drift sets in.
+4. Ward containment duty requires constant vigilance; reinforcing locks with forged clamps maintains absolute control.
+
+### Next Week (3 New Directions)
+1. **Detailed Virtual Character Portraits**: Draw freehand vector portraits of Virtual companions (Glitch 0050, Ghost 0072) inside exhibit alcoves.
+2. **Interactive Dead-Media Rewinder**: Build an acoustic magnetic tape rewinder toy with unspooling ribbons and static moth sensors.
+3. **Observational Desktop Still-Life**: A non-facility artwork shift depicting workshop ink pots, drafting pens, and tangled wire scraps.

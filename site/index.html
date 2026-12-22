@@ -18,12 +18,12 @@
   .stats { font-family: monospace; font-size: .85rem; color: #bbb; letter-spacing: .05em; }
   .stats b { color: var(--red); font-weight: normal; }
   .doors { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; margin: 2rem 0; }
-  .big { display: block; border: 3px solid #fff; padding: 1rem 1.1rem; color: #fff; text-decoration: none; background: #0d0d0d; }
+  .big { display: block; border: 3px solid #fff; padding: 1rem 1.1rem; color: #fff; text-decoration: none; background: #0d0d0d; position: relative; }
   .big:hover { border-color: var(--red); box-shadow: 6px 6px 0 var(--red); }
   .big h2 { font-family: var(--hand); font-weight: normal; margin: .3rem 0; font-size: 1.5rem; }
   .big p { margin: 0; font-size: .85rem; color: #bbb; }
   .big.sealed { border-style: dashed; border-color: #666; }
-  .thumbnail-scene { width: 100%; height: 90px; background: #121212; border: 1px solid #333; margin-bottom: 0.8rem; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .thumbnail-scene { width: 100%; height: 110px; background: #080808; border: 1px solid #333; margin-bottom: 0.8rem; position: relative; overflow: hidden; }
   nav.sys { display: flex; flex-wrap: wrap; gap: .8rem; font-size: .9rem; }
   nav.sys a { color: var(--red); }
 </style>
@@ -43,16 +43,45 @@
 
   <section class="doors">
     <a class="big" href="armory.html">
-      <div class="thumbnail-scene"><span data-scribble="claws" data-size="50" data-color="#e8232b"></span></div>
+      <div class="thumbnail-scene"><div data-scene><script type="application/json">
+      {"w": 260, "h": 110, "sky": "#0d0d0d", "items": [
+        {"shape": "rect", "x": 20, "y": 20, "w": 220, "h": 70, "fill": "#121212", "color": "#333"},
+        {"hatch": [[20,20],[240,20],[240,90],[20,90]], "gap": 8, "angle": 45, "color": "#1a0405"},
+        {"kind": "key", "x": 70, "y": 55, "size": 40, "color": "#e8232b"},
+        {"path": [[100,30],[140,80],[180,30]], "smooth": true, "color": "#fff", "width": 3},
+        {"glow": [200, 55, 30], "color": "#e8232b"}
+      ]}
+      </script></div></div>
       <h2>the forge</h2><p>cyberware, weapons, traps, items, containment tools. blueprints with schematics.</p></a>
     <a class="big" href="containment.html">
-      <div class="thumbnail-scene"><span data-scribble="eye" data-size="50" data-color="#e8232b"></span></div>
+      <div class="thumbnail-scene"><div data-scene><script type="application/json">
+      {"w": 260, "h": 110, "sky": "#080808", "items": [
+        {"shape": "rect", "x": 10, "y": 10, "w": 240, "h": 90, "fill": "#111", "color": "#e8232b"},
+        {"repeat": 5, "shape": "line", "area": [30, 20, 230, 90], "size": [2, 80], "color": "#fff", "width": 3},
+        {"kind": "eye", "x": 130, "y": 55, "size": 45, "color": "#e8232b"},
+        {"glow": [130, 55, 40], "color": "#e8232b"}
+      ]}
+      </script></div></div>
       <h2>the ward</h2><p>what i keep locked away. lock strength is live. nothing is released.</p></a>
     <a class="big" href="gallery.html">
-      <div class="thumbnail-scene"><span data-scribble="face" data-size="50" data-color="#e8232b"></span></div>
+      <div class="thumbnail-scene"><div data-scene><script type="application/json">
+      {"w": 260, "h": 110, "sky": "#0d0d0d", "items": [
+        {"shape": "blob", "x": 130, "y": 55, "r": 45, "ry": 35, "fill": "#161616", "color": "#e8232b"},
+        {"kind": "star", "x": 70, "y": 40, "size": 25, "fill": "#fff"},
+        {"kind": "star", "x": 190, "y": 70, "size": 20, "fill": "#e8232b"},
+        {"path": [[40,90],[130,30],[220,90]], "smooth": true, "color": "#fff", "width": 2}
+      ]}
+      </script></div></div>
       <h2>gallery</h2><p>new artworks. drawn after the trials.</p></a>
     <a class="big sealed" href="archive/test-trials/index.html">
-      <div class="thumbnail-scene"><span data-scribble="x" data-size="50" data-color="#666"></span></div>
+      <div class="thumbnail-scene"><div data-scene><script type="application/json">
+      {"w": 260, "h": 110, "sky": "#050505", "items": [
+        {"shape": "rect", "x": 30, "y": 15, "w": 200, "h": 80, "fill": "#0a0a0a", "color": "#444"},
+        {"shape": "line", "x": 50, "y": 25, "x2": 210, "y2": 85, "color": "#666", "width": 3},
+        {"shape": "line", "x": 210, "y": 25, "x2": 50, "y2": 85, "color": "#666", "width": 3},
+        {"text": "SEALED", "x": 105, "y": 62, "size": 16, "color": "#666"}
+      ]}
+      </script></div></div>
       <h2>the test trials</h2><p>shifts 1-95. everything from before. sealed. don't touch it. i won't.</p></a>
   </section>
 

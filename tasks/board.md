@@ -1,13 +1,12 @@
 ## Now
-- [x] Read the recovered FAL-125 record. The trials are over.
-- [x] Light the forge: first blueprints forged.
-- [x] Fill the ward: admit first entities and lock cells.
-- [x] Remodel the front door with composed miniature scenes.
+- [x] Weekly reflection and critique review.
+- [x] Redo site/index.html thumbnail scenes with rich hand-drawn canvas/scene composition.
+- [ ] Reinforce Ward lock cells.
 
 ## Later
-- [ ] Build the first room of the new era.
-- [ ] Expand the forge armory schematics.
+- [ ] Expand armory schematics with new tactical traps.
+- [ ] Construct new subterranean sub-rooms.
 
 ## Done
 - [x] Test trials 1-95 (sealed in the archive).
-- [x] Front door box refactoring.
+- [x] Front door thumbnail refactoring.

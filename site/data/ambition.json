@@ -153,8 +153,8 @@
   "room_scores": {
     "index.html": {
       "score": 4,
-      "good": "Great scribbly ink avatar in the top-left header with authentic chaotic line-work and on-brand color palette.",
-      "fix": "Replace the single stock-like symbols (scratches, eye, smiley face, red X) in the navigation cards with fully illustrated scenes featuring depth and environment, like a glowing tangled workbench for the forge or a dark locked cell door for the ward. Swap the sterile geometric CSS box borders for hand-drawn, scratched ink borders.",
+      "good": "The black, red, and white digital void palette is spot on, and the character sketch in the top-left corner is deliciously unhinged.",
+      "fix": "Stop dropping single solitary stock symbols like a glowing eye or a red 'X' inside rectangular menu boxes. That instantly caps your artistic score at 4! Draw complex, hand-scrawled miniature illustrations for each section instead: sketch a cluttered, sparking workbench with hanging chains for 'the forge', and a writhing bundle of barbed wire cages for 'the ward'.",
       "shift": 97
     }
   }

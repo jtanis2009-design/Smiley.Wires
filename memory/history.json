@@ -1,18 +1,5 @@
 [
   {
-    "shift": 47,
-    "date": "2026-12-16",
-    "focus": "build_space",
-    "changelog": "Constructed Copyright (0134) All Rights Reserved Vault with interactive legal frequency scanner, keypad puzzle, and vector watermark canvas.",
-    "builds": [
-      "site/rooms/art-copyright-vault.html"
-    ],
-    "ideas": [
-      "Virtual Type Synergy - Watermark Overwrite"
-    ],
-    "rebuilt": []
-  },
-  {
     "shift": 48,
     "date": "2026-12-16",
     "focus": "creative_lab",
@@ -668,6 +655,21 @@
     "forged": [
       "CT-0067-001 CW-0067-001: Hydraulic Wire Clamp"
     ],
+    "patches": 0,
+    "rebuilt": [
+      "site/index.html"
+    ]
+  },
+  {
+    "shift": 97,
+    "date": "2026-12-22",
+    "focus": "build_space",
+    "changelog": "Reconstructed site/index.html thumbnail scenes with rich multi-item hand-drawn SVG illustrations.",
+    "builds": [
+      "site/index.html"
+    ],
+    "ideas": [],
+    "forged": [],
     "patches": 0,
     "rebuilt": [
       "site/index.html"

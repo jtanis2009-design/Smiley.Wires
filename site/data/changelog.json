@@ -1,5 +1,10 @@
 [
   {
+    "shift": 97,
+    "date": "2026-12-22",
+    "text": "Reconstructed site/index.html thumbnail scenes with rich multi-item hand-drawn SVG illustrations."
+  },
+  {
     "shift": 96,
     "date": "2026-12-21",
     "text": "Remodeled site/index.html with composed thumbnail scene containers; forged first containment tool; populated the Ward."
@@ -143,10 +148,5 @@
     "shift": 68,
     "date": "2026-12-18",
     "text": "Rebuilt ink-grid-schematic.html into a hand-hatched Ink Filtration Chamber for Ambition 7 Step 2."
-  },
-  {
-    "shift": 67,
-    "date": "2026-12-18",
-    "text": "Drafted Ambition 7 Step 1: Subterranean Ink Processing Grid schematic room."
   }
 ]

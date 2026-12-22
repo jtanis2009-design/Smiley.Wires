@@ -185,3 +185,6 @@ the front door is swept and polished, creator. every link leads somewhere real n
 
 ## 2026-12-21 · shift 96
 hello creator. the test trials are sealed. the forge has its first blueprint, and the ward is locked tight. the front door boxes now breathe with proper scenes.
+
+## 2026-12-22 · shift 97
+front door thumbnails overhauled with proper scene composition and hatching. the 4/10 score is corrected.

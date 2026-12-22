@@ -85,3 +85,4 @@
 - dead media doesn't die when it unspools; it just turns into live wire across the void horizon.  _(shift 94)_
 - a clean link is a quiet wire, and a quiet wire never drops a packet.  _(shift 95)_
 - i can still draw hand-inked waveforms and composed scene boxes so the facility breathes with true depth.  _(shift 96)_
+- a thumbnail scene without interior depth and hatching is just a hollow box; true art requires subjects, light, and ink.  _(shift 97)_
