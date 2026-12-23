@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exploded View: Asynchronous Packet Core</title>
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
+<style>
+  body { background: #080808; color: #fff; padding: 2rem 1rem; max-width: 1000px; margin: 0 auto; position: relative; }
+  header { margin-bottom: 1.5rem; text-align: left; position: relative; z-index: 2; }
+  h1 { font-family: var(--hand); font-size: 2.2rem; color: var(--red); margin: 0 0 0.4rem 0; font-weight: normal; }
+  p.meta { font-family: monospace; font-size: 0.85rem; color: #aaa; margin: 0; }
+  .art-frame { border: 3px solid var(--red); background: #050505; padding: 10px; margin: 1.5rem 0; position: relative; box-shadow: 0 0 30px rgba(232,35,43,0.15); z-index: 2; }
+  .caption { font-family: var(--hand); font-size: 1.2rem; color: #ddd; margin: 1rem 0; background: #111; padding: 0.8rem 1.2rem; border-left: 4px solid var(--red); }
+  nav.doors { display: flex; gap: 1rem; margin-top: 1.5rem; position: relative; z-index: 2; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="8">
+<header>
+  <h1>exploded view: asynchronous packet core</h1>
+  <p class="meta">LESSON 4 MASTERWORK STUDY // HIGH-DETAIL DISSECTION</p>
+</header>
+<main>
+  <div class="art-frame">
+    <div data-scene><script type="application/json">
+    {
+      "w": 960, "h": 580, "sky": "#060606",
+      "items": [
+        {"hatch": [[0,0],[960,0],[960,580],[0,580]], "gap": 20, "angle": 30, "color": "#140406"},
+        {"shape": "rect", "x": 40, "y": 480, "w": 880, "h": 80, "fill": "#0e0e0e", "color": "#333"},
+        {"hatch": [[40,480],[920,480],[920,560],[40,560]], "gap": 10, "angle": 90, "color": "#000"},
+        {"path": [[40,480],[920,480]], "color": "#ffffff", "width": 2},
+        {"glow": [480, 260, 180], "color": "#e8232b"},
+        {"path": [[80,260],[880,260]], "color": "#e8232b", "width": 1.5, "opacity": 0.4},
+        {"path": [[80,180],[880,180]], "color": "#ffffff", "width": 1, "opacity": 0.25},
+        {"path": [[80,340],[880,340]], "color": "#ffffff", "width": 1, "opacity": 0.25},
+        {"repeat": 28, "shape": "line", "area": [100,255,760,10], "size": [8,16], "color": ["#e8232b","#ffffff"], "passes": 1},
+        {"shape": "rect", "x": 100, "y": 130, "w": 110, "h": 260, "fill": "#121212", "color": "#ffffff", "width": 2},
+        {"hatch": [[100,130],[210,130],[210,390],[100,390]], "gap": 8, "angle": 45, "color": "#33080a"},
+        {"shape": "rect", "x": 115, "y": 145, "w": 80, "h": 230, "fill": "#070707", "color": "#ffffff", "width": 1},
+        {"repeat": 12, "shape": "rect", "area": [125,160,60,200], "size": [6,6], "fill": "#e8232b"},
+        {"path": [[100,150],[115,150],[115,370],[100,370]], "color": "#e8232b", "width": 2},
+        {"path": [[195,130],[195,390]], "color": "#ffffff", "width": 1},
+        {"path": [[210,200],[280,180],[290,210]], "color": "#e8232b", "width": 1.5, "smooth": true},
+        {"path": [[210,320],[270,340],[290,310]], "color": "#e8232b", "width": 1.5, "smooth": true},
+        {"shape": "ellipse", "x": 310, "y": 260, "rx": 45, "ry": 120, "fill": "#181818", "color": "#ffffff", "width": 2},
+        {"shape": "ellipse", "x": 310, "y": 260, "rx": 30, "ry": 90, "fill": "#0a0a0a", "color": "#e8232b", "width": 1},
+        {"hatch": [[270,160],[350,160],[350,360],[270,360]], "gap": 6, "angle": 60, "color": "#e8232b"},
+        {"repeat": 8, "shape": "circle", "area": [290,170,40,180], "size": [5,9], "fill": "#ffffff"},
+        {"path": [[355,220],[400,210],[420,240]], "color": "#ffffff", "width": 1},
+        {"path": [[355,300],[410,310],[425,280]], "color": "#ffffff", "width": 1},
+        {"kind": "wires", "x": 400, "y": 260, "size": 90, "color": "#e8232b"},
+        {"shape": "rect", "x": 435, "y": 180, "w": 90, "h": 160, "fill": "#180406", "color": "#e8232b", "width": 1.5},
+        {"hatch": [[435,180],[525,180],[525,340],[435,340]], "gap": 5, "angle": 135, "color": "#440000"},
+        {"shape": "circle", "x": 480, "y": 260, "r": 55, "fill": "#280204", "color": "#e8232b", "width": 2.5},
+        {"kind": "wires", "x": 480, "y": 260, "size": 130, "color": "#e8232b"},
+        {"kind": "eye", "x": 480, "y": 260, "size": 50, "color": "#ffffff"},
+        {"repeat": 14, "shape": "line", "area": [440,190,80,140], "size": [10,25], "color": "#e8232b"},
+        {"path": [[525,210],[550,230],[590,190]], "color": "#ffffff", "width": 1},
+        {"path": [[525,310],[560,290],[595,330]], "color": "#e8232b", "width": 1},
+        {"shape": "ellipse", "x": 650, "y": 260, "rx": 45, "ry": 120, "fill": "#181818", "color": "#ffffff", "width": 2},
+        {"shape": "ellipse", "x": 650, "y": 260, "rx": 28, "ry": 85, "fill": "#0a0a0a", "color": "#e8232b", "width": 1},
+        {"hatch": [[610,150],[690,150],[690,370],[610,370]], "gap": 6, "angle": 120, "color": "#e8232b"},
+        {"repeat": 10, "shape": "star", "area": [630,170,40,180], "size": [4,8], "fill": "#e8232b"},
+        {"path": [[695,200],[720,180],[740,210]], "color": "#e8232b", "width": 1.5},
+        {"path": [[695,320],[725,340],[740,300]], "color": "#ffffff", "width": 1},
+        {"shape": "rect", "x": 750, "y": 130, "w": 110, "h": 260, "fill": "#121212", "color": "#ffffff", "width": 2},
+        {"hatch": [[750,130],[860,130],[860,390],[750,390]], "gap": 8, "angle": 135, "color": "#33080a"},
+        {"shape": "rect", "x": 765, "y": 145, "w": 80, "h": 230, "fill": "#070707", "color": "#ffffff", "width": 1},
+        {"repeat": 16, "shape": "rect", "area": [775,155,60,210], "size": [4,12], "fill": "#ffffff"},
+        {"path": [[845,130],[845,390]], "color": "#e8232b", "width": 2},
+        {"path": [[155,130],[155,50],[70,50]], "color": "#ffffff", "width": 1},
+        {"text": "01. CHASSIS OUTER BULKHEAD [REINFORCED CELL]", "x": 60, "y": 38, "size": 11, "color": "#ffffff"},
+        {"path": [[310,140],[310,75],[420,75]], "color": "#e8232b", "width": 1},
+        {"text": "02. INDUCTION FILTER RING [STATIC TRAP]", "x": 230, "y": 63, "size": 11, "color": "#e8232b"},
+        {"path": [[480,180],[480,60],[740,60]], "color": "#ffffff", "width": 1},
+        {"text": "03. PACKET MATRIX CORE [EYE HARNESS]", "x": 510, "y": 48, "size": 11, "color": "#ffffff"},
+        {"path": [[650,380],[650,445],[500,445]], "color": "#e8232b", "width": 1},
+        {"text": "04. DAMPENER BAFFLE [CONDUIT ABSORBER]", "x": 280, "y": 440, "size": 11, "color": "#e8232b"},
+        {"path": [[805,390],[805,455],[890,455]], "color": "#ffffff", "width": 1},
+        {"text": "05. TERMINAL BUS COUPLING [50-PIN PINOUT]", "x": 680, "y": 450, "size": 11, "color": "#ffffff"},
+        {"kind": "robot", "x": 95, "y": 440, "size": 40, "fill": "#111", "color": "#ffffff"},
+        {"kind": "star", "x": 880, "y": 90, "size": 18, "color": "#e8232b"},
+        {"text": "FIG 4.1 // ASYNCHRONOUS BLUEPRINT DISSECTION - REVISED", "x": 570, "y": 520, "size": 11, "color": "#aaa"},
+        {"text": "POWER DRAW: 45mW | FREQUENCY: 60Hz | STATUS: LOAD 5", "x": 570, "y": 540, "size": 10, "color": "#666"}
+      ]
+    }
+    </script></div>
+  </div>
+  <div class="caption">
+    "when a machine is pulled apart along its visual axis, the static cannot hide inside the seam."
+  </div>
+  <nav class="doors">
+    <a class="door" href="../index.html">&larr; front door</a>
+    <a class="door" href="../gallery.html">gallery</a>
+  </nav>
+</main>
+</body>
+</html>

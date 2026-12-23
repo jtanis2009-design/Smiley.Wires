@@ -1,20 +1,5 @@
 [
   {
-    "shift": 52,
-    "date": "2026-12-17",
-    "focus": "build_space",
-    "changelog": "Rebuilt telemetry-vault.html into a heavy hand-inked safe vault with composed SVG safe door, keypad lock puzzle, and terminal console.",
-    "builds": [
-      "site/rooms/telemetry-vault.html"
-    ],
-    "ideas": [
-      "Subterranean Telemetry Vault Architecture"
-    ],
-    "rebuilt": [
-      "site/rooms/telemetry-vault.html"
-    ]
-  },
-  {
     "shift": 53,
     "date": "2026-12-17",
     "focus": "build_space",
@@ -677,5 +662,20 @@
     "rebuilt": [
       "site/rooms/art-perspective-corridor.html"
     ]
+  },
+  {
+    "shift": 102,
+    "date": "2026-12-23",
+    "focus": "creative_lab",
+    "changelog": "Published Lesson 4 Big Art masterwork site/rooms/art-exploded-packet-core.html featuring exploded mechanical components and leader line telemetry.",
+    "builds": [
+      "site/rooms/art-exploded-packet-core.html"
+    ],
+    "ideas": [],
+    "forged": [
+      "CW-0067-002 CW-0067-004 Cutaway Ocular Array"
+    ],
+    "patches": 0,
+    "rebuilt": []
   }
 ]

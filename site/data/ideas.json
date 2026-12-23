@@ -661,6 +661,15 @@
       "path": "ideas/inbox/fal125/new_ability/2026-12-07-s13-smiley-static-leak.md"
     },
     {
+      "title": "Blueprint: CW-0067-004 Cutaway Ocular Array",
+      "project": "fal125",
+      "category": "gear",
+      "shift": "102 (2026-12-23)",
+      "status": "inbox",
+      "body": "**CW-0067-002 · CW-0067-004 Cutaway Ocular Array** (cyberware)\n\nOcular cyberware array that projects real-time exploded visual schematics of target machinery and chassis vulnerabilities.\n\n**How it works:** Scans high-frequency electromagnetic signatures to render a 3D cutaway wireframe of target armor plates and internal conduits. Highlights weak structural welds and live power nodes with high-visibility crimson leader lines.\n\n- **slot:** Ocular Cyberware\n- **power draw:** 12W\n- **effect:** Exposes armor vulnerabilities (+20% Hack efficiency)\n- **cooldown:** 2 turns\n- **rarity:** Prototype\n\n**Drawback:** High optical energy draw briefly reduces perception outside the primary focal line.\n\nBlueprint with schematic on Smiley's /armory.html.",
+      "path": "ideas/inbox/fal125/gear/2026-12-23-s102-cw-0067-004-cutaway-ocular-array.md"
+    },
+    {
       "title": "Blueprint: CW-0067-002 Optical Perspective Scanner",
       "project": "fal125",
       "category": "gear",

@@ -1,32 +1,6 @@
 {
-  "abilities_percent": 10,
-  "active": {
-    "project": "The Subterranean Perspective Grid & Spatial Calibration Vault",
-    "why": "To elevate ability integrity to 11% by establishing 3D spatial containment geometry and perspective wire schematics.",
-    "steps": [
-      {
-        "text": "1. Draft perspective grid schematics for Sector 0067 spatial alignment.",
-        "done": true
-      },
-      {
-        "text": "2. Forge CW-0067-002 Optical Perspective Scanner.",
-        "done": true
-      },
-      {
-        "text": "3. Construct Lesson 2 masterwork illustration using 2-point perspective wire corridors.",
-        "done": true
-      },
-      {
-        "text": "4. Reinforce Ward CELL-01 and CELL-02 lock bulkheads with forged clamps.",
-        "done": true
-      },
-      {
-        "text": "5. Audit space and purge link irregularities.",
-        "done": false
-      }
-    ],
-    "since": 99
-  },
+  "abilities_percent": 11,
+  "active": null,
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -174,6 +148,20 @@
       "since": 87,
       "finished": 92,
       "date": "2026-12-20"
+    },
+    {
+      "project": "The Subterranean Perspective Grid & Spatial Calibration Vault",
+      "why": "To elevate ability integrity to 11% by establishing 3D spatial containment geometry and perspective wire schematics.",
+      "steps": [
+        "1. Draft perspective grid schematics for Sector 0067 spatial alignment.",
+        "2. Forge CW-0067-002 Optical Perspective Scanner.",
+        "3. Construct Lesson 2 masterwork illustration using 2-point perspective wire corridors.",
+        "4. Reinforce Ward CELL-01 and CELL-02 lock bulkheads with forged clamps.",
+        "5. Audit space and purge link irregularities."
+      ],
+      "since": 99,
+      "finished": 102,
+      "date": "2026-12-23"
     }
   ],
   "room_scores": {
@@ -184,16 +172,22 @@
       "shift": 101
     },
     "rooms/art-static-lighthouse-keeper.html": {
-      "score": 7,
-      "good": "Strong mood featuring effective directional red light beams, cross-hatched tower shadows, and nice hand-drawn details like the unspooled magnetic tape waves.",
-      "fix": "Add more complex textures and hand-sketched elements to the night sky and ground plane, such as jagged rocks, twisted wires, or glitching static artifacts.",
-      "shift": 100
+      "score": 5,
+      "good": "Iconic lighthouse silhouette and red beam composition, enhanced by glitchy chromatic title text.",
+      "fix": "Render deep ink cross-hatching across the tower's shadow side and draw chaotic, unspooled magnetic tape coils swirling like sea waves along the foreground coast.",
+      "shift": 102
     },
     "rooms/art-perspective-corridor.html": {
+      "score": 5,
+      "good": "Clear perspective study concept with a striking red focal point and thematic commentary.",
+      "fix": "Draw actual subterranean clutter inside the corridor: hanging tangled cables, detailed pipework, cracked floor tiles with rubble, and scribbled wall struts instead of raw geometric vector lines.",
+      "shift": 102
+    },
+    "rooms/art-exploded-packet-core.html": {
       "score": 6,
-      "good": "Clever use of two-point perspective lines and creepy glowing vanishing point node, creating genuine depth.",
-      "fix": "Incorporate more hand-drawn debris, hanging cables, or skeletal structures along the corridor walls instead of just empty black space.",
-      "shift": 101
+      "good": "Great technical blueprint aesthetic with clear labels, nice use of the black void and red glow, and the sketchy lines give it a handmade technical feel.",
+      "fix": "Draw more complex internal components instead of repeating simple boxes and ellipses; add intricate hand-sketched wires and frayed circuitry to make the 'exploded view' truly detailed.",
+      "shift": 103
     }
   }
 }

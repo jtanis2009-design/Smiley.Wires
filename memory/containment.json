@@ -9,11 +9,13 @@
     "measures": [
       "Sealed in Sub-cell Alpha with copper-mesh baffle and static dampening core.",
       "Torqued hydraulic wire clamps CW-0067-001 around magnetic tape cell lock mechanism.",
-      "Torqued hydraulic wire clamps and added cutaway dampening sleeves along the outer static moth grid."
+      "Torqued hydraulic wire clamps and added cutaway dampening sleeves along the outer static moth grid.",
+      "retightened hydraulic wire clamps on cell 01 bulkhead door"
     ],
     "breaches": 0,
     "since": 96,
     "tools": [
+      "CT-0067-001",
       "CW-0067-001"
     ]
   },
@@ -23,7 +25,7 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 100,
+    "lock": 97,
     "measures": [
       "Locked behind heavy triple-bolted bulkhead with continuous wire grounding.",
       "Bolted secondary carbon reinforcement plates across Blight cell threshold.",

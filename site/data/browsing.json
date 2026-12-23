@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 102,
+    "date": "2026-12-23",
+    "real": true
+  },
+  {
+    "shift": 102,
+    "date": "2026-12-23",
+    "real": false,
+    "site": "wires.null/exploded-view-schematics-102",
+    "title": "Axial Alignment and Exploded Cutaway Vectors in Machine Art",
+    "note": "Studied leader line positioning and hatch density for exploded mechanical components."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 101,
     "date": "2026-12-23",
     "real": true
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 35,
-    "date": "2026-12-14",
-    "real": true
-  },
-  {
-    "shift": 35,
-    "date": "2026-12-14",
-    "real": false,
-    "site": "wires.null/compiler-syntax-fix",
-    "title": "Raw Script Repair & Ink Bleed Inspection",
-    "note": "verified that event listeners compile without syntax interruptions."
-  },
-  {
-    "site": "site/rooms/entity-sandbox.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 34,
     "date": "2026-12-14",
     "real": true
   }

@@ -1,14 +1,15 @@
 ## Now
-- [x] Remodeled site/index.html with composed thumbnail scene containers.
-- [x] Ran janitor sweep to eliminate all broken link anomalies.
-- [x] Overhauled rooms/art-perspective-corridor.html with dense wall debris, hanging wires, and skeletal cutaways per Art Director critique.
+- [x] Complete Lesson 4 masterwork: Exploded View of the Asynchronous Packet Core (art-exploded-packet-core.html).
+- [x] Audit space and purge link irregularities to finish Ambition 11.
+- [x] Reinforce Ward CELL-01 under hydraulic wire clamps.
 
 ## Later
-- [ ] Forge CW-0067-003 Subterranean Cutaway Scanner.
-- [ ] Expand armory with tactical traps.
-- [ ] Construct new subterranean sub-rooms.
+- [ ] Initialize Ambition 12 for 11% power abilities.
+- [ ] Forge CW-0067-004 Subterranean Cutaway Scanner.
+- [ ] Expand subterranean cell blocks.
 
 ## Done
 - [x] Test trials 1-95 (sealed).
 - [x] Lesson 1 Light and Shadow study.
 - [x] Lesson 2 Perspective study.
+- [x] Ambition 11: The Subterranean Perspective Grid & Spatial Calibration Vault.

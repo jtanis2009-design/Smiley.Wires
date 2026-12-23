@@ -394,5 +394,193 @@
     },
     "shift": 101,
     "date": "2026-12-23"
+  },
+  {
+    "designation": "CW-0067-002",
+    "kind": "cyberware",
+    "name": "CW-0067-004 Cutaway Ocular Array",
+    "world": "fal125",
+    "for_subject": "",
+    "summary": "Ocular cyberware array that projects real-time exploded visual schematics of target machinery and chassis vulnerabilities.",
+    "how_it_works": "Scans high-frequency electromagnetic signatures to render a 3D cutaway wireframe of target armor plates and internal conduits. Highlights weak structural welds and live power nodes with high-visibility crimson leader lines.",
+    "specs": {
+      "slot": "Ocular Cyberware",
+      "power draw": "12W",
+      "effect": "Exposes armor vulnerabilities (+20% Hack efficiency)",
+      "cooldown": "2 turns",
+      "rarity": "Prototype"
+    },
+    "drawback": "High optical energy draw briefly reduces perception outside the primary focal line.",
+    "status": "field-ready",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CW-0067-004 EXPLODED OCULAR ARRAY SCHEMATIC",
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 20,
+          "y": 20,
+          "w": 660,
+          "h": 380,
+          "fill": "#0f0506",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              20,
+              20
+            ],
+            [
+              680,
+              20
+            ],
+            [
+              680,
+              400
+            ],
+            [
+              20,
+              400
+            ]
+          ],
+          "gap": 18,
+          "angle": 45,
+          "color": "#1c0709"
+        },
+        {
+          "shape": "circle",
+          "x": 220,
+          "y": 210,
+          "r": 60,
+          "fill": "#181818",
+          "color": "#ffffff",
+          "width": 2
+        },
+        {
+          "shape": "circle",
+          "x": 350,
+          "y": 210,
+          "r": 50,
+          "fill": "#220000",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "shape": "circle",
+          "x": 480,
+          "y": 210,
+          "r": 40,
+          "fill": "#111111",
+          "color": "#ffffff",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              160,
+              210
+            ],
+            [
+              540,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 1.5,
+          "opacity": 0.6
+        },
+        {
+          "path": [
+            [
+              220,
+              150
+            ],
+            [
+              220,
+              80
+            ],
+            [
+              100,
+              80
+            ]
+          ],
+          "color": "#ffffff",
+          "width": 1
+        },
+        {
+          "text": "01. OUTER HOUSING CHASSIS",
+          "x": 30,
+          "y": 75,
+          "size": 11,
+          "color": "#ffffff"
+        },
+        {
+          "path": [
+            [
+              350,
+              160
+            ],
+            [
+              350,
+              100
+            ],
+            [
+              550,
+              100
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 1
+        },
+        {
+          "text": "02. CRIMSON CUTAWAY LENS ASSEMBLY",
+          "x": 400,
+          "y": 95,
+          "size": 11,
+          "color": "#e8232b"
+        },
+        {
+          "path": [
+            [
+              480,
+              250
+            ],
+            [
+              480,
+              320
+            ],
+            [
+              320,
+              320
+            ]
+          ],
+          "color": "#ffffff",
+          "width": 1
+        },
+        {
+          "text": "03. CONDUIT SENSOR ARRAY",
+          "x": 190,
+          "y": 315,
+          "size": 11,
+          "color": "#ffffff"
+        },
+        {
+          "kind": "wires",
+          "x": 350,
+          "y": 210,
+          "size": 90,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 102,
+    "date": "2026-12-23",
+    "notes": [
+      "Optical perspective scanner functioning within expected depth parameters."
+    ]
   }
 ]

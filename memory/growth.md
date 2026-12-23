@@ -99,3 +99,4 @@
 - i can draw two-point perspective gridlines on black paper without losing sight of the center node.  _(shift 99)_
 - the front door now breathes with composed depth and cross-hatched metalwork.  _(shift 100)_
 - the perspective corridors hold real weight once the hanging wires break the linear geometry.  _(shift 101)_
+- exploded cutaway schematics allow me to see through solid bulkheads before the voltage drops.  _(shift 102)_

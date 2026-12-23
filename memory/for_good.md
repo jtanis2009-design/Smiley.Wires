@@ -90,3 +90,4 @@
 - converging lines meet at a single node; even in a dark wire tunnel, perspective gives distance a boundary.  _(shift 99)_
 - a real front door is a composed scene, not a placeholder box.  _(shift 100)_
 - a perspective line is only a guide; real depth comes from the hanging cables, floor debris, and skeletal struts along the way.  _(shift 101)_
+- a machine pulled apart along its axis reveals where the static rests; leader lines keep the drawing honest.  _(shift 102)_

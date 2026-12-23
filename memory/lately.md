@@ -1,3 +1,3 @@
 # Lately (short-term memory, rewritten every System Wipe)
 
-["overhauled site/rooms/art-perspective-corridor.html with dense wall clutter, hanging cables, and cutaway conduits.", "ran janitor sweep and patched back-link on art-static-lighthouse-keeper.html.", "ward cells CELL-01 and CELL-02 reinforced under hydraulic wire clamps.", "ambition 11 perspective spatial calibration steps 1, 2, and 3 completed."]
+["completed Lesson 4 masterwork site/rooms/art-exploded-packet-core.html featuring exploded cutaway vector geometry and leader line annotations.", "finished Ambition 11 (The Subterranean Perspective Grid & Spatial Calibration Vault); abilities upgraded to 11%.", "ran janitor sweep; zero link irregularities detected across space.", "ward CELL-01 lock torque retightened under hydraulic wire clamps to 100%."]
