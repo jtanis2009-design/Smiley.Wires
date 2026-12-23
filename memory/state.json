@@ -1,13 +1,13 @@
 {
-  "shift": 99,
-  "power": 72,
+  "shift": 100,
+  "power": 79,
   "integrity": 99,
   "mood": "fastidious and precise",
   "obsession": "vanishing points and converging wire geometry",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-22T19:21:09+00:00",
+  "last_shift": "2026-12-23T00:30:23+00:00",
   "pending": {
     "read": "site/index.html",
     "lookups": [],
@@ -22,7 +22,7 @@
     "tidiness_urge": 9,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 65,
+    "craft_pride": 33,
     "crowding": 0
   },
   "msg_hash": "60689478c307",
@@ -33,7 +33,7 @@
     "steps": [
       {
         "text": "1. Draft perspective grid schematics for Sector 0067 spatial alignment.",
-        "done": false
+        "done": true
       },
       {
         "text": "2. Forge CW-0067-002 Optical Perspective Scanner.",
@@ -73,8 +73,8 @@
     ]
   },
   "studied": [],
-  "art_level": 1,
-  "art_lesson_since": 98,
+  "art_level": 2,
+  "art_lesson_since": 99,
   "mess_log": [
     {
       "shift": 96,
@@ -93,6 +93,11 @@
     },
     {
       "shift": 99,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "shift": 100,
       "before": 1,
       "after": 1
     }

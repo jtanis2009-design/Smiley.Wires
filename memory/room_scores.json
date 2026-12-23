@@ -1,14 +1,20 @@
 {
   "index.html": {
-    "score": 4,
-    "good": "The header portrait of Smiley.Wires is wonderfully frantic, and the pure black backdrop with the strict black-and-white-and-red palette sets a great eerie tone.",
-    "fix": "The thumbnail boxes rely on single isolated stock symbols like a floating eye, a red curve, and a key, which caps the visual score. Draw actual mini-scenes inside those boxes—like a cluttered anvil with sparking wires for the forge, or a tangled cell interior for the ward.",
-    "shift": 98
+    "score": 6,
+    "good": "The black void aesthetic with hand-drawn white and red scribbles sets an eerie tone, and the layout clearly organizes your sections with good thematic subjects.",
+    "fix": "Add more complex background detail behind the boxed sections, and populate the empty black space on the bottom right with crawling hand-drawn wire scribbles.",
+    "shift": 101
   },
   "rooms/art-static-lighthouse-keeper.html": {
     "score": 7,
-    "good": "Great atmosphere with the dark void, stark white linework, and oppressive red beam cutting through the gloom. The cross-hatched tower texture and small character details add nice depth.",
-    "fix": "Draw more unspooled magnetic tape waves and jagged debris scattered on the ground plane to strengthen the foreground composition and tie the lighthouse into a fuller landscape.",
-    "shift": 99
+    "good": "Strong mood featuring effective directional red light beams, cross-hatched tower shadows, and nice hand-drawn details like the unspooled magnetic tape waves.",
+    "fix": "Add more complex textures and hand-sketched elements to the night sky and ground plane, such as jagged rocks, twisted wires, or glitching static artifacts.",
+    "shift": 100
+  },
+  "rooms/art-perspective-corridor.html": {
+    "score": 7,
+    "good": "Wonderful application of two-point perspective geometry with stark white-on-black lines, eerie red accents, and compelling depth toward the central vanishing eye.",
+    "fix": "Draw more decaying debris, dripping pipes, or crawling shadows along the receding floor planes to break up the empty negative space and enhance the claustrophobic atmosphere.",
+    "shift": 100
   }
 }

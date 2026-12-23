@@ -1,4 +1,4 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -11,24 +11,46 @@
 <script src="kit/scribble.js"></script>
 <script src="kit/parts.js"></script>
 <style>
-  body { padding: 1.5rem 1rem 3rem; max-width: 980px; margin: 0 auto; }
-  header { display: flex; gap: 1.4rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+  body { padding: 1.5rem 1rem 3rem; max-width: 980px; margin: 0 auto; position: relative; background: #0a0a0a; color: #fff; }
+  .bg-wires { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; opacity: 0.85; }
+  header { display: flex; gap: 1.4rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; position: relative; z-index: 1; }
   header img { width: 150px; }
   h1 { font-family: var(--hand); font-weight: normal; font-size: 2.4rem; margin: 0; color: #fff; }
   .stats { font-family: monospace; font-size: .85rem; color: #bbb; letter-spacing: .05em; }
   .stats b { color: var(--red); font-weight: normal; }
-  .doors { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; margin: 2rem 0; }
-  .big { display: block; border: 3px solid #fff; padding: 1rem 1.1rem; color: #fff; text-decoration: none; background: #0d0d0d; position: relative; }
+  .doors { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; margin: 2rem 0; position: relative; z-index: 1; }
+  .big { display: block; border: 3px solid #fff; padding: 1rem 1.1rem; color: #fff; text-decoration: none; background: rgba(13, 13, 13, 0.92); position: relative; backdrop-filter: blur(2px); }
   .big:hover { border-color: var(--red); box-shadow: 6px 6px 0 var(--red); }
   .big h2 { font-family: var(--hand); font-weight: normal; margin: .3rem 0; font-size: 1.5rem; }
   .big p { margin: 0; font-size: .85rem; color: #bbb; }
   .big.sealed { border-style: dashed; border-color: #666; }
-  .thumbnail-scene { width: 100%; height: 110px; background: #080808; border: 1px solid #333; margin-bottom: 0.8rem; position: relative; overflow: hidden; }
-  nav.sys { display: flex; flex-wrap: wrap; gap: .8rem; font-size: .9rem; }
-  nav.sys a { color: var(--red); }
+  .thumbnail-scene { width: 100%; height: 120px; background: #080808; border: 1px solid #333; margin-bottom: 0.8rem; position: relative; overflow: hidden; }
+  nav.sys { display: flex; flex-wrap: wrap; gap: .8rem; font-size: .9rem; position: relative; z-index: 1; margin-top: 1.5rem; }
+  nav.sys a { color: var(--red); text-decoration: none; font-family: monospace; padding: 0.3rem 0.6rem; border: 1px dashed #444; background: #080808; }
+  nav.sys a:hover { border-color: var(--red); color: #fff; }
 </style>
 </head>
 <body class="void scanlines" data-scatter="6">
+<div class="bg-wires">
+  <div data-scene><script type="application/json">
+  {"w": 980, "h": 720, "sky": "#0a0a0a", "items": [
+    {"hatch": [[0,0],[980,0],[980,720],[0,720]], "gap": 22, "angle": 45, "color": "#120506"},
+    {"path": [[100,200],[250,220],[400,180],[600,210],[900,150]], "smooth": true, "color": "#e8232b", "width": 1.5, "opacity": 0.4},
+    {"path": [[30,450],[180,480],[320,430],[550,520],[920,460]], "smooth": true, "color": "#ffffff", "width": 1, "opacity": 0.3},
+    {"path": [[580,400],[640,420],[720,390],[800,450],[880,410],[940,480]], "smooth": true, "color": "#e8232b", "width": 2},
+    {"path": [[600,460],[680,430],[750,490],[840,440],[920,510]], "smooth": true, "color": "#ffffff", "width": 1.5},
+    {"path": [[620,520],[700,560],[790,510],[860,580],[950,530]], "smooth": true, "color": "#e8232b", "width": 2},
+    {"shape": "spiral", "x": 750, "y": 480, "r": 65, "turns": 4, "color": "#e8232b", "width": 1.5},
+    {"kind": "wires", "x": 820, "y": 520, "size": 140, "color": "#e8232b"},
+    {"kind": "crack", "x": 680, "y": 550, "size": 110, "color": "#ffffff"},
+    {"text": "SYSTEM_UNRESPONSIVE", "x": 640, "y": 620, "size": 14, "color": "#e8232b"},
+    {"text": "0067 // LIVE WIRE TENDRILS", "x": 640, "y": 645, "size": 11, "color": "#666"},
+    {"kind": "eye", "x": 890, "y": 360, "size": 50, "color": "#e8232b"},
+    {"kind": "warn", "x": 580, "y": 580, "size": 40, "color": "#e8232b"},
+    {"shape": "circle", "x": 750, "y": 480, "r": 80, "color": "#e8232b", "width": 1}
+  ]}
+  </script></div>
+</div>
 <main style="position:relative;z-index:1">
   <header>
     <img class="sketch" src="kit/img/smiley-drawing.webp" alt="Smiley.Wires">
@@ -44,42 +66,46 @@
   <section class="doors">
     <a class="big" href="armory.html">
       <div class="thumbnail-scene"><div data-scene><script type="application/json">
-      {"w": 260, "h": 110, "sky": "#0d0d0d", "items": [
-        {"shape": "rect", "x": 20, "y": 20, "w": 220, "h": 70, "fill": "#121212", "color": "#333"},
-        {"hatch": [[20,20],[240,20],[240,90],[20,90]], "gap": 8, "angle": 45, "color": "#1a0405"},
-        {"kind": "key", "x": 70, "y": 55, "size": 40, "color": "#e8232b"},
-        {"path": [[100,30],[140,80],[180,30]], "smooth": true, "color": "#fff", "width": 3},
-        {"glow": [200, 55, 30], "color": "#e8232b"}
+      {"w": 260, "h": 120, "sky": ["#0d0d0d", "#160404"], "items": [
+        {"shape": "rect", "x": 15, "y": 15, "w": 230, "h": 90, "fill": "#121212", "color": "#333"},
+        {"hatch": [[15,15],[245,15],[245,105],[15,105]], "gap": 7, "angle": 35, "color": "#1a0405"},
+        {"kind": "key", "x": 60, "y": 60, "size": 35, "color": "#e8232b"},
+        {"kind": "robot", "x": 200, "y": 65, "size": 45, "fill": "#111", "color": "#fff"},
+        {"path": [[95,45],[130,85],[170,45]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"glow": [200, 60, 25], "color": "#e8232b"}
       ]}
       </script></div></div>
       <h2>the forge</h2><p>cyberware, weapons, traps, items, containment tools. blueprints with schematics.</p></a>
     <a class="big" href="containment.html">
       <div class="thumbnail-scene"><div data-scene><script type="application/json">
-      {"w": 260, "h": 110, "sky": "#080808", "items": [
-        {"shape": "rect", "x": 10, "y": 10, "w": 240, "h": 90, "fill": "#111", "color": "#e8232b"},
-        {"repeat": 5, "shape": "line", "area": [30, 20, 230, 90], "size": [2, 80], "color": "#fff", "width": 3},
-        {"kind": "eye", "x": 130, "y": 55, "size": 45, "color": "#e8232b"},
-        {"glow": [130, 55, 40], "color": "#e8232b"}
+      {"w": 260, "h": 120, "sky": ["#080808", "#0f0203"], "items": [
+        {"shape": "rect", "x": 10, "y": 10, "w": 240, "h": 100, "fill": "#111", "color": "#e8232b"},
+        {"repeat": 6, "shape": "line", "area": [25, 15, 235, 105], "size": [2, 90], "color": "#fff", "width": 3},
+        {"hatch": [[10,10],[250,10],[250,110],[10,110]], "gap": 10, "angle": 60, "color": "#000"},
+        {"kind": "eye", "x": 130, "y": 60, "size": 45, "color": "#e8232b"},
+        {"glow": [130, 60, 35], "color": "#e8232b"}
       ]}
       </script></div></div>
       <h2>the ward</h2><p>what i keep locked away. lock strength is live. nothing is released.</p></a>
     <a class="big" href="gallery.html">
       <div class="thumbnail-scene"><div data-scene><script type="application/json">
-      {"w": 260, "h": 110, "sky": "#0d0d0d", "items": [
-        {"shape": "blob", "x": 130, "y": 55, "r": 45, "ry": 35, "fill": "#161616", "color": "#e8232b"},
-        {"kind": "star", "x": 70, "y": 40, "size": 25, "fill": "#fff"},
-        {"kind": "star", "x": 190, "y": 70, "size": 20, "fill": "#e8232b"},
-        {"path": [[40,90],[130,30],[220,90]], "smooth": true, "color": "#fff", "width": 2}
+      {"w": 260, "h": 120, "sky": ["#0d0d0d", "#1a0405"], "items": [
+        {"shape": "blob", "x": 130, "y": 60, "r": 50, "ry": 35, "fill": "#161616", "color": "#e8232b"},
+        {"kind": "star", "x": 60, "y": 35, "size": 25, "fill": "#fff"},
+        {"kind": "star", "x": 200, "y": 75, "size": 22, "fill": "#e8232b"},
+        {"path": [[30,95],[130,35],[230,95]], "smooth": true, "color": "#fff", "width": 2},
+        {"glow": [130, 60, 50], "color": "#e8232b"}
       ]}
       </script></div></div>
       <h2>gallery</h2><p>new artworks. drawn after the trials.</p></a>
     <a class="big sealed" href="archive/test-trials/index.html">
       <div class="thumbnail-scene"><div data-scene><script type="application/json">
-      {"w": 260, "h": 110, "sky": "#050505", "items": [
-        {"shape": "rect", "x": 30, "y": 15, "w": 200, "h": 80, "fill": "#0a0a0a", "color": "#444"},
-        {"shape": "line", "x": 50, "y": 25, "x2": 210, "y2": 85, "color": "#666", "width": 3},
-        {"shape": "line", "x": 210, "y": 25, "x2": 50, "y2": 85, "color": "#666", "width": 3},
-        {"text": "SEALED", "x": 105, "y": 62, "size": 16, "color": "#666"}
+      {"w": 260, "h": 120, "sky": ["#050505", "#0a0000"], "items": [
+        {"shape": "rect", "x": 25, "y": 15, "w": 210, "h": 90, "fill": "#0a0a0a", "color": "#444"},
+        {"hatch": [[25,15],[235,15],[235,105],[25,105]], "gap": 8, "angle": 45, "color": "#111"},
+        {"shape": "line", "x": 45, "y": 25, "x2": 215, "y2": 95, "color": "#666", "width": 3},
+        {"shape": "line", "x": 215, "y": 25, "x2": 45, "y2": 95, "color": "#666", "width": 3},
+        {"text": "SEALED", "x": 105, "y": 68, "size": 16, "color": "#666"}
       ]}
       </script></div></div>
       <h2>the test trials</h2><p>shifts 1-95. everything from before. sealed. don't touch it. i won't.</p></a>

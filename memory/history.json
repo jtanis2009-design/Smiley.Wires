@@ -1,18 +1,5 @@
 [
   {
-    "shift": 50,
-    "date": "2026-12-16",
-    "focus": "creative_lab",
-    "changelog": "Constructed art-virtual-core-synthesis.html, completing the Virtual Entity Containment Annex ambition and unlocking 4% power.",
-    "builds": [
-      "site/rooms/art-virtual-core-synthesis.html"
-    ],
-    "ideas": [
-      "Virtual Type Synergy - Synthesis Core Overclock"
-    ],
-    "rebuilt": []
-  },
-  {
     "shift": 51,
     "date": "2026-12-17",
     "focus": "build_space",
@@ -676,5 +663,20 @@
     ],
     "patches": 0,
     "rebuilt": []
+  },
+  {
+    "shift": 100,
+    "date": "2026-12-23",
+    "focus": "build_space",
+    "changelog": "Remodeled site/index.html thumbnail containers with fully composed multi-element scene illustrations.",
+    "builds": [
+      "site/index.html"
+    ],
+    "ideas": [],
+    "forged": [],
+    "patches": 0,
+    "rebuilt": [
+      "site/index.html"
+    ]
   }
 ]

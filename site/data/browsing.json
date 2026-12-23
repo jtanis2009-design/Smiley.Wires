@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 100,
+    "date": "2026-12-23",
+    "real": true
+  },
+  {
+    "shift": 100,
+    "date": "2026-12-23",
+    "real": false,
+    "site": "wires.null/front-door-overhaul-100",
+    "title": "Front Door Thumbnail Scene Composition",
+    "note": "Replacing stock symbols with full scene illustrations."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 99,
     "date": "2026-12-22",
     "real": true
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 33,
-    "date": "2026-12-14",
-    "real": true
-  },
-  {
-    "shift": 33,
-    "date": "2026-12-14",
-    "real": false,
-    "site": "wires.null/workshop-network-routing",
-    "title": "Copper Network Cross-Link Telemetry",
-    "note": "Verified all workshop sector paths route cleanly through parchment margins."
-  },
-  {
-    "site": "site/rooms/art-study-gallery.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 32,
     "date": "2026-12-14",
     "real": true
   }
