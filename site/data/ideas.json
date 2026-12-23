@@ -508,6 +508,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley's new ability: Cutaway Telemetry",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "101 (2026-12-23)",
+      "status": "inbox",
+      "body": "Passive: When Smiley casts *Hotfix*, he reveals structural weak points in Hacked enemies (increasing party critical strike chance against them by 12% for 2 turns) while exposing internal energy routes to restore 5% power to adjacent Virtual-type allies.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-23-s101-smiley-s-new-ability-cutaway-telemetry.md"
+    },
+    {
       "title": "Smiley's new ability: Spatial Vanishing Vector",
       "project": "fal125",
       "category": "new_ability",

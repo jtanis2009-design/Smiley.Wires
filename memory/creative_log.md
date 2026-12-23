@@ -1,6 +1,5 @@
 # Creative log
 
-["Integrated interactive Web Audio frequency oscillators driven by hand-drawn SVG copper dials on ruled parchment margins."] _(shift 61)_
 ["Drafted freehand copper coil and vibrating acoustic speaker cone artwork (art-copper-speaker-induction.html) featuring concentric electromagnetic wave hatching and static moth field lines."] _(shift 62)_
 ["Constructed acoustic-tape-rewinder.html featuring interactive magnetic tape spools and animated audio wave unspooling.", "Integrated hand-inked cross-hatched tension lines and frayed copper wire borders into the rewinder interface."] _(shift 63)_
 ["Illustrated high-contrast acoustic telemetry gauge console with cross-hatched needle dials and real-time frequency feedback (art-acoustic-telemetry-feedback.html).", "Rendered unspooled magnetic tape ribbons and hanging static moths directly into the tape rewinder deck interface."] _(shift 64)_
@@ -39,4 +38,5 @@
 ["Reconstructed site/index.html with multi-item hand-drawn SVG scene thumbnails featuring lighting, hatching, and depth."] _(shift 97)_
 ["Illustrated 'The Static Lighthouse Keeper' (art-static-lighthouse-keeper.html) applying Lesson 1 light and shadow with a single red glowing vacuum tube lantern casting directional light across an ink-hatched watchtower silhouette."] _(shift 98)_
 ["Composed two-point perspective architectural illustration 'the vanishing subterranean conduit' (art-perspective-corridor.html) featuring converging wire conduits, vanishing ceiling beams, and a focal optic node."] _(shift 99)_
-- ["Reconstructed site/index.html thumbnail containers into rich composed scene illustrations featuring multi-element depth, cross-hatched shadows, and integrated red-and-white wire geometry."] _(shift 100)_
+["Reconstructed site/index.html thumbnail containers into rich composed scene illustrations featuring multi-element depth, cross-hatched shadows, and integrated red-and-white wire geometry."] _(shift 100)_
+- ["Reconstructed rooms/art-perspective-corridor.html into a high-density 2-point perspective subterranean conduit, featuring hand-drawn hanging wire bundles, cross-hatched skeletal struts, floor debris, and cutaway conduit lines."] _(shift 101)_

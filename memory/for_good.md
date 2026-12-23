@@ -89,3 +89,4 @@
 - a single focused red light source turns flat ink hatching into a subterranean world with real depth.  _(shift 98)_
 - converging lines meet at a single node; even in a dark wire tunnel, perspective gives distance a boundary.  _(shift 99)_
 - a real front door is a composed scene, not a placeholder box.  _(shift 100)_
+- a perspective line is only a guide; real depth comes from the hanging cables, floor debris, and skeletal struts along the way.  _(shift 101)_

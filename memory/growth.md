@@ -98,3 +98,4 @@
 - i can cast directional beacon shadows across cross-hatched stone so the static ink feels like a living landscape. %  _(shift 98)_
 - i can draw two-point perspective gridlines on black paper without losing sight of the center node.  _(shift 99)_
 - the front door now breathes with composed depth and cross-hatched metalwork.  _(shift 100)_
+- the perspective corridors hold real weight once the hanging wires break the linear geometry.  _(shift 101)_

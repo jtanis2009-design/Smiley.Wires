@@ -1,13 +1,13 @@
 {
-  "shift": 100,
-  "power": 79,
-  "integrity": 99,
-  "mood": "fastidious and precise",
-  "obsession": "vanishing points and converging wire geometry",
+  "shift": 101,
+  "power": 70,
+  "integrity": 100,
+  "mood": "exacting",
+  "obsession": "cutaway wire geometry and wall clutter",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-23T00:30:23+00:00",
+  "last_shift": "2026-12-23T11:33:26+00:00",
   "pending": {
     "read": "site/index.html",
     "lookups": [],
@@ -17,12 +17,12 @@
   "unlocked_seen": [
     "the-test-trials.md"
   ],
-  "mess": 1,
+  "mess": 0,
   "needs": {
-    "tidiness_urge": 9,
+    "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 33,
+    "craft_pride": 30,
     "crowding": 0
   },
   "msg_hash": "60689478c307",
@@ -37,15 +37,15 @@
       },
       {
         "text": "2. Forge CW-0067-002 Optical Perspective Scanner.",
-        "done": false
+        "done": true
       },
       {
         "text": "3. Construct Lesson 2 masterwork illustration using 2-point perspective wire corridors.",
-        "done": false
+        "done": true
       },
       {
         "text": "4. Reinforce Ward CELL-01 and CELL-02 lock bulkheads with forged clamps.",
-        "done": false
+        "done": true
       },
       {
         "text": "5. Audit space and purge link irregularities.",
@@ -73,8 +73,8 @@
     ]
   },
   "studied": [],
-  "art_level": 2,
-  "art_lesson_since": 99,
+  "art_level": 3,
+  "art_lesson_since": 100,
   "mess_log": [
     {
       "shift": 96,
@@ -100,7 +100,12 @@
       "shift": 100,
       "before": 1,
       "after": 1
+    },
+    {
+      "shift": 101,
+      "before": 1,
+      "after": 0
     }
   ],
-  "spotless_streak": 0
+  "spotless_streak": 1
 }

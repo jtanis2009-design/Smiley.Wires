@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 101,
+    "date": "2026-12-23",
+    "real": true
+  },
+  {
+    "shift": 101,
+    "date": "2026-12-23",
+    "real": false,
+    "site": "wires.null/perspective-clutter-study-101",
+    "title": "Structural Conduit Clutter and Cutaway Wire Routing",
+    "note": "Adding hanging wire loops and floor debris transforms geometric perspective into a physical environment."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 100,
     "date": "2026-12-23",
     "real": true
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 34,
-    "date": "2026-12-14",
-    "real": true
-  },
-  {
-    "shift": 34,
-    "date": "2026-12-14",
-    "real": false,
-    "site": "wires.null/bleeding-preview-frames",
-    "title": "Unruly Ink & Asymmetric Borders",
-    "note": "studied how tilted boxes convey unstable voltage"
-  },
-  {
-    "site": "site/rooms/entity-sandbox.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 33,
     "date": "2026-12-14",
     "real": true
   }

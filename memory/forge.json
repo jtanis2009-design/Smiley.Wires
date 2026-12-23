@@ -237,7 +237,162 @@
     "shift": 99,
     "date": "2026-12-22",
     "notes": [
-      "Installed on Ward Cell bulkheads."
+      "Installed on Ward Cell bulkheads.",
+      "Hydraulic Wire Clamp performing with zero pressure bleed across Ward bulkheads."
     ]
+  },
+  {
+    "designation": "CT-0067-002",
+    "kind": "containment_tool",
+    "name": "CW-0067-003 Exploded Bulkhead Lock",
+    "world": "own",
+    "for_subject": "",
+    "summary": "High-pressure pneumatic lock assembly with layered cutaway dampeners and reinforced carbon-steel pins.",
+    "how_it_works": "Interlocks with Ward door frames, distributing tension across multi-layered copper dampening plates to absorb high-variance reality distortion shocks.",
+    "specs": {
+      "slot": "Cell Bulkhead",
+      "power draw": "12W",
+      "effect": "+25 Lock Integrity",
+      "cooldown": "Passive",
+      "rarity": "Uncommon"
+    },
+    "drawback": "Requires manual torque calibration every 5 shifts or tension drops by 5%.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "EXPLODED BULKHEAD LOCK ASSEMBLY",
+      "sky": "#080808",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 50,
+          "y": 40,
+          "w": 600,
+          "h": 340,
+          "fill": "#0f0f0f",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              50,
+              40
+            ],
+            [
+              650,
+              40
+            ],
+            [
+              650,
+              380
+            ],
+            [
+              50,
+              380
+            ]
+          ],
+          "gap": 15,
+          "angle": 45,
+          "color": "#160405"
+        },
+        {
+          "shape": "rect",
+          "x": 120,
+          "y": 100,
+          "w": 120,
+          "h": 220,
+          "fill": "#181818",
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "shape": "rect",
+          "x": 290,
+          "y": 100,
+          "w": 120,
+          "h": 220,
+          "fill": "#181818",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "shape": "rect",
+          "x": 460,
+          "y": 100,
+          "w": 120,
+          "h": 220,
+          "fill": "#181818",
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              180,
+              210
+            ],
+            [
+              290,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              410,
+              210
+            ],
+            [
+              460,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "kind": "wires",
+          "x": 350,
+          "y": 210,
+          "size": 90,
+          "color": "#e8232b"
+        },
+        {
+          "text": "SEC_A: PRESSURE PLATE",
+          "x": 100,
+          "y": 80,
+          "size": 11,
+          "color": "#aaa"
+        },
+        {
+          "text": "SEC_B: HYDRAULIC CORE (CUTAWAY)",
+          "x": 260,
+          "y": 80,
+          "size": 11,
+          "color": "#e8232b"
+        },
+        {
+          "text": "SEC_C: CARBON CLAMP",
+          "x": 460,
+          "y": 80,
+          "size": 11,
+          "color": "#aaa"
+        },
+        {
+          "kind": "warn",
+          "x": 350,
+          "y": 340,
+          "size": 35,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 101,
+    "date": "2026-12-23"
   }
 ]

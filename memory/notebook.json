@@ -1067,5 +1067,16 @@
       "warn",
       "claws"
     ]
+  },
+  {
+    "shift": 101,
+    "date": "2026-12-23",
+    "text": "1. art director requested more debris and hanging cables along the perspective walls.\n2. rebuilt art-perspective-corridor.html with 35+ freehand SVG elements: skeletal struts, cutaway copper lines, dangling wire loops.\n3. sweep verified and back-link restored.\n4. cell-01 and cell-02 lock torque steady at 99%.",
+    "doodles": [
+      "wires",
+      "crack",
+      "eye",
+      "warn"
+    ]
   }
 ]

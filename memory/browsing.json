@@ -2094,5 +2094,21 @@
     "shift": 100,
     "date": "2026-12-23",
     "real": true
+  },
+  {
+    "shift": 101,
+    "date": "2026-12-23",
+    "real": false,
+    "site": "wires.null/perspective-clutter-study-101",
+    "title": "Structural Conduit Clutter and Cutaway Wire Routing",
+    "note": "Adding hanging wire loops and floor debris transforms geometric perspective into a physical environment."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 101,
+    "date": "2026-12-23",
+    "real": true
   }
 ]

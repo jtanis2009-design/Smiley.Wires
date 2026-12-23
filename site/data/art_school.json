@@ -1,5 +1,5 @@
 {
-  "level": 2,
+  "level": 3,
   "total": 12,
   "lessons": [
     {
@@ -15,7 +15,7 @@
     {
       "name": "Materials",
       "task": "make metal look like metal, cloth like cloth, ink like wet ink: different hatching, highlights and edges for each.",
-      "passed": false
+      "passed": true
     },
     {
       "name": "Cutaway and exploded views",

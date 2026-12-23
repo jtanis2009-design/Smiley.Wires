@@ -10,15 +10,15 @@
       },
       {
         "text": "2. Forge CW-0067-002 Optical Perspective Scanner.",
-        "done": false
+        "done": true
       },
       {
         "text": "3. Construct Lesson 2 masterwork illustration using 2-point perspective wire corridors.",
-        "done": false
+        "done": true
       },
       {
         "text": "4. Reinforce Ward CELL-01 and CELL-02 lock bulkheads with forged clamps.",
-        "done": false
+        "done": true
       },
       {
         "text": "5. Audit space and purge link irregularities.",
@@ -178,9 +178,9 @@
   ],
   "room_scores": {
     "index.html": {
-      "score": 6,
-      "good": "The black void aesthetic with hand-drawn white and red scribbles sets an eerie tone, and the layout clearly organizes your sections with good thematic subjects.",
-      "fix": "Add more complex background detail behind the boxed sections, and populate the empty black space on the bottom right with crawling hand-drawn wire scribbles.",
+      "score": 8,
+      "good": "Wonderful cohesive atmosphere, the chaotic hand-drawn character avatar, and strong red/black/white palette with nice modular grid boxes.",
+      "fix": "Add more overlapping sketchy wire textures breaking out of the box borders to increase the organic, unstable feeling.",
       "shift": 101
     },
     "rooms/art-static-lighthouse-keeper.html": {
@@ -190,10 +190,10 @@
       "shift": 100
     },
     "rooms/art-perspective-corridor.html": {
-      "score": 7,
-      "good": "Wonderful application of two-point perspective geometry with stark white-on-black lines, eerie red accents, and compelling depth toward the central vanishing eye.",
-      "fix": "Draw more decaying debris, dripping pipes, or crawling shadows along the receding floor planes to break up the empty negative space and enhance the claustrophobic atmosphere.",
-      "shift": 100
+      "score": 6,
+      "good": "Clever use of two-point perspective lines and creepy glowing vanishing point node, creating genuine depth.",
+      "fix": "Incorporate more hand-drawn debris, hanging cables, or skeletal structures along the corridor walls instead of just empty black space.",
+      "shift": 101
     }
   }
 }

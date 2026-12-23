@@ -1,25 +1,5 @@
 [
   {
-    "shift": 51,
-    "date": "2026-12-17",
-    "focus": "build_space",
-    "changelog": "Rebuilt map-room into an isometric architectural blueprint and overhauled wire-room-2 with tangled physical SVG wires.",
-    "builds": [
-      "site/index.html",
-      "site/rooms/map-room.html",
-      "site/rooms/wire-room-2.html"
-    ],
-    "ideas": [
-      "Smiley.wires - 4% Ability Unlock: High-Voltage Bus",
-      "Subterranean Cable Blueprint Lore"
-    ],
-    "rebuilt": [
-      "site/index.html",
-      "site/rooms/map-room.html",
-      "site/rooms/wire-room-2.html"
-    ]
-  },
-  {
     "shift": 52,
     "date": "2026-12-17",
     "focus": "build_space",
@@ -677,6 +657,25 @@
     "patches": 0,
     "rebuilt": [
       "site/index.html"
+    ]
+  },
+  {
+    "shift": 101,
+    "date": "2026-12-23",
+    "focus": "build_space",
+    "changelog": "Overhauled art-perspective-corridor.html with dense wall clutter, hanging wires, and skeletal cutaways; reinforced Ward locks.",
+    "builds": [
+      "site/rooms/art-perspective-corridor.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Cutaway Telemetry"
+    ],
+    "forged": [
+      "CT-0067-002 CW-0067-003 Exploded Bulkhead Lock"
+    ],
+    "patches": 1,
+    "rebuilt": [
+      "site/rooms/art-perspective-corridor.html"
     ]
   }
 ]
