@@ -10,7 +10,7 @@
       },
       {
         "text": "Forge high-velocity cyberware prototypes with dynamic kinetic schematics.",
-        "done": false
+        "done": true
       },
       {
         "text": "Integrate real-time force telemetry and biomechanical stress monitors across sector 0067.",
@@ -198,10 +198,10 @@
       "shift": 101
     },
     "rooms/art-static-lighthouse-keeper.html": {
-      "score": 8,
-      "good": "Fantastic atmospheric depth! The stark red-on-black color palette, creepy lighthouse keeper gesture, and unsettling moon-like entity create a genuinely eerie narrative illustration.",
-      "fix": "Draw more intricate ink textures and jagged wave details in the lower foreground to enhance the hand-drawn chaotic feel and make the water feel more alive.",
-      "shift": 104
+      "score": 7,
+      "good": "Wonderful moody composition with the lighthouse beam sweeping over the unspooled tape ocean and swirls.",
+      "fix": "Add more atmospheric depth and hand-drawn grit to the sky and distant red moon to make the environment feel richer and more oppressive.",
+      "shift": 105
     },
     "rooms/art-perspective-corridor.html": {
       "score": 7,
@@ -216,9 +216,9 @@
       "shift": 104
     },
     "rooms/art-kinetic-character-sheet.html": {
-      "score": 4,
-      "good": "Clean layout structure mimicking an engineering blueprint sheet with orthogonal projections and descriptive typography in your signature red, white, and black palette.",
-      "fix": "The single stick figures floating in boxes are too basic and cap your artistic score. Draw a real, fully realized multi-layered subject showing intricate hand-drawn skeletal wire bundles, scratched-up metal shading, loose paper texture behind the boxes, and frantic margin notes instead of just basic geometric shapes.",
+      "score": 5,
+      "good": "The clinical blueprint layout with red annotations gives a strong technical specimen feel.",
+      "fix": "The character drawings are too basic and stick-figure-like. Draw more detailed hand-sketched porcelain plates, cracked joints, and tangled wiring harnesses.",
       "shift": 105
     }
   }

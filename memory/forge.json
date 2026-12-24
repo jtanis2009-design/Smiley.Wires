@@ -913,5 +913,290 @@
     },
     "shift": 104,
     "date": "2026-12-24"
+  },
+  {
+    "designation": "CW-0067-005",
+    "kind": "cyberware",
+    "name": "CW-0067-006 Kinetic Servo-Harness",
+    "world": "fal125",
+    "for_subject": "0067 Smiley.Wires",
+    "summary": "Sub-dermal spinal brace woven from carbon-titanium tendons and live copper signal buses.",
+    "how_it_works": "Absorbs incoming kinetic shock and converts physical impacts into stored wire tension. Upon reaching maximum strain, the harness fires dual pneumatic boosters that propel claw strikes forward at triple velocity while dispersing hostile hack signals.",
+    "specs": {
+      "slot": "Spinal Harness / Sub-dermal Brace",
+      "power draw": "18mW (Passive) / 85mW (Burst)",
+      "effect": "Converts 20% incoming damage into Load; triggers kinetic shockwave at 5 Load.",
+      "cooldown": "3 turns",
+      "rarity": "Prototype / Ward Spec"
+    },
+    "drawback": "High strain on internal porcelain frame; generates +5% heat buildup per impact.",
+    "status": "tested",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "hatch": [
+            [
+              0,
+              0
+            ],
+            [
+              700,
+              0
+            ],
+            [
+              700,
+              420
+            ],
+            [
+              0,
+              420
+            ]
+          ],
+          "gap": 20,
+          "angle": 45,
+          "color": "#140405"
+        },
+        {
+          "shape": "rect",
+          "x": 50,
+          "y": 40,
+          "w": 600,
+          "h": 340,
+          "fill": "#0e0e0e",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              350,
+              60
+            ],
+            [
+              350,
+              360
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 1.5,
+          "dash": [
+            4,
+            4
+          ]
+        },
+        {
+          "path": [
+            [
+              200,
+              210
+            ],
+            [
+              500,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 1.5,
+          "dash": [
+            4,
+            4
+          ]
+        },
+        {
+          "path": [
+            [
+              350,
+              80
+            ],
+            [
+              330,
+              120
+            ],
+            [
+              330,
+              320
+            ],
+            [
+              350,
+              340
+            ]
+          ],
+          "smooth": true,
+          "color": "#ffffff",
+          "width": 3,
+          "fill": "#181818"
+        },
+        {
+          "path": [
+            [
+              350,
+              80
+            ],
+            [
+              370,
+              120
+            ],
+            [
+              370,
+              320
+            ],
+            [
+              350,
+              340
+            ]
+          ],
+          "smooth": true,
+          "color": "#ffffff",
+          "width": 3,
+          "fill": "#181818"
+        },
+        {
+          "repeat": 8,
+          "shape": "rect",
+          "area": [
+            335,
+            100,
+            365,
+            300
+          ],
+          "size": [
+            30,
+            14
+          ],
+          "fill": "#222",
+          "color": "#e8232b",
+          "width": 1.5
+        },
+        {
+          "path": [
+            [
+              335,
+              110
+            ],
+            [
+              240,
+              140
+            ],
+            [
+              180,
+              130
+            ],
+            [
+              140,
+              170
+            ]
+          ],
+          "smooth": true,
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              365,
+              110
+            ],
+            [
+              460,
+              140
+            ],
+            [
+              520,
+              130
+            ],
+            [
+              560,
+              170
+            ]
+          ],
+          "smooth": true,
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              335,
+              190
+            ],
+            [
+              230,
+              220
+            ],
+            [
+              160,
+              250
+            ]
+          ],
+          "smooth": true,
+          "color": "#ffffff",
+          "width": 1.5
+        },
+        {
+          "path": [
+            [
+              365,
+              190
+            ],
+            [
+              470,
+              220
+            ],
+            [
+              540,
+              250
+            ]
+          ],
+          "smooth": true,
+          "color": "#ffffff",
+          "width": 1.5
+        },
+        {
+          "shape": "circle",
+          "x": 140,
+          "y": 170,
+          "r": 18,
+          "fill": "#e8232b",
+          "color": "#ffffff"
+        },
+        {
+          "shape": "circle",
+          "x": 560,
+          "y": 170,
+          "r": 18,
+          "fill": "#e8232b",
+          "color": "#ffffff"
+        },
+        {
+          "text": "SEC 01 // SPINAL SEGMENTATION",
+          "x": 70,
+          "y": 75,
+          "size": 12,
+          "color": "#ffffff"
+        },
+        {
+          "text": "SEC 02 // PNEUMATIC TENSION ACTUATORS",
+          "x": 420,
+          "y": 75,
+          "size": 12,
+          "color": "#e8232b"
+        },
+        {
+          "text": "DWG: CW-0067-006 KINETIC SERVO-HARNESS",
+          "x": 70,
+          "y": 360,
+          "size": 14,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 105,
+    "date": "2026-12-24",
+    "notes": [
+      "Dynamic kinetic claws passed preliminary velocity calibration."
+    ]
   }
 ]

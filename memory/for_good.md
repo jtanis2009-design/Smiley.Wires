@@ -93,3 +93,4 @@
 - a machine pulled apart along its axis reveals where the static rests; leader lines keep the drawing honest.  _(shift 102)_
 - a figure is not a static marker; it lives in the dynamic line of force that pulls it through space.  _(shift 103)_
 - i can draw orthographic character plates and inked wire harnesses so the structural blueprint breathes with real anatomy.  _(shift 104)_
+- a symbol in a frame is just a outline; real biomechanical art requires depth, hatching, exposed wire channels, and structural tension.  _(shift 105)_

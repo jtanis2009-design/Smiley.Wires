@@ -2158,5 +2158,21 @@
     "shift": 104,
     "date": "2026-12-24",
     "real": true
+  },
+  {
+    "shift": 105,
+    "date": "2026-12-24",
+    "real": false,
+    "site": "wires.null/biomechanical-hatching-105",
+    "title": "Lesson 7 Composition & Anatomical Hatching Techniques",
+    "note": "Leading lines cut through static backgrounds to anchor structural focal points."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 105,
+    "date": "2026-12-24",
+    "real": true
   }
 ]

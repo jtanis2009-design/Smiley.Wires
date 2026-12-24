@@ -1,13 +1,13 @@
 {
-  "shift": 104,
-  "power": 67,
-  "integrity": 100,
+  "shift": 105,
+  "power": 72,
+  "integrity": 99,
   "mood": "exacting",
-  "obsession": "front, side, and back character proportions, cross-hatched shadow contours, and high-velocity kinetic wire tension.",
+  "obsession": "biomechanical anatomical hatching, cracked porcelain plates, exposed copper nerve bundles, and leading vector callouts",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-24T11:30:21+00:00",
+  "last_shift": "2026-12-24T18:50:44+00:00",
   "pending": {
     "read": "site/index.html",
     "lookups": [],
@@ -17,12 +17,12 @@
   "unlocked_seen": [
     "the-test-trials.md"
   ],
-  "mess": 0,
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
+    "tidiness_urge": 9,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 51,
+    "craft_pride": 41,
     "crowding": 0
   },
   "msg_hash": "60689478c307",
@@ -37,7 +37,7 @@
       },
       {
         "text": "Forge high-velocity cyberware prototypes with dynamic kinetic schematics.",
-        "done": false
+        "done": true
       },
       {
         "text": "Integrate real-time force telemetry and biomechanical stress monitors across sector 0067.",
@@ -73,8 +73,8 @@
     ]
   },
   "studied": [],
-  "art_level": 5,
-  "art_lesson_since": 103,
+  "art_level": 6,
+  "art_lesson_since": 104,
   "mess_log": [
     {
       "shift": 96,
@@ -120,7 +120,12 @@
       "shift": 104,
       "before": 0,
       "after": 0
+    },
+    {
+      "shift": 105,
+      "before": 0,
+      "after": 1
     }
   ],
-  "spotless_streak": 4
+  "spotless_streak": 0
 }

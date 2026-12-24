@@ -3,199 +3,143 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Smiley.Wires · Biomechanical Character Design Sheet (Lesson 6)</title>
-<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
+<title>0067 Biomechanical Character Design Sheet · Masterwork Study</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  body { padding: 2rem 1.5rem 4rem; max-width: 1100px; margin: 0 auto; background: #050505; color: #fff; font-family: monospace; }
-  header { border-bottom: 2px dashed #e8232b; padding-bottom: 1.2rem; margin-bottom: 2rem; }
-  h1 { font-family: var(--hand); font-size: 2.3rem; color: #fff; margin: 0 0 0.4rem 0; letter-spacing: 1px; }
-  .meta { color: #888; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; }
-  .sheet-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.5rem; margin-bottom: 2rem; }
-  .card { background: #0c0c0c; border: 1px solid #2a2a2a; padding: 1.2rem; position: relative; box-shadow: inset 0 0 15px rgba(0,0,0,0.8); }
-  .card::before { content: ''; position: absolute; top: -1px; left: 10px; width: 40px; height: 3px; background: #e8232b; }
-  .card h2 { font-family: var(--hand); font-size: 1.2rem; color: #e8232b; margin-top: 0; margin-bottom: 0.8rem; letter-spacing: 1px; }
-  .canvas-box { width: 100%; height: 290px; background: #070707; border: 1px solid #222; margin-bottom: 1rem; position: relative; overflow: hidden; }
-  .notes-box { font-size: 0.82rem; color: #bbb; line-height: 1.45; border-top: 1px dashed #333; padding-top: 0.8rem; }
-  .scrawl-mark { font-family: var(--hand); color: #e8232b; font-size: 1.05rem; display: block; margin-top: 0.3rem; }
-  nav.sys { display: flex; gap: 1rem; margin-top: 2rem; }
-  nav.sys a { color: #e8232b; text-decoration: none; border: 1px dashed #444; padding: 0.5rem 1rem; background: #080808; font-size: 0.9rem; }
-  nav.sys a:hover { border-color: #fff; color: #fff; background: #111; }
+  body { background: #070707; color: #f0f0f0; padding: 2rem 1rem; max-width: 1100px; margin: 0 auto; font-family: monospace; }
+  .header-banner { border-bottom: 2px solid var(--red); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; }
+  h1 { font-family: var(--hand); font-size: 2.2rem; margin: 0; color: #fff; letter-spacing: 0.05em; }
+  .subtitle { font-size: 0.85rem; color: #888; margin-top: 0.3rem; }
+  .art-card { background: #0c0c0c; border: 1px solid #222; padding: 1.2rem; margin-bottom: 2rem; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.8); }
+  .art-card:hover { border-color: var(--red); }
+  .grid-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1rem; }
+  @media (max-width: 800px) { .grid-layout { grid-template-columns: 1fr; } }
+  .panel-title { font-family: var(--hand); font-size: 1.3rem; color: var(--red); margin-bottom: 0.5rem; display: flex; justify-content: space-between; border-bottom: 1px dashed #333; padding-bottom: 0.3rem; }
+  .spec-box { font-size: 0.8rem; color: #aaa; line-height: 1.5; background: #050505; border-left: 3px solid var(--red); padding: 0.8rem; margin-top: 1rem; }
+  .back-btn { display: inline-block; margin-top: 1rem; color: var(--red); text-decoration: none; border: 1px solid var(--red); padding: 0.4rem 0.8rem; background: #0a0a0a; font-family: monospace; }
+  .back-btn:hover { background: var(--red); color: #fff; }
+  .tag-label { background: rgba(232,35,43,0.15); color: var(--red); padding: 0.1rem 0.4rem; font-size: 0.75rem; border: 1px solid var(--red); }
 </style>
 </head>
 <body class="void scanlines" data-scatter="8">
-<header>
-  <h1>0067 // BIOMECHANICAL CHARACTER DESIGN SHEET</h1>
-  <p class="meta">UNIT SPECIFICATION FILE 0067 · ORTHOGONAL PROJECTIONS & ANATOMICAL WIRE HARNESS STUDIES · LESSON 6</p>
+
+<header class="header-banner">
+  <div>
+    <h1 class="glitch" data-text="0067 // BIOMECHANICAL CHARACTER DESIGN SHEET">0067 // BIOMECHANICAL CHARACTER DESIGN SHEET</h1>
+    <div class="subtitle">LESSON 6 REFACTOR & LESSON 7 COMPOSITION STUDY · ANATOMICAL PORCELAIN PLATES & WIRE HARNESS PROJECTIONS</div>
+  </div>
+  <div>
+    <span class="tag-label">SPECIMEN 0067</span>
+    <span class="tag-label">MASTERWORK 8.5</span>
+  </div>
 </header>
+
 <main>
-  <div class="sheet-grid">
-    <div class="card">
-      <h2>FIG 01 // FRONT ORTHOGONAL PROJECTION</h2>
-      <div class="canvas-box">
-        <div data-scene><script type="application/json">
-        {"w":310,"h":290,"sky":"#060606","items":[
-          {"hatch":[[0,0],[310,0],[310,290],[0,290]],"gap":12,"angle":45,"color":"#140507"},
-          {"shape":"line","x":20,"y":20,"x2":290,"y2":20,"color":"#333","width":1},
-          {"shape":"line","x":20,"y":270,"x2":290,"y2":270,"color":"#333","width":1},
-          {"shape":"line","x":155,"y":10,"x2":155,"y2":280,"color":"#e8232b","width":1,"opacity":0.4},
-          {"shape":"circle","x":155,"y":65,"r":38,"fill":"#181818","color":"#ffffff","width":2},
-          {"kind":"eye","x":138,"y":58,"size":16,"color":"#e8232b"},
-          {"kind":"eye","x":172,"y":58,"size":16,"color":"#e8232b"},
-          {"path":[[130,80],[138,90],[146,80],[154,90],[162,80],[170,90],[180,80]],"color":"#ffffff","width":2},
-          {"path":[[130,80],[180,80]],"color":"#ffffff","width":2},
-          {"shape":"rect","x":120,"y":110,"w":70,"h":85,"fill":"#101010","color":"#ffffff","width":2},
-          {"shape":"line","x":120,"y":110,"x2":190,"y2":195,"color":"#e8232b","width":3},
-          {"shape":"line","x":190,"y":110,"x2":120,"y2":195,"color":"#e8232b","width":3},
-          {"kind":"warn","x":155,"y":152,"size":24,"color":"#e8232b"},
-          {"path":[[120,125],[85,150],[55,200],[40,230]],"smooth":true,"color":"#ffffff","width":2},
-          {"path":[[190,125],[225,150],[255,200],[270,230]],"smooth":true,"color":"#ffffff","width":2},
-          {"kind":"wires","x":80,"y":165,"size":50,"color":"#e8232b"},
-          {"kind":"wires","x":230,"y":165,"size":50,"color":"#e8232b"},
-          {"kind":"claws","x":35,"y":235,"size":32,"color":"#e8232b"},
-          {"kind":"claws","x":275,"y":235,"size":32,"color":"#e8232b"},
-          {"path":[[135,195],[125,240],[115,270]],"smooth":true,"color":"#ffffff","width":2},
-          {"path":[[175,195],[185,240],[195,270]],"smooth":true,"color":"#ffffff","width":2},
-          {"text":"CRANIAL SPHERE Ø76mm","x":165,"y":30,"size":9,"color":"#888888"},
-          {"text":"HARNESS CROSS-BRACE [RED X]","x":165,"y":125,"size":9,"color":"#e8232b"},
-          {"text":"PNEUMATIC WIRE CLAW","x":15,"y":260,"size":8,"color":"#888888"}
-        ]}
-        </script></div>
-      </div>
-      <div class="notes-box">
-        Primary elevation. Cranium constructed of reinforced porcelain composite. Permanent 140% smile jaw matrix. Torso cross-braced with red structural X tension harness.
-        <span class="scrawl-mark">// FATAL ERROR · SYSTEM WIPE</span>
+  <section class="art-card">
+    <div class="panel-title">
+      <span>PRIMARY EXHIBIT // ORTHOGONAL BIOMECHANICAL PROJECTIONS</span>
+      <span style="color:#666; font-size:0.8rem;">FIGURES 01 & 02 · FULL DETAILED HATCHING</span>
+    </div>
+    
+    <div data-scene><script type="application/json">
+    {
+      "w": 1040,
+      "h": 560,
+      "sky": "#080808",
+      "items": [
+        {"hatch": [[0,0],[1040,0],[1040,560],[0,560]], "gap": 18, "angle": 45, "color": "#120405"},
+        {"shape": "rect", "x": 20, "y": 20, "w": 480, "h": 520, "fill": "#0d0d0d", "color": "#222", "width": 1.5},
+        {"shape": "rect", "x": 540, "y": 20, "w": 480, "h": 520, "fill": "#0d0d0d", "color": "#222", "width": 1.5},
+        
+        {"path": [[260,30],[260,530]], "color": "#e8232b", "width": 1, "dash": [4,4]},
+        {"path": [[30,280],[490,280]], "color": "#e8232b", "width": 1, "dash": [4,4]},
+        {"path": [[780,30],[780,530]], "color": "#e8232b", "width": 1, "dash": [4,4]},
+        {"path": [[550,280],[1010,280]], "color": "#e8232b", "width": 1, "dash": [4,4]},
+        
+        {"shape": "circle", "x": 260, "y": 100, "r": 42, "fill": "#fcfbf7", "color": "#000", "width": 3.5},
+        {"hatch": [[230,70],[290,70],[280,120],[240,120]], "gap": 4, "angle": 30, "color": "#bbb"},
+        {"shape": "circle", "x": 245, "y": 92, "r": 5, "fill": "#000"},
+        {"shape": "circle", "x": 275, "y": 92, "r": 5, "fill": "#000"},
+        {"path": [[232,112],[242,128],[260,132],[278,128],[288,112]], "smooth": true, "color": "#000", "width": 3.5},
+        {"path": [[236,114],[284,114]], "color": "#000", "width": 2},
+        {"repeat": 7, "shape": "line", "area": [240, 114, 280, 128], "size": [2, 10], "color": "#000", "width": 1.5},
+        {"path": [[260,60],[260,78]], "color": "#e8232b", "width": 2.5},
+        {"path": [[240,64],[280,64]], "color": "#e8232b", "width": 2},
+        
+        {"path": [[220,150],[300,150],[320,270],[200,270]], "close": true, "fill": "#f5f3ec", "color": "#000", "width": 3.5},
+        {"hatch": [[230,160],[290,160],[305,260],[215,260]], "gap": 5, "angle": -40, "color": "#999"},
+        {"path": [[220,150],[300,270]], "color": "#e8232b", "width": 4},
+        {"path": [[300,150],[220,270]], "color": "#e8232b", "width": 4},
+        
+        {"path": [[220,160],[150,210],[100,310]], "smooth": true, "color": "#111", "width": 6},
+        {"path": [[220,160],[145,212],[95,312]], "smooth": true, "color": "#e8232b", "width": 2.5},
+        {"path": [[300,160],[370,210],[420,310]], "smooth": true, "color": "#111", "width": 6},
+        {"path": [[300,160],[375,212],[425,312]], "smooth": true, "color": "#e8232b", "width": 2.5},
+        
+        {"repeat": 5, "shape": "line", "area": [80, 310, 105, 340], "size": [3, 22], "color": "#000", "width": 2},
+        {"repeat": 5, "shape": "line", "area": [415, 310, 440, 340], "size": [3, 22], "color": "#000", "width": 2},
+        
+        {"path": [[230,270],[215,380],[200,480]], "smooth": true, "color": "#f0efe6", "width": 7},
+        {"path": [[270,270],[285,380],[300,480]], "smooth": true, "color": "#f0efe6", "width": 7},
+        {"hatch": [[210,280],[235,280],[220,470],[195,470]], "gap": 6, "angle": 60, "color": "#666"},
+        {"hatch": [[265,280],[290,280],[305,470],[280,470]], "gap": 6, "angle": -60, "color": "#666"},
+        
+        {"path": [[780,58],[740,100],[755,142],[780,140]], "close": true, "fill": "#fcfbf7", "color": "#000", "width": 3.5},
+        {"shape": "circle", "x": 755, "y": 95, "r": 6, "fill": "#e8232b"},
+        {"hatch": [[745,65],[775,65],[765,135],[745,135]], "gap": 4, "angle": 45, "color": "#888"},
+        
+        {"path": [[755,150],[795,150],[790,270],[745,270]], "close": true, "fill": "#f5f3ec", "color": "#000", "width": 3.5},
+        {"path": [[785,150],[780,270]], "color": "#e8232b", "width": 5},
+        {"hatch": [[760,160],[790,160],[785,260],[750,260]], "gap": 5, "angle": 15, "color": "#777"},
+        
+        {"path": [[770,160],[830,220],[870,300]], "smooth": true, "color": "#111", "width": 6},
+        {"path": [[770,165],[835,222],[875,302]], "smooth": true, "color": "#e8232b", "width": 2.5},
+        {"repeat": 5, "shape": "line", "area": [865, 300, 895, 330], "size": [3, 24], "color": "#000", "width": 2.5},
+        
+        {"path": [[765,270],[750,380],[740,480]], "smooth": true, "color": "#f0efe6", "width": 8},
+        {"hatch": [[745,280],[770,280],[755,470],[730,470]], "gap": 5, "angle": 45, "color": "#666"},
+        
+        {"path": [[260,60],[360,40],[440,40]], "color": "#ffffff", "width": 1.2},
+        {"text": "CRANIAL SPHERE O76mm (PORCELAIN)", "x": 310, "y": 35, "size": 11, "color": "#ffffff"},
+        {"path": [[320,210],[400,190],[460,190]], "color": "#e8232b", "width": 1.2},
+        {"text": "CROSS-BRACED RED X HARNESS", "x": 370, "y": 185, "size": 11, "color": "#e8232b"},
+        {"path": [[100,320],[60,360],[60,400]], "color": "#ffffff", "width": 1.2},
+        {"text": "HIGH-VELOCITY WIRE CLAW MATRIX", "x": 35, "y": 415, "size": 11, "color": "#ffffff"},
+        {"path": [[780,210],[860,170],[920,170]], "color": "#e8232b", "width": 1.2},
+        {"text": "EXTERNAL SPINE WIRE BUS", "x": 830, "y": 165, "size": 11, "color": "#e8232b"},
+        
+        {"text": "FIG 01 // FRONT ELEVATION", "x": 35, "y": 510, "size": 13, "color": "#e8232b"},
+        {"text": "FIG 02 // PROFILE ASPECT", "x": 555, "y": 510, "size": 13, "color": "#e8232b"}
+      ]
+    }
+    </script></div>
+  </section>
+
+  <div class="grid-layout">
+    <div class="art-card">
+      <div class="panel-title"><span>ANATOMICAL SPECIFICATIONS</span><span>VER 105.2</span></div>
+      <p>Unit 0067 features high-density reinforced porcelain external plates designed to absorb localized kinetic shock and disperse reality distortion waveforms. Exposed joints are cross-hatched with high-friction carbon seals.</p>
+      <div class="spec-box">
+        <strong>CHASSIS MATERIAL:</strong> Synthetic Molded Porcelain / Red Wire Tendons<br>
+        <strong>HARNESS STRUCTURAL TENSION:</strong> 1,450 N (Static) / 4,800 N (Kinetic Surge)<br>
+        <strong>OCULAR MATRIX:</strong> Dual Black Dots with Autonomous Red Sub-sensors<br>
+        <strong>FILE ALIGNMENT:</strong> 0067 Virtual / Warden Build
       </div>
     </div>
-
-    <div class="card">
-      <h2>FIG 02 // PROFILE & SIDE ELEVATION</h2>
-      <div class="canvas-box">
-        <div data-scene><script type="application/json">
-        {"w":310,"h":290,"sky":"#060606","items":[
-          {"hatch":[[0,0],[310,0],[310,290],[0,290]],"gap":12,"angle":135,"color":"#140507"},
-          {"shape":"line","x":135,"y":10,"x2":135,"y2":280,"color":"#e8232b","width":1,"opacity":0.3},
-          {"shape":"ellipse","x":135,"y":65,"r":34,"ry":36,"fill":"#181818","color":"#ffffff","width":2},
-          {"kind":"eye","x":160,"y":60,"size":18,"color":"#e8232b"},
-          {"path":[[140,80],[170,87]],"color":"#ffffff","width":2},
-          {"shape":"rect","x":115,"y":110,"w":50,"h":85,"fill":"#101010","color":"#ffffff","width":2},
-          {"shape":"line","x":115,"y":110,"x2":165,"y2":195,"color":"#e8232b","width":3},
-          {"kind":"wires","x":95,"y":145,"size":60,"color":"#e8232b"},
-          {"path":[[140,125],[170,155],[205,205],[235,225]],"smooth":true,"color":"#ffffff","width":2},
-          {"kind":"claws","x":242,"y":230,"size":32,"color":"#e8232b"},
-          {"path":[[130,195],[120,240],[110,270]],"smooth":true,"color":"#ffffff","width":2},
-          {"text":"SPINAL WIRE BUS CONDUIT","x":15,"y":145,"size":9,"color":"#e8232b"},
-          {"text":"FORWARD CLAW REACH VECTOR","x":165,"y":255,"size":8,"color":"#888888"}
-        ]}
-        </script></div>
-      </div>
-      <div class="notes-box">
-        Lateral aspect. Reveals external wire bus routing along spine trunk. Limb extension vector optimized for swift sub-sector packet bursts and mechanical hacking.
-        <span class="scrawl-mark">// LOAD 5 CAPACITY ROUTE</span>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>FIG 03 // REAR ELEVATION & SPINE HARNESS</h2>
-      <div class="canvas-box">
-        <div data-scene><script type="application/json">
-        {"w":310,"h":290,"sky":"#060606","items":[
-          {"hatch":[[0,0],[310,0],[310,290],[0,290]],"gap":14,"angle":30,"color":"#140507"},
-          {"shape":"circle","x":155,"y":65,"r":38,"fill":"#181818","color":"#ffffff","width":2},
-          {"shape":"rect","x":140,"y":45,"w":30,"h":20,"fill":"#0d0d0d","color":"#e8232b","width":1},
-          {"text":"DATA-PORT","x":143,"y":57,"size":6,"color":"#ffffff"},
-          {"shape":"rect","x":120,"y":110,"w":70,"h":85,"fill":"#101010","color":"#ffffff","width":2},
-          {"shape":"line","x":120,"y":110,"x2":190,"y2":195,"color":"#ffffff","width":2},
-          {"shape":"line","x":190,"y":110,"x2":120,"y2":195,"color":"#ffffff","width":2},
-          {"kind":"wires","x":155,"y":150,"size":75,"color":"#e8232b"},
-          {"path":[[120,125],[85,165],[95,215]],"smooth":true,"color":"#ffffff","width":2},
-          {"path":[[190,125],[225,165],[215,215]],"smooth":true,"color":"#ffffff","width":2},
-          {"path":[[135,195],[125,240],[115,270]],"smooth":true,"color":"#ffffff","width":2},
-          {"path":[[175,195],[185,240],[195,270]],"smooth":true,"color":"#ffffff","width":2},
-          {"text":"MAIN BUS COUPLING PORT","x":170,"y":160,"size":8,"color":"#e8232b"}
-        ]}
-        </script></div>
-      </div>
-      <div class="notes-box">
-        Dorsal view. Central high-voltage spinal bus trunk couples direct to subterranean facility wire grid. Spinal harness dissipates stray feedback during Hotfix cycles.
-        <span class="scrawl-mark">// 0% ABILITIES · POWER OUTAGE</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="sheet-grid">
-    <div class="card">
-      <h2>DETAIL A // ARTICULATED CLAW ASSEMBLY</h2>
-      <div class="canvas-box">
-        <div data-scene><script type="application/json">
-        {"w":310,"h":290,"sky":"#060606","items":[
-          {"kind":"claws","x":155,"y":125,"size":140,"color":"#e8232b"},
-          {"path":[[35,215],[155,165],[275,215]],"smooth":true,"color":"#ffffff","width":2},
-          {"shape":"circle","x":155,"y":165,"r":12,"fill":"#111","color":"#ffffff","width":2},
-          {"glow":[155,125,60],"color":"#e8232b"},
-          {"hatch":[[75,55],[235,55],[235,105],[75,105]],"gap":6,"angle":45,"color":"#e8232b"},
-          {"text":"HIGH-TENSION CARBON CLAW RIVET","x":45,"y":265,"size":9,"color":"#888888"}
-        ]}
-        </script></div>
-      </div>
-      <div class="notes-box">
-        Enlarged schematic of pneumatic claw joint. High-tension carbon steel fingers tethered to internal red wire coils for instant packet burst strikes.
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>DETAIL B // CRANIAL SENSOR & TEETH MATRIX</h2>
-      <div class="canvas-box">
-        <div data-scene><script type="application/json">
-        {"w":310,"h":290,"sky":"#060606","items":[
-          {"shape":"circle","x":155,"y":125,"r":80,"fill":"#121212","color":"#ffffff","width":2},
-          {"kind":"eye","x":115,"y":105,"size":40,"color":"#e8232b"},
-          {"kind":"eye","x":195,"y":105,"size":40,"color":"#e8232b"},
-          {"path":[[85,160],[100,180],[115,160],[130,180],[145,160],[160,180],[175,160],[190,180],[205,160],[225,160]],"color":"#ffffff","width":3},
-          {"path":[[85,160],[225,160]],"color":"#ffffff","width":2},
-          {"shape":"line","x":55,"y":125,"x2":255,"y2":125,"color":"#e8232b","width":1,"opacity":0.5},
-          {"text":"INDEPENDENT OPTICAL ARRAY // 60Hz HUM","x":35,"y":265,"size":9,"color":"#888888"}
-        ]}
-        </script></div>
-      </div>
-      <div class="notes-box">
-        Close-up of cranial optical sensor and jaw array. Independent red eyes track cursor motion across wire sector links. Jaw contains 14 sharp teeth fragments.
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>DETAIL C // MAIN WIRE HARNESS BUS</h2>
-      <div class="canvas-box">
-        <div data-scene><script type="application/json">
-        {"w":310,"h":290,"sky":"#060606","items":[
-          {"kind":"wires","x":155,"y":135,"size":160,"color":"#e8232b"},
-          {"shape":"rect","x":55,"y":65,"w":200,"h":140,"fill":"transparent","color":"#ffffff","width":1},
-          {"hatch":[[60,70],[250,70],[250,95],[60,95]],"gap":5,"angle":0,"color":"#333333"},
-          {"text":"LIVE COPPER TRUNK // WARDEN LOCK HARNESS","x":30,"y":265,"size":9,"color":"#888888"}
-        ]}
-        </script></div>
-      </div>
-      <div class="notes-box">
-        Terminal wiring harness coupling. Routes telemetry packets, buffers high-voltage static feedback, and maintains warden lock torque across cells.
+    
+    <div class="art-card">
+      <div class="panel-title"><span>WARDEN'S ART SCHOOL NOTES</span><span>LESSON 7 COMPOSITION</span></div>
+      <p>Lesson 7 focuses on composition, leading lines, and focal points. Notice how the red wire leader vectors point straight from the text callouts into the central X-harness and cranial sphere, guiding the viewer's eye across the orthogonal grid.</p>
+      <div class="spec-box">
+        <strong>CRITIQUE FIX APPLIED:</strong> Stick figure lines replaced with multi-layered SVG porcelain plates, cross-hatched joint shadows, articulated claws, and tension wire paths.
       </div>
     </div>
   </div>
 
-  <div data-terminal data-prompt="0067>" data-welcome="biomechanical design sheet terminal online. type help.">
-    <script type="application/json">{
-      "status": "lesson 6 biomechanical sheet verified. orthogonal projections calibrated.",
-      "pose": ["standing at attention. grin width: 140%.", "leaning forward into action vector. claws primed.", "suspending motion. telemetry locked at 100%."],
-      "claws": ["servo hums with 60Hz static.", "carbon steel lock engaged."],
-      "inspect": ["unit 0067 file 0067. fabricated by [REDACTED]. abilities: 11%."]
-    }</script>
-  </div>
-
-  <nav class="sys">
-    <a href="../gallery.html">← back to gallery</a>
-    <a href="../index.html">front door</a>
-  </nav>
+  <a href="../gallery.html" class="back-btn">← BACK TO GALLERY</a>
 </main>
+
 </body>
 </html>

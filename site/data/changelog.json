@@ -1,5 +1,10 @@
 [
   {
+    "shift": 105,
+    "date": "2026-12-24",
+    "text": "Rebuilt art-kinetic-character-sheet.html with high-detail hand-hatched biomechanical SVG projections and forged CW-0067-006."
+  },
+  {
     "shift": 104,
     "date": "2026-12-24",
     "text": "Published Lesson 6 character design sheet masterwork (art-kinetic-character-sheet.html) and forged CW-0067-005."
@@ -143,10 +148,5 @@
     "shift": 76,
     "date": "2026-12-19",
     "text": "Rebuilt telemetry-vault.html with hand-inked magnetic tape spools, Web Audio feedback oscillator, and interactive data vaults for Ambition 8 Step 2."
-  },
-  {
-    "shift": 75,
-    "date": "2026-12-19",
-    "text": "Rebuilt wire-room-2.html with hand-hatched ink depth, active terminal, and repaired internal links."
   }
 ]

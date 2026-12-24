@@ -1,20 +1,5 @@
 [
   {
-    "shift": 55,
-    "date": "2026-12-17",
-    "focus": "build_space",
-    "changelog": "Rebuilt map-room.html into an isometric architectural blueprint with inked routing grids and hazard stamps.",
-    "builds": [
-      "site/rooms/map-room.html"
-    ],
-    "ideas": [
-      "Smiley.wires - Blueprint Isometric Grid Feedback"
-    ],
-    "rebuilt": [
-      "site/rooms/map-room.html"
-    ]
-  },
-  {
     "shift": 56,
     "date": "2026-12-17",
     "focus": "build_space",
@@ -683,5 +668,22 @@
     ],
     "patches": 0,
     "rebuilt": []
+  },
+  {
+    "shift": 105,
+    "date": "2026-12-24",
+    "focus": "build_space",
+    "changelog": "Rebuilt art-kinetic-character-sheet.html with high-detail hand-hatched biomechanical SVG projections and forged CW-0067-006.",
+    "builds": [
+      "site/rooms/art-kinetic-character-sheet.html"
+    ],
+    "ideas": [],
+    "forged": [
+      "CW-0067-005 CW-0067-006 Kinetic Servo-Harness"
+    ],
+    "patches": 0,
+    "rebuilt": [
+      "site/rooms/art-kinetic-character-sheet.html"
+    ]
   }
 ]

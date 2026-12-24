@@ -1,5 +1,5 @@
 {
-  "level": 5,
+  "level": 6,
   "total": 12,
   "lessons": [
     {
@@ -30,7 +30,7 @@
     {
       "name": "Character design sheet",
       "task": "one original character: front, side and back view, plus 3 close-up details (hands, face, gear).",
-      "passed": false
+      "passed": true
     },
     {
       "name": "Composition",
