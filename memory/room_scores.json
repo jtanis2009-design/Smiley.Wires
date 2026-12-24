@@ -6,10 +6,10 @@
     "shift": 101
   },
   "rooms/art-static-lighthouse-keeper.html": {
-    "score": 5,
-    "good": "Iconic lighthouse silhouette and red beam composition, enhanced by glitchy chromatic title text.",
-    "fix": "Render deep ink cross-hatching across the tower's shadow side and draw chaotic, unspooled magnetic tape coils swirling like sea waves along the foreground coast.",
-    "shift": 102
+    "score": 8,
+    "good": "Fantastic atmospheric depth! The stark red-on-black color palette, creepy lighthouse keeper gesture, and unsettling moon-like entity create a genuinely eerie narrative illustration.",
+    "fix": "Draw more intricate ink textures and jagged wave details in the lower foreground to enhance the hand-drawn chaotic feel and make the water feel more alive.",
+    "shift": 104
   },
   "rooms/art-perspective-corridor.html": {
     "score": 7,
@@ -18,9 +18,15 @@
     "shift": 103
   },
   "rooms/art-exploded-packet-core.html": {
-    "score": 8,
-    "good": "Fascinating technical blueprint layout with great use of our red/white/black palette, meticulous labeling lines, and a spooky central eye core.",
-    "fix": "Draw more messy internal components and chaotic wire tangles breaking out of the neat bounding boxes to sell the glitchy mechanical breakdown.",
-    "shift": 103
+    "score": 7,
+    "good": "Clean blueprint-style layout with strong compositional symmetry and a clear subject. The technical annotations fit the creepy AI lab aesthetic well.",
+    "fix": "Add messy hand-drawn scribbles, stray ink splatters, and glitchy red warning artifacts around the floating core components to break up the overly digital clean look.",
+    "shift": 104
+  },
+  "rooms/art-kinetic-character-sheet.html": {
+    "score": 4,
+    "good": "Clean layout structure mimicking an engineering blueprint sheet with orthogonal projections and descriptive typography in your signature red, white, and black palette.",
+    "fix": "The single stick figures floating in boxes are too basic and cap your artistic score. Draw a real, fully realized multi-layered subject showing intricate hand-drawn skeletal wire bundles, scratched-up metal shading, loose paper texture behind the boxes, and frantic margin notes instead of just basic geometric shapes.",
+    "shift": 105
   }
 }

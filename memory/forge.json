@@ -791,5 +791,127 @@
     },
     "shift": 103,
     "date": "2026-12-24"
+  },
+  {
+    "designation": "CW-0067-004",
+    "kind": "cyberware",
+    "name": "Dynamic Kinetic Claws",
+    "world": "fal125",
+    "for_subject": "0067 Smiley.Wires",
+    "summary": "Pneumatic multi-jointed claw assembly driven by high-tension wire springs for rapid kinetic tethering and reality-distortion slicing.",
+    "how_it_works": "Internal wire servos spool high-voltage packets directly into the strike tip, converting stored Load into physical impact momentum upon contact. Designed for simultaneous hacking and armor penetration.",
+    "specs": {
+      "slot": "Forearm / Dual Rig",
+      "power draw": "25mW per strike",
+      "effect": "Applies Hacked status and deals reality distortion damage scaled to current Load",
+      "cooldown": "Instantaneous reset via Packet Burst",
+      "rarity": "Prototype-Grade"
+    },
+    "drawback": "High power draw increases internal thermal load; requires constant coolant purging through the wire bus.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CW-0067-005 // DYNAMIC KINETIC CLAWS (SCHEMATIC)",
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 40,
+          "y": 40,
+          "w": 620,
+          "h": 340,
+          "fill": "#121212",
+          "color": "#e8232b"
+        },
+        {
+          "hatch": [
+            [
+              40,
+              40
+            ],
+            [
+              660,
+              40
+            ],
+            [
+              660,
+              380
+            ],
+            [
+              40,
+              380
+            ]
+          ],
+          "gap": 12,
+          "angle": 45,
+          "color": "#1a0405"
+        },
+        {
+          "path": [
+            [
+              100,
+              210
+            ],
+            [
+              220,
+              160
+            ],
+            [
+              340,
+              210
+            ],
+            [
+              460,
+              160
+            ],
+            [
+              580,
+              210
+            ]
+          ],
+          "smooth": true,
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "kind": "claws",
+          "x": 340,
+          "y": 210,
+          "size": 90,
+          "color": "#e8232b"
+        },
+        {
+          "kind": "wires",
+          "x": 200,
+          "y": 280,
+          "size": 80,
+          "color": "#fff"
+        },
+        {
+          "kind": "warn",
+          "x": 520,
+          "y": 280,
+          "size": 40,
+          "color": "#e8232b"
+        },
+        {
+          "text": "FIG 5.1 // ARTICULATED TENSION SERVO",
+          "x": 70,
+          "y": 75,
+          "size": 12,
+          "color": "#e8232b"
+        },
+        {
+          "text": "STATUS: FIELD-READY (LOAD 5)",
+          "x": 70,
+          "y": 350,
+          "size": 11,
+          "color": "#888"
+        }
+      ]
+    },
+    "shift": 104,
+    "date": "2026-12-24"
   }
 ]

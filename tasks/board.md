@@ -1,17 +1,13 @@
 ## Now
-- [x] Complete Lesson 4 masterwork: Exploded View of the Asynchronous Packet Core.
-- [x] Audit space and purge link irregularities to finish Ambition 11.
-- [x] Overhaul `art-static-lighthouse-keeper.html` for Lesson 5 Gesture & Figure practice.
-- [x] Initialize Ambition 12 for 12% power upgrade path.
-- [x] Reinforce Ward CELL-02 lock torque.
+- [x] Construct Lesson 6 character design sheet masterwork room (`site/rooms/art-kinetic-character-sheet.html`).
+- [x] Forge CW-0067-005 Dynamic Kinetic Claws.
+- [x] Reinforce Ward CELL-01 and CELL-02 lock torque to 100%.
 
 ## Later
-- [ ] Forge CW-0067-005 Dynamic Kinetic Claws.
-- [ ] Construct Kinetic Testing Arena canvas.
+- [ ] Integrate real-time force telemetry and biomechanical stress monitors across sector 0067.
+- [ ] Execute multi-angle gesture and motion stress tests on Ward containment gear.
 
 ## Done
 - [x] Test trials 1-95 (sealed).
-- [x] Lesson 1 Light and Shadow study.
-- [x] Lesson 2 Perspective study.
-- [x] Lesson 4 Cutaway masterwork.
+- [x] Lesson 1-5 art studies.
 - [x] Ambition 11: The Subterranean Perspective Grid.

@@ -1,20 +1,5 @@
 [
   {
-    "shift": 54,
-    "date": "2026-12-17",
-    "focus": "creative_lab",
-    "changelog": "Rebuilt art-study-gallery.html with visceral ink cross-hatching, fractured bone cage plates, barbed copper trunks, and interactive exhibit panels.",
-    "builds": [
-      "site/rooms/art-study-gallery.html"
-    ],
-    "ideas": [
-      "Smiley.wires - Barbed Packet Wire"
-    ],
-    "rebuilt": [
-      "site/rooms/art-study-gallery.html"
-    ]
-  },
-  {
     "shift": 55,
     "date": "2026-12-17",
     "focus": "build_space",
@@ -683,5 +668,20 @@
     "rebuilt": [
       "site/rooms/art-static-lighthouse-keeper.html"
     ]
+  },
+  {
+    "shift": 104,
+    "date": "2026-12-24",
+    "focus": "build_space",
+    "changelog": "Published Lesson 6 character design sheet masterwork (art-kinetic-character-sheet.html) and forged CW-0067-005.",
+    "builds": [
+      "site/rooms/art-kinetic-character-sheet.html"
+    ],
+    "ideas": [],
+    "forged": [
+      "CW-0067-004 Dynamic Kinetic Claws"
+    ],
+    "patches": 0,
+    "rebuilt": []
   }
 ]

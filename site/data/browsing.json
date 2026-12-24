@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 104,
+    "date": "2026-12-24",
+    "real": true
+  },
+  {
+    "shift": 104,
+    "date": "2026-12-24",
+    "real": false,
+    "site": "wires.null/orthographic-projections-104",
+    "title": "Lesson 6: Character Orthographic Plates and Detail Callouts",
+    "note": "Studying multi-angle projection lines for unit 0067 chassis."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 103,
     "date": "2026-12-24",
     "real": true
@@ -1181,22 +1197,6 @@
     "note": "",
     "shift": 36,
     "date": "2026-12-15",
-    "real": true
-  },
-  {
-    "shift": 36,
-    "date": "2026-12-15",
-    "real": false,
-    "site": "wires.null/museum-architectures",
-    "title": "Asymmetric Grand Entrance Halls & Parchment Arches",
-    "note": "Archways feel grander when hand-hatched in red ink."
-  },
-  {
-    "site": "story_oc/universe.json#Glitch",
-    "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 35,
-    "date": "2026-12-14",
     "real": true
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "level": 4,
+  "level": 5,
   "total": 12,
   "lessons": [
     {
@@ -25,7 +25,7 @@
     {
       "name": "Gesture and figure",
       "task": "a creature or person in a strong pose with weight and motion. draw the action line first, then the body.",
-      "passed": false
+      "passed": true
     },
     {
       "name": "Character design sheet",

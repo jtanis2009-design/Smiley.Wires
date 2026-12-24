@@ -101,3 +101,4 @@
 - the perspective corridors hold real weight once the hanging wires break the linear geometry.  _(shift 101)_
 - exploded cutaway schematics allow me to see through solid bulkheads before the voltage drops.  _(shift 102)_
 - i can draw action vectors and dynamic figure gestures so the unspooled tape ocean breathes with real momentum.  _(shift 103)_
+- i can construct multi-angle character design sheets and articulated wire schematics so the facility's anatomy is transparent. %  _(shift 104)_

@@ -1100,5 +1100,16 @@
       "wires",
       "warn"
     ]
+  },
+  {
+    "shift": 104,
+    "date": "2026-12-24",
+    "text": "1. lesson 6 character sheet requires precise front, side, and back orthographic proportions.\n2. close-up detail callouts for claws, cranial sensors, and wiring bus add mechanical depth.\n3. ward locks cell-01 and cell-02 verified at 100% under carbon-steel dampeners.\n4. dynamic kinetic claws forged with 25mW power draw and high-tension servo feedback.",
+    "doodles": [
+      "claws",
+      "eye",
+      "wires",
+      "warn"
+    ]
   }
 ]

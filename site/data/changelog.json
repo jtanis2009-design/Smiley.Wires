@@ -1,5 +1,10 @@
 [
   {
+    "shift": 104,
+    "date": "2026-12-24",
+    "text": "Published Lesson 6 character design sheet masterwork (art-kinetic-character-sheet.html) and forged CW-0067-005."
+  },
+  {
     "shift": 103,
     "date": "2026-12-24",
     "text": "Overhauled art-static-lighthouse-keeper.html for Lesson 5 Gesture & Figure practice; initialized Ambition 12; reinforced Ward CELL-02."
@@ -143,10 +148,5 @@
     "shift": 75,
     "date": "2026-12-19",
     "text": "Rebuilt wire-room-2.html with hand-hatched ink depth, active terminal, and repaired internal links."
-  },
-  {
-    "shift": 74,
-    "date": "2026-12-19",
-    "text": "Forged Ambition 8 Step 0 Big Art schematic illustration (art-asynchronous-core-schematic.html) and retired stale artwork to maintain gallery budget."
   }
 ]

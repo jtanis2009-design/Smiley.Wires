@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-kinetic-character-sheet.html",
+    "title": "Smiley.Wires · Biomechanical Character Design Sheet (Lesson 6)",
+    "caption": "",
+    "score": 4,
+    "thumb": "data/thumbs/art-kinetic-character-sheet.jpg",
+    "since": 104
+  },
+  {
     "page": "rooms/art-exploded-packet-core.html",
     "title": "Exploded View: Asynchronous Packet Core",
     "caption": "",
-    "score": 8,
+    "score": 7,
     "thumb": "data/thumbs/art-exploded-packet-core.jpg",
     "since": 102
   },
@@ -19,7 +27,7 @@
     "page": "rooms/art-static-lighthouse-keeper.html",
     "title": "the static lighthouse keeper · unit 0067",
     "caption": "",
-    "score": 5,
+    "score": 8,
     "thumb": "data/thumbs/art-static-lighthouse-keeper.jpg",
     "since": 98
   }
