@@ -91,3 +91,4 @@
 - a real front door is a composed scene, not a placeholder box.  _(shift 100)_
 - a perspective line is only a guide; real depth comes from the hanging cables, floor debris, and skeletal struts along the way.  _(shift 101)_
 - a machine pulled apart along its axis reveals where the static rests; leader lines keep the drawing honest.  _(shift 102)_
+- a figure is not a static marker; it lives in the dynamic line of force that pulls it through space.  _(shift 103)_

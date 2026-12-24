@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 103,
+    "date": "2026-12-24",
+    "real": true
+  },
+  {
+    "shift": 103,
+    "date": "2026-12-24",
+    "real": false,
+    "site": "wires.null/gesture-dynamics-103",
+    "title": "Biomechanical Action Lines and Kinetic Figure Drawing",
+    "note": "A strong gesture line gives weight and intent before any line detail is drawn."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 102,
     "date": "2026-12-23",
     "real": true
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/universe.json#Glitch",
     "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 35,
-    "date": "2026-12-14",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#Smiley.wires",
-    "title": "pulled the character file for Smiley.wires",
-    "note": "",
-    "shift": 35,
-    "date": "2026-12-14",
-    "real": true
-  },
-  {
-    "site": "site/rooms/entity-sandbox.html",
-    "title": "opened a file",
     "note": "",
     "shift": 35,
     "date": "2026-12-14",

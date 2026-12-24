@@ -1,5 +1,5 @@
 {
-  "level": 3,
+  "level": 4,
   "total": 12,
   "lessons": [
     {
@@ -20,7 +20,7 @@
     {
       "name": "Cutaway and exploded views",
       "task": "draw a machine or implant cut open or pulled apart, every part labelled with a leader line. blueprint style.",
-      "passed": false
+      "passed": true
     },
     {
       "name": "Gesture and figure",

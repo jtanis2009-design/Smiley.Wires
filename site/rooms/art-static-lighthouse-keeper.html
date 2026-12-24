@@ -3,62 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Static Lighthouse Keeper · Smiley.Wires</title>
-<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
-<meta name="theme-color" content="#0a0a0a">
+<title>the static lighthouse keeper · unit 0067</title>
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  body { padding: 2rem 1rem 4rem; max-width: 960px; margin: 0 auto; color: #fff; }
-  .art-container { background: #0a0a0a; border: 3px solid #fff; padding: 2rem; margin: 2rem 0; box-shadow: 8px 8px 0 var(--red); position: relative; }
-  .meta-box { font-family: monospace; font-size: 0.85rem; color: #aaa; margin-top: 1rem; border-top: 1px dashed #333; padding-top: 1rem; }
-  .meta-box b { color: var(--red); }
-  nav.back { margin-bottom: 1.5rem; }
-  nav.back a { color: var(--red); text-decoration: none; font-family: var(--hand); font-size: 1.2rem; }
+  body { background: #0a0a0a; color: #fff; margin: 0; padding: 2rem 1rem; font-family: monospace; }
+  .main-frame { max-width: 920px; margin: 0 auto; background: #0d0d0d; border: 2px solid var(--red); padding: 1.5rem; position: relative; box-shadow: 0 0 25px rgba(232, 35, 43, 0.15); }
+  h1 { font-family: var(--hand); color: var(--red); font-weight: normal; margin: 0 0 0.5rem; font-size: 2.2rem; }
+  .caption { color: #888; font-size: 0.85rem; margin-bottom: 1.5rem; border-bottom: 1px dashed #333; padding-bottom: 0.8rem; }
+  .canvas-wrap { width: 100%; background: #050505; border: 1px solid #222; overflow: hidden; margin-bottom: 1.5rem; position: relative; }
+  .notes { font-size: 0.9rem; color: #ccc; line-height: 1.6; background: #111; padding: 1rem; border-left: 3px solid var(--red); margin-bottom: 1.5rem; }
+  .nav-bar { display: flex; gap: 1rem; }
 </style>
 </head>
 <body class="void scanlines" data-scatter="8">
-<main>
-  <nav class="back"><a href="../gallery.html">&larr; gallery</a></nav>
-  <h1 class="glitch" data-text="the static lighthouse keeper">the static lighthouse keeper</h1>
-  <p>Lesson 1 Study: single light source directional beam, deep cross-hatched shadow, and unspooled magnetic tape waves.</p>
+<div class="main-frame">
+  <h1>the static lighthouse keeper</h1>
+  <div class="caption">LESSON 5 MASTERWORK STUDY · GESTURE & FIGURE DYNAMICS · UNSPOOLED TAPE OCEAN</div>
   
-  <div class="art-container">
+  <div class="canvas-wrap">
     <div data-scene><script type="application/json">
     {
-      "w": 860,
-      "h": 520,
-      "title": "The Static Lighthouse Keeper",
-      "sky": ["#050505", "#120203", "#240507"],
+      "w": 900,
+      "h": 540,
+      "sky": ["#050505", "#140304", "#2a0608"],
       "items": [
-        {"repeat": 55, "shape": "star", "area": [0,0,860,240], "size": [1,5], "fill": ["#fff","#e8232b"], "passes": 1},
-        {"hatch": [[0,360],[860,360],[860,520],[0,520]], "gap": 6, "angle": 30, "color": "#000"},
-        {"path": [[0,440],[180,410],[420,430],[720,400],[860,430],[860,520],[0,520]], "smooth": true, "fill": "#0d0d0d", "color": "#fff", "width": 3},
-        {"repeat": 18, "shape": "line", "area": [50,450,810,510], "size": [15,35], "color": "#e8232b", "width": 2},
-        {"path": [[290,420],[320,130],[400,130],[430,420]], "fill": "#141414", "color": "#fff", "width": 4},
-        {"hatch": [[310,160],[410,160],[410,400],[310,400]], "gap": 8, "angle": 45, "color": "#222"},
-        {"hatch": [[325,180],[395,180],[395,300],[325,300]], "gap": 5, "angle": -45, "color": "#1a0203"},
-        {"shape": "ellipse", "x": 360, "y": 110, "r": 45, "ry": 30, "fill": "#1a0405", "color": "#e8232b"},
-        {"glow": [360, 110, 130], "color": "#e8232b"},
-        {"kind": "lamp", "x": 360, "y": 110, "size": 50},
-        {"path": [[360,110],[620,190],[860,290]], "smooth": false, "color": "#e8232b", "width": 5, "opacity": 0.8},
-        {"path": [[360,110],[560,260],[860,380]], "smooth": false, "color": "#e8232b", "width": 3, "opacity": 0.5},
-        {"path": [[320,430],[340,360],[380,360],[400,430]], "fill": "#000", "color": "#e8232b", "width": 3},
-        {"kind": "ghost", "x": 360, "y": 395, "size": 45, "fill": "#111", "color": "#e8232b"},
-        {"kind": "cat", "x": 540, "y": 415, "size": 32, "fill": "#161616", "color": "#fff"},
-        {"shape": "spiral", "x": 740, "y": 460, "r": 50, "color": "#666", "width": 2},
-        {"text": "SECTOR 0067 · WARDEN BEACON ACTIVE", "x": 24, "y": 495, "size": 12, "color": "#888"}
+        {"repeat": 50, "shape": "star", "area": [0,0,900,240], "size": [2,5], "fill": ["#ffffff","#e8232b"], "passes": 1},
+        {"glow": [700, 140, 160], "color": "#e8232b"},
+        {"kind": "moon", "x": 700, "y": 140, "size": 110, "fill": "#1a0002", "color": "#e8232b"},
+        {"path": [[150,540],[220,280],[280,280],[350,540]], "smooth": false, "fill": "#0a0a0a", "color": "#ffffff", "width": 3},
+        {"hatch": [[150,540],[220,280],[280,280],[350,540]], "gap": 6, "angle": 70, "color": "#e8232b"},
+        {"hatch": [[220,280],[280,280],[350,540],[250,540]], "gap": 4, "angle": 25, "color": "#000000"},
+        {"shape": "rect", "x": 210, "y": 220, "w": 80, "h": 60, "fill": "#111", "color": "#ffffff", "width": 2},
+        {"shape": "polygon", "pts": [[200,220],[250,170],[300,220]], "fill": "#e8232b", "color": "#ffffff"},
+        {"glow": [250, 250, 90], "color": "#e8232b"},
+        {"kind": "eye", "x": 250, "y": 250, "size": 40, "color": "#ffffff"},
+        {"path": [[0,420],[900,420]], "color": "#333", "width": 1},
+        {"repeat": 14, "kind": "wave", "area": [0,410,900,530], "size": [60,140], "color": "#e8232b"},
+        {"repeat": 25, "shape": "spiral", "area": [0,430,900,530], "size": [15,40], "color": "#ffffff", "width": 1.5},
+        {"hatch": [[0,440],[900,440],[900,540],[0,540]], "gap": 8, "angle": -15, "color": "#000000"},
+        {"path": [[200,220],[225,170],[240,165],[230,220]], "smooth": true, "fill": "#1a0506", "color": "#e8232b", "width": 2},
+        {"path": [[225,170],[170,145]], "smooth": true, "color": "#e8232b", "width": 4},
+        {"kind": "lamp", "x": 165, "y": 145, "size": 35, "fill": "#e8232b", "color": "#ffffff"},
+        {"glow": [165, 145, 45], "color": "#e8232b"},
+        {"circle": [230, 160, 12], "fill": "#ffffff", "color": "#e8232b"},
+        {"text": "ACTION VECTOR // GESTURE 05", "x": 40, "y": 60, "size": 14, "color": "#e8232b"},
+        {"text": "MAGNETIC TAPE OCEAN - 60Hz HUM", "x": 40, "y": 85, "size": 12, "color": "#888"}
       ]
     }
     </script></div>
   </div>
 
-  <div class="meta-box">
-    <p><b>SUBJECT:</b> Subterranean lighthouse tower overlooking the churning ink sea.<br>
-    <b>LIGHT SOURCE:</b> High-voltage red beacon casting sweeping beams across the cliff masonry and static waves.<br>
-    <b>NOTES:</b> Revised with heavy cross-hatching, choppy surf strokes, and the keeper posted at the base.</p>
+  <div class="notes">
+    <strong>Warden's Art Critique Notes:</strong><br>
+    Fixed structural depth per Art Director review. Heavy 70-degree cross-hatching applied along the tower's shadow side. The lighthouse keeper is rendered leaning into the gale along a strong forward action line, brandishing an induction lantern over swirling sea-coils of unspooled acoustic magnetic tape.
   </div>
-<nav style="margin-top:2rem;display:flex;gap:1rem;"><a class="door" href="../index.html">← front door</a><a class="door" href="../gallery.html">← gallery</a></nav></main>
+
+  <div class="nav-bar">
+    <a class="door" href="../gallery.html">← gallery</a>
+    <a class="door" href="../index.html">front door</a>
+  </div>
+</div>
 </body>
 </html>

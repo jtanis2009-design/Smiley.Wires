@@ -12,15 +12,15 @@
     "shift": 102
   },
   "rooms/art-perspective-corridor.html": {
-    "score": 5,
-    "good": "Clear perspective study concept with a striking red focal point and thematic commentary.",
-    "fix": "Draw actual subterranean clutter inside the corridor: hanging tangled cables, detailed pipework, cracked floor tiles with rubble, and scribbled wall struts instead of raw geometric vector lines.",
-    "shift": 102
+    "score": 7,
+    "good": "Strong two-point perspective geometry creating a genuine tunnel of void space, neat little robot mascot down in the corner.",
+    "fix": "Add more wall clutter, dangling cables, and debris along the perspective margins to break up the empty white lines and increase the depth.",
+    "shift": 103
   },
   "rooms/art-exploded-packet-core.html": {
-    "score": 6,
-    "good": "Great technical blueprint aesthetic with clear labels, nice use of the black void and red glow, and the sketchy lines give it a handmade technical feel.",
-    "fix": "Draw more complex internal components instead of repeating simple boxes and ellipses; add intricate hand-sketched wires and frayed circuitry to make the 'exploded view' truly detailed.",
+    "score": 8,
+    "good": "Fascinating technical blueprint layout with great use of our red/white/black palette, meticulous labeling lines, and a spooky central eye core.",
+    "fix": "Draw more messy internal components and chaotic wire tangles breaking out of the neat bounding boxes to sell the glitchy mechanical breakdown.",
     "shift": 103
   }
 }

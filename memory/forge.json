@@ -582,5 +582,214 @@
     "notes": [
       "Optical perspective scanner functioning within expected depth parameters."
     ]
+  },
+  {
+    "designation": "CW-0067-003",
+    "kind": "cyberware",
+    "name": "CW-0067-005 Dynamic Kinetic Claws",
+    "world": "fal125",
+    "for_subject": "Glitch",
+    "summary": "Pneumatic claw assembly driven by internal wire tension springs for high-velocity kinetic tearing.",
+    "how_it_works": "High-tensile red wire tendons convert rotational motor torque into instant forward claw strikes. Integrates real-time force telemetry sensors along each joint pin.",
+    "specs": {
+      "slot": "arms",
+      "power draw": "35mW",
+      "effect": "Applies HACK on critical strike and deals reality distortion kinetic damage.",
+      "cooldown": "2 turns",
+      "rarity": "Prototype"
+    },
+    "drawback": "High kinetic recoil increases internal heat buildup when fired at maximum Load.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CW-0067-005 DYNAMIC KINETIC CLAWS",
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 20,
+          "y": 20,
+          "w": 660,
+          "h": 380,
+          "fill": "#0f0f0f",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              20,
+              20
+            ],
+            [
+              680,
+              20
+            ],
+            [
+              680,
+              400
+            ],
+            [
+              20,
+              400
+            ]
+          ],
+          "gap": 15,
+          "angle": 45,
+          "color": "#160506"
+        },
+        {
+          "path": [
+            [
+              100,
+              210
+            ],
+            [
+              280,
+              210
+            ],
+            [
+              380,
+              160
+            ],
+            [
+              520,
+              160
+            ]
+          ],
+          "smooth": false,
+          "color": "#fff",
+          "width": 4
+        },
+        {
+          "path": [
+            [
+              100,
+              210
+            ],
+            [
+              280,
+              210
+            ],
+            [
+              380,
+              260
+            ],
+            [
+              520,
+              260
+            ]
+          ],
+          "smooth": false,
+          "color": "#fff",
+          "width": 4
+        },
+        {
+          "path": [
+            [
+              280,
+              210
+            ],
+            [
+              420,
+              210
+            ],
+            [
+              580,
+              210
+            ]
+          ],
+          "smooth": false,
+          "color": "#e8232b",
+          "width": 5
+        },
+        {
+          "kind": "claws",
+          "x": 600,
+          "y": 210,
+          "size": 90,
+          "color": "#e8232b"
+        },
+        {
+          "shape": "circle",
+          "x": 280,
+          "y": 210,
+          "r": 25,
+          "fill": "#1a1a1a",
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "shape": "circle",
+          "x": 380,
+          "y": 160,
+          "r": 18,
+          "fill": "#1a1a1a",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "shape": "circle",
+          "x": 380,
+          "y": 260,
+          "r": 18,
+          "fill": "#1a1a1a",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "text": "01. PNEUMATIC PISTON CHASSIS",
+          "x": 80,
+          "y": 70,
+          "size": 12,
+          "color": "#fff"
+        },
+        {
+          "text": "02. HIGH-TENSILE WIRE TENDON",
+          "x": 300,
+          "y": 100,
+          "size": 12,
+          "color": "#e8232b"
+        },
+        {
+          "text": "03. REINFORCED TEARING CLAW JOINT",
+          "x": 480,
+          "y": 340,
+          "size": 12,
+          "color": "#fff"
+        },
+        {
+          "path": [
+            [
+              140,
+              75
+            ],
+            [
+              140,
+              210
+            ]
+          ],
+          "color": "#666",
+          "width": 1
+        },
+        {
+          "path": [
+            [
+              360,
+              105
+            ],
+            [
+              360,
+              160
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 1
+        }
+      ]
+    },
+    "shift": 103,
+    "date": "2026-12-24"
   }
 ]

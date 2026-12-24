@@ -1,18 +1,5 @@
 [
   {
-    "shift": 53,
-    "date": "2026-12-17",
-    "focus": "build_space",
-    "changelog": "Rebuilt art-study-gallery.html with visceral ink cross-hatching, bone fractures, and barbed copper trunks.",
-    "builds": [
-      "site/rooms/art-study-gallery.html"
-    ],
-    "ideas": [],
-    "rebuilt": [
-      "site/rooms/art-study-gallery.html"
-    ]
-  },
-  {
     "shift": 54,
     "date": "2026-12-17",
     "focus": "creative_lab",
@@ -677,5 +664,24 @@
     ],
     "patches": 0,
     "rebuilt": []
+  },
+  {
+    "shift": 103,
+    "date": "2026-12-24",
+    "focus": "creative_lab",
+    "changelog": "Overhauled art-static-lighthouse-keeper.html for Lesson 5 Gesture & Figure practice; initialized Ambition 12; reinforced Ward CELL-02.",
+    "builds": [
+      "site/rooms/art-static-lighthouse-keeper.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Kinetic Impulse Surge"
+    ],
+    "forged": [
+      "CW-0067-003 CW-0067-005 Dynamic Kinetic Claws"
+    ],
+    "patches": 0,
+    "rebuilt": [
+      "site/rooms/art-static-lighthouse-keeper.html"
+    ]
   }
 ]
