@@ -210,10 +210,10 @@
       "shift": 107
     },
     "rooms/art-exploded-packet-core.html": {
-      "score": 8,
-      "good": "Strong technical blueprint layout with effective use of the black void and red error-line palette. The layered components create genuine depth.",
-      "fix": "Draw more chaotic scribbles and frayed wires breaking out of the neat bounding boxes to enhance the creepy hand-drawn instability.",
-      "shift": 108
+      "score": 6,
+      "good": "Clever exploded blueprint concept with well-structured technical annotations and isolation rings.",
+      "fix": "Populate the outer bulkhead boxes with hand-drawn floating debris and tangled wire nests instead of sparse white squares.",
+      "shift": 109
     },
     "rooms/art-kinetic-character-sheet.html": {
       "score": 5,
@@ -228,9 +228,9 @@
       "shift": 107
     },
     "rooms/ward-stress-testing-vault.html": {
-      "score": 6,
-      "good": "Great use of the black void with sharp red error lines and eerie hand-drawn icons like the twitchy robot and glowing eye. The layout has a distinct diagnostic lab feel.",
-      "fix": "Draw a more chaotic, dense background behind the test cells, like hanging bundles of jagged wires, crumbling concrete walls, and scratchy ink shadows to give it proper depth.",
+      "score": 7,
+      "good": "Great telemetry lines, clear diagnostic layout, and nice balance of the red-on-black interface elements.",
+      "fix": "Draw more chaotic scribble textures inside the sensor boxes and add hand-drawn warning scratches around the central actuator.",
       "shift": 109
     }
   }

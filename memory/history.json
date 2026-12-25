@@ -1,18 +1,5 @@
 [
   {
-    "shift": 59,
-    "date": "2026-12-17",
-    "focus": "creative_lab",
-    "changelog": "Forged site/rooms/art-ink-sea-lighthouse.html as the Shift 59 fine art illustration.",
-    "builds": [
-      "site/rooms/art-ink-sea-lighthouse.html"
-    ],
-    "ideas": [
-      "Static Moth Resonance"
-    ],
-    "rebuilt": []
-  },
-  {
     "shift": 60,
     "date": "2026-12-17",
     "focus": "creative_lab",
@@ -689,5 +676,20 @@
     ],
     "patches": 0,
     "rebuilt": []
+  },
+  {
+    "shift": 109,
+    "date": "2026-12-25",
+    "focus": "build_space",
+    "changelog": "Rebuilt art-kinetic-character-sheet.html with dense hand-hatched porcelain carapace plates and intricate wire harnesses.",
+    "builds": [
+      "site/rooms/art-kinetic-character-sheet.html"
+    ],
+    "ideas": [],
+    "forged": [],
+    "patches": 1,
+    "rebuilt": [
+      "site/rooms/art-kinetic-character-sheet.html"
+    ]
   }
 ]

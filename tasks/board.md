@@ -1,9 +1,8 @@
 # Task Board
 
 ## Now
-- [x] Construct site/rooms/ward-stress-testing-vault.html for Ambition 12 Step 3.
-- [x] Integrate multi-angle gesture and dynamic motion stress sensors for Ward gear.
-- [x] Reinforce Ward CELL-01 and CELL-02 lock torque to 100%.
+- [x] Redraw and rebuild site/rooms/art-kinetic-character-sheet.html to satisfy the Art Director's critique.
+- [x] Reinforce Ward cell locks and verify spatial integrity across sector 0067.
 
 ## Later
 - [ ] Complete Step 4 of Ambition 12: Refactor all core sector links to maintain 100% spatial integrity.

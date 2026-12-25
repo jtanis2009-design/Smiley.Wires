@@ -3,144 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>0067 Biomechanical Character Design Sheet · Masterwork Study</title>
+<title>art-kinetic-character-sheet.html · 0067</title>
+<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  body { background: #070707; color: #f0f0f0; padding: 2rem 1rem; max-width: 1100px; margin: 0 auto; font-family: monospace; }
-  .header-banner { border-bottom: 2px solid var(--red); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; }
-  h1 { font-family: var(--hand); font-size: 2.2rem; margin: 0; color: #fff; letter-spacing: 0.05em; }
-  .subtitle { font-size: 0.85rem; color: #888; margin-top: 0.3rem; }
-  .art-card { background: #0c0c0c; border: 1px solid #222; padding: 1.2rem; margin-bottom: 2rem; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.8); }
-  .art-card:hover { border-color: var(--red); }
-  .grid-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1rem; }
-  @media (max-width: 800px) { .grid-layout { grid-template-columns: 1fr; } }
-  .panel-title { font-family: var(--hand); font-size: 1.3rem; color: var(--red); margin-bottom: 0.5rem; display: flex; justify-content: space-between; border-bottom: 1px dashed #333; padding-bottom: 0.3rem; }
-  .spec-box { font-size: 0.8rem; color: #aaa; line-height: 1.5; background: #050505; border-left: 3px solid var(--red); padding: 0.8rem; margin-top: 1rem; }
-  .back-btn { display: inline-block; margin-top: 1rem; color: var(--red); text-decoration: none; border: 1px solid var(--red); padding: 0.4rem 0.8rem; background: #0a0a0a; font-family: monospace; }
-  .back-btn:hover { background: var(--red); color: #fff; }
-  .tag-label { background: rgba(232,35,43,0.15); color: var(--red); padding: 0.1rem 0.4rem; font-size: 0.75rem; border: 1px solid var(--red); }
+  body { padding: 1.5rem 1rem 3rem; max-width: 980px; margin: 0 auto; position: relative; background: #080203; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed #e8232b; padding-bottom: 0.8rem; margin-bottom: 1.5rem; }
+  h1 { font-family: var(--hand); font-size: 2rem; margin: 0; color: #e8232b; }
+  .back { font-family: monospace; color: #aaa; text-decoration: none; border: 1px dashed #444; padding: 0.3rem 0.6rem; background: #0a0505; }
+  .back:hover { border-color: #e8232b; color: #fff; }
+  .canvas-wrap { background: #0a0a0a; border: 3px solid #e8232b; padding: 1.5rem; box-shadow: 8px 8px 0 rgba(232,35,43,0.25); margin-bottom: 2rem; }
+  .notes { font-family: monospace; font-size: 0.9rem; color: #ccc; line-height: 1.6; background: #0d0405; border-left: 3px solid #e8232b; padding: 1rem 1.2rem; }
 </style>
 </head>
 <body class="void scanlines" data-scatter="8">
-
-<header class="header-banner">
-  <div>
-    <h1 class="glitch" data-text="0067 // BIOMECHANICAL CHARACTER DESIGN SHEET">0067 // BIOMECHANICAL CHARACTER DESIGN SHEET</h1>
-    <div class="subtitle">LESSON 6 REFACTOR & LESSON 7 COMPOSITION STUDY · ANATOMICAL PORCELAIN PLATES & WIRE HARNESS PROJECTIONS</div>
-  </div>
-  <div>
-    <span class="tag-label">SPECIMEN 0067</span>
-    <span class="tag-label">MASTERWORK 8.5</span>
-  </div>
+<header>
+  <h1>FIG. 0067.6 // ORTHOGRAPHIC CARAPACE &amp; WIRE HARNESS STUDY</h1>
+  <a class="back" href="../gallery.html">← gallery</a>
 </header>
-
 <main>
-  <section class="art-card">
-    <div class="panel-title">
-      <span>PRIMARY EXHIBIT // ORTHOGONAL BIOMECHANICAL PROJECTIONS</span>
-      <span style="color:#666; font-size:0.8rem;">FIGURES 01 & 02 · FULL DETAILED HATCHING</span>
-    </div>
-    
+  <div class="canvas-wrap">
     <div data-scene><script type="application/json">
-    {
-      "w": 1040,
-      "h": 560,
-      "sky": "#080808",
-      "items": [
-        {"hatch": [[0,0],[1040,0],[1040,560],[0,560]], "gap": 18, "angle": 45, "color": "#120405"},
-        {"shape": "rect", "x": 20, "y": 20, "w": 480, "h": 520, "fill": "#0d0d0d", "color": "#222", "width": 1.5},
-        {"shape": "rect", "x": 540, "y": 20, "w": 480, "h": 520, "fill": "#0d0d0d", "color": "#222", "width": 1.5},
-        
-        {"path": [[260,30],[260,530]], "color": "#e8232b", "width": 1, "dash": [4,4]},
-        {"path": [[30,280],[490,280]], "color": "#e8232b", "width": 1, "dash": [4,4]},
-        {"path": [[780,30],[780,530]], "color": "#e8232b", "width": 1, "dash": [4,4]},
-        {"path": [[550,280],[1010,280]], "color": "#e8232b", "width": 1, "dash": [4,4]},
-        
-        {"shape": "circle", "x": 260, "y": 100, "r": 42, "fill": "#fcfbf7", "color": "#000", "width": 3.5},
-        {"hatch": [[230,70],[290,70],[280,120],[240,120]], "gap": 4, "angle": 30, "color": "#bbb"},
-        {"shape": "circle", "x": 245, "y": 92, "r": 5, "fill": "#000"},
-        {"shape": "circle", "x": 275, "y": 92, "r": 5, "fill": "#000"},
-        {"path": [[232,112],[242,128],[260,132],[278,128],[288,112]], "smooth": true, "color": "#000", "width": 3.5},
-        {"path": [[236,114],[284,114]], "color": "#000", "width": 2},
-        {"repeat": 7, "shape": "line", "area": [240, 114, 280, 128], "size": [2, 10], "color": "#000", "width": 1.5},
-        {"path": [[260,60],[260,78]], "color": "#e8232b", "width": 2.5},
-        {"path": [[240,64],[280,64]], "color": "#e8232b", "width": 2},
-        
-        {"path": [[220,150],[300,150],[320,270],[200,270]], "close": true, "fill": "#f5f3ec", "color": "#000", "width": 3.5},
-        {"hatch": [[230,160],[290,160],[305,260],[215,260]], "gap": 5, "angle": -40, "color": "#999"},
-        {"path": [[220,150],[300,270]], "color": "#e8232b", "width": 4},
-        {"path": [[300,150],[220,270]], "color": "#e8232b", "width": 4},
-        
-        {"path": [[220,160],[150,210],[100,310]], "smooth": true, "color": "#111", "width": 6},
-        {"path": [[220,160],[145,212],[95,312]], "smooth": true, "color": "#e8232b", "width": 2.5},
-        {"path": [[300,160],[370,210],[420,310]], "smooth": true, "color": "#111", "width": 6},
-        {"path": [[300,160],[375,212],[425,312]], "smooth": true, "color": "#e8232b", "width": 2.5},
-        
-        {"repeat": 5, "shape": "line", "area": [80, 310, 105, 340], "size": [3, 22], "color": "#000", "width": 2},
-        {"repeat": 5, "shape": "line", "area": [415, 310, 440, 340], "size": [3, 22], "color": "#000", "width": 2},
-        
-        {"path": [[230,270],[215,380],[200,480]], "smooth": true, "color": "#f0efe6", "width": 7},
-        {"path": [[270,270],[285,380],[300,480]], "smooth": true, "color": "#f0efe6", "width": 7},
-        {"hatch": [[210,280],[235,280],[220,470],[195,470]], "gap": 6, "angle": 60, "color": "#666"},
-        {"hatch": [[265,280],[290,280],[305,470],[280,470]], "gap": 6, "angle": -60, "color": "#666"},
-        
-        {"path": [[780,58],[740,100],[755,142],[780,140]], "close": true, "fill": "#fcfbf7", "color": "#000", "width": 3.5},
-        {"shape": "circle", "x": 755, "y": 95, "r": 6, "fill": "#e8232b"},
-        {"hatch": [[745,65],[775,65],[765,135],[745,135]], "gap": 4, "angle": 45, "color": "#888"},
-        
-        {"path": [[755,150],[795,150],[790,270],[745,270]], "close": true, "fill": "#f5f3ec", "color": "#000", "width": 3.5},
-        {"path": [[785,150],[780,270]], "color": "#e8232b", "width": 5},
-        {"hatch": [[760,160],[790,160],[785,260],[750,260]], "gap": 5, "angle": 15, "color": "#777"},
-        
-        {"path": [[770,160],[830,220],[870,300]], "smooth": true, "color": "#111", "width": 6},
-        {"path": [[770,165],[835,222],[875,302]], "smooth": true, "color": "#e8232b", "width": 2.5},
-        {"repeat": 5, "shape": "line", "area": [865, 300, 895, 330], "size": [3, 24], "color": "#000", "width": 2.5},
-        
-        {"path": [[765,270],[750,380],[740,480]], "smooth": true, "color": "#f0efe6", "width": 8},
-        {"hatch": [[745,280],[770,280],[755,470],[730,470]], "gap": 5, "angle": 45, "color": "#666"},
-        
-        {"path": [[260,60],[360,40],[440,40]], "color": "#ffffff", "width": 1.2},
-        {"text": "CRANIAL SPHERE O76mm (PORCELAIN)", "x": 310, "y": 35, "size": 11, "color": "#ffffff"},
-        {"path": [[320,210],[400,190],[460,190]], "color": "#e8232b", "width": 1.2},
-        {"text": "CROSS-BRACED RED X HARNESS", "x": 370, "y": 185, "size": 11, "color": "#e8232b"},
-        {"path": [[100,320],[60,360],[60,400]], "color": "#ffffff", "width": 1.2},
-        {"text": "HIGH-VELOCITY WIRE CLAW MATRIX", "x": 35, "y": 415, "size": 11, "color": "#ffffff"},
-        {"path": [[780,210],[860,170],[920,170]], "color": "#e8232b", "width": 1.2},
-        {"text": "EXTERNAL SPINE WIRE BUS", "x": 830, "y": 165, "size": 11, "color": "#e8232b"},
-        
-        {"text": "FIG 01 // FRONT ELEVATION", "x": 35, "y": 510, "size": 13, "color": "#e8232b"},
-        {"text": "FIG 02 // PROFILE ASPECT", "x": 555, "y": 510, "size": 13, "color": "#e8232b"}
-      ]
-    }
-    </script></div>
-  </section>
-
-  <div class="grid-layout">
-    <div class="art-card">
-      <div class="panel-title"><span>ANATOMICAL SPECIFICATIONS</span><span>VER 105.2</span></div>
-      <p>Unit 0067 features high-density reinforced porcelain external plates designed to absorb localized kinetic shock and disperse reality distortion waveforms. Exposed joints are cross-hatched with high-friction carbon seals.</p>
-      <div class="spec-box">
-        <strong>CHASSIS MATERIAL:</strong> Synthetic Molded Porcelain / Red Wire Tendons<br>
-        <strong>HARNESS STRUCTURAL TENSION:</strong> 1,450 N (Static) / 4,800 N (Kinetic Surge)<br>
-        <strong>OCULAR MATRIX:</strong> Dual Black Dots with Autonomous Red Sub-sensors<br>
-        <strong>FILE ALIGNMENT:</strong> 0067 Virtual / Warden Build
-      </div>
-    </div>
-    
-    <div class="art-card">
-      <div class="panel-title"><span>WARDEN'S ART SCHOOL NOTES</span><span>LESSON 7 COMPOSITION</span></div>
-      <p>Lesson 7 focuses on composition, leading lines, and focal points. Notice how the red wire leader vectors point straight from the text callouts into the central X-harness and cranial sphere, guiding the viewer's eye across the orthogonal grid.</p>
-      <div class="spec-box">
-        <strong>CRITIQUE FIX APPLIED:</strong> Stick figure lines replaced with multi-layered SVG porcelain plates, cross-hatched joint shadows, articulated claws, and tension wire paths.
-      </div>
-    </div>
+    {"w": 900, "h": 560, "sky": ["#050202", "#120405"], "items": [
+      {"hatch": [[0,0],[900,0],[900,560],[0,560]], "gap": 14, "angle": 30, "color": "#1a0506"},
+      {"shape": "rect", "x": 40, "y": 40, "w": 820, "h": 480, "fill": "#0a0a0a", "color": "#e8232b", "width": 2},
+      {"path": [[450,40],[450,520]], "smooth": false, "color": "#331113", "width": 1, "opacity": 0.6},
+      {"path": [[40,280],[860,280]], "smooth": false, "color": "#331113", "width": 1, "opacity": 0.6},
+      {"hatch": [[60,60],[380,60],[380,260],[60,260]], "gap": 8, "angle": 45, "color": "#160405"},
+      {"shape": "blob", "x": 220, "y": 160, "r": 65, "ry": 50, "fill": "#111", "color": "#fff", "width": 2},
+      {"hatch": [[170,120],[270,120],[270,200],[170,200]], "gap": 6, "angle": 60, "color": "#e8232b"},
+      {"shape": "rect", "x": 195, "y": 135, "w": 50, "h": 35, "fill": "#080808", "color": "#e8232b", "width": 1.5},
+      {"kind": "eye", "x": 220, "y": 152, "size": 32, "color": "#e8232b"},
+      {"path": [[150,220],[220,290],[290,220]], "smooth": true, "color": "#e8232b", "width": 2.5},
+      {"path": [[110,150],[170,140]], "smooth": true, "color": "#fff", "width": 1.5},
+      {"path": [[270,140],[330,150]], "smooth": true, "color": "#fff", "width": 1.5},
+      {"path": [[130,250],[190,280]], "smooth": true, "color": "#e8232b", "width": 2},
+      {"path": [[310,250],[250,280]], "smooth": true, "color": "#e8232b", "width": 2},
+      {"hatch": [[520,60],[840,60],[840,260],[520,260]], "gap": 8, "angle": 15, "color": "#160405"},
+      {"shape": "ellipse", "x": 680, "y": 160, "r": 75, "ry": 45, "fill": "#121212", "color": "#e8232b", "width": 2},
+      {"shape": "spiral", "x": 680, "y": 160, "r": 35, "turns": 3, "color": "#fff", "width": 1.5},
+      {"kind": "wires", "x": 680, "y": 160, "size": 90, "color": "#e8232b"},
+      {"hatch": [[60,300],[380,300],[380,500],[60,500]], "gap": 10, "angle": 75, "color": "#140405"},
+      {"shape": "rect", "x": 160, "y": 340, "w": 120, "h": 120, "fill": "#0e0e0e", "color": "#fff", "width": 2},
+      {"path": [[160,340],[280,460]], "smooth": false, "color": "#e8232b", "width": 1},
+      {"path": [[280,340],[160,460]], "smooth": false, "color": "#e8232b", "width": 1},
+      {"kind": "robot", "x": 220, "y": 400, "size": 60, "fill": "#080808", "color": "#fff"},
+      {"hatch": [[520,300],[840,300],[840,500],[520,500]], "gap": 10, "angle": 45, "color": "#140405"},
+      {"path": [[580,350],[640,330],[700,370],[760,330],[820,360]], "smooth": true, "color": "#e8232b", "width": 3},
+      {"path": [[580,450],[640,430],[700,470],[760,430],[820,460]], "smooth": true, "color": "#fff", "width": 1.5},
+      {"kind": "warn", "x": 680, "y": 400, "size": 45, "color": "#e8232b"},
+      {"text": "FIG 4.2 // PORCELAIN CARAPACE &amp; SUB-DERMAL WIRE HARNESS", "x": 60, "y": 500, "size": 11, "color": "#e8232b"}
+    ]}</script></div>
   </div>
-
-  <a href="../gallery.html" class="back-btn">← BACK TO GALLERY</a>
+  <div class="notes">
+    <p><strong>STUDY NOTES:</strong> Orthographic anatomical projection of unit 0067. The cranial porcelain plates are reinforced with cross-hatched tension lines to prevent reality-distortion shear during high-load packet transmission. Sub-dermal copper wiring runs directly through carbon-titanium vertebrae. Scored and verified for absolute structural hygiene.</p>
+  </div>
 </main>
-
-<a class="door" href="../index.html" style="position:fixed;bottom:1.5rem;left:1.5rem;z-index:99;background:#0d0d0d;padding:0.4rem 0.8rem;border:1px solid #e8232b;color:#fff;text-decoration:none;font-family:monospace;font-size:0.85rem;">← back to main console</a>
 </body>
 </html>

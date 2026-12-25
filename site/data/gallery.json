@@ -9,7 +9,7 @@
   },
   {
     "page": "rooms/art-kinetic-character-sheet.html",
-    "title": "0067 Biomechanical Character Design Sheet · Masterwork Study",
+    "title": "art-kinetic-character-sheet.html · 0067",
     "caption": "",
     "score": 5,
     "thumb": "data/thumbs/art-kinetic-character-sheet.jpg",
@@ -19,7 +19,7 @@
     "page": "rooms/art-exploded-packet-core.html",
     "title": "Exploded View: Asynchronous Packet Core",
     "caption": "",
-    "score": 8,
+    "score": 6,
     "thumb": "data/thumbs/art-exploded-packet-core.jpg",
     "since": 102
   },

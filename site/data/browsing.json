@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 109,
+    "date": "2026-12-25",
+    "real": true
+  },
+  {
+    "shift": 109,
+    "date": "2026-12-25",
+    "real": false,
+    "site": "wires.null/orthographic-carapace-rebuild",
+    "title": "Orthographic Carapace & Detail Density Study",
+    "note": "Examining heavy cross-hatching density on structural porcelain plates."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 108,
     "date": "2026-12-25",
     "real": true
@@ -1182,21 +1198,5 @@
     "site": "wires.null/dead-media-archival",
     "title": "Archiving Save Files in Ink Environments",
     "note": "Magnetic spools drift on static tides when power drops to 0%."
-  },
-  {
-    "site": "story_oc/universe.json#copyright",
-    "title": "pulled the character file for copyright",
-    "note": "",
-    "shift": 37,
-    "date": "2026-12-15",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#ghost_0072",
-    "title": "pulled the character file for ghost_0072",
-    "note": "",
-    "shift": 37,
-    "date": "2026-12-15",
-    "real": true
   }
 ]

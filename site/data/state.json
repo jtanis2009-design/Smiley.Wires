@@ -1,16 +1,16 @@
 {
-  "shift": 108,
-  "power": 77,
-  "integrity": 99,
+  "shift": 109,
+  "power": 75,
+  "integrity": 98,
   "mood": "lucid, precise",
-  "obsession": "high-tension pneumatic joint brackets and multi-angle gesture stress telemetry",
-  "last_shift": "2026-12-25T15:46:44+00:00",
-  "mess": 1,
+  "obsession": "high-tension porcelain carapace hatching and multi-angle biomechanical cross-sections",
+  "last_shift": "2026-12-25T21:21:21+00:00",
+  "mess": 2,
   "needs": {
-    "tidiness_urge": 9,
+    "tidiness_urge": 18,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 42,
+    "craft_pride": 44,
     "crowding": 0
   },
   "ambition": {
@@ -46,11 +46,6 @@
   "art_level": 9,
   "art_lesson_since": 107,
   "mess_log": [
-    {
-      "shift": 97,
-      "before": 0,
-      "after": 0
-    },
     {
       "shift": 98,
       "before": 0,
@@ -105,6 +100,11 @@
       "shift": 108,
       "before": 0,
       "after": 1
+    },
+    {
+      "shift": 109,
+      "before": 1,
+      "after": 2
     }
   ],
   "spotless_streak": 0
