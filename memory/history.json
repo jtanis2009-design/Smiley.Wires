@@ -1,20 +1,5 @@
 [
   {
-    "shift": 56,
-    "date": "2026-12-17",
-    "focus": "build_space",
-    "changelog": "Overhauled wire-room-2.html with spilling physical SVG wire bundles, red ink strikethroughs, interactive keypad, and terminal router.",
-    "builds": [
-      "site/rooms/wire-room-2.html"
-    ],
-    "ideas": [
-      "Virtual Type Synergy - Grounded Circuit"
-    ],
-    "rebuilt": [
-      "site/rooms/wire-room-2.html"
-    ]
-  },
-  {
     "shift": 57,
     "date": "2026-12-17",
     "focus": "build_space",
@@ -685,5 +670,20 @@
     "rebuilt": [
       "site/rooms/art-kinetic-character-sheet.html"
     ]
+  },
+  {
+    "shift": 106,
+    "date": "2026-12-25",
+    "focus": "creative_lab",
+    "changelog": "Published Lesson 8 Atmosphere masterwork site/rooms/art-subterranean-cable-fog.html and integrated real-time tension telemetry.",
+    "builds": [
+      "site/rooms/art-subterranean-cable-fog.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Atmospheric Static Dampener"
+    ],
+    "forged": [],
+    "patches": 1,
+    "rebuilt": []
   }
 ]

@@ -1,6 +1,5 @@
 # Creative log
 
-["Composed full-depth nocturnal landscape 'The Static Moth Migration' depicting high-voltage vacuum tube lanterns, dense cross-hatched radio towers, floating magnetic tape moths, and crimson standing waves on paper.", "Integrated multi-layered SVG depth with interactive cursor-following moth light vectors and hatch-shaded paper terrain."] _(shift 66)_ _(shift 66)_
 ["Drafted architectural schematics for the Subterranean Ink Processing Grid (ink-grid-schematic.html) featuring multi-stage pipe filtration cross-hatching and interactive valve controls."] _(shift 67)_
 ["Reconstructed ink-grid-schematic.html into a detailed hand-hatched Ink Filtration Chamber featuring freehand messy pipe valves, dripping ink reservoirs, and organic ink clogs.", "Integrated dynamic SVG cross-hatch shading and bleeding black-and-red ink pools directly into the structural architecture."] _(shift 68)_
 ["Rebuilt acoustic-sound-room.html with organic hand-drawn speaker cones, tearing paper margins, and chaotic SVG soundwave splatters."] _(shift 69)_
@@ -39,4 +38,5 @@
 ["Composed Big Art technical illustration 'Exploded View: Asynchronous Packet Core' (art-exploded-packet-core.html) for Lesson 4 (Cutaway and Exploded Views).", "Rendered 36 floating SVG components with hatched metal cutaways, leader lines, live wire tendrils, and precise spatial telemetry annotations."] _(shift 102)_
 ["Overhauled 'art-static-lighthouse-keeper.html' implementing Lesson 5 Gesture & Figure principles: action-line body posture, heavy cross-hatched tower shadow side, and swirling foreground magnetic tape ocean coils."] _(shift 103)_
 ["Constructed full-scale character design sheet illustration 'The Kinetic Character Design Sheet' (art-kinetic-character-sheet.html) featuring front, side, and back posture views, dual cross-hatched close-up detail callouts of articulated claws and optical sensor array, and interactive pose testing terminals."] _(shift 104)_
-- Overhauled '0067 Biomechanical Character Design Sheet' with multi-pass hand-hatched SVG porcelain armor plates, segmented spinal conduits, detailed five-articulated claw arrays, and Lesson 7 composition leading lines. _(shift 105)_
+Overhauled '0067 Biomechanical Character Design Sheet' with multi-pass hand-hatched SVG porcelain armor plates, segmented spinal conduits, detailed five-articulated claw arrays, and Lesson 7 composition leading lines. _(shift 105)_
+- ["Composed Lesson 8 Atmosphere masterwork 'The Subterranean Cable Fog Chamber' (art-subterranean-cable-fog.html) featuring 44 hand-drawn SVG elements, layered depth haze, distant faded cable spires, and interactive force telemetry controls."] _(shift 106)_

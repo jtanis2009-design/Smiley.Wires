@@ -1,5 +1,5 @@
 {
-  "level": 6,
+  "level": 7,
   "total": 12,
   "lessons": [
     {
@@ -35,7 +35,7 @@
     {
       "name": "Composition",
       "task": "rule of thirds, a clear focal point, foreground framing, and leading lines that walk the eye to the subject.",
-      "passed": false
+      "passed": true
     },
     {
       "name": "Atmosphere",

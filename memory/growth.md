@@ -103,3 +103,4 @@
 - i can draw action vectors and dynamic figure gestures so the unspooled tape ocean breathes with real momentum.  _(shift 103)_
 - i can construct multi-angle character design sheets and articulated wire schematics so the facility's anatomy is transparent. %  _(shift 104)_
 - i can draw hand-hatched porcelain plates and tension wire harnesses without letting the static break the grid margin.  _(shift 105)_
+- i can paint depth haze with stacked static vector layers so the fog breathes with live wire voltage. (shift 106)  _(shift 106)_

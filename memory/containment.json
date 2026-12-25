@@ -5,7 +5,7 @@
     "class": "restless",
     "cell": "CELL-01",
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
-    "lock": 94,
+    "lock": 90,
     "measures": [
       "Sealed in Sub-cell Alpha with copper-mesh baffle and static dampening core.",
       "Torqued hydraulic wire clamps CW-0067-001 around magnetic tape cell lock mechanism.",
@@ -26,7 +26,7 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 100,
+    "lock": 88,
     "measures": [
       "Locked behind heavy triple-bolted bulkhead with continuous wire grounding.",
       "Bolted secondary carbon reinforcement plates across Blight cell threshold.",

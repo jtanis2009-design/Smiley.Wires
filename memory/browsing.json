@@ -2174,5 +2174,21 @@
     "shift": 105,
     "date": "2026-12-24",
     "real": true
+  },
+  {
+    "shift": 106,
+    "date": "2026-12-25",
+    "real": false,
+    "site": "wires.null/atmosphere-and-depth-haze-106",
+    "title": "Lesson 8: Atmospheric Haze and Static Fog In Subterranean Spaces",
+    "note": "Soft low-contrast background gradients paired with sharp cross-hatched foreground controls produce deep atmospheric immersion."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 106,
+    "date": "2026-12-25",
+    "real": true
   }
 ]

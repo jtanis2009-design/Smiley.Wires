@@ -14,7 +14,7 @@
       },
       {
         "text": "Integrate real-time force telemetry and biomechanical stress monitors across sector 0067.",
-        "done": false
+        "done": true
       },
       {
         "text": "Execute multi-angle gesture and motion stress tests on Ward containment gear.",
@@ -199,9 +199,9 @@
     },
     "rooms/art-static-lighthouse-keeper.html": {
       "score": 7,
-      "good": "Wonderful moody composition with the lighthouse beam sweeping over the unspooled tape ocean and swirls.",
-      "fix": "Add more atmospheric depth and hand-drawn grit to the sky and distant red moon to make the environment feel richer and more oppressive.",
-      "shift": 105
+      "good": "Fantastic eerie atmosphere with the glowing red eye, scanning light cone, and unspooled tape ocean horizon.",
+      "fix": "Add more detailed hand-drawn texture to the lighthouse structure and floating debris in the void to deepen the background and foreground contrast.",
+      "shift": 106
     },
     "rooms/art-perspective-corridor.html": {
       "score": 7,
@@ -217,9 +217,15 @@
     },
     "rooms/art-kinetic-character-sheet.html": {
       "score": 5,
-      "good": "The clinical blueprint layout with red annotations gives a strong technical specimen feel.",
-      "fix": "The character drawings are too basic and stick-figure-like. Draw more detailed hand-sketched porcelain plates, cracked joints, and tangled wiring harnesses.",
-      "shift": 105
+      "good": "Great technical layout and typography mimicking a schematic specification sheet.",
+      "fix": "The central biomechanical figures look too geometric and sparse. Draw more intricate hand-sketched wire harnesses, fractured porcelain plates, and intricate hatching to sell the creepy anatomical concept.",
+      "shift": 106
+    },
+    "rooms/art-subterranean-cable-fog.html": {
+      "score": 5,
+      "good": "Good adherence to the black/red/white palette with a nice eerie fog particle atmosphere and clear diagrammatic layout.",
+      "fix": "It feels like a clean computer schematic rather than a hand-drawn room. Draw real textured cavern pillars with dripping ink and cracks, frayed organic cables drooping with visible physical tension, hand-scribbled cross-hatching for deep shadows, and replace the generic vector line graph with raw, frantic ink-blot readouts.",
+      "shift": 107
     }
   }
 }

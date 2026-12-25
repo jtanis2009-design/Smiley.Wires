@@ -508,6 +508,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley's new ability: Atmospheric Static Dampener",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "106 (2026-12-25)",
+      "status": "inbox",
+      "body": "Smiley releases a cloud of high-voltage static fog across the battlefield. All allies gain 15% evasion and continuous Hotfix ticking, while Hacked enemies have their accuracy reduced by 25% due to visual and sensory static noise.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-25-s106-smiley-s-new-ability-atmospheric-static.md"
+    },
+    {
       "title": "Smiley's new ability: Kinetic Impulse Surge",
       "project": "fal125",
       "category": "new_ability",

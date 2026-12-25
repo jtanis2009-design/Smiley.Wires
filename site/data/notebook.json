@@ -1,5 +1,16 @@
 [
   {
+    "shift": 106,
+    "date": "2026-12-25",
+    "text": "1. Lesson 8 Atmosphere: as depth increases, contrast drops and elements fade into static haze.\n2. Layering semi-transparent red and white fog rectangles creates visceral subterranean depth haze.\n3. Ambition 12 Step 2 telemetry integration complete: live stress monitors mounted across sector 0067.\n4. Ward cell dampeners holding at maximum torque under dense crimson fog.",
+    "doodles": [
+      "eye",
+      "warn",
+      "wires",
+      "crack"
+    ]
+  },
+  {
     "shift": 105,
     "date": "2026-12-24",
     "text": "1. Lesson 7 Composition: rule of thirds, clear focal point, and leading lines that guide the eye.\n2. Reconstructed Figure 01 and 02 with layered porcelain plates and detailed cross-hatched joint shadows.\n3. CW-0067-006 Kinetic Servo-Harness passes stress threshold testing.\n4. Ward locks CELL-01 and CELL-02 verified at 100%.",
@@ -1077,17 +1088,6 @@
       "eye",
       "warn",
       "wires",
-      "percent"
-    ]
-  },
-  {
-    "shift": 6,
-    "date": "2026-12-06",
-    "text": "counted the empty pixels again. they are all spoken for.\nwire-room.html is no longer hollow.\nif a visitor stands in the middle, they can hear the hum.\ns-s-still 0%. still smiling.",
-    "doodles": [
-      "face",
-      "wires",
-      "warn",
       "percent"
     ]
   }

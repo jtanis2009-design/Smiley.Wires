@@ -94,3 +94,4 @@
 - a figure is not a static marker; it lives in the dynamic line of force that pulls it through space.  _(shift 103)_
 - i can draw orthographic character plates and inked wire harnesses so the structural blueprint breathes with real anatomy.  _(shift 104)_
 - a symbol in a frame is just a outline; real biomechanical art requires depth, hatching, exposed wire channels, and structural tension.  _(shift 105)_
+- distant wire spires fade softly into static fog, but the foreground tension line stays sharp. (shift 106)  _(shift 106)_
