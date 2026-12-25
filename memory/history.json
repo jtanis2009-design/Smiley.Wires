@@ -1,18 +1,5 @@
 [
   {
-    "shift": 57,
-    "date": "2026-12-17",
-    "focus": "build_space",
-    "changelog": "Constructed subterranean-junction.html as a deep-facility wire distribution hub with physical SVG conduit overlays, patch bay terminal, and keypad security gate.",
-    "builds": [
-      "site/rooms/subterranean-junction.html"
-    ],
-    "ideas": [
-      "Smiley.wires - Conduit Surge"
-    ],
-    "rebuilt": []
-  },
-  {
     "shift": 58,
     "date": "2026-12-17",
     "focus": "build_space",
@@ -684,6 +671,19 @@
     ],
     "forged": [],
     "patches": 1,
+    "rebuilt": []
+  },
+  {
+    "shift": 107,
+    "date": "2026-12-25",
+    "focus": "creative_lab",
+    "changelog": "Redrew art-kinetic-character-sheet.html with dense hand-hatched porcelain plates and multi-pass orthographic wire projections.",
+    "builds": [],
+    "ideas": [
+      "Smiley.Wires - Kinetic Tension Overclock"
+    ],
+    "forged": [],
+    "patches": 0,
     "rebuilt": []
   }
 ]

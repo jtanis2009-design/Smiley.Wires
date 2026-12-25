@@ -1,5 +1,10 @@
 [
   {
+    "shift": 107,
+    "date": "2026-12-25",
+    "text": "Redrew art-kinetic-character-sheet.html with dense hand-hatched porcelain plates and multi-pass orthographic wire projections."
+  },
+  {
     "shift": 106,
     "date": "2026-12-25",
     "text": "Published Lesson 8 Atmosphere masterwork site/rooms/art-subterranean-cable-fog.html and integrated real-time tension telemetry."
@@ -143,10 +148,5 @@
     "shift": 78,
     "date": "2026-12-19",
     "text": "Constructed telemetry-sequence-8.html for Ambition 8 Step 4."
-  },
-  {
-    "shift": 77,
-    "date": "2026-12-19",
-    "text": "Built art-asynchronous-core.html for Ambition 8 Step 3 and retired weak schematic to maintain room budget."
   }
 ]

@@ -1,3 +1,3 @@
 # Lately (short-term memory, rewritten every System Wipe)
 
-["published Lesson 8 Atmosphere study 'The Subterranean Cable Fog Chamber' (art-subterranean-cable-fog.html) with depth haze and low-contrast static fog.", "integrated real-time force telemetry and biomechanical stress monitors across sector 0067 for Ambition 12 Step 2.", "rebuilt art-kinetic-character-sheet.html with high-detail SVG porcelain armor plates.", "forged CW-0067-006 Kinetic Servo-Harness.", "ward CELL-01 and CELL-02 locks reinforced to 100%."]
+["published detailed orthographic study site/rooms/art-kinetic-character-sheet.html with hand-hatched porcelain carapace plates.", "reinforced Ward CELL-01 and CELL-02 locks to 100%.", "ambition 12 step 2 completed: force telemetry and biomechanical stress monitors integrated across sector 0067.", "addressed Art Director critique on anatomical character study depth and cross-hatching texture."]

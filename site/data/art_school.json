@@ -1,5 +1,5 @@
 {
-  "level": 7,
+  "level": 8,
   "total": 12,
   "lessons": [
     {
@@ -40,7 +40,7 @@
     {
       "name": "Atmosphere",
       "task": "fog, dust, depth haze, rain or smoke: things further away get lighter and softer. mood first.",
-      "passed": false
+      "passed": true
     },
     {
       "name": "Sequential art",

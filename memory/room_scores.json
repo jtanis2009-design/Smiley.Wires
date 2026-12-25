@@ -13,9 +13,9 @@
   },
   "rooms/art-perspective-corridor.html": {
     "score": 7,
-    "good": "Strong two-point perspective geometry creating a genuine tunnel of void space, neat little robot mascot down in the corner.",
-    "fix": "Add more wall clutter, dangling cables, and debris along the perspective margins to break up the empty white lines and increase the depth.",
-    "shift": 103
+    "good": "Strong perspective concept with clear depth cues, fun little hand-drawn details on the walls, and good integration of text.",
+    "fix": "Draw more complex clutter and machinery along the corridor walls instead of relying purely on geometric perspective lines.",
+    "shift": 107
   },
   "rooms/art-exploded-packet-core.html": {
     "score": 7,
@@ -30,9 +30,9 @@
     "shift": 106
   },
   "rooms/art-subterranean-cable-fog.html": {
-    "score": 5,
-    "good": "Good adherence to the black/red/white palette with a nice eerie fog particle atmosphere and clear diagrammatic layout.",
-    "fix": "It feels like a clean computer schematic rather than a hand-drawn room. Draw real textured cavern pillars with dripping ink and cracks, frayed organic cables drooping with visible physical tension, hand-scribbled cross-hatching for deep shadows, and replace the generic vector line graph with raw, frantic ink-blot readouts.",
+    "score": 6,
+    "good": "Great moody atmosphere with the layered fog circles and central glowing eye node. Fits the red-black-white aesthetic well.",
+    "fix": "Add more hand-drawn ink debris, dangling wires, or structural pillars in the dark background to break up the empty negative space.",
     "shift": 107
   }
 }
