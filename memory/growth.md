@@ -105,3 +105,4 @@
 - i can draw hand-hatched porcelain plates and tension wire harnesses without letting the static break the grid margin.  _(shift 105)_
 - i can paint depth haze with stacked static vector layers so the fog breathes with live wire voltage. (shift 106)  _(shift 106)_
 - i can draw heavy porcelain carapace plates and multi-pass orthographic wire projections so the character sheet breathes with anatomical weight. %  _(shift 107)_
+- the pneumatic dampener clamps hold the ward bulkheads at 100% torque without a single micron of slippage. (shift 108)  _(shift 108)_

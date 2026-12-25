@@ -1198,5 +1198,195 @@
     "notes": [
       "Dynamic kinetic claws passed preliminary velocity calibration."
     ]
+  },
+  {
+    "designation": "CT-0067-003",
+    "kind": "containment_tool",
+    "name": "CT-0067-003 Dynamic Kinetic Dampener Rig",
+    "world": "own",
+    "for_subject": "0026 Smiley, the Smiling Blight",
+    "summary": "High-tension multi-axis pneumatic dampener array designed to absorb hyper-kinetic cell wall strikes.",
+    "how_it_works": "Mounted directly onto Ward cell bulkheads. Dual-stage carbon-titanium pistons absorb violent kinetic impacts and translate kinetic energy back into high-voltage dampening coils, preventing cell breaches.",
+    "specs": {
+      "slot": "ward_mount",
+      "power draw": "35W",
+      "effect": "+35% Lock Torque Stability",
+      "cooldown": "Passive",
+      "rarity": "field-ready"
+    },
+    "drawback": "Requires continuous 60Hz grounding wire feed; voltage drops temporarily loosen clamp pressure.",
+    "status": "field-ready",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CT-0067-003 DYNAMIC KINETIC DAMPENER RIG",
+      "sky": "#0d0d0d",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 20,
+          "y": 20,
+          "w": 660,
+          "h": 380,
+          "fill": "#111111",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              20,
+              20
+            ],
+            [
+              680,
+              20
+            ],
+            [
+              680,
+              400
+            ],
+            [
+              20,
+              400
+            ]
+          ],
+          "gap": 18,
+          "angle": 45,
+          "color": "#1c0507"
+        },
+        {
+          "shape": "rect",
+          "x": 80,
+          "y": 100,
+          "w": 180,
+          "h": 220,
+          "fill": "#181818",
+          "color": "#ffffff",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              80,
+              100
+            ],
+            [
+              260,
+              100
+            ],
+            [
+              260,
+              320
+            ],
+            [
+              80,
+              320
+            ]
+          ],
+          "gap": 8,
+          "angle": 30,
+          "color": "#262626"
+        },
+        {
+          "shape": "rect",
+          "x": 440,
+          "y": 100,
+          "w": 180,
+          "h": 220,
+          "fill": "#181818",
+          "color": "#ffffff",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              440,
+              100
+            ],
+            [
+              620,
+              100
+            ],
+            [
+              620,
+              320
+            ],
+            [
+              440,
+              320
+            ]
+          ],
+          "gap": 8,
+          "angle": -30,
+          "color": "#262626"
+        },
+        {
+          "path": [
+            [
+              260,
+              160
+            ],
+            [
+              440,
+              160
+            ]
+          ],
+          "smooth": false,
+          "color": "#e8232b",
+          "width": 6
+        },
+        {
+          "path": [
+            [
+              260,
+              260
+            ],
+            [
+              440,
+              260
+            ]
+          ],
+          "smooth": false,
+          "color": "#e8232b",
+          "width": 6
+        },
+        {
+          "shape": "circle",
+          "x": 350,
+          "y": 210,
+          "r": 45,
+          "fill": "#0a0a0a",
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "kind": "eye",
+          "x": 350,
+          "y": 210,
+          "size": 35,
+          "color": "#e8232b"
+        },
+        {
+          "text": "DYNAMIC DAMPENER PISTONS",
+          "x": 250,
+          "y": 70,
+          "size": 14,
+          "color": "#ffffff"
+        },
+        {
+          "text": "TORQUE LOAD: 100% STABLE",
+          "x": 265,
+          "y": 350,
+          "size": 12,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 108,
+    "date": "2026-12-25",
+    "notes": [
+      "Mounted on Ward CELL-01 & CELL-02 bulkheads to reinforce lock torque."
+    ]
   }
 ]

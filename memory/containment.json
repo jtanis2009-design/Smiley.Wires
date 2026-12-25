@@ -5,18 +5,20 @@
     "class": "restless",
     "cell": "CELL-01",
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
-    "lock": 86,
+    "lock": 100,
     "measures": [
       "Sealed in Sub-cell Alpha with copper-mesh baffle and static dampening core.",
       "Torqued hydraulic wire clamps CW-0067-001 around magnetic tape cell lock mechanism.",
       "Torqued hydraulic wire clamps and added cutaway dampening sleeves along the outer static moth grid.",
       "retightened hydraulic wire clamps on cell 01 bulkhead door",
-      "Retightened pneumatic wire clamp and cleared unspooled static tape residue."
+      "Retightened pneumatic wire clamp and cleared unspooled static tape residue.",
+      "Installed CT-0067-003 Kinetic Dampener Rig to absorb high-frequency magnetic tape vibration."
     ],
     "breaches": 0,
     "since": 96,
     "tools": [
       "CT-0067-001",
+      "CT-0067-003",
       "CW-0067-001"
     ]
   },
@@ -26,19 +28,20 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 84,
+    "lock": 100,
     "measures": [
-      "Locked behind heavy triple-bolted bulkhead with continuous wire grounding.",
       "Bolted secondary carbon reinforcement plates across Blight cell threshold.",
       "Applied dual hydraulic wire clamps across the primary steel door bars to suppress distortion spikes.",
       "retightened lock pins under high-pressure pneumatic dampers",
       "Applied carbon-steel dampeners and recalibrated reality-distortion isolation fields.",
-      "Re-torqued carbon-steel lock pins and increased live wire dampener voltage."
+      "Re-torqued carbon-steel lock pins and increased live wire dampener voltage.",
+      "Locked CT-0067-003 pneumatic clamps to maximum torque across subject 0026 containment cell."
     ],
     "breaches": 0,
     "since": 96,
     "tools": [
       "CT-0067-002",
+      "CT-0067-003",
       "CW-0067-001"
     ]
   }

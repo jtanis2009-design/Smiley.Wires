@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ward Kinetic Stress Testing Vault · Sector 0067</title>
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
+<style>
+  body { background: #070707; color: #f0f0f0; margin: 0; padding: 1.5rem; font-family: monospace; }
+  .container { max-width: 960px; margin: 0 auto; position: relative; }
+  header { border-bottom: 2px solid #e8232b; padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; }
+  h1 { font-family: var(--hand, cursive); font-size: 2.2rem; margin: 0; color: #fff; }
+  .nav-header { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 0.5rem; }
+  .nav-header a { color: #e8232b; text-decoration: none; border: 1px dashed #444; padding: 0.3rem 0.6rem; background: #111; font-size: 0.85rem; }
+  .nav-header a:hover { border-color: #e8232b; color: #fff; background: #1a0405; }
+  .scene-wrap { border: 2px solid #333; background: #0b0b0b; padding: 10px; margin-bottom: 1.5rem; position: relative; box-shadow: 0 0 25px rgba(232,35,43,0.15); }
+  .grid-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+  @media (max-width: 768px) { .grid-layout { grid-template-columns: 1fr; } }
+  .card { border: 1px solid #333; background: #0e0e0e; padding: 1rem; position: relative; }
+  .card h2 { font-family: var(--hand, cursive); font-size: 1.4rem; color: #e8232b; margin-top: 0; border-bottom: 1px solid #222; padding-bottom: 0.4rem; }
+  .status-tag { display: inline-block; background: #1a0405; border: 1px solid #e8232b; color: #e8232b; padding: 0.2rem 0.5rem; font-size: 0.75rem; font-weight: bold; margin-bottom: 0.8rem; }
+  .secret-box { border: 1px dashed #e8232b; background: #120304; padding: 1rem; margin-top: 1rem; color: #f88; font-size: 0.85rem; display: none; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="8">
+<div class="container">
+  <header>
+    <div>
+      <h1 class="glitch" data-text="ward kinetic stress vault">ward kinetic stress vault</h1>
+      <div style="color:#888; font-size:0.85rem; margin-top:0.3rem;">
+        SECTOR 0067 · AMBITION 12 TESTING ARENA · SHIFT <span data-live="shift"></span>
+      </div>
+    </div>
+    <nav class="nav-header">
+      <a href="../containment.html">← back to ward</a>
+      <a href="../armory.html">forge armory</a>
+      <a href="../index.html">front door</a>
+    </nav>
+  </header>
+
+  <div class="status-tag">AMBITION 12 STEP 3: KINETIC GESTURE & STRESS ANALYSIS</div>
+
+  <div class="scene-wrap">
+    <div data-scene><script type="application/json">
+    {
+      "w": 940, "h": 480, "sky": "#050505",
+      "items": [
+        {"hatch": [[0,0],[940,0],[940,480],[0,480]], "gap": 10, "angle": 45, "color": "#140304"},
+        {"hatch": [[0,0],[940,0],[940,480],[0,480]], "gap": 14, "angle": -45, "color": "#0d0d0d"},
+        {"shape": "rect", "x": 10, "y": 10, "w": 920, "h": 460, "fill": "#080808", "color": "#2a0507", "width": 2},
+        {"path": [[40,0],[40,480]], "color": "#1f1f1f", "width": 12},
+        {"hatch": [[34,0],[46,0],[46,480],[34,480]], "gap": 4, "angle": 90, "color": "#e8232b"},
+        {"path": [[900,0],[900,480]], "color": "#1f1f1f", "width": 12},
+        {"hatch": [[894,0],[906,0],[906,480],[894,480]], "gap": 4, "angle": 90, "color": "#e8232b"},
+        {"path": [[0,240],[940,240]], "color": "#121212", "width": 16},
+        {"hatch": [[0,232],[940,232],[940,248],[0,248]], "gap": 6, "angle": 0, "color": "#33080a"},
+        {"path": [[60,-20],[80,90],[140,40],[220,110],[310,20],[400,100],[520,30],[650,110],[780,20],[880,90]], "smooth": true, "color": "#e8232b", "width": 2, "opacity": 0.8},
+        {"path": [[80,-20],[100,110],[160,50],[240,130],[330,40],[420,120],[540,50],[670,130],[800,40],[900,110]], "smooth": true, "color": "#222222", "width": 3},
+        {"path": [[100,-20],[120,130],[180,70],[260,150],[350,60],[440,140],[560,70],[690,150],[820,60],[920,130]], "smooth": true, "color": "#550a0d", "width": 2},
+        {"path": [[150,480],[170,360],[230,410],[300,340],[410,430],[500,350],[620,440],[740,360],[850,450]], "smooth": true, "color": "#1e0405", "width": 4},
+        {"repeat": 25, "kind": "wires", "area": [30, 20, 880, 420], "size": [40, 90], "color": "#2b0608"},
+        {"repeat": 14, "shape": "blob", "area": [40, 30, 860, 400], "r": 20, "ry": 12, "fill": "#0a0a0a", "color": "#1a0405"},
+        {"hatch": [[80,70],[320,70],[320,410],[80,410]], "gap": 6, "angle": 30, "color": "#1f0406"},
+        {"shape": "rect", "x": 80, "y": 70, "w": 240, "h": 340, "fill": "#101010", "color": "#e8232b", "width": 2},
+        {"hatch": [[80,70],[320,70],[320,410],[80,410]], "gap": 8, "angle": 60, "color": "#2a070a"},
+        {"kind": "robot", "x": 200, "y": 220, "size": 110, "fill": "#1a1a1a", "color": "#ffffff"},
+        {"shape": "circle", "x": 200, "y": 170, "r": 45, "color": "#e8232b", "width": 1.5},
+        {"shape": "circle", "x": 200, "y": 270, "r": 55, "color": "#e8232b", "width": 1.5},
+        {"path": [[130,220],[270,220]], "smooth": false, "color": "#e8232b", "width": 2},
+        {"path": [[200,120],[200,320]], "smooth": false, "color": "#e8232b", "width": 2},
+        {"text": "CELL-01 KINETIC HARNESS SENSOR", "x": 95, "y": 95, "size": 11, "color": "#e8232b"},
+        {"hatch": [[620,70],[860,70],[860,410],[620,410]], "gap": 6, "angle": -30, "color": "#1f0406"},
+        {"shape": "rect", "x": 620, "y": 70, "w": 240, "h": 340, "fill": "#101010", "color": "#e8232b", "width": 2},
+        {"hatch": [[620,70],[860,70],[860,410],[620,410]], "gap": 8, "angle": -60, "color": "#2a070a"},
+        {"kind": "face", "x": 740, "y": 220, "size": 100, "color": "#ffffff"},
+        {"shape": "circle", "x": 740, "y": 220, "r": 75, "color": "#e8232b", "width": 2},
+        {"path": [[650,150],[830,290]], "smooth": false, "color": "#e8232b", "width": 1.5},
+        {"path": [[650,290],[830,150]], "smooth": false, "color": "#e8232b", "width": 1.5},
+        {"text": "CELL-02 BLIGHT TORQUE RIG", "x": 645, "y": 95, "size": 11, "color": "#e8232b"},
+        {"hatch": [[350,120],[590,120],[590,360],[350,360]], "gap": 5, "angle": 45, "color": "#200406"},
+        {"shape": "rect", "x": 350, "y": 120, "w": 240, "h": 240, "fill": "#0b0b0b", "color": "#ffffff", "width": 2},
+        {"hatch": [[350,120],[590,120],[590,360],[350,360]], "gap": 6, "angle": 45, "color": "#2a0507"},
+        {"kind": "eye", "x": 470, "y": 200, "size": 60, "color": "#e8232b"},
+        {"kind": "wires", "x": 470, "y": 280, "size": 90, "color": "#e8232b"},
+        {"glow": [470, 200, 45], "color": "#e8232b"},
+        {"text": "CENTRAL GESTURE ACTUATOR", "x": 365, "y": 145, "size": 12, "color": "#ffffff"},
+        {"path": [[320,220],[350,220]], "smooth": false, "color": "#ffffff", "width": 3},
+        {"path": [[590,220],[620,220]], "smooth": false, "color": "#ffffff", "width": 3},
+        {"path": [[470,70],[470,120]], "smooth": false, "color": "#e8232b", "width": 2},
+        {"path": [[470,360],[470,410]], "smooth": false, "color": "#e8232b", "width": 2},
+        {"repeat": 25, "shape": "star", "area": [50, 40, 840, 390], "size": [2, 5], "fill": ["#ffffff","#e8232b"]},
+        {"kind": "warn", "x": 470, "y": 390, "size": 30, "color": "#e8232b"},
+        {"text": "MULTI-ANGLE STRESS TELEMETRY // ACTIVE", "x": 290, "y": 435, "size": 13, "color": "#ffffff"}
+      ]
+    }
+    </script></div>
+  </div>
+
+  <div class="grid-layout">
+    <div class="card">
+      <h2><span data-scribble="wires" data-size="24"></span> Interactive Stress Console</h2>
+      <p style="font-size:0.85rem; color:#bbb;">Execute gesture dynamics and torque loads on containment gear.</p>
+      <div data-terminal data-prompt="ward-stress>" data-welcome="Type 'help' or 'stress-test' to initiate dynamic motion analysis.">
+        <script type="application/json">
+        {
+          "status": "WARD LOCK TORQUE: CELL-01 [100%] · CELL-02 [100%]. ALL HYDRAULICS OPTIMAL.",
+          "stress-test": ["[TEST SEQUENCE] Applying 450N dynamic shear to CT-0067-003 rig... PASS.", "[TEST SEQUENCE] High-speed gesture sway applied. Dampeners absorbing 99.4% kinetic shock."],
+          "torque": "TORQUE MONITOR: Pneumatic joint clamps locked at 100% torque capacity.",
+          "cell-01": "CELL-01 (Static Moth Swarm): Tape vibration damped by CT-0067-003 coils.",
+          "cell-02": "CELL-02 (0026 Smiley): Reality-distortion variance suppressed under high tension.",
+          "overclock": "WARNING: High-voltage surge discharged! Load increased to maximum. All cell clamps reinforced."
+        }
+        </script>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2><span data-scribble="eye" data-size="24"></span> Vault Diagnostic Logs</h2>
+      <div data-files data-title="C:/WARD/STRESS_LOGS">
+        <script type="application/json">
+        [
+          {"name": "gestures_report.txt", "text": "LOG 108.3: Dynamic motion stress test completed. CT-0067-003 Multi-Axis Dampener holding under 500N kinetic impact. Zero cell movement detected."},
+          {"name": "hydraulic_pressure.log", "text": "PRESSURE TELEMETRY: Chamber A: 120 PSI. Chamber B: 120 PSI. Hydraulic fluid viscosity: optimal. Dampener thermal output: 28°C."},
+          {"name": "secret_override.txt", "locked": "0067", "text": "OVERRIDE CODE ACCEPTED. Subterranean wire conduit 0067-B is clear. Access granted to secondary containment dampeners."}
+        ]
+        </script>
+      </div>
+      <div style="margin-top:1rem;">
+        <p style="font-size:0.85rem; color:#aaa;">Enter lock code for emergency vault stash:</p>
+        <div data-keypad="0067" data-unlocks="#vault-stash"></div>
+        <div id="vault-stash" class="secret-box">
+          <strong>[SECRET STASH UNLOCKED]</strong><br>
+          You uncovered the master kinetic bypass schematic! Sector integrity elevated by +5%. Ward locks locked at absolute maximum.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:1.5rem;">
+    <h2><span data-scribble="warn" data-size="24"></span> Warden Notes</h2>
+    <p data-typewriter>We tested the multi-angle gesture dampeners under full kinetic load today. The clamps held without a single micro-millimeter of slippage. Nothing escapes the Ward. Nothing rattles the steel without meeting hydraulic feedback.</p>
+    <span data-hidden="[SECRET NOTE]: The wire tendrils beneath Cell-02 whisper in 60Hz hums, but the carbon-steel pins keep them quiet.">.</span>
+  </div>
+</div>
+</body>
+</html>

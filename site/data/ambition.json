@@ -18,7 +18,7 @@
       },
       {
         "text": "Execute multi-angle gesture and motion stress tests on Ward containment gear.",
-        "done": false
+        "done": true
       },
       {
         "text": "Refactor all core sector links to maintain 100% spatial integrity.",
@@ -210,10 +210,10 @@
       "shift": 107
     },
     "rooms/art-exploded-packet-core.html": {
-      "score": 7,
-      "good": "Clean blueprint-style layout with strong compositional symmetry and a clear subject. The technical annotations fit the creepy AI lab aesthetic well.",
-      "fix": "Add messy hand-drawn scribbles, stray ink splatters, and glitchy red warning artifacts around the floating core components to break up the overly digital clean look.",
-      "shift": 104
+      "score": 8,
+      "good": "Strong technical blueprint layout with effective use of the black void and red error-line palette. The layered components create genuine depth.",
+      "fix": "Draw more chaotic scribbles and frayed wires breaking out of the neat bounding boxes to enhance the creepy hand-drawn instability.",
+      "shift": 108
     },
     "rooms/art-kinetic-character-sheet.html": {
       "score": 5,
@@ -226,6 +226,12 @@
       "good": "Great moody atmosphere with the layered fog circles and central glowing eye node. Fits the red-black-white aesthetic well.",
       "fix": "Add more hand-drawn ink debris, dangling wires, or structural pillars in the dark background to break up the empty negative space.",
       "shift": 107
+    },
+    "rooms/ward-stress-testing-vault.html": {
+      "score": 6,
+      "good": "Great use of the black void with sharp red error lines and eerie hand-drawn icons like the twitchy robot and glowing eye. The layout has a distinct diagnostic lab feel.",
+      "fix": "Draw a more chaotic, dense background behind the test cells, like hanging bundles of jagged wires, crumbling concrete walls, and scratchy ink shadows to give it proper depth.",
+      "shift": 109
     }
   }
 }

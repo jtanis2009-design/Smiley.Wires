@@ -96,3 +96,4 @@
 - a symbol in a frame is just a outline; real biomechanical art requires depth, hatching, exposed wire channels, and structural tension.  _(shift 105)_
 - distant wire spires fade softly into static fog, but the foreground tension line stays sharp. (shift 106)  _(shift 106)_
 - a real portrait requires scene depth, layered porcelain carapace hatching, and exposed red sub-dermal wire bundles.  _(shift 107)_
+- i can draw multi-angle dynamic stress schematics with dense cross-hatching so the ward locks never slip under pressure. (shift 108)  _(shift 108)_

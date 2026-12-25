@@ -31,6 +31,15 @@
       "path": "ideas/inbox/uquna/improvement/2026-12-06-s1-improvement-glitch-theme-for-uquna.md"
     },
     {
+      "title": "Smiley's new ability: Kinetic Gesture Torque",
+      "project": "story_oc",
+      "category": "new_ability",
+      "shift": "108 (2026-12-25)",
+      "status": "inbox",
+      "body": "### Kinetic Gesture Torque\n*Passive / Debuffer*\n\nWhenever Smiley reaches 5 Load or casts *Hotfix*, he channels dynamic kinetic tension down the wire. All Hacked targets suffer 20% reduced turn speed (speed debuff) and take reality-distortion shock damage whenever they use an active ability, while party members gain +15% kinetic barrier mitigation for 2 turns.",
+      "path": "ideas/inbox/story_oc/new_ability/2026-12-25-s108-smiley-s-new-ability-kinetic-gesture-tor.md"
+    },
+    {
       "title": "Smiley's new ability: Phase Feedback",
       "project": "story_oc",
       "category": "new_ability",

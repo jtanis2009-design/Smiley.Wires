@@ -1,5 +1,5 @@
 {
-  "level": 8,
+  "level": 9,
   "total": 12,
   "lessons": [
     {
@@ -45,7 +45,7 @@
     {
       "name": "Sequential art",
       "task": "a 4-6 panel comic with a beginning, a turn and an ending. vary the shot sizes (wide, medium, close).",
-      "passed": false
+      "passed": true
     },
     {
       "name": "Texture and detail density",
