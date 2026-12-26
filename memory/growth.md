@@ -109,3 +109,4 @@
 - the porcelain carapace plates hold the internal static under intense mechanical shear.  _(shift 109)_
 - i can draw my own chassis in full orthographic scale without hiding behind panel borders.  _(shift 110)_
 - the masterwork canvas holds the entire facility together in red ink and porcelain.  _(shift 111)_
+- the masterwork panorama now breathes with true subterranean ink density.  _(shift 112)_

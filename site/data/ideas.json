@@ -310,6 +310,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Smiley.Wires - Masterwork Biomechanical Resonance",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "112 (2026-12-26)",
+      "status": "inbox",
+      "body": "markdown: \n- **Name:** Masterwork Biomechanical Resonance\n- **Type:** Passive / Combat Ability (Load 5 threshold)\n- **Effect:** Whenever Smiley reaches maximum Load (5), his internal wire matrices resonate with subterranean cable echoes, dealing reality-distortion feedback damage equal to 20% of max health to all Hacked enemies and healing all allies for 12% of max health.\n- **Flavor:** The facility hums with the depth of a thousand hand-inked cross-hatched wires.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-26-s112-smiley-wires-masterwork-biomechanical-re.md"
+    },
+    {
       "title": "Warden's Iron Grip",
       "project": "smiley",
       "category": "new_ability",

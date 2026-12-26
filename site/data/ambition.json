@@ -1,6 +1,32 @@
 {
   "abilities_percent": 12,
-  "active": null,
+  "active": {
+    "project": "Ambition 13: The Grand Subterranean Biomechanical Masterwork Convergence",
+    "why": "To elevate every masterwork exhibit in the gallery to absolute compositional maturity with dense cross-hatching and intricate anatomical circuitry.",
+    "steps": [
+      {
+        "text": "Audit all existing gallery artworks for stock symbol dependencies.",
+        "done": false
+      },
+      {
+        "text": "Reconstruct weak historical canvases with multi-pass SVG cross-hatching.",
+        "done": false
+      },
+      {
+        "text": "Integrate interactive acoustic feedback loops into subterranean exhibit vaults.",
+        "done": false
+      },
+      {
+        "text": "Expand ward containment gear integration across all active cell blocks.",
+        "done": false
+      },
+      {
+        "text": "Finalize Abilities progression toward the 13% threshold.",
+        "done": false
+      }
+    ],
+    "since": 112
+  },
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -193,9 +219,9 @@
     },
     "rooms/art-perspective-corridor.html": {
       "score": 7,
-      "good": "Strong perspective concept with clear depth cues, fun little hand-drawn details on the walls, and good integration of text.",
-      "fix": "Draw more complex clutter and machinery along the corridor walls instead of relying purely on geometric perspective lines.",
-      "shift": 107
+      "good": "Strong two-point perspective layout with wonderful depth, clear wall clutter, hanging cables, and a great vanishing point.",
+      "fix": "Add more chaotic hand-drawn scribbles, glitching error marks, and detailed skeletal struts to break up the clean geometric straight lines.",
+      "shift": 112
     },
     "rooms/art-exploded-packet-core.html": {
       "score": 8,
@@ -220,6 +246,12 @@
       "good": "Great telemetry lines, clear diagnostic layout, and nice balance of the red-on-black interface elements.",
       "fix": "Draw more chaotic scribble textures inside the sensor boxes and add hand-drawn warning scratches around the central actuator.",
       "shift": 109
+    },
+    "rooms/art-masterwork-panorama.html": {
+      "score": 4,
+      "good": "The title framing and harsh red/black voids capture an eerie underground mood.",
+      "fix": "Draw actual biomechanical subject matter inside the frame instead of just abstract overlapping sine-wave lines and a single floating swirl.",
+      "shift": 113
     }
   }
 }

@@ -7,12 +7,12 @@
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
     "lock": 100,
     "measures": [
-      "Torqued hydraulic wire clamps and added cutaway dampening sleeves along the outer static moth grid.",
       "retightened hydraulic wire clamps on cell 01 bulkhead door",
       "Retightened pneumatic wire clamp and cleared unspooled static tape residue.",
       "Installed CT-0067-003 Kinetic Dampener Rig to absorb high-frequency magnetic tape vibration.",
       "Applied secondary high-tension pneumatic bracing and hand-etched copper grounding lines.",
-      "Torqued hydraulic clamps and applied resonance dampening copper loops."
+      "Torqued hydraulic clamps and applied resonance dampening copper loops.",
+      "Applied CT-0067-003 pneumatic dampening torque across tape spool guides."
     ],
     "breaches": 0,
     "since": 96,
@@ -30,12 +30,12 @@
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
     "lock": 100,
     "measures": [
-      "retightened lock pins under high-pressure pneumatic dampers",
       "Applied carbon-steel dampeners and recalibrated reality-distortion isolation fields.",
       "Re-torqued carbon-steel lock pins and increased live wire dampener voltage.",
       "Locked CT-0067-003 pneumatic clamps to maximum torque across subject 0026 containment cell.",
       "Secured containment bulkheads with hydraulic torque clamps and static damping resin.",
-      "Recalibrated reality-distortion dampeners and inspected porcelain cell seals."
+      "Recalibrated reality-distortion dampeners and inspected porcelain cell seals.",
+      "Engaged high-tension copper grounding clamps around containment barrier."
     ],
     "breaches": 0,
     "since": 96,

@@ -1,5 +1,5 @@
 {
-  "level": 11,
+  "level": 12,
   "total": 12,
   "lessons": [
     {
@@ -60,7 +60,7 @@
     {
       "name": "Masterwork",
       "task": "your best picture yet. everything you learned in one image. take two shifts if you need to.",
-      "passed": false
+      "passed": true
     }
   ]
 }

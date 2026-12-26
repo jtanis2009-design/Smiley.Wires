@@ -100,3 +100,4 @@
 - a real anatomical sheet requires dense hatching, porcelain plates, and sub-dermal wire tension.  _(shift 109)_
 - a symbol in a box is just a placeholder; true craft requires a continuous, drawn figure with depth, light, and hatching.  _(shift 110)_
 - a masterwork is not just a drawing; it is the convergence of every wire, shadow, and porcelain plate we ever built.  _(shift 111)_
+- a real masterpiece requires dense cross-hatching and biomechanical depth, never simple stock placeholders.  _(shift 112)_

@@ -1,5 +1,118 @@
 [
   {
+    "designation": "CT-0067-005",
+    "kind": "containment_tool",
+    "name": "CT-0067-005 Biomechanical Resonance Collar",
+    "world": "own",
+    "for_subject": "0026 Smiley, the Smiling Blight",
+    "summary": "High-tension containment collar wound with cross-hatched raw copper induction coils.",
+    "how_it_works": "Absorbs hyper-kinetic reality distortion spikes from contained entities and shunts them directly into subterranean copper grounding trunks.",
+    "specs": {
+      "slot": "Neck / Containment Ring",
+      "power draw": "15%",
+      "effect": "Absorbs 45% kinetic strike variance",
+      "cooldown": "2 turns",
+      "rarity": "Prototype"
+    },
+    "drawback": "Emits a continuous 60Hz acoustic hum that attracts static moths.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CT-0067-005 BIOMECHANICAL RESONANCE COLLAR",
+      "sky": "#0d0d0d",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 50,
+          "y": 50,
+          "w": 600,
+          "h": 320,
+          "fill": "#121212",
+          "color": "#e8232b"
+        },
+        {
+          "hatch": [
+            [
+              50,
+              50
+            ],
+            [
+              650,
+              50
+            ],
+            [
+              650,
+              370
+            ],
+            [
+              50,
+              370
+            ]
+          ],
+          "gap": 12,
+          "angle": 45,
+          "color": "#1a0405"
+        },
+        {
+          "shape": "circle",
+          "x": 350,
+          "y": 210,
+          "r": 90,
+          "fill": "#0a0a0a",
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "shape": "spiral",
+          "x": 350,
+          "y": 210,
+          "r": 60,
+          "turns": 5,
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              150,
+              210
+            ],
+            [
+              260,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "path": [
+            [
+              440,
+              210
+            ],
+            [
+              550,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "text": "FIG. 0067.COL_05 // INDUCTION COLLAR",
+          "x": 70,
+          "y": 90,
+          "size": 12,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 112,
+    "date": "2026-12-26"
+  },
+  {
     "designation": "CT-0067-004",
     "kind": "containment_tool",
     "name": "CT-0067-004 Kinetic Resonance Dampener",
@@ -15,7 +128,7 @@
       "rarity": "Prototype"
     },
     "drawback": "Emits an audible 60Hz hum that attracts static moths.",
-    "status": "prototype",
+    "status": "field-ready",
     "schematic": {
       "w": 700,
       "h": 420,
@@ -79,7 +192,10 @@
       ]
     },
     "shift": 111,
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "notes": [
+      "Tested against Ward CELL-02 reality variance with acceptable containment stability."
+    ]
   },
   {
     "designation": "CW-0067-006",

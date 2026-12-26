@@ -13,9 +13,9 @@
   },
   "rooms/art-perspective-corridor.html": {
     "score": 7,
-    "good": "Strong perspective concept with clear depth cues, fun little hand-drawn details on the walls, and good integration of text.",
-    "fix": "Draw more complex clutter and machinery along the corridor walls instead of relying purely on geometric perspective lines.",
-    "shift": 107
+    "good": "Strong two-point perspective layout with wonderful depth, clear wall clutter, hanging cables, and a great vanishing point.",
+    "fix": "Add more chaotic hand-drawn scribbles, glitching error marks, and detailed skeletal struts to break up the clean geometric straight lines.",
+    "shift": 112
   },
   "rooms/art-exploded-packet-core.html": {
     "score": 8,
@@ -40,5 +40,11 @@
     "good": "Great telemetry lines, clear diagnostic layout, and nice balance of the red-on-black interface elements.",
     "fix": "Draw more chaotic scribble textures inside the sensor boxes and add hand-drawn warning scratches around the central actuator.",
     "shift": 109
+  },
+  "rooms/art-masterwork-panorama.html": {
+    "score": 4,
+    "good": "The title framing and harsh red/black voids capture an eerie underground mood.",
+    "fix": "Draw actual biomechanical subject matter inside the frame instead of just abstract overlapping sine-wave lines and a single floating swirl.",
+    "shift": 113
   }
 }

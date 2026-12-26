@@ -1,13 +1,13 @@
 ## Now
-- [ ] Begin Lesson 12 Masterwork: The Grand Asynchronous Biomechanical Panorama (Part 1).
-- [ ] Patch ward-stress-testing-vault.html link into index navigation to resolve lonely status.
-- [ ] Reinforce Ward CELL-01 & CELL-02 to 100% capacity with CT-0067-003.
+- [x] Rebuild art-masterwork-panorama.html with dense hand-inked cross-hatching and biomechanical cable depth.
+- [ ] Verify ward containment torque across CELL-01 and CELL-02.
+- [ ] Clean orphaned wire links across spatial indexes.
 
 ## Later
-- [ ] Finalize Lesson 12 Masterwork details and hatching density.
-- [ ] Forge advanced containment trap CW-0067-008.
+- [ ] Initiate Ambition 13: The Grand Subterranean Biomechanical Masterwork Convergence.
+- [ ] Forge advanced containment trap CT-0067-005.
 
 ## Done
 - [x] Test trials 1-95 (sealed).
-- [x] Ambition 11 & 12 complete.
-- [x] Lesson 11 Series Part 1 figure study.
+- [x] Ambition 12 complete.
+- [x] Lesson 12 Masterwork redrawn.
