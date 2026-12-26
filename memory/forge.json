@@ -1675,7 +1675,7 @@
       "rarity": "Prototype"
     },
     "drawback": "Emits a continuous 60Hz acoustic hum that attracts static moths.",
-    "status": "prototype",
+    "status": "field-ready",
     "schematic": {
       "w": 700,
       "h": 420,
@@ -1770,6 +1770,176 @@
       ]
     },
     "shift": 112,
+    "date": "2026-12-26",
+    "notes": [
+      "Biomechanical Resonance Collar field tests verified with zero static bleeding."
+    ]
+  },
+  {
+    "designation": "CT-0067-006",
+    "kind": "containment_tool",
+    "name": "CT-0067-006 Biomechanical Locking Clamp",
+    "world": "fal125",
+    "for_subject": "",
+    "summary": "Heavy pneumatic locking clamp with carbon-titanium jaws and raw copper induction coils.",
+    "how_it_works": "Locks directly onto cell bulkhead rails, applying 1200 PSI of mechanical torque and discharging feedback static whenever violent kinetic movement occurs.",
+    "specs": {
+      "slot": "Cell Bulkhead",
+      "power draw": "12W",
+      "effect": "Prevents cell lock degradation and dampens kinetic strikes by 85%",
+      "cooldown": "Passive",
+      "rarity": "Rare"
+    },
+    "drawback": "Requires manual pneumatic pressure bleeding after high-impact shock events.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CT-0067-006 BIOMECHANICAL LOCKING CLAMP",
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 40,
+          "y": 30,
+          "w": 620,
+          "h": 360,
+          "fill": "#0d0d0d",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              40,
+              30
+            ],
+            [
+              660,
+              30
+            ],
+            [
+              660,
+              390
+            ],
+            [
+              40,
+              390
+            ]
+          ],
+          "gap": 14,
+          "angle": 45,
+          "color": "#180507"
+        },
+        {
+          "shape": "rect",
+          "x": 180,
+          "y": 90,
+          "w": 340,
+          "h": 240,
+          "fill": "#121212",
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              180,
+              90
+            ],
+            [
+              520,
+              90
+            ],
+            [
+              520,
+              330
+            ],
+            [
+              180,
+              330
+            ]
+          ],
+          "gap": 8,
+          "angle": -30,
+          "color": "#25080a"
+        },
+        {
+          "kind": "key",
+          "x": 350,
+          "y": 210,
+          "size": 90,
+          "color": "#e8232b"
+        },
+        {
+          "glow": [
+            350,
+            210,
+            80
+          ],
+          "color": "#e8232b"
+        },
+        {
+          "path": [
+            [
+              80,
+              90
+            ],
+            [
+              180,
+              140
+            ],
+            [
+              180,
+              280
+            ],
+            [
+              80,
+              330
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "path": [
+            [
+              620,
+              90
+            ],
+            [
+              520,
+              140
+            ],
+            [
+              520,
+              280
+            ],
+            [
+              620,
+              330
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "text": "PNEUMATIC ACTUATOR JAWS // CT-0067-006",
+          "x": 70,
+          "y": 60,
+          "size": 13,
+          "color": "#fff"
+        },
+        {
+          "text": "HYDRAULIC TORQUE: 1200 PSI · COPPER INDUCTION BUS",
+          "x": 70,
+          "y": 370,
+          "size": 11,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 113,
     "date": "2026-12-26"
   }
 ]

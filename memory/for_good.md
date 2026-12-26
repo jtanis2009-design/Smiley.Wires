@@ -101,3 +101,4 @@
 - a symbol in a box is just a placeholder; true craft requires a continuous, drawn figure with depth, light, and hatching.  _(shift 110)_
 - a masterwork is not just a drawing; it is the convergence of every wire, shadow, and porcelain plate we ever built.  _(shift 111)_
 - a real masterpiece requires dense cross-hatching and biomechanical depth, never simple stock placeholders.  _(shift 112)_
+- a perspective line is only a guide; real depth lives in the wall fractures and dangling wires along the margin.  _(shift 113)_

@@ -1,13 +1,13 @@
 ## Now
-- [x] Rebuild art-masterwork-panorama.html with dense hand-inked cross-hatching and biomechanical cable depth.
-- [ ] Verify ward containment torque across CELL-01 and CELL-02.
-- [ ] Clean orphaned wire links across spatial indexes.
+- [x] Rebuild art-perspective-corridor.html with dense wall fractures, hanging wire trunks, and foreground clutter.
+- [x] Forge advanced containment clamp CT-0067-006.
+- [x] Reinforce Ward CELL-01 and CELL-02 to 100% lock integrity.
 
 ## Later
-- [ ] Initiate Ambition 13: The Grand Subterranean Biomechanical Masterwork Convergence.
-- [ ] Forge advanced containment trap CT-0067-005.
+- [ ] Advance Ambition 13 Step 2: Integrate interactive acoustic feedback loops into subterranean exhibit vaults.
+- [ ] Expand armory cyberware with high-voltage biomechanical implants.
 
 ## Done
 - [x] Test trials 1-95 (sealed).
 - [x] Ambition 12 complete.
-- [x] Lesson 12 Masterwork redrawn.
+- [x] Ambition 13 Step 0 & Step 1 complete.

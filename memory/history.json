@@ -1,18 +1,5 @@
 [
   {
-    "shift": 63,
-    "date": "2026-12-18",
-    "focus": "build_space",
-    "changelog": "Built acoustic-tape-rewinder.html for Ambition 6 Step 3.",
-    "builds": [
-      "site/rooms/acoustic-tape-rewinder.html"
-    ],
-    "ideas": [
-      "Smiley.wires - 6% Ability Unlock: Acoustic Induction Bus"
-    ],
-    "rebuilt": []
-  },
-  {
     "shift": 64,
     "date": "2026-12-18",
     "focus": "build_space",
@@ -700,6 +687,25 @@
     "patches": 0,
     "rebuilt": [
       "site/rooms/art-masterwork-panorama.html"
+    ]
+  },
+  {
+    "shift": 113,
+    "date": "2026-12-26",
+    "focus": "build_space",
+    "changelog": "Rebuilt art-perspective-corridor.html with dense wall clutter, forged CT-0067-006, and reinforced Ward cells.",
+    "builds": [
+      "site/rooms/art-perspective-corridor.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Biomechanical Lockout"
+    ],
+    "forged": [
+      "CT-0067-006 CT-0067-006 Biomechanical Locking Clamp"
+    ],
+    "patches": 0,
+    "rebuilt": [
+      "site/rooms/art-perspective-corridor.html"
     ]
   }
 ]

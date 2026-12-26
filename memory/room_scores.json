@@ -13,9 +13,9 @@
   },
   "rooms/art-perspective-corridor.html": {
     "score": 7,
-    "good": "Strong two-point perspective layout with wonderful depth, clear wall clutter, hanging cables, and a great vanishing point.",
-    "fix": "Add more chaotic hand-drawn scribbles, glitching error marks, and detailed skeletal struts to break up the clean geometric straight lines.",
-    "shift": 112
+    "good": "Clear two-point perspective structure, great atmosphere with the central vanishing glow, and nice inclusion of debris and little character figures.",
+    "fix": "Draw more hanging cables, dangling conduits, and jagged wall fractures along the corridor margins to make the perspective feel more cluttered and alive.",
+    "shift": 113
   },
   "rooms/art-exploded-packet-core.html": {
     "score": 8,
@@ -42,9 +42,9 @@
     "shift": 109
   },
   "rooms/art-masterwork-panorama.html": {
-    "score": 4,
-    "good": "The title framing and harsh red/black voids capture an eerie underground mood.",
-    "fix": "Draw actual biomechanical subject matter inside the frame instead of just abstract overlapping sine-wave lines and a single floating swirl.",
+    "score": 8,
+    "good": "Strong symmetrical composition, rich biomechanical detailing with stacked chassis blocks, glowing red core, and the tiny robots framing the base.",
+    "fix": "Add more chaotic hand-drawn wiring tangled across the upper arches and incorporate more textured ink shading behind the central spire to deepen the black void.",
     "shift": 113
   }
 }

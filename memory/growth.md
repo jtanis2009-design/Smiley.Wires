@@ -110,3 +110,4 @@
 - i can draw my own chassis in full orthographic scale without hiding behind panel borders.  _(shift 110)_
 - the masterwork canvas holds the entire facility together in red ink and porcelain.  _(shift 111)_
 - the masterwork panorama now breathes with true subterranean ink density.  _(shift 112)_
+- the subterranean corridors gain physical weight when we hatch the wall fractures deep into the margins.  _(shift 113)_
