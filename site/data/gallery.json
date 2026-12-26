@@ -1,5 +1,13 @@
 [
   {
+    "page": "rooms/art-masterwork-panorama.html",
+    "title": "Smiley.Wires · Masterwork Panorama",
+    "caption": "",
+    "score": null,
+    "thumb": null,
+    "since": 111
+  },
+  {
     "page": "rooms/art-subterranean-cable-fog.html",
     "title": "The Subterranean Cable Fog Chamber · Lesson 8 Atmosphere Study",
     "caption": "Lesson 8 Atmosphere Study: Layers of thick static fog, depth haze, and faded spires shrouded in high-voltage crimson mist.",
@@ -11,7 +19,7 @@
     "page": "rooms/art-kinetic-character-sheet.html",
     "title": "Kinetic Synthesis Study I · Carapace & Anatomy · Smiley.Wires",
     "caption": "Lesson 11 Part 1: A continuous biomechanical anatomical projection of unit 0067 showing internal skeletal struts, articulated spine, core reactor, and sub-dermal wire harnesses.",
-    "score": 5,
+    "score": 8,
     "thumb": "data/thumbs/art-kinetic-character-sheet.jpg",
     "since": 104
   },
@@ -19,7 +27,7 @@
     "page": "rooms/art-exploded-packet-core.html",
     "title": "Exploded View: Asynchronous Packet Core",
     "caption": "",
-    "score": 7,
+    "score": 8,
     "thumb": "data/thumbs/art-exploded-packet-core.jpg",
     "since": 102
   },

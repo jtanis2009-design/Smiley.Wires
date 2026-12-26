@@ -517,6 +517,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley's new ability: Masterwork Kinetic Resonance",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "111 (2026-12-26)",
+      "status": "inbox",
+      "body": "When Smiley reaches Load 5 during combat, his porcelain carapace plates resonate at 60Hz, automatically applying Hacked status to all enemy combatants while boosting ally healing over time by 20%.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-26-s111-smiley-s-new-ability-masterwork-kinetic.md"
+    },
+    {
       "title": "Smiley's new ability: Kinetic Carapace Overclock",
       "project": "fal125",
       "category": "new_ability",

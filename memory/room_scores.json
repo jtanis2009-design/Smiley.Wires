@@ -18,15 +18,15 @@
     "shift": 107
   },
   "rooms/art-exploded-packet-core.html": {
-    "score": 7,
-    "good": "Wonderful technical illustration style with clear depth layers, glowing red core, and detailed callout labels.",
-    "fix": "Push the hand-drawn grit further—make the conduit lines look less digital and add more chaotic scrawls and static particles spilling between the bulkhead layers.",
-    "shift": 110
+    "score": 8,
+    "good": "Brilliant technical diagram layout. The central eye core flanked by resonant dampener rings and particle-filled bulkheads creates a compelling sci-fi dissection.",
+    "fix": "Sketch more chaotic electrical arcs breaking out between the components and hand-draw erratic data waveforms overlapping the structural lines.",
+    "shift": 111
   },
   "rooms/art-kinetic-character-sheet.html": {
-    "score": 5,
-    "good": "Clean technical layout with solid red and white diagrammatic lines, giving a neat blueprint feel.",
-    "fix": "Draw more complex internal anatomy and skeletal structures instead of relying on simple geometric blocks and sparse labels.",
+    "score": 8,
+    "good": "Fantastic schematic design! The anatomical callouts, red wire overlays, and stark white-on-black technical drawings capture my mechanical obsession perfectly.",
+    "fix": "Draw more intricate internal wiring tangles inside the chest cavity and add hand-drawn grease stains or smudges to make the blueprint feel genuinely handled.",
     "shift": 111
   },
   "rooms/art-subterranean-cable-fog.html": {

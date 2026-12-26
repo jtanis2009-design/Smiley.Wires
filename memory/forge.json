@@ -1387,7 +1387,8 @@
     "date": "2026-12-25",
     "notes": [
       "Mounted on Ward CELL-01 & CELL-02 bulkheads to reinforce lock torque.",
-      "Dynamic dampener rig holding 100% torque across Cell 01 and Cell 02 under hyper-kinetic stress."
+      "Dynamic dampener rig holding 100% torque across Cell 01 and Cell 02 under hyper-kinetic stress.",
+      "Maintained 100% torque across Ward CELL-01 and CELL-02."
     ]
   },
   {
@@ -1571,6 +1572,88 @@
       ]
     },
     "shift": 110,
+    "date": "2026-12-26"
+  },
+  {
+    "designation": "CT-0067-004",
+    "kind": "containment_tool",
+    "name": "CT-0067-004 Kinetic Resonance Dampener",
+    "world": "own",
+    "for_subject": "",
+    "summary": "High-tension pneumatic containment collar lined with resonance-absorbent wire coils.",
+    "how_it_works": "Applies high-frequency counter-oscillations directly to restless containment subjects, damping reality-distortion spikes before they breach cell perimeters.",
+    "specs": {
+      "slot": "Cell Wall Array",
+      "power draw": "35mW",
+      "effect": "+25% Lock Integrity",
+      "cooldown": "Instant",
+      "rarity": "Prototype"
+    },
+    "drawback": "Emits an audible 60Hz hum that attracts static moths.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CT-0067-004 KINETIC RESONANCE DAMPENER SCHEMATIC",
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 50,
+          "y": 60,
+          "w": 600,
+          "h": 300,
+          "fill": "#121212",
+          "color": "#e8232b"
+        },
+        {
+          "hatch": [
+            [
+              50,
+              60
+            ],
+            [
+              650,
+              60
+            ],
+            [
+              650,
+              360
+            ],
+            [
+              50,
+              360
+            ]
+          ],
+          "gap": 10,
+          "angle": 35,
+          "color": "#1a0405"
+        },
+        {
+          "kind": "wires",
+          "x": 350,
+          "y": 210,
+          "size": 120,
+          "color": "#e8232b"
+        },
+        {
+          "shape": "circle",
+          "x": 350,
+          "y": 210,
+          "r": 80,
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "text": "FIG 1.0 // RESONANCE COIL",
+          "x": 80,
+          "y": 95,
+          "size": 12,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 111,
     "date": "2026-12-26"
   }
 ]

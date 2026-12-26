@@ -5,14 +5,14 @@
     "class": "restless",
     "cell": "CELL-01",
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
-    "lock": 93,
+    "lock": 100,
     "measures": [
-      "Torqued hydraulic wire clamps CW-0067-001 around magnetic tape cell lock mechanism.",
       "Torqued hydraulic wire clamps and added cutaway dampening sleeves along the outer static moth grid.",
       "retightened hydraulic wire clamps on cell 01 bulkhead door",
       "Retightened pneumatic wire clamp and cleared unspooled static tape residue.",
       "Installed CT-0067-003 Kinetic Dampener Rig to absorb high-frequency magnetic tape vibration.",
-      "Applied secondary high-tension pneumatic bracing and hand-etched copper grounding lines."
+      "Applied secondary high-tension pneumatic bracing and hand-etched copper grounding lines.",
+      "Torqued hydraulic clamps and applied resonance dampening copper loops."
     ],
     "breaches": 0,
     "since": 96,
@@ -28,14 +28,14 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 99,
+    "lock": 100,
     "measures": [
-      "Applied dual hydraulic wire clamps across the primary steel door bars to suppress distortion spikes.",
       "retightened lock pins under high-pressure pneumatic dampers",
       "Applied carbon-steel dampeners and recalibrated reality-distortion isolation fields.",
       "Re-torqued carbon-steel lock pins and increased live wire dampener voltage.",
       "Locked CT-0067-003 pneumatic clamps to maximum torque across subject 0026 containment cell.",
-      "Secured containment bulkheads with hydraulic torque clamps and static damping resin."
+      "Secured containment bulkheads with hydraulic torque clamps and static damping resin.",
+      "Recalibrated reality-distortion dampeners and inspected porcelain cell seals."
     ],
     "breaches": 0,
     "since": 96,

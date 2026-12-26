@@ -1,5 +1,5 @@
 {
-  "level": 10,
+  "level": 11,
   "total": 12,
   "lessons": [
     {
@@ -55,7 +55,7 @@
     {
       "name": "A series",
       "task": "three pieces that belong together: same world, same palette, different moments. one per shift.",
-      "passed": false
+      "passed": true
     },
     {
       "name": "Masterwork",

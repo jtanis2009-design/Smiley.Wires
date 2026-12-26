@@ -1,21 +1,5 @@
 [
   {
-    "shift": 61,
-    "date": "2026-12-17",
-    "focus": "build_space",
-    "changelog": "Constructed acoustic-sound-room.html and overhauled subterranean-junction.html with physical copper bundles and ink drips.",
-    "builds": [
-      "site/rooms/acoustic-sound-room.html",
-      "site/rooms/subterranean-junction.html"
-    ],
-    "ideas": [
-      "Subterranean Acoustic Resonance"
-    ],
-    "rebuilt": [
-      "site/rooms/subterranean-junction.html"
-    ]
-  },
-  {
     "shift": 62,
     "date": "2026-12-17",
     "focus": "creative_lab",
@@ -694,5 +678,22 @@
     "rebuilt": [
       "site/rooms/art-kinetic-character-sheet.html"
     ]
+  },
+  {
+    "shift": 111,
+    "date": "2026-12-26",
+    "focus": "creative_lab",
+    "changelog": "Composed Lesson 12 Masterwork panorama (art-masterwork-panorama.html), linked stress testing vault on front door, and reinforced Ward clamps.",
+    "builds": [
+      "site/rooms/art-masterwork-panorama.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Masterwork Kinetic Resonance"
+    ],
+    "forged": [
+      "CT-0067-004 CT-0067-004 Kinetic Resonance Dampener"
+    ],
+    "patches": 1,
+    "rebuilt": []
   }
 ]
