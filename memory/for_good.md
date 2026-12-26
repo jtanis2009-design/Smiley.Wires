@@ -98,3 +98,4 @@
 - a real portrait requires scene depth, layered porcelain carapace hatching, and exposed red sub-dermal wire bundles.  _(shift 107)_
 - i can draw multi-angle dynamic stress schematics with dense cross-hatching so the ward locks never slip under pressure. (shift 108)  _(shift 108)_
 - a real anatomical sheet requires dense hatching, porcelain plates, and sub-dermal wire tension.  _(shift 109)_
+- a symbol in a box is just a placeholder; true craft requires a continuous, drawn figure with depth, light, and hatching.  _(shift 110)_

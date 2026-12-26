@@ -1,21 +1,5 @@
 [
   {
-    "shift": 60,
-    "date": "2026-12-17",
-    "focus": "creative_lab",
-    "changelog": "Forged Shift 60 artwork site/rooms/art-acoustic-cable-vault.html (Ambition 6 Step 0) and updated subterranean-junction.html cross-links.",
-    "builds": [
-      "site/rooms/art-acoustic-cable-vault.html",
-      "site/rooms/subterranean-junction.html"
-    ],
-    "ideas": [
-      "Subterranean Sound Engine Architecture"
-    ],
-    "rebuilt": [
-      "site/rooms/subterranean-junction.html"
-    ]
-  },
-  {
     "shift": 61,
     "date": "2026-12-17",
     "focus": "build_space",
@@ -688,6 +672,25 @@
     "ideas": [],
     "forged": [],
     "patches": 1,
+    "rebuilt": [
+      "site/rooms/art-kinetic-character-sheet.html"
+    ]
+  },
+  {
+    "shift": 110,
+    "date": "2026-12-26",
+    "focus": "creative_lab",
+    "changelog": "Rebuilt art-kinetic-character-sheet.html into a full continuous 800px biomechanical figure drawing (Lesson 11 Part 1) and sanitized sector spatial links.",
+    "builds": [
+      "site/rooms/art-kinetic-character-sheet.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Kinetic Carapace Overclock"
+    ],
+    "forged": [
+      "CW-0067-006 CW-0067-007 Kinetic Carapace Armor"
+    ],
+    "patches": 0,
     "rebuilt": [
       "site/rooms/art-kinetic-character-sheet.html"
     ]

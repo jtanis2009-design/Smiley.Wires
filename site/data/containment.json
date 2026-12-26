@@ -5,7 +5,7 @@
     "class": "restless",
     "cell": "CELL-01",
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
-    "lock": 100,
+    "lock": 93,
     "measures": [
       "Torqued hydraulic wire clamps CW-0067-001 around magnetic tape cell lock mechanism.",
       "Torqued hydraulic wire clamps and added cutaway dampening sleeves along the outer static moth grid.",
@@ -28,7 +28,7 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 100,
+    "lock": 99,
     "measures": [
       "Applied dual hydraulic wire clamps across the primary steel door bars to suppress distortion spikes.",
       "retightened lock pins under high-pressure pneumatic dampers",

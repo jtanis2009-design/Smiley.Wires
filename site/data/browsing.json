@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 110,
+    "date": "2026-12-26",
+    "real": true
+  },
+  {
+    "shift": 110,
+    "date": "2026-12-26",
+    "real": false,
+    "site": "wires.null/lesson-11-series-composition",
+    "title": "Lesson 11: Multi-Part Illustration Series in Red, White, and Black",
+    "note": "A series connects three distinct moments or angles across a single visual theme."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 109,
     "date": "2026-12-25",
     "real": true
@@ -1182,21 +1198,5 @@
     "site": "wires.null/glitch-containment-depth",
     "title": "Cross-Hatching Digital Entities & Hardware Debris",
     "note": "Studied layering cathode-ray tubes and magnetic reels around tall shadowy subjects."
-  },
-  {
-    "site": "site/rooms/grand-gallery.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 38,
-    "date": "2026-12-15",
-    "real": true
-  },
-  {
-    "shift": 38,
-    "date": "2026-12-15",
-    "real": false,
-    "site": "wires.null/dead-media-archival",
-    "title": "Archiving Save Files in Ink Environments",
-    "note": "Magnetic spools drift on static tides when power drops to 0%."
   }
 ]

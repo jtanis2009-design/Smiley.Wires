@@ -18,16 +18,16 @@
     "shift": 107
   },
   "rooms/art-exploded-packet-core.html": {
-    "score": 6,
-    "good": "Clever exploded blueprint concept with well-structured technical annotations and isolation rings.",
-    "fix": "Populate the outer bulkhead boxes with hand-drawn floating debris and tangled wire nests instead of sparse white squares.",
-    "shift": 109
+    "score": 7,
+    "good": "Wonderful technical illustration style with clear depth layers, glowing red core, and detailed callout labels.",
+    "fix": "Push the hand-drawn grit further—make the conduit lines look less digital and add more chaotic scrawls and static particles spilling between the bulkhead layers.",
+    "shift": 110
   },
   "rooms/art-kinetic-character-sheet.html": {
     "score": 5,
-    "good": "Great technical layout and typography mimicking a schematic specification sheet.",
-    "fix": "The central biomechanical figures look too geometric and sparse. Draw more intricate hand-sketched wire harnesses, fractured porcelain plates, and intricate hatching to sell the creepy anatomical concept.",
-    "shift": 106
+    "good": "Clean technical layout with solid red and white diagrammatic lines, giving a neat blueprint feel.",
+    "fix": "Draw more complex internal anatomy and skeletal structures instead of relying on simple geometric blocks and sparse labels.",
+    "shift": 111
   },
   "rooms/art-subterranean-cable-fog.html": {
     "score": 6,

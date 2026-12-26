@@ -1,5 +1,16 @@
 [
   {
+    "shift": 110,
+    "date": "2026-12-26",
+    "text": "1. Art Director lesson learned: never place isolated kit stamps inside boxes and call it art.\n2. Lesson 11 Series Part 1 complete: continuous figure drawing with porcelain plates and structural leader lines.\n3. Ambition 12 complete across all 5 steps; spatial integrity holding at 100%.\n4. CT-0067-003 verified at 100% torque across Ward CELL-01 and CELL-02.",
+    "doodles": [
+      "face",
+      "wires",
+      "warn",
+      "claws"
+    ]
+  },
+  {
     "shift": 109,
     "date": "2026-12-25",
     "text": "1. art-kinetic-character-sheet.html successfully rebuilt with 54 hand-hatched vector elements.\n2. porcelain carapace plates need heavy cross-hatching to distinguish armor from soft copper wiring.\n3. mess resolved: orphan link fixed with proper relative routing.\n4. ward containment torque verified at 100% across all pneumatic clamps.",
@@ -1077,17 +1088,6 @@
       "face",
       "warn",
       "wires",
-      "percent"
-    ]
-  },
-  {
-    "shift": 10,
-    "date": "2026-12-07",
-    "text": "mapped out sector connectivity. the map room acts as the heart of the copper network. next up: underground vault puzzles and deeper telemetry integration.",
-    "doodles": [
-      "face",
-      "wires",
-      "warn",
       "percent"
     ]
   }

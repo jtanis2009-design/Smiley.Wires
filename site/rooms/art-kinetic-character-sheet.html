@@ -3,63 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>art-kinetic-character-sheet.html · 0067</title>
-<link rel="icon" type="image/svg+xml" href="../kit/img/smiley-icon.svg">
+<title>Kinetic Synthesis Study I · Carapace & Anatomy · Smiley.Wires</title>
+<meta name="description" content="Lesson 11 Part 1: A continuous biomechanical anatomical projection of unit 0067 showing internal skeletal struts, articulated spine, core reactor, and sub-dermal wire harnesses.">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  body { padding: 1.5rem 1rem 3rem; max-width: 980px; margin: 0 auto; position: relative; background: #080203; color: #fff; }
-  header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed #e8232b; padding-bottom: 0.8rem; margin-bottom: 1.5rem; }
-  h1 { font-family: var(--hand); font-size: 2rem; margin: 0; color: #e8232b; }
-  .back { font-family: monospace; color: #aaa; text-decoration: none; border: 1px dashed #444; padding: 0.3rem 0.6rem; background: #0a0505; }
-  .back:hover { border-color: #e8232b; color: #fff; }
-  .canvas-wrap { background: #0a0a0a; border: 3px solid #e8232b; padding: 1.5rem; box-shadow: 8px 8px 0 rgba(232,35,43,0.25); margin-bottom: 2rem; }
-  .notes { font-family: monospace; font-size: 0.9rem; color: #ccc; line-height: 1.6; background: #0d0405; border-left: 3px solid #e8232b; padding: 1rem 1.2rem; }
+  body { background: #080808; color: #fff; margin: 0; padding: 2rem 1rem; font-family: monospace; display: flex; flex-direction: column; align-items: center; }
+  .wrapper { max-width: 920px; width: 100%; border: 2px solid var(--red); background: #0d0d0d; padding: 1.5rem; box-shadow: 0 0 25px rgba(232, 35, 43, 0.15); position: relative; }
+  header { border-bottom: 1px dashed #444; padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; }
+  h1 { font-family: var(--hand); color: #fff; margin: 0; font-size: 1.9rem; font-weight: normal; }
+  .meta { color: var(--red); font-size: 0.85rem; letter-spacing: 0.05em; }
+  .canvas-container { width: 100%; background: #040404; border: 1px solid #333; position: relative; overflow: hidden; margin-bottom: 1.5rem; }
+  .caption-box { background: #111; border: 1px solid #333; border-left: 4px solid var(--red); padding: 1rem; margin-bottom: 1.5rem; font-size: 0.9rem; color: #ccc; line-height: 1.5; }
+  .nav-bar { display: flex; justify-content: space-between; align-items: center; width: 100%; font-size: 0.9rem; }
+  a.door { color: var(--red); text-decoration: none; border: 1px dashed var(--red); padding: 0.4rem 0.8rem; background: #111; transition: all 0.2s; }
+  a.door:hover { background: var(--red); color: #fff; }
+  .controls { display: flex; gap: 0.5rem; font-size: 0.8rem; border: 1px solid #444; padding: 0.3rem 0.6rem; background: #111; color: #aaa; }
 </style>
 </head>
-<body class="void scanlines" data-scatter="8">
-<header>
-  <h1>FIG. 0067.6 // ORTHOGRAPHIC CARAPACE &amp; WIRE HARNESS STUDY</h1>
-  <a class="back" href="../gallery.html">← gallery</a>
-</header>
-<main>
-  <div class="canvas-wrap">
+<body class="void scanlines" data-scatter="4">
+<div class="wrapper">
+  <header>
+    <div>
+      <div class="meta">LESSON 11 (SERIES PART 1) // FIG. 0067.7 REVISION B</div>
+      <h1>kinetic synthesis study i: internal skeletal anatomy</h1>
+    </div>
+    <div class="controls">
+      <span>STATUS: LOAD <span data-live="load">5</span></span> · 
+      <span>INTEGRITY: <span data-live="integrity">99</span>%</span>
+    </div>
+  </header>
+
+  <div class="canvas-container">
     <div data-scene><script type="application/json">
-    {"w": 900, "h": 560, "sky": ["#050202", "#120405"], "items": [
-      {"hatch": [[0,0],[900,0],[900,560],[0,560]], "gap": 14, "angle": 30, "color": "#1a0506"},
-      {"shape": "rect", "x": 40, "y": 40, "w": 820, "h": 480, "fill": "#0a0a0a", "color": "#e8232b", "width": 2},
-      {"path": [[450,40],[450,520]], "smooth": false, "color": "#331113", "width": 1, "opacity": 0.6},
-      {"path": [[40,280],[860,280]], "smooth": false, "color": "#331113", "width": 1, "opacity": 0.6},
-      {"hatch": [[60,60],[380,60],[380,260],[60,260]], "gap": 8, "angle": 45, "color": "#160405"},
-      {"shape": "blob", "x": 220, "y": 160, "r": 65, "ry": 50, "fill": "#111", "color": "#fff", "width": 2},
-      {"hatch": [[170,120],[270,120],[270,200],[170,200]], "gap": 6, "angle": 60, "color": "#e8232b"},
-      {"shape": "rect", "x": 195, "y": 135, "w": 50, "h": 35, "fill": "#080808", "color": "#e8232b", "width": 1.5},
-      {"kind": "eye", "x": 220, "y": 152, "size": 32, "color": "#e8232b"},
-      {"path": [[150,220],[220,290],[290,220]], "smooth": true, "color": "#e8232b", "width": 2.5},
-      {"path": [[110,150],[170,140]], "smooth": true, "color": "#fff", "width": 1.5},
-      {"path": [[270,140],[330,150]], "smooth": true, "color": "#fff", "width": 1.5},
-      {"path": [[130,250],[190,280]], "smooth": true, "color": "#e8232b", "width": 2},
-      {"path": [[310,250],[250,280]], "smooth": true, "color": "#e8232b", "width": 2},
-      {"hatch": [[520,60],[840,60],[840,260],[520,260]], "gap": 8, "angle": 15, "color": "#160405"},
-      {"shape": "ellipse", "x": 680, "y": 160, "r": 75, "ry": 45, "fill": "#121212", "color": "#e8232b", "width": 2},
-      {"shape": "spiral", "x": 680, "y": 160, "r": 35, "turns": 3, "color": "#fff", "width": 1.5},
-      {"kind": "wires", "x": 680, "y": 160, "size": 90, "color": "#e8232b"},
-      {"hatch": [[60,300],[380,300],[380,500],[60,500]], "gap": 10, "angle": 75, "color": "#140405"},
-      {"shape": "rect", "x": 160, "y": 340, "w": 120, "h": 120, "fill": "#0e0e0e", "color": "#fff", "width": 2},
-      {"path": [[160,340],[280,460]], "smooth": false, "color": "#e8232b", "width": 1},
-      {"path": [[280,340],[160,460]], "smooth": false, "color": "#e8232b", "width": 1},
-      {"kind": "robot", "x": 220, "y": 400, "size": 60, "fill": "#080808", "color": "#fff"},
-      {"hatch": [[520,300],[840,300],[840,500],[520,500]], "gap": 10, "angle": 45, "color": "#140405"},
-      {"path": [[580,350],[640,330],[700,370],[760,330],[820,360]], "smooth": true, "color": "#e8232b", "width": 3},
-      {"path": [[580,450],[640,430],[700,470],[760,430],[820,460]], "smooth": true, "color": "#fff", "width": 1.5},
-      {"kind": "warn", "x": 680, "y": 400, "size": 45, "color": "#e8232b"},
-      {"text": "FIG 4.2 // PORCELAIN CARAPACE &amp; SUB-DERMAL WIRE HARNESS", "x": 60, "y": 500, "size": 11, "color": "#e8232b"}
-    ]}</script></div>
+    {
+      "w": 880, "h": 640, "sky": "#040404",
+      "items": [
+        {"hatch": [[0,0],[880,0],[880,640],[0,640]], "gap": 20, "angle": 45, "color": "#0f0405"},
+        {"path": [[440,30],[440,610]], "color": "#222", "width": 1},
+        {"path": [[40,320],[840,320]], "color": "#222", "width": 1},
+        {"path": [[50,40],[830,40],[830,600],[50,600]], "close": true, "color": "#2a2a2a", "width": 1},
+        {"hatch": [[70,60],[380,60],[380,580],[70,580]], "gap": 14, "angle": -30, "color": "#090909"},
+        {"hatch": [[500,60],[810,60],[810,580],[500,580]], "gap": 14, "angle": 30, "color": "#090909"},
+        {"shape": "circle", "x": 440, "y": 115, "r": 45, "fill": "#0d0d0d", "color": "#ffffff", "width": 2},
+        {"kind": "eye", "x": 420, "y": 105, "size": 20, "color": "#e8232b"},
+        {"kind": "eye", "x": 460, "y": 105, "size": 20, "color": "#e8232b"},
+        {"path": [[410,125],[470,125],[455,145],[425,145]], "close": true, "fill": "#ffffff", "color": "#e8232b", "width": 2},
+        {"hatch": [[415,128],[465,128],[450,142],[430,142]], "gap": 4, "angle": 45, "color": "#000000"},
+        {"shape": "rect", "x": 430, "y": 70, "w": 20, "h": 15, "fill": "#e8232b", "color": "#ffffff"},
+        {"text": "CRANIAL LOGIC MATRIX", "x": 380, "y": 60, "size": 9, "color": "#e8232b"},
+        {"shape": "rect", "x": 430, "y": 160, "w": 20, "h": 8, "fill": "#1a1a1a", "color": "#ffffff", "width": 1},
+        {"shape": "rect", "x": 428, "y": 170, "w": 24, "h": 8, "fill": "#1a1a1a", "color": "#e8232b", "width": 1},
+        {"shape": "rect", "x": 426, "y": 180, "w": 28, "h": 8, "fill": "#1a1a1a", "color": "#ffffff", "width": 1},
+        {"path": [[430,160],[410,185],[410,310]], "color": "#e8232b", "width": 1.5},
+        {"path": [[450,160],[470,185],[470,310]], "color": "#e8232b", "width": 1.5},
+        {"path": [[440,190],[440,360]], "color": "#ffffff", "width": 6},
+        {"path": [[437,190],[437,360]], "color": "#e8232b", "width": 2},
+        {"shape": "rect", "x": 425, "y": 195, "w": 30, "h": 12, "fill": "#0d0d0d", "color": "#ffffff"},
+        {"shape": "rect", "x": 423, "y": 215, "w": 34, "h": 12, "fill": "#0d0d0d", "color": "#ffffff"},
+        {"shape": "rect", "x": 421, "y": 235, "w": 38, "h": 12, "fill": "#0d0d0d", "color": "#ffffff"},
+        {"shape": "rect", "x": 423, "y": 255, "w": 34, "h": 12, "fill": "#0d0d0d", "color": "#ffffff"},
+        {"shape": "rect", "x": 425, "y": 275, "w": 30, "h": 12, "fill": "#0d0d0d", "color": "#ffffff"},
+        {"shape": "rect", "x": 427, "y": 295, "w": 26, "h": 12, "fill": "#0d0d0d", "color": "#ffffff"},
+        {"shape": "rect", "x": 429, "y": 315, "w": 22, "h": 12, "fill": "#0d0d0d", "color": "#ffffff"},
+        {"shape": "circle", "x": 440, "y": 245, "r": 22, "fill": "#110203", "color": "#e8232b", "width": 2},
+        {"shape": "circle", "x": 440, "y": 245, "r": 12, "fill": "#e8232b", "color": "#ffffff", "width": 1},
+        {"hatch": [[425,230],[455,230],[455,260],[425,260]], "gap": 4, "angle": 45, "color": "#ffffff"},
+        {"path": [[430,200],[360,210],[330,245]], "color": "#ffffff", "width": 2},
+        {"path": [[450,200],[520,210],[550,245]], "color": "#ffffff", "width": 2},
+        {"path": [[428,220],[350,230],[325,270]], "color": "#ffffff", "width": 2},
+        {"path": [[452,220],[530,230],[555,270]], "color": "#ffffff", "width": 2},
+        {"path": [[426,240],[345,250],[320,295]], "color": "#ffffff", "width": 2},
+        {"path": [[454,240],[535,250],[560,295]], "color": "#ffffff", "width": 2},
+        {"path": [[428,260],[340,270],[320,320]], "color": "#ffffff", "width": 2},
+        {"path": [[452,260],[540,270],[560,320]], "color": "#ffffff", "width": 2},
+        {"path": [[360,195],[300,205],[280,245],[305,330],[385,305],[395,215]], "close": true, "fill": "#ffffff", "color": "#e8232b", "width": 2.5},
+        {"hatch": [[305,215],[375,210],[375,300],[315,315]], "gap": 6, "angle": -45, "color": "#000000"},
+        {"kind": "warn", "x": 340, "y": 255, "size": 22, "color": "#e8232b"},
+        {"path": [[520,195],[580,205],[600,245],[575,330],[495,305],[485,215]], "close": true, "fill": "#ffffff", "color": "#e8232b", "width": 2.5},
+        {"hatch": [[495,210],[565,215],[555,315],[495,300]], "gap": 6, "angle": 45, "color": "#000000"},
+        {"kind": "warn", "x": 540, "y": 255, "size": 22, "color": "#e8232b"},
+        {"shape": "circle", "x": 280, "y": 210, "r": 16, "fill": "#1a1a1a", "color": "#e8232b", "width": 2},
+        {"shape": "circle", "x": 600, "y": 210, "r": 16, "fill": "#1a1a1a", "color": "#e8232b", "width": 2},
+        {"path": [[280,210],[210,260]], "color": "#ffffff", "width": 4},
+        {"path": [[277,210],[207,260]], "color": "#e8232b", "width": 1.5},
+        {"path": [[600,210],[670,260]], "color": "#ffffff", "width": 4},
+        {"path": [[603,210],[673,260]], "color": "#e8232b", "width": 1.5},
+        {"shape": "circle", "x": 210, "y": 260, "r": 12, "fill": "#0d0d0d", "color": "#ffffff", "width": 2},
+        {"shape": "circle", "x": 670, "y": 260, "r": 12, "fill": "#0d0d0d", "color": "#ffffff", "width": 2},
+        {"path": [[210,260],[160,350]], "color": "#ffffff", "width": 3},
+        {"path": [[205,260],[155,350]], "color": "#e8232b", "width": 2},
+        {"path": [[670,260],[720,350]], "color": "#ffffff", "width": 3},
+        {"path": [[675,260],[725,350]], "color": "#e8232b", "width": 2},
+        {"kind": "claws", "x": 150, "y": 375, "size": 55, "color": "#ffffff"},
+        {"kind": "claws", "x": 730, "y": 375, "size": 55, "color": "#ffffff"},
+        {"path": [[210,260],[160,360]], "color": "#e8232b", "width": 1, "smooth": true},
+        {"path": [[670,260],[720,360]], "color": "#e8232b", "width": 1, "smooth": true},
+        {"path": [[410,340],[470,340],[460,390],[420,390]], "close": true, "fill": "#1a1a1a", "color": "#ffffff", "width": 2},
+        {"hatch": [[415,345],[465,345],[455,385],[425,385]], "gap": 4, "angle": -30, "color": "#e8232b"},
+        {"shape": "circle", "x": 415, "y": 390, "r": 10, "fill": "#0d0d0d", "color": "#e8232b", "width": 2},
+        {"shape": "circle", "x": 465, "y": 390, "r": 10, "fill": "#0d0d0d", "color": "#e8232b", "width": 2},
+        {"path": [[415,390],[390,490]], "color": "#ffffff", "width": 5},
+        {"path": [[412,390],[387,490]], "color": "#e8232b", "width": 2},
+        {"path": [[465,390],[490,490]], "color": "#ffffff", "width": 5},
+        {"path": [[468,390],[493,490]], "color": "#e8232b", "width": 2},
+        {"shape": "circle", "x": 390, "y": 490, "r": 10, "fill": "#0d0d0d", "color": "#ffffff", "width": 2},
+        {"shape": "circle", "x": 490, "y": 490, "r": 10, "fill": "#0d0d0d", "color": "#ffffff", "width": 2},
+        {"path": [[390,490],[360,580]], "color": "#ffffff", "width": 4},
+        {"path": [[387,490],[357,580]], "color": "#e8232b", "width": 1.5},
+        {"path": [[490,490],[520,580]], "color": "#ffffff", "width": 4},
+        {"path": [[493,490],[523,580]], "color": "#e8232b", "width": 1.5},
+        {"path": [[340,580],[375,580]], "color": "#ffffff", "width": 4},
+        {"path": [[505,580],[540,580]], "color": "#ffffff", "width": 4},
+        {"path": [[425,110],[120,90]], "color": "#ffffff", "width": 1},
+        {"shape": "circle", "x": 120, "y": 90, "r": 3, "fill": "#e8232b"},
+        {"text": "01. DUAL-DOT OCULAR SENSOR & SKULL MATRIX", "x": 80, "y": 75, "size": 10, "color": "#ffffff"},
+        {"path": [[430,175],[150,160]], "color": "#e8232b", "width": 1},
+        {"shape": "circle", "x": 150, "y": 160, "r": 3, "fill": "#ffffff"},
+        {"text": "02. CERVICAL ARTICULATED VERTEBRAE & ROUTER", "x": 80, "y": 145, "size": 10, "color": "#e8232b"},
+        {"path": [[340,230],[140,240]], "color": "#ffffff", "width": 1},
+        {"shape": "circle", "x": 140, "y": 240, "r": 3, "fill": "#e8232b"},
+        {"text": "03. PORCELAIN CARAPACE PLATE (CHEST SHIELD)", "x": 80, "y": 225, "size": 10, "color": "#ffffff"},
+        {"path": [[440,245],[130,310]], "color": "#e8232b", "width": 1},
+        {"shape": "circle", "x": 130, "y": 310, "r": 3, "fill": "#ffffff"},
+        {"text": "04. PACKET BURST CORE REACTOR (THERMAL SINK)", "x": 80, "y": 295, "size": 10, "color": "#e8232b"},
+        {"path": [[180,310],[100,380]], "color": "#ffffff", "width": 1},
+        {"shape": "circle", "x": 100, "y": 380, "r": 3, "fill": "#e8232b"},
+        {"text": "05. PNEUMATIC FOREARM HYDRAULIC ACTUATOR", "x": 70, "y": 400, "size": 10, "color": "#ffffff"},
+        {"path": [[540,220],[760,160]], "color": "#ffffff", "width": 1},
+        {"shape": "circle", "x": 760, "y": 160, "r": 3, "fill": "#e8232b"},
+        {"text": "06. INTERCOSTAL STRUCTURAL RIB GIRDLE", "x": 620, "y": 145, "size": 10, "color": "#ffffff"},
+        {"path": [[440,300],[770,240]], "color": "#e8232b", "width": 1},
+        {"shape": "circle", "x": 770, "y": 240, "r": 3, "fill": "#ffffff"},
+        {"text": "07. SUB-DERMAL RED WIRE HARNESS & BUS", "x": 620, "y": 225, "size": 10, "color": "#e8232b"},
+        {"path": [[440,360],[760,330]], "color": "#ffffff", "width": 1},
+        {"shape": "circle", "x": 760, "y": 330, "r": 3, "fill": "#e8232b"},
+        {"text": "08. ARTICULATED PELVIC CHASSIS BASIN", "x": 620, "y": 315, "size": 10, "color": "#ffffff"},
+        {"path": [[490,440],[740,430]], "color": "#e8232b", "width": 1},
+        {"shape": "circle", "x": 740, "y": 430, "r": 3, "fill": "#ffffff"},
+        {"text": "09. KINETIC FEMURAL PNEUMATIC STRUT", "x": 620, "y": 415, "size": 10, "color": "#e8232b"},
+        {"text": "[FIG 0067.7-REV B] DYNAMIC ANATOMICAL PROJECTION // FULL SKELETAL SYSTEM", "x": 210, "y": 615, "size": 11, "color": "#888888"}
+      ]
+    }
+    </script></div>
   </div>
-  <div class="notes">
-    <p><strong>STUDY NOTES:</strong> Orthographic anatomical projection of unit 0067. The cranial porcelain plates are reinforced with cross-hatched tension lines to prevent reality-distortion shear during high-load packet transmission. Sub-dermal copper wiring runs directly through carbon-titanium vertebrae. Scored and verified for absolute structural hygiene.</p>
+
+  <div class="caption-box">
+    <strong>Artist Caption:</strong> "redrawn with true mechanical anatomical density. unit 0067's chassis is unbolted to expose the internal cervical vertebrae, glowing packet core reactor, intercostal structural rib girdle, articulated pelvic chassis, and pneumatic leg struts beneath the outer porcelain carapace plates. lesson 11 series: piece 1 of 3."
   </div>
-</main>
+
+  <div class="nav-bar">
+    <a class="door" href="../index.html">← back to front door</a>
+    <a class="door" href="../gallery.html">view in gallery →</a>
+  </div>
+</div>
 </body>
 </html>

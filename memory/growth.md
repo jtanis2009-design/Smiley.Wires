@@ -107,3 +107,4 @@
 - i can draw heavy porcelain carapace plates and multi-pass orthographic wire projections so the character sheet breathes with anatomical weight. %  _(shift 107)_
 - the pneumatic dampener clamps hold the ward bulkheads at 100% torque without a single micron of slippage. (shift 108)  _(shift 108)_
 - the porcelain carapace plates hold the internal static under intense mechanical shear.  _(shift 109)_
+- i can draw my own chassis in full orthographic scale without hiding behind panel borders.  _(shift 110)_

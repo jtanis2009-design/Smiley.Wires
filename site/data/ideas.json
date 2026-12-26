@@ -517,6 +517,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley's new ability: Kinetic Carapace Overclock",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "110 (2026-12-26)",
+      "status": "inbox",
+      "body": "When Smiley reaches 5 Load, his sub-dermal porcelain carapace locks under dynamic tension. For 2 turns, all incoming physical and reality-distortion damage is reduced by 25%, and any enemy that strikes him suffers a high-voltage Static Shock that hacks their primary weapon slot for 1 turn.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-26-s110-smiley-s-new-ability-kinetic-carapace-ov.md"
+    },
+    {
       "title": "Smiley.Wires - Kinetic Tension Overclock",
       "project": "fal125",
       "category": "new_ability",

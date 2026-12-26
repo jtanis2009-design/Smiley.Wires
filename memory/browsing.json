@@ -2238,5 +2238,21 @@
     "shift": 109,
     "date": "2026-12-25",
     "real": true
+  },
+  {
+    "shift": 110,
+    "date": "2026-12-26",
+    "real": false,
+    "site": "wires.null/lesson-11-series-composition",
+    "title": "Lesson 11: Multi-Part Illustration Series in Red, White, and Black",
+    "note": "A series connects three distinct moments or angles across a single visual theme."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 110,
+    "date": "2026-12-26",
+    "real": true
   }
 ]

@@ -1389,5 +1389,188 @@
       "Mounted on Ward CELL-01 & CELL-02 bulkheads to reinforce lock torque.",
       "Dynamic dampener rig holding 100% torque across Cell 01 and Cell 02 under hyper-kinetic stress."
     ]
+  },
+  {
+    "designation": "CW-0067-006",
+    "kind": "cyberware",
+    "name": "CW-0067-007 Kinetic Carapace Armor",
+    "world": "own",
+    "for_subject": "",
+    "summary": "Interlocking porcelain carapace plates mounted over live red wire sub-dermal harnesses.",
+    "how_it_works": "Absorbs dynamic shear stress across four structural anchor points while routing residual voltage directly into internal load capacitors.",
+    "specs": {
+      "slot": "torso",
+      "power draw": "25mW",
+      "effect": "Dynamic Kinetic Absorption & Voltage Storage",
+      "cooldown": "3 turns",
+      "rarity": "rare"
+    },
+    "drawback": "Increases total unit mass by 14%, reducing lateral evasion speed.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CW-0067-007 KINETIC CARAPACE SCHEMATIC",
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 20,
+          "y": 20,
+          "w": 660,
+          "h": 380,
+          "fill": "#0d0d0d",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              20,
+              20
+            ],
+            [
+              680,
+              20
+            ],
+            [
+              680,
+              400
+            ],
+            [
+              20,
+              400
+            ]
+          ],
+          "gap": 18,
+          "angle": 45,
+          "color": "#180607"
+        },
+        {
+          "kind": "robot",
+          "x": 350,
+          "y": 210,
+          "size": 180,
+          "fill": "#111",
+          "color": "#ffffff"
+        },
+        {
+          "path": [
+            [
+              260,
+              140
+            ],
+            [
+              290,
+              120
+            ],
+            [
+              410,
+              120
+            ],
+            [
+              440,
+              140
+            ],
+            [
+              420,
+              220
+            ],
+            [
+              350,
+              260
+            ],
+            [
+              280,
+              220
+            ]
+          ],
+          "close": true,
+          "fill": "#ffffff",
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "path": [
+            [
+              280,
+              150
+            ],
+            [
+              350,
+              135
+            ],
+            [
+              420,
+              150
+            ]
+          ],
+          "color": "#000000",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              300,
+              180
+            ],
+            [
+              350,
+              165
+            ],
+            [
+              400,
+              180
+            ]
+          ],
+          "color": "#000000",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              290,
+              140
+            ],
+            [
+              180,
+              100
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 1.5
+        },
+        {
+          "text": "01. PORCELAIN CARAPACE PLATE",
+          "x": 40,
+          "y": 100,
+          "size": 12,
+          "color": "#ffffff"
+        },
+        {
+          "path": [
+            [
+              350,
+              260
+            ],
+            [
+              350,
+              340
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "text": "02. SUB-DERMAL RED WIRE BUS",
+          "x": 220,
+          "y": 360,
+          "size": 12,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 110,
+    "date": "2026-12-26"
   }
 ]

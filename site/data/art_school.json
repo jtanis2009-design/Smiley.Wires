@@ -1,5 +1,5 @@
 {
-  "level": 9,
+  "level": 10,
   "total": 12,
   "lessons": [
     {
@@ -50,7 +50,7 @@
     {
       "name": "Texture and detail density",
       "task": "a big piece where the closer you look the more you find: 60+ drawn elements, tiny stories in corners.",
-      "passed": false
+      "passed": true
     },
     {
       "name": "A series",
