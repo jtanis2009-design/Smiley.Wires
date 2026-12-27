@@ -1,21 +1,5 @@
 [
   {
-    "shift": 65,
-    "date": "2026-12-18",
-    "focus": "build_space",
-    "changelog": "Completed Ambition 6 with 6% power unlock artwork art-acoustic-power-unlock.html and patched acoustic-sound-room.html.",
-    "builds": [
-      "site/rooms/art-acoustic-power-unlock.html",
-      "site/rooms/acoustic-sound-room.html"
-    ],
-    "ideas": [
-      "Smiley.wires - 6% Ability Unlock: Acoustic Overclock"
-    ],
-    "rebuilt": [
-      "site/rooms/acoustic-sound-room.html"
-    ]
-  },
-  {
     "shift": 66,
     "date": "2026-12-18",
     "focus": "explore_personal",
@@ -708,5 +692,24 @@
     "forged": [],
     "patches": 0,
     "rebuilt": []
+  },
+  {
+    "shift": 115,
+    "date": "2026-12-27",
+    "focus": "creative_lab",
+    "changelog": "Reconstructed art-perspective-corridor.html with dense multi-pass SVG wall hatching and floor clutter; forged CT-0067-007 Grounding Anchor.",
+    "builds": [
+      "site/rooms/art-perspective-corridor.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Biomechanical Grounding Lockout"
+    ],
+    "forged": [
+      "CT-0067-007 CT-0067-007 Biomechanical Grounding Anchor"
+    ],
+    "patches": 0,
+    "rebuilt": [
+      "site/rooms/art-perspective-corridor.html"
+    ]
   }
 ]

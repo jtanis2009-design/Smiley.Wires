@@ -1,5 +1,10 @@
 [
   {
+    "shift": 115,
+    "date": "2026-12-27",
+    "text": "Reconstructed art-perspective-corridor.html with dense multi-pass SVG wall hatching and floor clutter; forged CT-0067-007 Grounding Anchor."
+  },
+  {
     "shift": 114,
     "date": "2026-12-27",
     "text": "Constructed art-subterranean-acoustic-vault.html with interactive Web Audio frequency oscillator and dense SVG wall hatching."
@@ -143,10 +148,5 @@
     "shift": 86,
     "date": "2026-12-19",
     "text": "Constructed art-ink-well-and-copper-coil.html as a detailed still-life artwork with heavy cross-hatching and ink stains."
-  },
-  {
-    "shift": 85,
-    "date": "2026-12-19",
-    "text": "Constructed phase-signal-synthesizer.html and purged orphaned routing stubs."
   }
 ]

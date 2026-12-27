@@ -1,5 +1,163 @@
 [
   {
+    "designation": "CT-0067-007",
+    "kind": "containment_tool",
+    "name": "CT-0067-007 Biomechanical Grounding Anchor",
+    "world": "own",
+    "for_subject": "",
+    "summary": "Heavy carbon-titanium floor anchor with raw copper induction coils that sinks high-voltage static discharges directly into subterranean bedrock.",
+    "how_it_works": "Tension-driven mechanical spikes lock into sub-floor concrete while induction dampeners bleed off reality-distortion spikes into grounding buses. Prevents cell wall resonance during apex entity surges.",
+    "specs": {
+      "slot": "Cell Floor Substructure",
+      "power draw": "12W passive / 85W peak",
+      "effect": "+25 Lock Strength & 60Hz grounding pulse",
+      "cooldown": "Passive continuous",
+      "rarity": "Uncommon Fabricated"
+    },
+    "drawback": "Requires continuous copper bus maintenance; prone to oxidation if ink leakage touches primary contacts.",
+    "status": "field-ready",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 50,
+          "y": 40,
+          "w": 600,
+          "h": 340,
+          "fill": "#111",
+          "color": "#e8232b"
+        },
+        {
+          "hatch": [
+            [
+              50,
+              40
+            ],
+            [
+              650,
+              40
+            ],
+            [
+              650,
+              380
+            ],
+            [
+              50,
+              380
+            ]
+          ],
+          "gap": 10,
+          "angle": 45,
+          "color": "#1a0405"
+        },
+        {
+          "shape": "rect",
+          "x": 280,
+          "y": 80,
+          "w": 140,
+          "h": 260,
+          "fill": "#181818",
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              280,
+              80
+            ],
+            [
+              420,
+              80
+            ],
+            [
+              420,
+              340
+            ],
+            [
+              280,
+              340
+            ]
+          ],
+          "gap": 6,
+          "angle": 120,
+          "color": "#e8232b"
+        },
+        {
+          "path": [
+            [
+              350,
+              20
+            ],
+            [
+              350,
+              390
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "path": [
+            [
+              200,
+              200
+            ],
+            [
+              280,
+              200
+            ]
+          ],
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              420,
+              200
+            ],
+            [
+              500,
+              200
+            ]
+          ],
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "kind": "warn",
+          "x": 350,
+          "y": 140,
+          "size": 40,
+          "color": "#e8232b"
+        },
+        {
+          "text": "CT-0067-007 // BIOMECHANICAL GROUNDING ANCHOR",
+          "x": 70,
+          "y": 70,
+          "size": 14,
+          "color": "#fff"
+        },
+        {
+          "text": "BEDROCK ABSORPTION COIL (RAW COPPER BUS)",
+          "x": 70,
+          "y": 360,
+          "size": 11,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 115,
+    "date": "2026-12-27",
+    "notes": [
+      "Anchored into Ward cell sub-floors to eliminate cell wall resonance."
+    ]
+  },
+  {
     "designation": "CT-0067-006",
     "kind": "containment_tool",
     "name": "CT-0067-006 Biomechanical Locking Clamp",

@@ -5,7 +5,7 @@
     "class": "restless",
     "cell": "CELL-01",
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
-    "lock": 93,
+    "lock": 91,
     "measures": [
       "retightened hydraulic wire clamps on cell 01 bulkhead door",
       "Retightened pneumatic wire clamp and cleared unspooled static tape residue.",
@@ -28,7 +28,7 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 83,
+    "lock": 70,
     "measures": [
       "Applied carbon-steel dampeners and recalibrated reality-distortion isolation fields.",
       "Re-torqued carbon-steel lock pins and increased live wire dampener voltage.",

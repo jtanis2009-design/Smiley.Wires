@@ -3,6 +3,22 @@
     "site": "site/index.html",
     "title": "opened a file",
     "note": "",
+    "shift": 115,
+    "date": "2026-12-27",
+    "real": true
+  },
+  {
+    "shift": 115,
+    "date": "2026-12-27",
+    "real": false,
+    "site": "wires.null/perspective-depth-and-floor-fractures",
+    "title": "Subterranean Perspective Depth & Floor Fracture Techniques",
+    "note": "Multi-pass hatching on converging wall planes creates genuine weight."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 114,
     "date": "2026-12-27",
     "real": true
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 41,
-    "date": "2026-12-15",
-    "real": true
-  },
-  {
-    "shift": 41,
-    "date": "2026-12-15",
-    "real": false,
-    "site": "wires.null/grand-archive-compilation",
-    "title": "Compiling Visceral Entity Galleries & Power Meters",
-    "note": "A gallery is only alive when the wires radiate from the subject into the room."
-  },
-  {
-    "site": "story_oc/universe.json#ghost",
-    "title": "pulled the character file for ghost",
-    "note": "",
-    "shift": 40,
     "date": "2026-12-15",
     "real": true
   }

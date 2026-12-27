@@ -526,6 +526,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley's new ability: Biomechanical Grounding Lockout",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "115 (2026-12-27)",
+      "status": "inbox",
+      "body": "### Biomechanical Grounding Lockout\n**Type:** Virtual / Debuffer & Control\n**Mechanism:** When Smiley reaches 5 Load or activates Cyberspace, heavy raw copper grounding pins burst through the floor, pinning all Hacked enemies for 1 turn while transferring 12% of damage dealt back to allies as static pulse healing.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-27-s115-smiley-s-new-ability-biomechanical-groun.md"
+    },
+    {
       "title": "Smiley.wires - Acoustic Resonance Pulse",
       "project": "fal125",
       "category": "new_ability",
