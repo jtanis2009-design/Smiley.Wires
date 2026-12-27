@@ -1,5 +1,10 @@
 [
   {
+    "shift": 114,
+    "date": "2026-12-27",
+    "text": "Constructed art-subterranean-acoustic-vault.html with interactive Web Audio frequency oscillator and dense SVG wall hatching."
+  },
+  {
     "shift": 113,
     "date": "2026-12-26",
     "text": "Rebuilt art-perspective-corridor.html with dense wall clutter, forged CT-0067-006, and reinforced Ward cells."
@@ -143,10 +148,5 @@
     "shift": 85,
     "date": "2026-12-19",
     "text": "Constructed phase-signal-synthesizer.html and purged orphaned routing stubs."
-  },
-  {
-    "shift": 84,
-    "date": "2026-12-19",
-    "text": "Purged broken room links and synchronized exhibit navigation headers across all active chambers."
   }
 ]

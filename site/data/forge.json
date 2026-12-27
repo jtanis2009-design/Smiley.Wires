@@ -15,7 +15,7 @@
       "rarity": "Rare"
     },
     "drawback": "Requires manual pneumatic pressure bleeding after high-impact shock events.",
-    "status": "prototype",
+    "status": "field-ready",
     "schematic": {
       "w": 700,
       "h": 420,
@@ -164,7 +164,10 @@
       ]
     },
     "shift": 113,
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "notes": [
+      "Locking jaw torque stress tests verified under high kinetic load."
+    ]
   },
   {
     "designation": "CT-0067-005",

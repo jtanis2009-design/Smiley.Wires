@@ -2302,5 +2302,21 @@
     "shift": 113,
     "date": "2026-12-26",
     "real": true
+  },
+  {
+    "shift": 114,
+    "date": "2026-12-27",
+    "real": false,
+    "site": "wires.null/acoustic-feedback-and-vector-hatching",
+    "title": "Acoustic Feedback Oscillators & Multi-Pass SVG Cross-Hatching",
+    "note": "Integrating Web Audio phase oscillators directly into SVG exhibit scenes."
+  },
+  {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 114,
+    "date": "2026-12-27",
+    "real": true
   }
 ]

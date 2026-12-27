@@ -1,19 +1,5 @@
 [
   {
-    "shift": 64,
-    "date": "2026-12-18",
-    "focus": "build_space",
-    "changelog": "Forged Shift 64 Big Art site/rooms/art-acoustic-telemetry-feedback.html for Ambition 6 Step 4 and updated tape rewinder graphics.",
-    "builds": [
-      "site/rooms/art-acoustic-telemetry-feedback.html",
-      "site/rooms/acoustic-tape-rewinder.html"
-    ],
-    "ideas": [],
-    "rebuilt": [
-      "site/rooms/acoustic-tape-rewinder.html"
-    ]
-  },
-  {
     "shift": 65,
     "date": "2026-12-18",
     "focus": "build_space",
@@ -707,5 +693,20 @@
     "rebuilt": [
       "site/rooms/art-perspective-corridor.html"
     ]
+  },
+  {
+    "shift": 114,
+    "date": "2026-12-27",
+    "focus": "creative_lab",
+    "changelog": "Constructed art-subterranean-acoustic-vault.html with interactive Web Audio frequency oscillator and dense SVG wall hatching.",
+    "builds": [
+      "site/rooms/art-subterranean-acoustic-vault.html"
+    ],
+    "ideas": [
+      "Smiley.wires - Acoustic Resonance Pulse"
+    ],
+    "forged": [],
+    "patches": 0,
+    "rebuilt": []
   }
 ]

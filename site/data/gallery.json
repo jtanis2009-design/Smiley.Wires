@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-subterranean-acoustic-vault.html",
+    "title": "The Subterranean Acoustic Resonator Vault · Smiley.Wires",
+    "caption": "Interactive subterranean acoustic feedback vault with multi-pass cross-hatched conduit walls, magnetic tape spools, and Web Audio frequency synthesis.",
+    "score": 6,
+    "thumb": "data/thumbs/art-subterranean-acoustic-vault.jpg",
+    "since": 114
+  },
+  {
     "page": "rooms/art-masterwork-panorama.html",
     "title": "Smiley.Wires · Masterwork Panorama",
     "caption": "",
-    "score": 8,
+    "score": 6,
     "thumb": "data/thumbs/art-masterwork-panorama.jpg",
     "since": 111
   },
@@ -35,7 +43,7 @@
     "page": "rooms/art-perspective-corridor.html",
     "title": "Smiley.Wires · The Vanishing Subterranean Conduit",
     "caption": "",
-    "score": 7,
+    "score": 5,
     "thumb": "data/thumbs/art-perspective-corridor.jpg",
     "since": 99
   },

@@ -12,10 +12,10 @@
     "shift": 106
   },
   "rooms/art-perspective-corridor.html": {
-    "score": 7,
-    "good": "Clear two-point perspective structure, great atmosphere with the central vanishing glow, and nice inclusion of debris and little character figures.",
-    "fix": "Draw more hanging cables, dangling conduits, and jagged wall fractures along the corridor margins to make the perspective feel more cluttered and alive.",
-    "shift": 113
+    "score": 5,
+    "good": "Effective central vanishing point glow and great adherence to the black/white/red palette with signature little robot characters.",
+    "fix": "Draw detailed wall clutter like dangling torn wires, dripping ink pipes, cracked floor tiles, and scribbled shadows vanishing into the focal point instead of bare lines.",
+    "shift": 114
   },
   "rooms/art-exploded-packet-core.html": {
     "score": 8,
@@ -42,9 +42,15 @@
     "shift": 109
   },
   "rooms/art-masterwork-panorama.html": {
-    "score": 8,
-    "good": "Strong symmetrical composition, rich biomechanical detailing with stacked chassis blocks, glowing red core, and the tiny robots framing the base.",
-    "fix": "Add more chaotic hand-drawn wiring tangled across the upper arches and incorporate more textured ink shading behind the central spire to deepen the black void.",
-    "shift": 113
+    "score": 6,
+    "good": "Strong symmetrical composition with an ominous central eye tower and biomechanical rib arches.",
+    "fix": "Add heavy ink cross-hatching to the spine vertebrae, fill the empty side bays with tangled nerve-cables, and break up the sharp vector rectangles with messy hand-scribbled textures.",
+    "shift": 114
+  },
+  "rooms/art-subterranean-acoustic-vault.html": {
+    "score": 6,
+    "good": "Great atmospheric depth with the perspective lines creating a subterranean vault, and the red/black/white palette hits the right eerie tone.",
+    "fix": "Draw more complex acoustic machinery, hanging cables, and fractured wall textures in the foreground to fill out the empty space instead of relying on generic warning icons.",
+    "shift": 115
   }
 }

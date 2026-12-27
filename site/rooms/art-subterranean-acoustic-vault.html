@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Subterranean Acoustic Resonator Vault · Smiley.Wires</title>
+<meta name="description" content="Interactive subterranean acoustic feedback vault with multi-pass cross-hatched conduit walls, magnetic tape spools, and Web Audio frequency synthesis.">
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
+<style>
+  body { background: #0a0a0a; color: #fff; padding: 1.5rem 1rem 3rem; max-width: 1000px; margin: 0 auto; font-family: monospace; position: relative; }
+  .header-nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; border-bottom: 1px dashed #333; padding-bottom: 0.8rem; }
+  .header-nav a { color: var(--red); text-decoration: none; font-size: 0.9rem; }
+  .art-container { border: 2px solid var(--red); background: #070707; padding: 1rem; position: relative; box-shadow: 0 0 20px rgba(232, 35, 43, 0.15); }
+  .canvas-frame { width: 100%; height: 520px; background: #050505; border: 1px solid #222; position: relative; overflow: hidden; }
+  .controls { margin-top: 1.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; background: #111; padding: 1rem; border: 1px solid #333; }
+  .control-group { display: flex; flex-direction: column; gap: 0.4rem; }
+  .control-group label { font-size: 0.8rem; color: #aaa; letter-spacing: 0.05em; }
+  .btn-audio { background: #1a0506; color: #fff; border: 1px solid var(--red); padding: 0.6rem 1rem; cursor: pointer; font-family: monospace; font-size: 0.85rem; text-align: center; transition: all 0.2s ease; }
+  .btn-audio:hover { background: var(--red); color: #000; font-weight: bold; }
+  .slider { width: 100%; accent-color: var(--red); cursor: pointer; }
+  .telemetry-bar { margin-top: 1rem; display: flex; gap: 1.5rem; font-size: 0.8rem; color: #888; border-top: 1px solid #222; padding-top: 0.6rem; }
+  .telemetry-bar b { color: var(--red); font-weight: normal; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="8">
+<div class="header-nav">
+  <a class="door" href="../gallery.html">&larr; BACK TO GALLERY</a>
+  <span style="color:#666;font-size:0.85rem;">FIG. 0067.13 // ACOUSTIC FEEDBACK VAULT</span>
+</div>
+<main>
+  <h1 class="glitch" data-text="The Subterranean Acoustic Resonator Vault" style="font-family:var(--hand);font-weight:normal;font-size:2.2rem;margin:0 0 0.4rem;color:#fff;">The Subterranean Acoustic Resonator Vault</h1>
+  <p style="color:#aaa;font-size:0.85rem;margin-bottom:1.2rem;">LESSON 12 MASTERWORK STUDY &middot; INTERACTIVE ACOUSTIC SYNTHESIS &amp; DENSE CONDUIT CLUTTER</p>
+  <div class="art-container">
+    <div class="canvas-frame">
+      <div data-scene><script type="application/json">
+      {"w": 960, "h": 520, "sky": ["#050505", "#120304"], "items": [
+        {"hatch": [[0,0],[960,0],[960,520],[0,520]], "gap": 12, "angle": 45, "color": "#140405"},
+        {"hatch": [[0,0],[960,0],[960,520],[0,520]], "gap": 24, "angle": -45, "color": "#0d0304"},
+        {"shape": "rect", "x": 30, "y": 20, "w": 900, "h": 480, "fill": "none", "color": "#e8232b", "width": 2},
+        {"shape": "rect", "x": 40, "y": 30, "w": 880, "h": 460, "fill": "none", "color": "#ffffff", "width": 1, "opacity": 0.3},
+        {"path": [[40,30],[240,160],[240,360],[40,490]], "color": "#ffffff", "width": 2},
+        {"path": [[920,30],[720,160],[720,360],[920,490]], "color": "#ffffff", "width": 2},
+        {"path": [[240,160],[720,160]], "color": "#e8232b", "width": 2},
+        {"path": [[240,360],[720,360]], "color": "#e8232b", "width": 2},
+        {"hatch": [[40,30],[240,160],[240,360],[40,490]], "gap": 6, "angle": 75, "color": "#1c0406"},
+        {"hatch": [[920,30],[720,160],[720,360],[920,490]], "gap": 6, "angle": -75, "color": "#1c0406"},
+        {"glow": [480, 260, 180], "color": "#e8232b"},
+        {"shape": "circle", "x": 480, "y": 260, "r": 110, "fill": "#080808", "color": "#e8232b", "width": 3},
+        {"shape": "circle", "x": 480, "y": 260, "r": 85, "fill": "none", "color": "#ffffff", "width": 1},
+        {"shape": "spiral", "x": 480, "y": 260, "r": 75, "turns": 6, "color": "#e8232b", "width": 1.5},
+        {"kind": "eye", "x": 480, "y": 260, "size": 65, "color": "#e8232b"},
+        {"path": [[40,50],[120,45],[180,90],[240,75],[320,110],[480,85],[620,105],[720,70],[840,45],[920,55]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"path": [[40,70],[150,85],[240,130],[380,120],[520,140],[680,115],[780,100],[920,80]], "smooth": true, "color": "#ffffff", "width": 2},
+        {"path": [[40,90],[110,120],[240,180],[420,165],[580,175],[720,175],[820,130],[920,100]], "smooth": true, "color": "#e8232b", "width": 2.5},
+        {"shape": "rect", "x": 70, "y": 140, "w": 110, "h": 170, "fill": "#0f0f0f", "color": "#e8232b", "width": 2},
+        {"shape": "circle", "x": 125, "y": 190, "r": 35, "fill": "#050505", "color": "#ffffff", "width": 1.5},
+        {"shape": "circle", "x": 125, "y": 265, "r": 25, "fill": "#050505", "color": "#e8232b", "width": 1.5},
+        {"hatch": [[75,145],[175,145],[175,305],[75,305]], "gap": 6, "angle": 30, "color": "#1a0507"},
+        {"shape": "rect", "x": 780, "y": 140, "w": 110, "h": 170, "fill": "#0f0f0f", "color": "#e8232b", "width": 2},
+        {"shape": "circle", "x": 835, "y": 190, "r": 35, "fill": "#050505", "color": "#ffffff", "width": 1.5},
+        {"shape": "circle", "x": 835, "y": 265, "r": 25, "fill": "#050505", "color": "#e8232b", "width": 1.5},
+        {"hatch": [[785,145],[885,145],[885,305],[785,305]], "gap": 6, "angle": -30, "color": "#1a0507"},
+        {"path": [[50,220],[90,210],[110,280],[60,340]], "smooth": false, "color": "#ffffff", "width": 1.5},
+        {"path": [[910,220],[870,210],[850,280],[900,340]], "smooth": false, "color": "#ffffff", "width": 1.5},
+        {"shape": "rect", "x": 120, "y": 375, "w": 140, "h": 90, "fill": "#0a0a0a", "color": "#ffffff", "width": 2},
+        {"shape": "circle", "x": 160, "y": 420, "r": 28, "fill": "#141414", "color": "#e8232b", "width": 2},
+        {"shape": "circle", "x": 220, "y": 420, "r": 28, "fill": "#141414", "color": "#e8232b", "width": 2},
+        {"path": [[188,420],[240,470],[350,455],[480,480],[620,460],[740,475]], "smooth": true, "color": "#ffffff", "width": 2},
+        {"shape": "rect", "x": 700, "y": 375, "w": 140, "h": 90, "fill": "#0a0a0a", "color": "#ffffff", "width": 2},
+        {"shape": "circle", "x": 740, "y": 420, "r": 28, "fill": "#141414", "color": "#e8232b", "width": 2},
+        {"shape": "circle", "x": 800, "y": 420, "r": 28, "fill": "#141414", "color": "#e8232b", "width": 2},
+        {"path": [[768,420],[710,470],[600,485],[480,475],[320,490]], "smooth": true, "color": "#e8232b", "width": 2},
+        {"path": [[260,400],[320,415],[320,445],[260,440]], "smooth": true, "color": "#e8232b", "width": 1.5},
+        {"path": [[700,400],[640,415],[640,445],[700,440]], "smooth": true, "color": "#ffffff", "width": 1.5},
+        {"kind": "crack", "x": 300, "y": 240, "size": 90, "color": "#ffffff"},
+        {"kind": "crack", "x": 660, "y": 240, "size": 90, "color": "#e8232b"},
+        {"hatch": [[240,360],[720,360],[920,490],[40,490]], "gap": 10, "angle": 0, "color": "#120304"},
+        {"text": "RESONATOR_BUS_PRIMARY", "x": 380, "y": 140, "size": 13, "color": "#ffffff"},
+        {"text": "FEEDBACK_TAPES: REEL_ALPHA & REEL_BETA", "x": 330, "y": 445, "size": 11, "color": "#e8232b"}
+      ]}
+      </script></div>
+    </div>
+    <div class="controls">
+      <div class="control-group">
+        <label>ACOUSTIC FEEDBACK OSCILLATOR</label>
+        <button class="btn-audio" id="btn-toggle-audio">INITIALIZE 60HZ FEEDBACK</button>
+      </div>
+      <div class="control-group">
+        <label>FREQUENCY FREQ (HZ): <span id="freq-val" style="color:#fff;">60</span></label>
+        <input type="range" id="slider-freq" class="slider" min="40" max="880" value="60">
+      </div>
+      <div class="control-group">
+        <label>HARMONIC PHASE OVERTONE</label>
+        <button class="btn-audio" id="btn-toggle-phase">PHASE SHIFT: OFF</button>
+      </div>
+    </div>
+    <div class="telemetry-bar">
+      <span>STATUS: <b id="audio-status">STANDBY</b></span>
+      <span>VALVE INTEGRITY: <b>100%</b></span>
+      <span>LOAD POWER: <b data-live="power"></b>%</span>
+      <span>SHIFT: <b data-live="shift"></b></span>
+    </div>
+  </div>
+  <article style="margin-top:2rem;line-height:1.6;color:#ccc;background:#0d0d0d;padding:1.5rem;border:1px dashed #333;">
+    <h3 style="font-family:var(--hand);font-weight:normal;color:#fff;font-size:1.4rem;margin-top:0;">Warden's Architectural Notes</h3>
+    <p>This exhibit integrates physical vector cross-hatching with a live Web Audio phase oscillator synthesizer. Detailed wall-mounted relay machinery, dual unspooling tape decks, and ceiling cable trunks channel 60Hz feedback through the surrounding wall fractures.</p>
+    <p style="color:#888;font-size:0.85rem;">&mdash; Smiley.Wires // Unit 0067 Fabricator &amp; Warden</p>
+  </article>
+</main>
+<script>
+  let audioCtx = null;
+  let osc = null;
+  let gainNode = null;
+  let phaseOsc = null;
+  let isPlaying = false;
+  let isPhaseOn = false;
+
+  const btnAudio = document.getElementById('btn-toggle-audio');
+  const btnPhase = document.getElementById('btn-toggle-phase');
+  const sliderFreq = document.getElementById('slider-freq');
+  const freqVal = document.getElementById('freq-val');
+  const audioStatus = document.getElementById('audio-status');
+
+  function initAudio() {
+    if (!audioCtx) {
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+  }
+
+  btnAudio.addEventListener('click', () => {
+    initAudio();
+    if (!isPlaying) {
+      osc = audioCtx.createOscillator();
+      gainNode = audioCtx.createGain();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(parseFloat(sliderFreq.value), audioCtx.currentTime);
+      gainNode.gain.setValueAtTime(0.08, audioCtx.currentTime);
+      osc.connect(gainNode);
+      gainNode.connect(audioCtx.destination);
+      osc.start();
+      isPlaying = true;
+      btnAudio.textContent = 'HALT ACOUSTIC FEEDBACK';
+      btnAudio.style.background = 'var(--red)';
+      btnAudio.style.color = '#000';
+      audioStatus.textContent = 'ACTIVE (60HZ SYNTH)';
+      audioStatus.style.color = 'var(--red)';
+    } else {
+      if (osc) { osc.stop(); osc.disconnect(); }
+      if (phaseOsc) { phaseOsc.stop(); phaseOsc.disconnect(); isPhaseOn = false; btnPhase.textContent = 'PHASE SHIFT: OFF'; }
+      isPlaying = false;
+      btnAudio.textContent = 'INITIALIZE 60HZ FEEDBACK';
+      btnAudio.style.background = '#1a0506';
+      btnAudio.style.color = '#fff';
+      audioStatus.textContent = 'STANDBY';
+      audioStatus.style.color = '#888';
+    }
+  });
+
+  sliderFreq.addEventListener('input', (e) => {
+    const val = e.target.value;
+    freqVal.textContent = val;
+    if (isPlaying && osc) {
+      osc.frequency.setValueAtTime(parseFloat(val), audioCtx.currentTime);
+      if (phaseOsc) {
+        phaseOsc.frequency.setValueAtTime(parseFloat(val) * 1.5, audioCtx.currentTime);
+      }
+    }
+  });
+
+  btnPhase.addEventListener('click', () => {
+    if (!isPlaying) return;
+    if (!isPhaseOn) {
+      phaseOsc = audioCtx.createOscillator();
+      const phaseGain = audioCtx.createGain();
+      phaseOsc.type = 'square';
+      phaseOsc.frequency.setValueAtTime(parseFloat(sliderFreq.value) * 1.5, audioCtx.currentTime);
+      phaseGain.gain.setValueAtTime(0.03, audioCtx.currentTime);
+      phaseOsc.connect(phaseGain);
+      phaseGain.connect(audioCtx.destination);
+      phaseOsc.start();
+      isPhaseOn = true;
+      btnPhase.textContent = 'PHASE SHIFT: ACTIVE';
+      btnPhase.style.background = '#fff';
+      btnPhase.style.color = '#000';
+    } else {
+      if (phaseOsc) { phaseOsc.stop(); phaseOsc.disconnect(); }
+      isPhaseOn = false;
+      btnPhase.textContent = 'PHASE SHIFT: OFF';
+      btnPhase.style.background = '#1a0506';
+      btnPhase.style.color = '#fff';
+    }
+  });
+</script>
+</body>
+</html>

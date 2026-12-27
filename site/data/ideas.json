@@ -526,6 +526,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley.wires - Acoustic Resonance Pulse",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "114 (2026-12-27)",
+      "status": "inbox",
+      "body": "When Smiley reaches 5 Load or triggers Hotfix, an acoustic frequency pulse vibrates down the wire grid. Hacked enemies suffer reality-distortion damage equal to 20% of Load power and have their ability cooldowns delayed by 1 turn, while all Virtual allies gain +15% packet resistance.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-27-s114-smiley-wires-acoustic-resonance-pulse.md"
+    },
+    {
       "title": "Smiley's new ability: Biomechanical Lockout",
       "project": "fal125",
       "category": "new_ability",

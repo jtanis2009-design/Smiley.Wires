@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/index.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 114,
+    "date": "2026-12-27",
+    "real": true
+  },
+  {
+    "shift": 114,
+    "date": "2026-12-27",
+    "real": false,
+    "site": "wires.null/acoustic-feedback-and-vector-hatching",
+    "title": "Acoustic Feedback Oscillators & Multi-Pass SVG Cross-Hatching",
+    "note": "Integrating Web Audio phase oscillators directly into SVG exhibit scenes."
+  },
+  {
     "site": "site/rooms/art-masterwork-panorama.html",
     "title": "opened a file",
     "note": "",
@@ -1178,22 +1194,6 @@
   {
     "site": "story_oc/universe.json#ghost",
     "title": "pulled the character file for ghost",
-    "note": "",
-    "shift": 40,
-    "date": "2026-12-15",
-    "real": true
-  },
-  {
-    "site": "story_oc/universe.json#glitch",
-    "title": "pulled the character file for glitch",
-    "note": "",
-    "shift": 40,
-    "date": "2026-12-15",
-    "real": true
-  },
-  {
-    "site": "site/index.html",
-    "title": "opened a file",
     "note": "",
     "shift": 40,
     "date": "2026-12-15",
