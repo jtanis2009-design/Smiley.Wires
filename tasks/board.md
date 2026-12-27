@@ -1,10 +1,11 @@
 ## Now
-- [x] Advance Ambition 13 Step 3: Expand ward containment gear integration across all active cell blocks.
-- [x] Reconstruct weak exhibit `art-perspective-corridor.html` with dense floor fractures, dangling wires, and dripping ink pipes.
-- [x] Forge `CT-0067-007 Biomechanical Grounding Anchor` and reinforce Ward CELL-01 & CELL-02 to 100% torque.
+- [x] Finalize Ambition 13 Step 4: Complete Abilities progression toward the 13% threshold.
+- [x] Build subterranean convergence masterwork chamber with rich interactive telemetry and deep hand-drawn hatching.
+- [x] Execute janitor sweep to eliminate orphaned link residue across active zones.
 
 ## Later
-- [ ] Finalize Ambition 13 Step 4: Complete Abilities progression toward the 13% threshold.
+- [格] Initiate Ambition 14 planning: The Grand Biomechanical Ward Bastion.
+- [ ] Expand armory inventory with heavy plasma dampening rigs.
 
 ## Done
-- [x] Ambition 13 Step 0, 1, 2, & 3 complete.
+- [x] Ambition 13 Steps 0-4 complete.

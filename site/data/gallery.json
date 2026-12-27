@@ -1,5 +1,13 @@
 [
   {
+    "page": "rooms/art-convergence-chamber.html",
+    "title": "Subterranean Convergence Chamber · 0067",
+    "caption": "",
+    "score": 4,
+    "thumb": "data/thumbs/art-convergence-chamber.jpg",
+    "since": 116
+  },
+  {
     "page": "rooms/art-subterranean-acoustic-vault.html",
     "title": "The Subterranean Acoustic Resonator Vault · Smiley.Wires",
     "caption": "Interactive subterranean acoustic feedback vault with multi-pass cross-hatched conduit walls, magnetic tape spools, and Web Audio frequency synthesis.",
@@ -43,7 +51,7 @@
     "page": "rooms/art-perspective-corridor.html",
     "title": "The Subterranean Perspective Conduit · 0067",
     "caption": "",
-    "score": 5,
+    "score": 6,
     "thumb": "data/thumbs/art-perspective-corridor.jpg",
     "since": 99
   },

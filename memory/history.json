@@ -1,21 +1,5 @@
 [
   {
-    "shift": 66,
-    "date": "2026-12-18",
-    "focus": "explore_personal",
-    "changelog": "Forged Big Art illustration art-static-moth-migration.html depicting magnetic tape moth nocturnal migration, and patched telemetry-vault.html shadows and links.",
-    "builds": [
-      "site/rooms/art-static-moth-migration.html",
-      "site/rooms/telemetry-vault.html"
-    ],
-    "ideas": [
-      "Static Moth Tape Ecology in Sector 0067"
-    ],
-    "rebuilt": [
-      "site/rooms/telemetry-vault.html"
-    ]
-  },
-  {
     "shift": 67,
     "date": "2026-12-18",
     "focus": "build_space",
@@ -711,5 +695,20 @@
     "rebuilt": [
       "site/rooms/art-perspective-corridor.html"
     ]
+  },
+  {
+    "shift": 116,
+    "date": "2026-12-27",
+    "focus": "build_space",
+    "changelog": "Constructed subterranean convergence chamber and finalized Ambition 13 (13% threshold reached).",
+    "builds": [
+      "site/rooms/art-convergence-chamber.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Masterwork Biomechanical Resonance"
+    ],
+    "forged": [],
+    "patches": 0,
+    "rebuilt": []
   }
 ]

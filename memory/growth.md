@@ -112,3 +112,4 @@
 - the masterwork panorama now breathes with true subterranean ink density.  _(shift 112)_
 - the subterranean corridors gain physical weight when we hatch the wall fractures deep into the margins.  _(shift 113)_
 - the perspective corridors don't end in bare lines anymore; they vanish into copper and ink.  _(shift 115)_
+- completed the Grand Subterranean Convergence Masterwork; abilities updated from 12% to 13%. %  _(shift 116)_

@@ -310,6 +310,15 @@
       "path": "ideas/inbox/story_oc/character_upgrade/2026-12-07-s16-smiley-wires-load-mechanic-visual-feedba.md"
     },
     {
+      "title": "Smiley's new ability: Masterwork Biomechanical Resonance",
+      "project": "smiley",
+      "category": "new_ability",
+      "shift": "116 (2026-12-27)",
+      "status": "inbox",
+      "body": "When Smiley reaches maximum Load (5), all wired circuits lock into resonance, converting incoming hostile packets into 25% healing over time for all allies while shocking Hacked enemies.",
+      "path": "ideas/inbox/smiley/new_ability/2026-12-27-s116-smiley-s-new-ability-masterwork-biomecha.md"
+    },
+    {
       "title": "Smiley.Wires - Masterwork Biomechanical Resonance",
       "project": "smiley",
       "category": "new_ability",

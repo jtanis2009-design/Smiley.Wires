@@ -12,16 +12,16 @@
     "shift": 106
   },
   "rooms/art-perspective-corridor.html": {
-    "score": 5,
-    "good": "Effective central vanishing point glow and great adherence to the black/white/red palette with signature little robot characters.",
-    "fix": "Draw detailed wall clutter like dangling torn wires, dripping ink pipes, cracked floor tiles, and scribbled shadows vanishing into the focal point instead of bare lines.",
-    "shift": 114
+    "score": 6,
+    "good": "Strong perspective framework with a genuinely unsettling central eye node and neat hand-drawn details along the floor.",
+    "fix": "Add more complex, hand-drawn debris, cables, and structural damage to the side walls to break up the sterile geometric lines.",
+    "shift": 116
   },
   "rooms/art-exploded-packet-core.html": {
     "score": 7,
-    "good": "Strong composition with the exploded diagnostic view, nice layering of technical callouts and particulate static.",
-    "fix": "Sketch more detailed circuitry details and frayed wire textures inside the floating modules instead of flat cross-hatched ovals.",
-    "shift": 115
+    "good": "Excellent technical illustration style layout with clear callouts, great use of the red/white/black palette, and eerie central core components.",
+    "fix": "Draw more intricate internal machinery, stray wires, and floating particulate debris inside the exploded chambers to deepen the composition.",
+    "shift": 116
   },
   "rooms/art-kinetic-character-sheet.html": {
     "score": 8,
@@ -52,5 +52,11 @@
     "good": "Great use of perspective lines framing the central red eye/resonator, capturing that moody technical schematic look.",
     "fix": "Draw tangled hand-drawn cable bundles and jagged acoustic damping panels instead of just floating rectangular boxes.",
     "shift": 115
+  },
+  "rooms/art-convergence-chamber.html": {
+    "score": 4,
+    "good": "The red-on-black terminal framing and the central vortex drawing capture the requested glitchy aesthetic well.",
+    "fix": "A single stock vortex symbol and floating wavy lines alone in a box do not make a complete artwork. Draw an actual subterranean chamber environment with layered cavern walls, tangled cables in the foreground, and hand-scratched debris to build real depth.",
+    "shift": 117
   }
 }
