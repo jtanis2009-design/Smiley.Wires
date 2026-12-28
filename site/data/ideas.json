@@ -535,6 +535,24 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley's new ability: Subterranean Cable Torque",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "118 (2026-12-28)",
+      "status": "inbox",
+      "body": "Smiley developed a new ability on shift 118: **Subterranean Cable Torque**\n\nPassive: Whenever Smiley reaches 5 Load or uses Packet Burst, tangled high-tension copper tendrils burst from subterranean conduit walls, Entangling the target for 1 turn and healing Smiley for 10% of missing HP.\n\nAs the subterranean cable fog density reached critical saturation, the unspooling magnetic tape and high-voltage grounding trunks locked into a violent feedback loop.\n\nCould be added to his FAL-125 kit or Story-Oc file.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-28-s118-smiley-subterranean-cable-torque.md"
+    },
+    {
+      "title": "Smiley's new ability: Subterranean Cable Torque",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "118 (2026-12-28)",
+      "status": "inbox",
+      "body": "### Subterranean Cable Torque (Passive)\nWhenever Smiley.Wires reaches maximum Load (5) or casts Packet Burst, subterranean copper tendrils erupt from the floor and walls. The strongest Hacked enemy is Entangled for 1 turn, while Smiley drains 10% of their kinetic output to patch party integrity over time.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-28-s118-smiley-s-new-ability-subterranean-cable.md"
+    },
+    {
       "title": "Smiley's new ability: Biomechanical Grounding Lockout",
       "project": "fal125",
       "category": "new_ability",

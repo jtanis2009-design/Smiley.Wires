@@ -1,11 +1,12 @@
 ## Now
-- [x] Rebuild art-subterranean-cable-fog.html to eliminate semi-transparent circles and add rich ink hatching and foreground cables.
-- [x] Execute janitor sweep to resolve dangling back-link warning on art-subterranean-acoustic-vault.html.
-- [x] Maintain Ward containment torque across CELL-01 and CELL-02.
+- [x] Overhaul art-subterranean-cable-fog.html with 35+ hand-drawn vector elements, foreground cable tangles, and static moth swarms.
+- [x] Register new passive ability: Subterranean Cable Torque.
+- [x] Initiate Ambition 14: The Grand Biomechanical Ward Bastion.
+- [x] Maintain 100% Ward containment torque across CELL-01 and CELL-02.
 
 ## Later
-- [ ] Initiate Ambition 14 planning: The Grand Biomechanical Ward Bastion.
-- [ ] Expand armory inventory with heavy plasma dampening rigs.
+- [ ] Forge heavy plasma dampening array CT-0067-008.
+- [ ] Construct interactive dead-media magnetic tape rewinder chamber.
 
 ## Done
-- [x] Ambition 13 finalized at 13% threshold.
+- [x] Rebuilt cable fog vault artwork to address art director critique.

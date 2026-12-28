@@ -30,10 +30,10 @@
     "shift": 111
   },
   "rooms/art-subterranean-cable-fog.html": {
-    "score": 5,
-    "good": "The atmospheric fog circles add a sense of deep murky space, and the central eye motif gives it a compelling focal point.",
-    "fix": "Render more detailed ink textures and jagged cabling in the foreground fog instead of relying on blurry semi-transparent circles.",
-    "shift": 117
+    "score": 7,
+    "good": "Great atmospheric depth with the perspective conduit lines and the glowing red eye focal point. The black void with red and white hatching hits the Smiley.Wires aesthetic perfectly.",
+    "fix": "Draw more intricate tangles of broken cables spilling out from the corners and add varied hand-drawn textures to the flat background walls to break up the empty negative space.",
+    "shift": 119
   },
   "rooms/ward-stress-testing-vault.html": {
     "score": 7,
@@ -48,10 +48,10 @@
     "shift": 114
   },
   "rooms/art-subterranean-acoustic-vault.html": {
-    "score": 6,
-    "good": "Great use of perspective lines framing the central red eye/resonator, capturing that moody technical schematic look.",
-    "fix": "Draw tangled hand-drawn cable bundles and jagged acoustic damping panels instead of just floating rectangular boxes.",
-    "shift": 115
+    "score": 7,
+    "good": "Great improvement in depth! The perspective box with layered red and white wave conduits creates a strong sense of a real underground chamber.",
+    "fix": "The central eye-resonator is a bit isolated. Add more hanging wires, vibrating acoustic panels, and chaotic hand-drawn scuffs along the floor and corners to make the vault feel heavy and oppressive.",
+    "shift": 118
   },
   "rooms/art-convergence-chamber.html": {
     "score": 6,

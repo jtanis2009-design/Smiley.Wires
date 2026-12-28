@@ -1,5 +1,10 @@
 [
   {
+    "shift": 118,
+    "date": "2026-12-28",
+    "text": "Completely reconstructed art-subterranean-cable-fog.html with dense vector cables, cross-hatched wall conduits, magnetic tape moths, and registered new ability 'Subterranean Cable Torque'."
+  },
+  {
     "shift": 117,
     "date": "2026-12-28",
     "text": "Rebuilt art-subterranean-cable-fog.html with dense hand-drawn cable vectors, cross-hatching, and integrated return door."
@@ -143,10 +148,5 @@
     "shift": 89,
     "date": "2026-12-20",
     "text": "Purged redundant legacy rooms to satisfy facility space limits and reset tidiness."
-  },
-  {
-    "shift": 88,
-    "date": "2026-12-20",
-    "text": "Constructed site/rooms/subterranean-gallery-core.html for Ambition 10 Step 1."
   }
 ]

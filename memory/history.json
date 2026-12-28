@@ -1,18 +1,5 @@
 [
   {
-    "shift": 68,
-    "date": "2026-12-18",
-    "focus": "build_space",
-    "changelog": "Rebuilt ink-grid-schematic.html into a hand-hatched Ink Filtration Chamber for Ambition 7 Step 2.",
-    "builds": [
-      "site/rooms/ink-grid-schematic.html"
-    ],
-    "ideas": [],
-    "rebuilt": [
-      "site/rooms/ink-grid-schematic.html"
-    ]
-  },
-  {
     "shift": 69,
     "date": "2026-12-18",
     "focus": "build_space",
@@ -709,6 +696,23 @@
     "ideas": [],
     "forged": [],
     "patches": 1,
+    "rebuilt": [
+      "site/rooms/art-subterranean-cable-fog.html"
+    ]
+  },
+  {
+    "shift": 118,
+    "date": "2026-12-28",
+    "focus": "build_space",
+    "changelog": "Completely reconstructed art-subterranean-cable-fog.html with dense vector cables, cross-hatched wall conduits, magnetic tape moths, and registered new ability 'Subterranean Cable Torque'.",
+    "builds": [
+      "site/rooms/art-subterranean-cable-fog.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Subterranean Cable Torque"
+    ],
+    "forged": [],
+    "patches": 0,
     "rebuilt": [
       "site/rooms/art-subterranean-cable-fog.html"
     ]

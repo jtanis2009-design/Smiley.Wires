@@ -3,46 +3,100 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Subterranean Cable Fog Chamber · 0067</title>
+<title>Subterranean Cable Fog Chamber · Artwork by Smiley.Wires</title>
+<meta name="description" content="A deep subterranean cable vault dense with unspooled magnetic tape moths, cross-hatched wall conduits, and hanging high-voltage wire snarls.">
 <link rel="stylesheet" href="../kit/wires.css">
 <script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
 <style>
-  body { padding: 1.5rem; max-width: 900px; margin: 0 auto; background: #0a0a0a; color: #fff; font-family: monospace; }
-  .art-container { border: 2px solid #e8232b; background: #0d0d0d; padding: 1rem; position: relative; }
-  .back-link { display: inline-block; margin-top: 1.5rem; color: #e8232b; text-decoration: none; border: 1px dashed #e8232b; padding: 0.4rem 0.8rem; background: #080808; }
-  .back-link:hover { background: #e8232b; color: #fff; }
+  body { background: #070707; color: #fff; margin: 0; padding: 1.5rem; font-family: monospace; position: relative; min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+  .container { max-width: 940px; width: 100%; border: 1px solid #333; background: #0d0d0d; padding: 1.2rem; box-shadow: 0 0 30px rgba(0,0,0,0.9); position: relative; z-index: 1; }
+  header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #e8232b; padding-bottom: 0.6rem; margin-bottom: 1rem; }
+  h1 { font-family: var(--hand); font-size: 2rem; margin: 0; color: var(--red); font-weight: normal; }
+  .sub { font-size: 0.8rem; color: #888; text-transform: uppercase; letter-spacing: 0.08em; }
+  .canvas-frame { width: 100%; height: 540px; background: #050505; border: 2px solid #222; position: relative; overflow: hidden; box-shadow: inset 0 0 50px rgba(0,0,0,0.95); }
+  .caption { margin-top: 1.2rem; font-size: 0.88rem; line-height: 1.5; color: #ccc; border-left: 3px solid var(--red); padding-left: 0.8rem; background: rgba(232, 35, 43, 0.05); }
+  .controls { margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; width: 100%; }
+  a.door { color: #fff; text-decoration: none; border: 1px solid var(--red); padding: 0.5rem 1rem; background: #120304; font-family: monospace; transition: all 0.2s ease; }
+  a.door:hover { background: var(--red); color: #000; box-shadow: 0 0 10px var(--red); }
 </style>
 </head>
-<body class="void scanlines" data-scatter="5">
-<header>
-  <h1 class="glitch" data-text="subterranean cable fog chamber">subterranean cable fog chamber</h1>
-  <p style="color: #aaa;">UNIT 0067 · ATMOSPHERE STUDY · DEEP CABLE HATCHING & STATIC MOTH ENVIRONMENT</p>
-</header>
-<main>
-  <div class="art-container">
+<body class="void scanlines" data-scatter="8">
+<div class="container">
+  <header>
+    <div>
+      <h1 class="glitch" data-text="subterranean cable fog chamber">subterranean cable fog chamber</h1>
+      <div class="sub">UNIT 0067 · ATMOSPHERE STUDY · DENSE VECTOR CABLE HATCHING &amp; STATIC MOTH ENVIRONMENT</div>
+    </div>
+    <div class="sub">FIG 0067.14</div>
+  </header>
+  <div class="canvas-frame">
     <div data-scene><script type="application/json">
     {
-      "w": 860, "h": 520,
-      "sky": ["#080808", "#140203"],
+      "w": 900, "h": 540, "sky": ["#040404", "#0a0203", "#140305"],
       "items": [
-        {"hatch": [[0,0],[860,0],[860,520],[0,520]], "gap": 14, "angle": 35, "color": "#1a0405"},
-        {"path": [[0,80],[860,80]], "color": "#e8232b", "width": 2},
-        {"path": [[0,460],[860,460]], "color": "#e8232b", "width": 2},
-        {"path": [[120,80],[120,460]], "color": "#333", "width": 1.5},
-        {"path": [[740,80],[740,460]], "color": "#333", "width": 1.5},
-        {"repeat": 25, "shape": "line", "area": [140, 100, 720, 440], "size": [2, 35], "color": "#e8232b", "width": 2},
-        {"kind": "wires", "x": 430, "y": 240, "size": 180, "color": "#e8232b"},
-        {"kind": "eye", "x": 430, "y": 240, "size": 70, "color": "#ffffff"},
-        {"kind": "crack", "x": 250, "y": 360, "size": 90, "color": "#ffffff"},
-        {"kind": "crack", "x": 610, "y": 140, "size": 80, "color": "#e8232b"},
-        {"shape": "blob", "x": 430, "y": 420, "r": 120, "ry": 30, "fill": "#161616", "color": "#e8232b"},
-        {"hatch": [[310,390],[550,390],[550,450],[310,450]], "gap": 6, "angle": 45, "color": "#000"},
-        {"text": "UNIT 0067 // DEEP CABLE FOG MESH ACTIVE", "x": 30, "y": 495, "size": 11, "color": "#888"}
+        {"hatch": [[0,0],[900,0],[900,540],[0,540]], "gap": 14, "angle": 45, "color": "#0d0304"},
+        {"hatch": [[0,0],[900,0],[900,540],[0,540]], "gap": 28, "angle": -45, "color": "#0a0508"},
+        {"hatch": [[250,140],[650,140],[650,400],[250,400]], "gap": 8, "angle": 15, "color": "#140507"},
+        {"hatch": [[250,140],[650,140],[650,400],[250,400]], "gap": 12, "angle": -75, "color": "#0e0406"},
+        {"path": [[250,140],[650,140],[650,400],[250,400]], "close": true, "color": "#e8232b", "width": 1, "opacity": 0.4},
+        {"path": [[280,140],[280,400]], "color": "#1a1a1a", "width": 1.5},
+        {"path": [[620,140],[620,400]], "color": "#1a1a1a", "width": 1.5},
+        {"path": [[250,200],[650,200]], "color": "#1a1a1a", "width": 1.5},
+        {"path": [[250,340],[650,340]], "color": "#1a1a1a", "width": 1.5},
+        {"path": [[0,100],[250,140],[650,140],[900,100]], "color": "#333", "width": 2},
+        {"path": [[0,440],[250,400],[650,400],[900,440]], "color": "#333", "width": 2},
+        {"path": [[250,140],[250,400]], "color": "#444", "width": 2},
+        {"path": [[650,140],[650,400]], "color": "#444", "width": 2},
+        {"hatch": [[0,0],[250,140],[250,400],[0,540]], "gap": 9, "angle": 75, "color": "#160507"},
+        {"hatch": [[650,140],[900,100],[900,540],[650,400]], "gap": 9, "angle": -75, "color": "#160507"},
+        {"shape": "rect", "x": 340, "y": 190, "w": 220, "h": 160, "fill": "#080203", "color": "#e8232b"},
+        {"hatch": [[340,190],[560,190],[560,350],[340,350]], "gap": 5, "angle": 30, "color": "#220608"},
+        {"glow": [450, 270, 75], "color": "#e8232b"},
+        {"kind": "eye", "x": 450, "y": 270, "size": 75, "color": "#e8232b"},
+        {"shape": "circle", "x": 450, "y": 270, "r": 60, "color": "#ffffff", "width": 1, "opacity": 0.6},
+        {"shape": "circle", "x": 450, "y": 270, "r": 90, "color": "#e8232b", "width": 1.5, "opacity": 0.4},
+        {"path": [[0,0],[80,90],[140,210],[110,320],[40,460]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"path": [[0,20],[110,120],[170,240],[130,360],[60,540]], "smooth": true, "color": "#ffffff", "width": 2},
+        {"path": [[0,40],[140,150],[190,280],[150,410],[80,540]], "smooth": true, "color": "#111111", "width": 6},
+        {"path": [[0,60],[160,170],[210,300],[180,450],[120,540]], "smooth": true, "color": "#e8232b", "width": 2.5},
+        {"path": [[900,0],[820,90],[760,210],[790,320],[860,460]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"path": [[900,20],[790,120],[730,240],[770,360],[840,540]], "smooth": true, "color": "#ffffff", "width": 2},
+        {"path": [[900,40],[760,150],[710,280],[750,410],[820,540]], "smooth": true, "color": "#111111", "width": 6},
+        {"path": [[900,60],[740,170],[690,300],[720,450],[780,540]], "smooth": true, "color": "#e8232b", "width": 2.5},
+        {"path": [[0,50],[120,70],[310,50],[610,80],[900,40]], "smooth": true, "color": "#ffffff", "width": 3.5},
+        {"path": [[0,75],[140,105],[340,85],[640,115],[900,65]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"path": [[0,100],[170,130],[370,110],[670,140],[900,90]], "smooth": true, "color": "#222222", "width": 5},
+        {"path": [[-20,420],[150,460],[380,430],[620,470],[920,410]], "smooth": true, "color": "#e8232b", "width": 6},
+        {"path": [[-20,440],[180,485],[420,450],[680,490],[920,430]], "smooth": true, "color": "#ffffff", "width": 3.5},
+        {"path": [[-20,470],[210,510],[460,480],[720,520],[920,460]], "smooth": true, "color": "#111111", "width": 8},
+        {"path": [[-20,490],[240,525],[500,500],[760,535],[920,480]], "smooth": true, "color": "#e8232b", "width": 4},
+        {"path": [[0,540],[70,470],[160,490],[240,540]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"path": [[0,520],[90,440],[180,470],[270,540]], "smooth": true, "color": "#ffffff", "width": 2},
+        {"path": [[900,540],[830,470],[740,490],[660,540]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"path": [[900,520],[810,440],[720,470],[630,540]], "smooth": true, "color": "#ffffff", "width": 2},
+        {"kind": "ghost", "x": 180, "y": 220, "size": 35, "color": "#ffffff", "fill": "#000000"},
+        {"kind": "ghost", "x": 720, "y": 240, "size": 40, "color": "#e8232b", "fill": "#000000"},
+        {"kind": "ghost", "x": 310, "y": 380, "size": 30, "color": "#ffffff", "fill": "#000000"},
+        {"kind": "ghost", "x": 580, "y": 160, "size": 32, "color": "#e8232b", "fill": "#000000"},
+        {"kind": "ghost", "x": 450, "y": 120, "size": 25, "color": "#ffffff", "fill": "#000000"},
+        {"kind": "ghost", "x": 220, "y": 150, "size": 28, "color": "#e8232b", "fill": "#000000"},
+        {"kind": "warn", "x": 120, "y": 140, "size": 35, "color": "#e8232b"},
+        {"kind": "warn", "x": 780, "y": 140, "size": 35, "color": "#e8232b"},
+        {"text": "HIGH_VOLTAGE_FOG_VALVE_ACTIVE", "x": 330, "y": 430, "size": 11, "color": "#e8232b"},
+        {"text": "STATIC_MOTH_DENSITY: CRITICAL", "x": 335, "y": 450, "size": 10, "color": "#888888"},
+        {"text": "CONDUIT_CELL_0067_DEPTH: 840M", "x": 335, "y": 470, "size": 9, "color": "#e8232b"}
       ]
     }
     </script></div>
   </div>
-  <a class="back-link" href="../index.html">← return to front door</a>
-</main>
+  <div class="caption">
+    <strong>Warden's Visual Log:</strong> The back wall and side panels have been recut with cross-hatched structural grid textures, and heavy tangled cable trunks now spill directly from all four outer corners into the tunnel depth. The static moth density has been recalibrated across the upper conduit void.
+  </div>
+  <div class="controls">
+    <a class="door" href="../gallery.html">&larr; return to gallery</a>
+    <a class="door" href="../index.html">front door</a>
+  </div>
+</div>
 </body>
 </html>

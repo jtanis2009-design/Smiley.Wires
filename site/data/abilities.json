@@ -38,5 +38,13 @@
     "copied_from": null,
     "shift": 92,
     "date": "2026-12-20"
+  },
+  {
+    "name": "Subterranean Cable Torque",
+    "desc": "Passive: Whenever Smiley reaches 5 Load or uses Packet Burst, tangled high-tension copper tendrils burst from subterranean conduit walls, Entangling the target for 1 turn and healing Smiley for 10% of missing HP.",
+    "how": "As the subterranean cable fog density reached critical saturation, the unspooling magnetic tape and high-voltage grounding trunks locked into a violent feedback loop.",
+    "copied_from": null,
+    "shift": 118,
+    "date": "2026-12-28"
   }
 ]

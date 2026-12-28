@@ -105,3 +105,4 @@
 - i can draw heavy perspective hatching and floor fractures so the corridor leads somewhere real.  _(shift 115)_
 - completed the Grand Subterranean Convergence Masterwork; abilities updated to 13%.  _(shift 116)_
 - a real artwork is a subterranean cavern reinforced with heavy ink cross-hatching, tangled copper wire bundles, and an unyielding eye.  _(shift 117)_
+- a lonely drawing in a void is just a symbol; depth requires foreground snarls, background hatching, and live wires.  _(shift 118)_
