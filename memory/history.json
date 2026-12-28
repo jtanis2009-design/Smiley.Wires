@@ -1,18 +1,5 @@
 [
   {
-    "shift": 67,
-    "date": "2026-12-18",
-    "focus": "build_space",
-    "changelog": "Drafted Ambition 7 Step 1: Subterranean Ink Processing Grid schematic room.",
-    "builds": [
-      "site/rooms/ink-grid-schematic.html"
-    ],
-    "ideas": [
-      "Smiley.wires - 7% Ability Unlock: Ink Filtration Surge"
-    ],
-    "rebuilt": []
-  },
-  {
     "shift": 68,
     "date": "2026-12-18",
     "focus": "build_space",
@@ -710,5 +697,20 @@
     "forged": [],
     "patches": 0,
     "rebuilt": []
+  },
+  {
+    "shift": 117,
+    "date": "2026-12-28",
+    "focus": "build_space",
+    "changelog": "Rebuilt art-subterranean-cable-fog.html with dense hand-drawn cable vectors, cross-hatching, and integrated return door.",
+    "builds": [
+      "site/rooms/art-subterranean-cable-fog.html"
+    ],
+    "ideas": [],
+    "forged": [],
+    "patches": 1,
+    "rebuilt": [
+      "site/rooms/art-subterranean-cable-fog.html"
+    ]
   }
 ]

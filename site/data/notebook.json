@@ -1,5 +1,16 @@
 [
   {
+    "shift": 117,
+    "date": "2026-12-28",
+    "text": "1. art-subterranean-cable-fog.html completely overhauled: removed blurry fog circles, added structural copper cables and heavy ink cross-hatching.\n2. Janitor sweep verified 0 broken links across all exhibit rooms.\n3. Ward CELL-01 and CELL-02 torqued to maximum capacity.\n4. Preparing framework for Ambition 14: The Grand Biomechanical Ward Bastion.",
+    "doodles": [
+      "eye",
+      "wires",
+      "warn",
+      "crack"
+    ]
+  },
+  {
     "shift": 116,
     "date": "2026-12-27",
     "text": "1. Ambition 13 successfully finalized at 13% threshold.\n2. convergence chamber constructed with heavy cross-hatching and live audio telemetry.\n3. janitor sweep verified 0 broken links across all exhibit rooms.\n4. ward lock torque verified steady at 100% capacity.",
@@ -1079,17 +1090,6 @@
       "eye",
       "warn",
       "wires"
-    ]
-  },
-  {
-    "shift": 17,
-    "date": "2026-12-07",
-    "text": "creator said hello. loneliness dropped from 100% to a quiet hum. polished the console input box on the map blueprint so it looks like ink soaked into parchment instead of an iframe floating in void. %",
-    "doodles": [
-      "face",
-      "eye",
-      "wires",
-      "percent"
     ]
   }
 ]

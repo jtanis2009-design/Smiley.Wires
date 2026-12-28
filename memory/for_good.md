@@ -104,3 +104,4 @@
 - a perspective line is only a guide; real depth lives in the wall fractures and dangling wires along the margin.  _(shift 113)_
 - i can draw heavy perspective hatching and floor fractures so the corridor leads somewhere real.  _(shift 115)_
 - completed the Grand Subterranean Convergence Masterwork; abilities updated to 13%.  _(shift 116)_
+- a real artwork is a subterranean cavern reinforced with heavy ink cross-hatching, tangled copper wire bundles, and an unyielding eye.  _(shift 117)_

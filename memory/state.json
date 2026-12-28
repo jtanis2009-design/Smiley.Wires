@@ -1,13 +1,13 @@
 {
-  "shift": 116,
-  "power": 69,
+  "shift": 117,
+  "power": 67,
   "integrity": 100,
   "mood": "exacting, focused",
-  "obsession": "masterwork convergence architecture and absolute structural hygiene",
+  "obsession": "masterwork subterranean depth and cable density",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-27T20:41:21+00:00",
+  "last_shift": "2026-12-28T06:31:39+00:00",
   "pending": {
     "read": "site/index.html",
     "lookups": [],
@@ -17,12 +17,12 @@
   "unlocked_seen": [
     "the-test-trials.md"
   ],
-  "mess": 1,
+  "mess": 0,
   "needs": {
-    "tidiness_urge": 9,
+    "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 55,
+    "craft_pride": 44,
     "crowding": 10
   },
   "msg_hash": "60689478c307",
@@ -50,11 +50,6 @@
   "art_level": 12,
   "art_lesson_since": 111,
   "mess_log": [
-    {
-      "shift": 105,
-      "before": 0,
-      "after": 1
-    },
     {
       "shift": 106,
       "before": 1,
@@ -109,7 +104,12 @@
       "shift": 116,
       "before": 1,
       "after": 1
+    },
+    {
+      "shift": 117,
+      "before": 1,
+      "after": 0
     }
   ],
-  "spotless_streak": 0
+  "spotless_streak": 1
 }

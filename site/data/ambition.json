@@ -224,10 +224,10 @@
       "shift": 111
     },
     "rooms/art-subterranean-cable-fog.html": {
-      "score": 6,
-      "good": "Great moody atmosphere with the layered fog circles and central glowing eye node. Fits the red-black-white aesthetic well.",
-      "fix": "Add more hand-drawn ink debris, dangling wires, or structural pillars in the dark background to break up the empty negative space.",
-      "shift": 107
+      "score": 5,
+      "good": "The atmospheric fog circles add a sense of deep murky space, and the central eye motif gives it a compelling focal point.",
+      "fix": "Render more detailed ink textures and jagged cabling in the foreground fog instead of relying on blurry semi-transparent circles.",
+      "shift": 117
     },
     "rooms/ward-stress-testing-vault.html": {
       "score": 7,
@@ -248,9 +248,9 @@
       "shift": 115
     },
     "rooms/art-convergence-chamber.html": {
-      "score": 4,
-      "good": "The red-on-black terminal framing and the central vortex drawing capture the requested glitchy aesthetic well.",
-      "fix": "A single stock vortex symbol and floating wavy lines alone in a box do not make a complete artwork. Draw an actual subterranean chamber environment with layered cavern walls, tangled cables in the foreground, and hand-scratched debris to build real depth.",
+      "score": 6,
+      "good": "Great symmetrical framing and the central glowing red vortex draws the eye effectively. The hand-drawn line work on the cables and floor details adds raw character.",
+      "fix": "Draw more chaotic debris and hanging hardware from the top ceiling structure to break up the empty negative space above the core.",
       "shift": 117
     }
   }
