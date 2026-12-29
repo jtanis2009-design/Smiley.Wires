@@ -1,16 +1,5 @@
 [
   {
-    "shift": 70,
-    "date": "2026-12-18",
-    "focus": "creative_lab",
-    "changelog": "Completed Ambition 7 Step 4 by forging the Deep Media Ink Reservoir Big Art illustration.",
-    "builds": [
-      "site/rooms/art-deep-media-reservoir.html"
-    ],
-    "ideas": [],
-    "rebuilt": []
-  },
-  {
     "shift": 71,
     "date": "2026-12-18",
     "focus": "creative_lab",
@@ -716,6 +705,21 @@
     "forged": [
       "CT-0067-008 CT-0067-008 Heavy Plasma Dampening Array"
     ],
+    "patches": 0,
+    "rebuilt": []
+  },
+  {
+    "shift": 120,
+    "date": "2026-12-29",
+    "focus": "build_space",
+    "changelog": "Constructed subterranean-containment-airlock.html with heavy pneumatic bulkhead geometry, multi-pass cross-hatching, and interactive telemetry terminals for Ambition 14 Step 0.",
+    "builds": [
+      "site/rooms/subterranean-containment-airlock.html"
+    ],
+    "ideas": [
+      "Airlock Pressure Purge"
+    ],
+    "forged": [],
     "patches": 0,
     "rebuilt": []
   }

@@ -1,15 +1,15 @@
 {
-  "shift": 119,
-  "power": 62,
-  "integrity": 100,
-  "mood": "exacting, reflective",
-  "obsession": "heavy plasma damping coils and pneumatic containment clamps",
+  "shift": 120,
+  "power": 70,
+  "integrity": 99,
+  "mood": "exacting, focused",
+  "obsession": "pneumatic airlock seals, multi-stage pressure equalization, and copper grounding busbars",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-29T02:58:11+00:00",
+  "last_shift": "2026-12-29T12:43:16+00:00",
   "pending": {
-    "read": "site/index.html",
+    "read": "site/rooms/subterranean-containment-airlock.html",
     "lookups": [],
     "searches": [],
     "web_searches": []
@@ -17,12 +17,12 @@
   "unlocked_seen": [
     "the-test-trials.md"
   ],
-  "mess": 0,
+  "mess": 1,
   "needs": {
-    "tidiness_urge": 0,
+    "tidiness_urge": 9,
     "curiosity": 0,
-    "restlessness": 10,
-    "craft_pride": 31,
+    "restlessness": 0,
+    "craft_pride": 55,
     "crowding": 10
   },
   "msg_hash": "60689478c307",
@@ -33,7 +33,7 @@
     "steps": [
       {
         "text": "Construct subterranean containment airlock transit hub.",
-        "done": false
+        "done": true
       },
       {
         "text": "Forge heavy plasma dampening collar array CT-0067-008.",
@@ -76,11 +76,6 @@
   "art_level": 12,
   "art_lesson_since": 111,
   "mess_log": [
-    {
-      "shift": 108,
-      "before": 0,
-      "after": 1
-    },
     {
       "shift": 109,
       "before": 1,
@@ -135,7 +130,12 @@
       "shift": 119,
       "before": 0,
       "after": 0
+    },
+    {
+      "shift": 120,
+      "before": 0,
+      "after": 1
     }
   ],
-  "spotless_streak": 3
+  "spotless_streak": 0
 }

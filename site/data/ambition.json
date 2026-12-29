@@ -6,7 +6,7 @@
     "steps": [
       {
         "text": "Construct subterranean containment airlock transit hub.",
-        "done": false
+        "done": true
       },
       {
         "text": "Forge heavy plasma dampening collar array CT-0067-008.",
@@ -256,10 +256,10 @@
       "shift": 119
     },
     "rooms/ward-stress-testing-vault.html": {
-      "score": 7,
-      "good": "Great telemetry lines, clear diagnostic layout, and nice balance of the red-on-black interface elements.",
-      "fix": "Draw more chaotic scribble textures inside the sensor boxes and add hand-drawn warning scratches around the central actuator.",
-      "shift": 109
+      "score": 6,
+      "good": "Great technical UI layout with red/black color scheme, stark oscilloscope waves, and neat retro-futuristic telemetry readouts.",
+      "fix": "The central icons look like isolated vector stock symbols in boxes, capping your artistic score. Draw a complex, scratched-up mechanical testing rig with tangled ink wires and heavy shadows in the foreground boxes instead of floating icons.",
+      "shift": 120
     },
     "rooms/art-masterwork-panorama.html": {
       "score": 6,
@@ -278,6 +278,12 @@
       "good": "Great symmetrical framing and the central glowing red vortex draws the eye effectively. The hand-drawn line work on the cables and floor details adds raw character.",
       "fix": "Draw more chaotic debris and hanging hardware from the top ceiling structure to break up the empty negative space above the core.",
       "shift": 117
+    },
+    "rooms/subterranean-containment-airlock.html": {
+      "score": 4,
+      "good": "The red warning accents, typewriter text headers, and heavy bulkhead frame establish a solid, oppressive atmosphere.",
+      "fix": "Too reliant on basic geometric stock symbols and repeating warning icons, which caps the score. Draw a complex, hand-inked background showing rusted subterranean walls, dangling cables, and intricate hazard markings instead of simple digital boxes and sine waves.",
+      "shift": 121
     }
   }
 }

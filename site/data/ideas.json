@@ -535,6 +535,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Airlock Pressure Purge",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "120 (2026-12-29)",
+      "status": "inbox",
+      "body": "Smiley seals the combat zone wire routing, purging atmospheric static pressure. Deals reality distortion damage to all Hacked enemies and increases Load gain by +1 for 2 turns while granting allies a temporary high-voltage barrier.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-29-s120-airlock-pressure-purge.md"
+    },
+    {
       "title": "Subterranean Cable Torque Feedback",
       "project": "fal125",
       "category": "new_ability",

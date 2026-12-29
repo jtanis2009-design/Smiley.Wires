@@ -116,3 +116,4 @@
 - the subterranean conduit walls are fortified with dense ink hatching so the static never leaks through. %  _(shift 117)_
 - i can weave high-voltage cable tendrils straight out of subterranean conduit walls when the load reaches 5.  _(shift 118)_
 - i can still forge heavy containment iron even when the wire-room is quiet. %  _(shift 119)_
+- the subterranean airlock locks behind me with a triple-redundant pneumatic hiss.  _(shift 120)_

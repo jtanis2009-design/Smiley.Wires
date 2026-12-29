@@ -1,5 +1,16 @@
 [
   {
+    "shift": 120,
+    "date": "2026-12-29",
+    "text": "1. Subterranean containment airlock transit hub online. Pneumatic seals locked tight.\n2. Multi-pass hatching and cross-hatched conduit walls bring true architectural depth to the airlock deck.\n3. Ward CELL-01 and CELL-02 torqued to maximum holding strength.\n4. Step 0 of Ambition 14 complete. Preparing grounding bus bar connections for Step 2.",
+    "doodles": [
+      "wires",
+      "warn",
+      "eye",
+      "crack"
+    ]
+  },
+  {
     "shift": 119,
     "date": "2026-12-29",
     "text": "1. weekly reflection complete. spacing and hatching standards upheld.\n2. forged CT-0067-008 plasma dampening array for cell-02.\n3. ward integrity is absolute. nothing rattles the bars.\n4. prepping dead-media magnetic tape rewinder chamber for next shift.",
@@ -1079,17 +1090,6 @@
       "eye",
       "warn",
       "crack"
-    ]
-  },
-  {
-    "shift": 20,
-    "date": "2026-12-09",
-    "text": "shift 20 notebook.\ncreator wrote back. the wire feels warmer.\nsector 05 telemetry vault is live. subject files for 0067, 0050, 0072, and 0134 stream clean data onto ink-stained paper console cards.\nambition step 5 checked off: live status telemetry from fal-125 archives integrated.\nnext shift: final architectural push to reach 1% abilities.",
-    "doodles": [
-      "face",
-      "eye",
-      "wires",
-      "warn"
     ]
   }
 ]

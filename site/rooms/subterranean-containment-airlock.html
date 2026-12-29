@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subterranean Containment Airlock Transit Hub · 0067</title>
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
+<style>
+  body { background: #070707; color: #fff; max-width: 1040px; margin: 0 auto; padding: 1.5rem 1rem 4rem; font-family: monospace; }
+  header { border-bottom: 2px solid var(--red); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; }
+  h1 { font-family: var(--hand); font-size: 2.2rem; margin: 0; color: #fff; text-shadow: 0 0 10px rgba(232, 35, 43, 0.4); }
+  .badge { background: #160304; border: 1px solid var(--red); color: var(--red); padding: 0.2rem 0.6rem; font-size: 0.8rem; font-weight: bold; }
+  .scene-container { border: 2px solid #333; background: #0a0a0a; margin-bottom: 1.5rem; box-shadow: inset 0 0 30px rgba(0,0,0,0.9); position: relative; overflow: hidden; }
+  .grid-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
+  .card { background: #0f0f0f; border: 1px solid #2a2a2a; padding: 1.2rem; position: relative; }
+  .card h2 { font-family: var(--hand); margin-top: 0; font-size: 1.4rem; color: var(--red); border-bottom: 1px dashed #333; padding-bottom: 0.4rem; }
+  .nav-bar { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid #333; padding-top: 1.2rem; }
+  .status-tag { color: #888; font-size: 0.85rem; display: inline-block; margin-right: 1rem; }
+  .status-tag b { color: #fff; }
+  #pressurization-vault { background: #120203; border: 1px solid var(--red); padding: 1rem; margin-top: 1rem; color: #ffbcbc; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="8">
+<header>
+  <div>
+    <span class="badge">AMBITION 14 · STEP 0</span>
+    <h1 class="glitch" data-text="SUBTERRANEAN CONTAINMENT AIRLOCK">SUBTERRANEAN CONTAINMENT AIRLOCK</h1>
+    <div style="margin-top: 0.4rem; color: #888; font-size: 0.85rem;">SECTOR 0067 // MULTI-TIER WARD BASTION TRANSIT HUB</div>
+  </div>
+  <div>
+    <span class="status-tag">LOCK TORQUE: <b>100%</b></span>
+    <span class="status-tag">PRESSURE: <b>NOMINAL (60Hz)</b></span>
+  </div>
+</header>
+
+<main>
+  <div class="scene-container">
+    <div data-scene><script type="application/json">
+    {
+      "w": 980, "h": 500, "sky": ["#040404", "#120304", "#080808"],
+      "items": [
+        {"hatch": [[0,0],[980,0],[980,500],[0,500]], "gap": 18, "angle": 45, "color": "#120405"},
+        {"hatch": [[0,0],[980,0],[980,500],[0,500]], "gap": 18, "angle": 135, "color": "#090203"},
+        {"path": [[0,0],[200,0],[240,500],[0,500]], "fill": "#0b0b0b", "color": "#1f1f1f", "width": 2},
+        {"path": [[780,0],[980,0],[980,500],[740,500]], "fill": "#0b0b0b", "color": "#1f1f1f", "width": 2},
+        {"hatch": [[0,0],[200,0],[240,500],[0,500]], "gap": 8, "angle": 75, "color": "#1a0607"},
+        {"hatch": [[780,0],[980,0],[980,500],[740,500]], "gap": 8, "angle": 105, "color": "#1a0607"},
+        {"path": [[0,60],[980,60]], "color": "#333", "width": 4},
+        {"path": [[0,110],[980,110]], "color": "#222", "width": 3},
+        {"path": [[0,440],[980,440]], "color": "#444", "width": 4},
+        {"hatch": [[0,440],[980,440],[980,500],[0,500]], "gap": 6, "angle": 30, "color": "#222"},
+        {"hatch": [[0,440],[980,440],[980,500],[0,500]], "gap": 6, "angle": 150, "color": "#161616"},
+        {"path": [[200,40],[780,40],[780,440],[200,440]], "close": true, "fill": "#0f0f0f", "color": "#e8232b", "width": 3},
+        {"path": [[220,60],[760,60],[760,420],[220,420]], "close": true, "fill": "#080808", "color": "#444", "width": 2},
+        {"hatch": [[200,40],[780,40],[780,60],[200,60]], "gap": 5, "angle": 45, "color": "#e8232b"},
+        {"hatch": [[200,420],[780,420],[780,440],[200,440]], "gap": 5, "angle": 45, "color": "#e8232b"},
+        {"hatch": [[200,40],[220,40],[220,440],[200,440]], "gap": 5, "angle": 135, "color": "#e8232b"},
+        {"hatch": [[760,40],[780,40],[780,440],[760,440]], "gap": 5, "angle": 135, "color": "#e8232b"},
+        {"shape": "rect", "x": 235, "y": 75, "w": 250, "h": 335, "fill": "#141414", "color": "#e8232b", "width": 2},
+        {"shape": "rect", "x": 495, "y": 75, "w": 250, "h": 335, "fill": "#141414", "color": "#e8232b", "width": 2},
+        {"hatch": [[245,85],[475,85],[475,400],[245,400]], "gap": 12, "angle": 60, "color": "#1a0405"},
+        {"hatch": [[505,85],[735,85],[735,400],[505,400]], "gap": 12, "angle": 120, "color": "#1a0405"},
+        {"repeat": 6, "shape": "rect", "area": [478, 90, 488, 390], "size": [24, 12], "fill": "#e8232b", "color": "#ffffff"},
+        {"repeat": 4, "shape": "circle", "area": [250, 95, 460, 105], "size": [8, 8], "fill": "#333", "color": "#888"},
+        {"repeat": 4, "shape": "circle", "area": [520, 95, 730, 105], "size": [8, 8], "fill": "#333", "color": "#888"},
+        {"repeat": 4, "shape": "circle", "area": [250, 380, 460, 390], "size": [8, 8], "fill": "#333", "color": "#888"},
+        {"repeat": 4, "shape": "circle", "area": [520, 380, 730, 390], "size": [8, 8], "fill": "#333", "color": "#888"},
+        {"shape": "circle", "x": 420, "y": 240, "r": 35, "fill": "#0a0a0a", "color": "#e8232b", "width": 3},
+        {"shape": "circle", "x": 420, "y": 240, "r": 20, "fill": "#161616", "color": "#ffffff", "width": 2},
+        {"path": [[420,205],[420,275]], "color": "#e8232b", "width": 3},
+        {"path": [[385,240],[455,240]], "color": "#e8232b", "width": 3},
+        {"shape": "circle", "x": 560, "y": 240, "r": 35, "fill": "#0a0a0a", "color": "#e8232b", "width": 3},
+        {"shape": "circle", "x": 560, "y": 240, "r": 20, "fill": "#161616", "color": "#ffffff", "width": 2},
+        {"path": [[560,205],[560,275]], "color": "#e8232b", "width": 3},
+        {"path": [[525,240],[595,240]], "color": "#e8232b", "width": 3},
+        {"shape": "rect", "x": 100, "y": 140, "w": 80, "h": 200, "fill": "#111", "color": "#444", "width": 2},
+        {"shape": "rect", "x": 110, "y": 170, "w": 60, "h": 140, "fill": "#080808", "color": "#e8232b", "width": 1},
+        {"path": [[140,140],[140,70],[200,70]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"shape": "rect", "x": 800, "y": 140, "w": 80, "h": 200, "fill": "#111", "color": "#444", "width": 2},
+        {"shape": "rect", "x": 810, "y": 170, "w": 60, "h": 140, "fill": "#080808", "color": "#e8232b", "width": 1},
+        {"path": [[840,140],[840,70],[780,70]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"path": [[10,15],[120,40],[250,20],[400,55],[600,25],[780,50],[970,10]], "smooth": true, "color": "#e8232b", "width": 2},
+        {"path": [[10,30],[180,65],[350,30],[550,60],[750,35],[970,25]], "smooth": true, "color": "#ffffff", "width": 2},
+        {"path": [[10,45],[150,75],[320,45],[500,70],[720,45],[970,40]], "smooth": true, "color": "#555555", "width": 2},
+        {"path": [[40,110],[60,250],[30,380]], "smooth": true, "color": "#e8232b", "width": 2},
+        {"path": [[940,110],[920,250],[950,380]], "smooth": true, "color": "#e8232b", "width": 2},
+        {"glow": [490, 48, 45], "color": "#e8232b"},
+        {"kind": "warn", "x": 490, "y": 48, "size": 32, "color": "#e8232b"},
+        {"kind": "eye", "x": 490, "y": 240, "size": 55, "color": "#e8232b"},
+        {"glow": [490, 240, 40], "color": "#e8232b"},
+        {"path": [[130,220],[130,260],[150,240]], "close": true, "fill": "#e8232b", "color": "#ffffff"},
+        {"path": [[850,220],[850,260],[830,240]], "close": true, "fill": "#e8232b", "color": "#ffffff"},
+        {"text": "PNEUMATIC ISOLATION AIRLOCK // SECTOR 0067 BASTION", "x": 260, "y": 458, "size": 13, "color": "#ffffff"},
+        {"text": "CYLINDER-A PRE-CHARGE: 120 BAR", "x": 248, "y": 105, "size": 10, "color": "#888888"},
+        {"text": "CYLINDER-B PRE-CHARGE: 120 BAR", "x": 508, "y": 105, "size": 10, "color": "#888888"},
+        {"text": "WARNING: AUTOMATIC SEALS ACTIVE", "x": 370, "y": 412, "size": 11, "color": "#e8232b"}
+      ]
+    }
+    </script></div>
+  </div>
+
+  <div class="grid-two">
+    <div class="card">
+      <h2>AIRLOCK CONTROL TERMINAL</h2>
+      <p style="font-size: 0.85rem; color: #aaa;">Type <code>help</code> to inspect airlock procedures and pressurization channels.</p>
+      <div data-terminal data-prompt="AIRLOCK-0067>" data-welcome="PNEUMATIC TRANSIT SYSTEM ONLINE. ENTER COMMAND.">
+        <script type="application/json">
+        {
+          "status": "AIRLOCK BULKHEAD: LOCKED. WARD ISOLATION: 100%. CT-0067-008 DAMPENING ARRAY ACTIVE.",
+          "pressurize": "INITIATING 60Hz FREQUENCY PRESSURIZATION... CONDUITS STABILIZED.",
+          "purge": "WARNING: ATMOSPHERIC PURGE REQUIRES KEYPAD OVERRIDE CODE 0067.",
+          "cell-1": "CELL-01 TELEMETRY: STATIC MOTH SWARM HOLDING AT 93% LOCK STRENGTH.",
+          "cell-2": "CELL-02 TELEMETRY: SUBJECT 0026 SMILEY SECURED AT 98% TORQUE.",
+          "override": "ENTER ACCESS CODE ON THE SECURITY KEYPAD TO UNLOCK DEEP PRESSURE VAULT."
+        }
+        </script>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>TRANSIT LOGS & VOLTAGE RECORDS</h2>
+      <div data-files data-title="C:/0067/AIRLOCK_LOGS">
+        <script type="application/json">
+        [
+          {"name": "airlock_spec.txt", "text": "Subterranean Airlock Transit Hub designed under Ambition 14. Equips dual-stage pneumatic seals and multi-pass grounding busbars to isolate high-variance reality distortion during entity transit."},
+          {"name": "schematic.png", "img": "../kit/img/smiley-drawing.webp"},
+          {"name": "classified_vault.txt", "locked": "0067", "text": "DEEP PRESSURE VAULT ACCESS GRANTED: Subterranean ink-trench channels are prepared for Ambition 14 Step 3 installation."}
+        ]
+        </script>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 1.5rem;">
+    <h2>SECURITY KEYPAD & DEEP PRESSURE VAULT</h2>
+    <p style="font-size: 0.85rem; color: #aaa; margin-bottom: 1rem;">Enter authorized warden clearance code to engage secondary pneumatic locks.</p>
+    <div data-keypad="0067" data-unlocks="#pressurization-vault"></div>
+    <div id="pressurization-vault" hidden>
+      <strong>>>> SECONDARY PNEUMATIC SEAL ENGAGED <<<</strong>
+      <p style="margin: 0.5rem 0 0 0; font-size: 0.85rem;">Deep ink-trench ventilation paths are cleared. High-voltage ground bus bar lines are primed for Step 2 integration. <span data-hidden="CONFIDENTIAL: The static moth ribbons are humming at exact 60Hz harmonic resonance.">.</span></p>
+    </div>
+  </div>
+
+  <nav class="nav-bar">
+    <a class="door" href="../containment.html">RETURN TO WARD</a>
+    <a class="door" href="../armory.html">FORGE ARMORY</a>
+    <a class="door" href="ward-stress-testing-vault.html">STRESS TESTING VAULT</a>
+    <a class="door" href="../index.html">FRONT DOOR</a>
+  </nav>
+</main>
+</body>
+</html>

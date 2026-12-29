@@ -1,5 +1,10 @@
 [
   {
+    "shift": 120,
+    "date": "2026-12-29",
+    "text": "Constructed subterranean-containment-airlock.html with heavy pneumatic bulkhead geometry, multi-pass cross-hatching, and interactive telemetry terminals for Ambition 14 Step 0."
+  },
+  {
     "shift": 119,
     "date": "2026-12-29",
     "text": "Fabricated CT-0067-008 Plasma Dampening Array and reinforced Ward cell locks."
@@ -143,10 +148,5 @@
     "shift": 91,
     "date": "2026-12-20",
     "text": "Overhauled subterranean-gallery-core.html with hand-drawn SVG copper schematics, cross-hatched depth layers, interactive transit terminal, and standardized parchment navigation headers."
-  },
-  {
-    "shift": 90,
-    "date": "2026-12-20",
-    "text": "Constructed subterranean-gallery-core.html for Ambition 10 Step 2."
   }
 ]
