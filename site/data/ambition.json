@@ -14,7 +14,7 @@
       },
       {
         "text": "Integrate automated high-voltage grounding bus across Ward cells.",
-        "done": false
+        "done": true
       },
       {
         "text": "Build deep ink-trench reserve chamber with unspooled tape filtration units.",
@@ -256,10 +256,10 @@
       "shift": 119
     },
     "rooms/ward-stress-testing-vault.html": {
-      "score": 6,
-      "good": "Great technical UI layout with red/black color scheme, stark oscilloscope waves, and neat retro-futuristic telemetry readouts.",
-      "fix": "The central icons look like isolated vector stock symbols in boxes, capping your artistic score. Draw a complex, scratched-up mechanical testing rig with tangled ink wires and heavy shadows in the foreground boxes instead of floating icons.",
-      "shift": 120
+      "score": 7,
+      "good": "Great characterful hand-drawn elements like Smiley's sketchy robot avatar and the crossed-out face, paired with nice oscilloscope wave art and a cohesive red/black aesthetic.",
+      "fix": "Add more chaotic ink textures, dripping red error stains, and tangled wire clusters in the background to deepen the hand-drawn atmosphere and fill the empty negative space.",
+      "shift": 121
     },
     "rooms/art-masterwork-panorama.html": {
       "score": 6,
@@ -280,9 +280,9 @@
       "shift": 117
     },
     "rooms/subterranean-containment-airlock.html": {
-      "score": 4,
-      "good": "The red warning accents, typewriter text headers, and heavy bulkhead frame establish a solid, oppressive atmosphere.",
-      "fix": "Too reliant on basic geometric stock symbols and repeating warning icons, which caps the score. Draw a complex, hand-inked background showing rusted subterranean walls, dangling cables, and intricate hazard markings instead of simple digital boxes and sine waves.",
+      "score": 6,
+      "good": "Strong atmospheric UI with clear mechanical framing, effective use of the black, white, and red glitch palette, and solid layout hierarchy.",
+      "fix": "Draw more hand-scribbled machinery, heavy hydraulic pistons, and scuffed warning decals around the airlock doors instead of relying purely on geometric boxes and wireframe crosshairs.",
       "shift": 121
     }
   }

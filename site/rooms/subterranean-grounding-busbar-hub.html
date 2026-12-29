@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subterranean Grounding Busbar Hub · 0067</title>
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
+<style>
+  body { background: #070707; color: #fff; max-width: 1040px; margin: 0 auto; padding: 1.5rem 1rem 4rem; font-family: monospace; }
+  header { border-bottom: 2px solid var(--red); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; }
+  h1 { font-family: var(--hand); font-size: 2.2rem; margin: 0; color: #fff; text-shadow: 0 0 10px rgba(232, 35, 43, 0.4); }
+  .badge { background: #160304; border: 1px solid var(--red); color: var(--red); padding: 0.2rem 0.6rem; font-size: 0.8rem; font-weight: bold; }
+  .scene-container { border: 2px solid #333; background: #0a0a0a; margin-bottom: 1.5rem; box-shadow: inset 0 0 30px rgba(0,0,0,0.9); position: relative; overflow: hidden; }
+  .grid-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
+  .card { background: #0f0f0f; border: 1px solid #2a2a2a; padding: 1.2rem; position: relative; }
+  .card h2 { font-family: var(--hand); margin-top: 0; font-size: 1.4rem; color: var(--red); border-bottom: 1px dashed #333; padding-bottom: 0.4rem; }
+  .nav-bar { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid #333; padding-top: 1.2rem; }
+  .status-tag { color: #888; font-size: 0.85rem; display: inline-block; margin-right: 1rem; }
+  .status-tag b { color: #fff; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="8">
+<header>
+  <div>
+    <span class="badge">AMBITION 14 · STEP 2</span>
+    <h1 class="glitch" data-text="HIGH-VOLTAGE GROUNDING BUSBAR HUB">HIGH-VOLTAGE GROUNDING BUSBAR HUB</h1>
+    <div style="margin-top: 0.4rem; color: #888; font-size: 0.85rem;">SECTOR 0067 // WARD CELL AUTOMATED GROUNDING MATRIX</div>
+  </div>
+  <div>
+    <span class="status-tag">BUS VOLTAGE: <b>GROUNDED (0V SPIKE)</b></span>
+    <span class="status-tag">INTEGRITY: <b>100%</b></span>
+  </div>
+</header>
+
+<main>
+  <div class="scene-container">
+    <div data-scene><script type="application/json">
+    {
+      "w": 980, "h": 500, "sky": ["#040404", "#120304", "#080808"],
+      "items": [
+        {"hatch": [[0,0],[980,0],[980,500],[0,500]], "gap": 16, "angle": 45, "color": "#120405"},
+        {"hatch": [[0,0],[980,0],[980,500],[0,500]], "gap": 16, "angle": 135, "color": "#090203"},
+        {"path": [[100,50],[880,50],[880,450],[100,450]], "close": true, "fill": "#0d0d0d", "color": "#e8232b", "width": 3},
+        {"hatch": [[110,60],[870,60],[870,440],[110,440]], "gap": 10, "angle": 60, "color": "#1b0506"},
+        {"path": [[140,250],[840,250]], "color": "#e8232b", "width": 8},
+        {"path": [[140,270],[840,270]], "color": "#ffffff", "width": 5},
+        {"repeat": 6, "shape": "rect", "area": [180, 120, 800, 380], "size": [60, 200], "fill": "#141414", "color": "#e8232b"},
+        {"repeat": 6, "shape": "circle", "area": [200, 100, 780, 120], "size": [24, 24], "fill": "#e8232b", "color": "#ffffff"},
+        {"kind": "wires", "x": 490, "y": 260, "size": 220, "color": "#e8232b"},
+        {"kind": "warn", "x": 490, "y": 90, "size": 42, "color": "#e8232b"},
+        {"kind": "eye", "x": 490, "y": 390, "size": 50, "color": "#e8232b"},
+        {"text": "AUTOMATED HIGH-VOLTAGE GROUNDING BUSBAR MATRIX // CT-0067-009", "x": 220, "y": 470, "size": 13, "color": "#ffffff"}
+      ]
+    }
+    </script></div>
+  </div>
+
+  <div class="grid-two">
+    <div class="card">
+      <h2>GROUNDING BUS TELEMETRY TERMINAL</h2>
+      <p style="font-size: 0.85rem; color: #aaa;">Type <code>status</code> or <code>ground</code> to test busbar relay contacts.</p>
+      <div data-terminal data-prompt="GROUND-0067>" data-welcome="AUTOMATED GROUNDING BUS ONLINE. ENTER COMMAND.">
+        <script type="application/json">
+        {
+          "status": "BUS TORQUE: 100%. STATIC LEAKS grounded directly into subterranean ink trench.",
+          "ground": "ENGAGING EMERGENCY CONTACTOR REVERSAL... VOLTAGE CLEARED.",
+          "cell-1": "CELL-01 GROUNDING RELAY: STATIC MOTH SWARM FREQUENCY DAMPENED.",
+          "cell-2": "CELL-02 GROUNDING RELAY: SUBJECT 0026 SMILEY REALITY-SPIKE SUPPRESSED."
+        }
+        </script>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>SYSTEM DIAGNOSTIC FILE SYSTEM</h2>
+      <div data-files data-title="C:/0067/BUSBAR_LOGS">
+        <script type="application/json">
+        [
+          {"name": "busbar_spec.txt", "text": "CT-0067-009 installed under Ambition 14 Step 2. Automatically sinks static overcharges into ink-trench reserves to protect cell isolation bulkheads."},
+          {"name": "schematic.webp", "img": "../kit/img/smiley-drawing.webp"}
+        ]
+        </script>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav-bar">
+    <a class="door" href="subterranean-containment-airlock.html">CONTAINMENT AIRLOCK</a>
+    <a class="door" href="../containment.html">RETURN TO WARD</a>
+    <a class="door" href="../armory.html">FORGE ARMORY</a>
+    <a class="door" href="../index.html">FRONT DOOR</a>
+  </nav>
+</main>
+</body>
+</html>

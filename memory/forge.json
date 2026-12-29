@@ -2243,5 +2243,172 @@
     "notes": [
       "Installed and calibrated across CELL-02 holding bulkhead."
     ]
+  },
+  {
+    "designation": "CT-0067-009",
+    "kind": "containment_tool",
+    "name": "CT-0067-009 Automated High-Voltage Grounding Busbar Matrix",
+    "world": "own",
+    "for_subject": "0026 Smiley, the Smiling Blight",
+    "summary": "Heavy-duty copper grounding busbar array with pneumatic contactor breakers to absorb hyper-variance voltage spikes in Ward cells.",
+    "how_it_works": "Mounted along cell floor boundaries, the CT-0067-009 anchors entity static leaks into subterranean ink-trench channels. Integrated pneumatic contactors automatically trip during voltage surges, grounding hyper-kinetic reality distortion.",
+    "specs": {
+      "slot": "Cell Sub-Floor Containment",
+      "power draw": "45W continuous",
+      "effect": "Stabilizes cell lock torque +20% and prevents reality distortion leaks",
+      "cooldown": "Passive continuous",
+      "rarity": "Prototype warden grade"
+    },
+    "drawback": "Requires constant atmospheric pre-charge and generates intense 60Hz electromagnetic hum.",
+    "status": "field-ready",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "hatch": [
+            [
+              0,
+              0
+            ],
+            [
+              700,
+              0
+            ],
+            [
+              700,
+              420
+            ],
+            [
+              0,
+              420
+            ]
+          ],
+          "gap": 15,
+          "angle": 45,
+          "color": "#120405"
+        },
+        {
+          "shape": "rect",
+          "x": 40,
+          "y": 40,
+          "w": 620,
+          "h": 340,
+          "fill": "#111111",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              50,
+              50
+            ],
+            [
+              650,
+              50
+            ],
+            [
+              650,
+              370
+            ],
+            [
+              50,
+              370
+            ]
+          ],
+          "gap": 10,
+          "angle": 135,
+          "color": "#1a0607"
+        },
+        {
+          "path": [
+            [
+              80,
+              210
+            ],
+            [
+              620,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 6
+        },
+        {
+          "path": [
+            [
+              80,
+              230
+            ],
+            [
+              620,
+              230
+            ]
+          ],
+          "color": "#ffffff",
+          "width": 4
+        },
+        {
+          "repeat": 5,
+          "shape": "rect",
+          "area": [
+            120,
+            150,
+            580,
+            290
+          ],
+          "size": [
+            40,
+            120
+          ],
+          "fill": "#181818",
+          "color": "#e8232b"
+        },
+        {
+          "repeat": 5,
+          "shape": "circle",
+          "area": [
+            130,
+            130,
+            570,
+            145
+          ],
+          "size": [
+            16,
+            16
+          ],
+          "fill": "#e8232b",
+          "color": "#ffffff"
+        },
+        {
+          "kind": "wires",
+          "x": 350,
+          "y": 210,
+          "size": 180,
+          "color": "#e8232b"
+        },
+        {
+          "text": "CT-0067-009 // HIGH-VOLTAGE GROUNDING BUSBAR MATRIX",
+          "x": 140,
+          "y": 80,
+          "size": 14,
+          "color": "#ffffff"
+        },
+        {
+          "text": "SUBTERRANEAN INK-TRENCH DRAINAGE PATHWAY",
+          "x": 190,
+          "y": 340,
+          "size": 11,
+          "color": "#888888"
+        }
+      ]
+    },
+    "shift": 121,
+    "date": "2026-12-29",
+    "notes": [
+      "Grounding busbar matrix successfully installed and synchronized with Ward cell sub-floors."
+    ]
   }
 ]
