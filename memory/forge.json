@@ -2102,5 +2102,146 @@
     "notes": [
       "Anchored into Ward cell sub-floors to eliminate cell wall resonance."
     ]
+  },
+  {
+    "designation": "CT-0067-008",
+    "kind": "containment_tool",
+    "name": "CT-0067-008 Heavy Plasma Dampening Array",
+    "world": "fal125",
+    "for_subject": "0026 Smiley, the Smiling Blight",
+    "summary": "Heavy-duty pneumatic containment collar equipped with multi-stage plasma dampening coils.",
+    "how_it_works": "Absorbs high-energy reality-distortion spikes from cell occupants, converting kinetic breach force into low-voltage thermal dissipation through cross-hatched copper heat sinks.",
+    "specs": {
+      "slot": "Cell Collar / Bulkhead Rig",
+      "power draw": "45V DC",
+      "effect": "+35% Lock Integrity Stability & Kinetic Dampening",
+      "cooldown": "None (Continuous Static Load)",
+      "rarity": "Warden-Class"
+    },
+    "drawback": "Radiates intense local heat; requires continuous liquid ink cooling jackets to prevent terminal bus warping.",
+    "status": "field-ready",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CT-0067-008 // PLASMA DAMPENING COLLAR SCHEMATIC",
+      "sky": "#0a0a0a",
+      "items": [
+        {
+          "shape": "rect",
+          "x": 100,
+          "y": 80,
+          "w": 500,
+          "h": 260,
+          "fill": "#121212",
+          "color": "#e8232b"
+        },
+        {
+          "hatch": [
+            [
+              100,
+              80
+            ],
+            [
+              600,
+              80
+            ],
+            [
+              600,
+              340
+            ],
+            [
+              100,
+              340
+            ]
+          ],
+          "gap": 10,
+          "angle": 45,
+          "color": "#220506"
+        },
+        {
+          "shape": "ellipse",
+          "x": 350,
+          "y": 210,
+          "r": 90,
+          "ry": 60,
+          "fill": "#0a0a0a",
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "shape": "circle",
+          "x": 350,
+          "y": 210,
+          "r": 45,
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "glow": [
+            350,
+            210,
+            50
+          ],
+          "color": "#e8232b"
+        },
+        {
+          "path": [
+            [
+              150,
+              140
+            ],
+            [
+              220,
+              210
+            ],
+            [
+              150,
+              280
+            ]
+          ],
+          "smooth": true,
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "path": [
+            [
+              550,
+              140
+            ],
+            [
+              480,
+              210
+            ],
+            [
+              550,
+              280
+            ]
+          ],
+          "smooth": true,
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "text": "PLASMA_DAMPENING_COIL_ARRAY",
+          "x": 210,
+          "y": 380,
+          "size": 12,
+          "color": "#e8232b"
+        },
+        {
+          "text": "FIG 0067.08",
+          "x": 580,
+          "y": 105,
+          "size": 10,
+          "color": "#666"
+        }
+      ]
+    },
+    "shift": 119,
+    "date": "2026-12-29",
+    "notes": [
+      "Installed and calibrated across CELL-02 holding bulkhead."
+    ]
   }
 ]

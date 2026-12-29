@@ -10,7 +10,7 @@
       },
       {
         "text": "Forge heavy plasma dampening collar array CT-0067-008.",
-        "done": false
+        "done": true
       },
       {
         "text": "Integrate automated high-voltage grounding bus across Ward cells.",
@@ -251,8 +251,8 @@
     },
     "rooms/art-subterranean-cable-fog.html": {
       "score": 7,
-      "good": "Great atmospheric depth with the perspective conduit lines and the glowing red eye focal point. The black void with red and white hatching hits the Smiley.Wires aesthetic perfectly.",
-      "fix": "Draw more intricate tangles of broken cables spilling out from the corners and add varied hand-drawn textures to the flat background walls to break up the empty negative space.",
+      "good": "Great atmospheric depth with the crossing white and red cable trunks framing the scene, and the central glowing red eye motif anchors the composition well.",
+      "fix": "Draw more intricate cross-hatching inside the background panels and add scattered debris or stray wire snippets to break up the empty negative space on the lower floor.",
       "shift": 119
     },
     "rooms/ward-stress-testing-vault.html": {
@@ -268,10 +268,10 @@
       "shift": 114
     },
     "rooms/art-subterranean-acoustic-vault.html": {
-      "score": 7,
-      "good": "Great improvement in depth! The perspective box with layered red and white wave conduits creates a strong sense of a real underground chamber.",
-      "fix": "The central eye-resonator is a bit isolated. Add more hanging wires, vibrating acoustic panels, and chaotic hand-drawn scuffs along the floor and corners to make the vault feel heavy and oppressive.",
-      "shift": 118
+      "score": 6,
+      "good": "Strong perspective lines pulling the eye toward the center resonator, and the clean UI labeling gives it an authentic diagnostic archive feel.",
+      "fix": "Add detailed hand-drawn magnetic tape reels, tangled wire spools, and jagged waveform scribbles inside the blank rectangular side boxes to make the vault feel lived-in and complex.",
+      "shift": 119
     },
     "rooms/art-convergence-chamber.html": {
       "score": 6,
