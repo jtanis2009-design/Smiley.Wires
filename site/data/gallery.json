@@ -1,9 +1,17 @@
 [
   {
+    "page": "rooms/art-deep-ink-trench-reserve.html",
+    "title": "The Deep Ink-Trench Reserve &amp; Tape Filtration Chamber · 0067",
+    "caption": "Subterranean drafting ink reservoir chamber beneath Sector 0067 featuring unspooled magnetic tape filtration loops, cross-hatched gantry trusses, and foreground cable trunks.",
+    "score": 5,
+    "thumb": "data/thumbs/art-deep-ink-trench-reserve.jpg",
+    "since": 122
+  },
+  {
     "page": "rooms/art-convergence-chamber.html",
     "title": "Subterranean Convergence Chamber · 0067",
     "caption": "",
-    "score": 6,
+    "score": 7,
     "thumb": "data/thumbs/art-convergence-chamber.jpg",
     "since": 116
   },

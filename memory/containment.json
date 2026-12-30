@@ -5,7 +5,7 @@
     "class": "restless",
     "cell": "CELL-01",
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
-    "lock": 88,
+    "lock": 84,
     "measures": [
       "Applied secondary high-tension pneumatic bracing and hand-etched copper grounding lines.",
       "Torqued hydraulic clamps and applied resonance dampening copper loops.",
@@ -29,7 +29,7 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 87,
+    "lock": 83,
     "measures": [
       "Secured containment bulkheads with hydraulic torque clamps and static damping resin.",
       "Recalibrated reality-distortion dampeners and inspected porcelain cell seals.",

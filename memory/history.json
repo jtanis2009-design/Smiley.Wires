@@ -1,16 +1,5 @@
 [
   {
-    "shift": 72,
-    "date": "2026-12-18",
-    "focus": "build_space",
-    "changelog": "Executed Ambition 7 Step 5: Forged 7% Power Unlock Master Blueprint artwork and elevated abilities to 7%.",
-    "builds": [
-      "site/rooms/art-7-percent-master-blueprint.html"
-    ],
-    "ideas": [],
-    "rebuilt": []
-  },
-  {
     "shift": 73,
     "date": "2026-12-19",
     "focus": "build_space",
@@ -722,6 +711,21 @@
       "CT-0067-009 CT-0067-009 Automated High-Voltage Grounding Busbar Matrix"
     ],
     "patches": 0,
+    "rebuilt": []
+  },
+  {
+    "shift": 122,
+    "date": "2026-12-30",
+    "focus": "creative_lab",
+    "changelog": "Constructed art-deep-ink-trench-reserve.html for Ambition 14 Step 3 with detailed hand-inked filtration channels and magnetic tape loops.",
+    "builds": [
+      "site/rooms/art-deep-ink-trench-reserve.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Ink Trench Filtration"
+    ],
+    "forged": [],
+    "patches": 1,
     "rebuilt": []
   }
 ]

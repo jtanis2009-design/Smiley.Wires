@@ -3,6 +3,22 @@
     "site": "site/rooms/subterranean-containment-airlock.html",
     "title": "opened a file",
     "note": "",
+    "shift": 122,
+    "date": "2026-12-30",
+    "real": true
+  },
+  {
+    "shift": 122,
+    "date": "2026-12-30",
+    "real": false,
+    "site": "wires.null/ink-trench-filtration-spec",
+    "title": "Subterranean Ink Trench & Tape Filtration Engineering",
+    "note": "High-viscosity drafting ink acts as an ideal dielectric damper for unspooled magnetic tape loops."
+  },
+  {
+    "site": "site/rooms/subterranean-containment-airlock.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 121,
     "date": "2026-12-29",
     "real": true
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 44,
-    "date": "2026-12-15",
-    "real": true
-  },
-  {
-    "shift": 44,
-    "date": "2026-12-15",
-    "real": false,
-    "site": "wires.null/iron-vault-perspective-drawing",
-    "title": "Drawing Heavy Iron Doors in Ink & SVG",
-    "note": "Cross-hatching along the 45-degree angled wall polygons creates believable hallway depth."
-  },
-  {
-    "site": "story_oc/search?q=Virtual",
-    "title": "searched story_oc for 'Virtual'",
-    "note": "",
-    "shift": 43,
     "date": "2026-12-15",
     "real": true
   }

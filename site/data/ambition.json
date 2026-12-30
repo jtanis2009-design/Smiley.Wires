@@ -18,7 +18,7 @@
       },
       {
         "text": "Build deep ink-trench reserve chamber with unspooled tape filtration units.",
-        "done": false
+        "done": true
       },
       {
         "text": "Finalize multi-tier Ward Bastion telemetry overview dashboard.",
@@ -274,16 +274,28 @@
       "shift": 119
     },
     "rooms/art-convergence-chamber.html": {
-      "score": 6,
-      "good": "Great symmetrical framing and the central glowing red vortex draws the eye effectively. The hand-drawn line work on the cables and floor details adds raw character.",
-      "fix": "Draw more chaotic debris and hanging hardware from the top ceiling structure to break up the empty negative space above the core.",
-      "shift": 117
+      "score": 7,
+      "good": "Strong central composition with the glowing eye-core, nice use of the red-white-black palette, and clear hand-drawn textures along the bottom and columns.",
+      "fix": "Expand the background depth behind the central core. Add more chaotic ink scribbles, fractured wall textures, and dangling wires to make the subterranean chamber feel truly oppressive and alive.",
+      "shift": 122
     },
     "rooms/subterranean-containment-airlock.html": {
       "score": 6,
       "good": "Strong atmospheric UI with clear mechanical framing, effective use of the black, white, and red glitch palette, and solid layout hierarchy.",
       "fix": "Draw more hand-scribbled machinery, heavy hydraulic pistons, and scuffed warning decals around the airlock doors instead of relying purely on geometric boxes and wireframe crosshairs.",
       "shift": 121
+    },
+    "rooms/subterranean-grounding-busbar-hub.html": {
+      "score": 4,
+      "good": "The terminal headers and technical UI text fit the creepy machine aesthetic.",
+      "fix": "Stop relying on isolated floating boxes and warning symbols. Draw an actual subterranean grounding room with heavy machinery, tangled cables snaking across the floor, and a detailed hand-sketched busbar apparatus instead of basic geometric outlines.",
+      "shift": 122
+    },
+    "rooms/art-deep-ink-trench-reserve.html": {
+      "score": 5,
+      "good": "The red and white ink linework against the deep black void successfully establishes an eerie, technical atmosphere.",
+      "fix": "Too many floating stock elements like the warning signs and lone eye; draw a more detailed, cohesive subterranean trench landscape with layers of tangled wires and dripping ink textures.",
+      "shift": 123
     }
   }
 }

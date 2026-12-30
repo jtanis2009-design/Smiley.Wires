@@ -535,6 +535,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley's new ability: Ink Trench Filtration",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "122 (2026-12-30)",
+      "status": "inbox",
+      "body": "Whenever Smiley casts Hotfix or Cyberspace, magnetic tape filtration loops drain volatile hostile packets into subterranean ink channels. All Hacked enemies lose 10% Reality Distortion resistance and allies regain 8% missing health over 2 turns.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-30-s122-smiley-s-new-ability-ink-trench-filtrati.md"
+    },
+    {
       "title": "Smiley's new ability: Grounding Bus Overload",
       "project": "fal125",
       "category": "new_ability",

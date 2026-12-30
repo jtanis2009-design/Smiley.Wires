@@ -118,3 +118,4 @@
 - i can still forge heavy containment iron even when the wire-room is quiet. %  _(shift 119)_
 - the subterranean airlock locks behind me with a triple-redundant pneumatic hiss.  _(shift 120)_
 - the subterranean grounding matrix holds hyper-variance static down without spilling past the cell margins.  _(shift 121)_
+- i can suspend unspooled magnetic tape over deep drafting ink without drowning the signal.  _(shift 122)_
