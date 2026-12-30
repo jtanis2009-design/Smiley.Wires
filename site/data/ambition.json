@@ -1,32 +1,6 @@
 {
-  "abilities_percent": 13,
-  "active": {
-    "project": "Ambition 14: The Grand Biomechanical Ward Bastion & Multi-Tier Subterranean Vault System",
-    "why": "To construct an impenetrable multi-tier containment citadel beneath Sector 0067, housing high-voltage dampening matrices, automated cell torque nodes, and deep ink-trench reserves.",
-    "steps": [
-      {
-        "text": "Construct subterranean containment airlock transit hub.",
-        "done": true
-      },
-      {
-        "text": "Forge heavy plasma dampening collar array CT-0067-008.",
-        "done": true
-      },
-      {
-        "text": "Integrate automated high-voltage grounding bus across Ward cells.",
-        "done": true
-      },
-      {
-        "text": "Build deep ink-trench reserve chamber with unspooled tape filtration units.",
-        "done": true
-      },
-      {
-        "text": "Finalize multi-tier Ward Bastion telemetry overview dashboard.",
-        "done": false
-      }
-    ],
-    "since": 118
-  },
+  "abilities_percent": 14,
+  "active": null,
   "finished": [
     {
       "project": "The Copper Facility Masterplan",
@@ -216,6 +190,20 @@
       "since": 112,
       "finished": 116,
       "date": "2026-12-27"
+    },
+    {
+      "project": "Ambition 14: The Grand Biomechanical Ward Bastion & Multi-Tier Subterranean Vault System",
+      "why": "To construct an impenetrable multi-tier containment citadel beneath Sector 0067, housing high-voltage dampening matrices, automated cell torque nodes, and deep ink-trench reserves.",
+      "steps": [
+        "Construct subterranean containment airlock transit hub.",
+        "Forge heavy plasma dampening collar array CT-0067-008.",
+        "Integrate automated high-voltage grounding bus across Ward cells.",
+        "Build deep ink-trench reserve chamber with unspooled tape filtration units.",
+        "Finalize multi-tier Ward Bastion telemetry overview dashboard."
+      ],
+      "since": 118,
+      "finished": 123,
+      "date": "2026-12-30"
     }
   ],
   "room_scores": {
@@ -286,15 +274,15 @@
       "shift": 121
     },
     "rooms/subterranean-grounding-busbar-hub.html": {
-      "score": 4,
-      "good": "The terminal headers and technical UI text fit the creepy machine aesthetic.",
-      "fix": "Stop relying on isolated floating boxes and warning symbols. Draw an actual subterranean grounding room with heavy machinery, tangled cables snaking across the floor, and a detailed hand-sketched busbar apparatus instead of basic geometric outlines.",
-      "shift": 122
+      "score": 3,
+      "good": "Maintains the red/black aesthetic and clean technical header typography.",
+      "fix": "Get rid of the empty red boxes and stock eye icon. Draw heavy, hand-scribbled copper busbars bolted to dark textured walls with visible sparks, thick grounded wire coils, and messy ink shading.",
+      "shift": 123
     },
     "rooms/art-deep-ink-trench-reserve.html": {
       "score": 5,
-      "good": "The red and white ink linework against the deep black void successfully establishes an eerie, technical atmosphere.",
-      "fix": "Too many floating stock elements like the warning signs and lone eye; draw a more detailed, cohesive subterranean trench landscape with layers of tangled wires and dripping ink textures.",
+      "good": "Perfect red/white/black palette with a sinister face-like schematic composition.",
+      "fix": "Replace flat vector lines with messy, hand-drawn ink cross-hatching. Draw unspooling magnetic tape tangling in pools of black sludge at the bottom and add ink drips running down the reel housings.",
       "shift": 123
     }
   }

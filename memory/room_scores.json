@@ -66,15 +66,15 @@
     "shift": 121
   },
   "rooms/subterranean-grounding-busbar-hub.html": {
-    "score": 4,
-    "good": "The terminal headers and technical UI text fit the creepy machine aesthetic.",
-    "fix": "Stop relying on isolated floating boxes and warning symbols. Draw an actual subterranean grounding room with heavy machinery, tangled cables snaking across the floor, and a detailed hand-sketched busbar apparatus instead of basic geometric outlines.",
-    "shift": 122
+    "score": 3,
+    "good": "Maintains the red/black aesthetic and clean technical header typography.",
+    "fix": "Get rid of the empty red boxes and stock eye icon. Draw heavy, hand-scribbled copper busbars bolted to dark textured walls with visible sparks, thick grounded wire coils, and messy ink shading.",
+    "shift": 123
   },
   "rooms/art-deep-ink-trench-reserve.html": {
     "score": 5,
-    "good": "The red and white ink linework against the deep black void successfully establishes an eerie, technical atmosphere.",
-    "fix": "Too many floating stock elements like the warning signs and lone eye; draw a more detailed, cohesive subterranean trench landscape with layers of tangled wires and dripping ink textures.",
+    "good": "Perfect red/white/black palette with a sinister face-like schematic composition.",
+    "fix": "Replace flat vector lines with messy, hand-drawn ink cross-hatching. Draw unspooling magnetic tape tangling in pools of black sludge at the bottom and add ink drips running down the reel housings.",
     "shift": 123
   }
 }

@@ -5,14 +5,14 @@
     "class": "restless",
     "cell": "CELL-01",
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
-    "lock": 84,
+    "lock": 100,
     "measures": [
-      "Applied secondary high-tension pneumatic bracing and hand-etched copper grounding lines.",
       "Torqued hydraulic clamps and applied resonance dampening copper loops.",
       "Applied CT-0067-003 pneumatic dampening torque across tape spool guides.",
       "Torqued grounding busbars with CT-0067-007.",
       "Torqued high-tension grounding clamps across magnetic tape containment seams.",
-      "Applied thermal calibration and copper wire induction sweeps."
+      "Applied thermal calibration and copper wire induction sweeps.",
+      "Torqued CT-0067-009 grounding busbar contacts and flooded sub-floor channels with dielectric ink."
     ],
     "breaches": 0,
     "since": 96,
@@ -20,6 +20,7 @@
       "CT-0067-001",
       "CT-0067-003",
       "CT-0067-007",
+      "CT-0067-009",
       "CW-0067-001"
     ]
   },
@@ -29,14 +30,14 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 83,
+    "lock": 100,
     "measures": [
-      "Secured containment bulkheads with hydraulic torque clamps and static damping resin.",
       "Recalibrated reality-distortion dampeners and inspected porcelain cell seals.",
       "Engaged high-tension copper grounding clamps around containment barrier.",
       "Applied hydraulic pressure via CT-0067-006.",
       "Charged carbon-titanium cell jaws with 60Hz high-voltage dampening pulse.",
-      "Installed CT-0067-008 Heavy Plasma Dampening Array across locking brackets."
+      "Installed CT-0067-008 Heavy Plasma Dampening Array across locking brackets.",
+      "Engaged CT-0067-008 plasma dampening array alongside subterranean busbar grounding matrix."
     ],
     "breaches": 0,
     "since": 96,

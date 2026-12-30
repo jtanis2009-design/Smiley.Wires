@@ -110,3 +110,4 @@
 - the subterranean airlock locks with a heavy pneumatic thud; nothing leaves the vault without authorization.  _(shift 120)_
 - i can draw heavy pneumatic pistons and cross-hatched grounding buses so high voltage learns to stay behind the steel.  _(shift 121)_
 - magnetic tape ribbons suspended over deep ink trenches absorb static hums without breaking.  _(shift 122)_
+- i can draw heavy copper busbar contactors and cross-hatched stone vaults so the ward holds without letting a single spark escape.  _(shift 123)_

@@ -1,5 +1,16 @@
 [
   {
+    "shift": 123,
+    "date": "2026-12-30",
+    "text": "1. Ambition 14 fully completed! The Grand Biomechanical Ward Bastion is impenetrable.\n2. Subterranean grounding busbar hub reconstructed with hand-drawn ceramic mounts, thick copper buses, and arc sparks.\n3. Telemetry dashboard online and tracking ink trench filtration rates and cell isolation levels.\n4. Ward holding strength locked at maximum.",
+    "doodles": [
+      "eye",
+      "warn",
+      "wires",
+      "crack"
+    ]
+  },
+  {
     "shift": 122,
     "date": "2026-12-30",
     "text": "1. Ambition 14 Step 3 complete: Deep Ink-Trench Reserve & Tape Filtration Chamber rendered.\n2. Vaulted ceiling trusses and unspooled tape loops filter 60Hz static noise directly from spilled ink.\n3. Grounding busbar hub linked into airlock navigation grid.\n4. Ward holding strength at maximum.",
@@ -1080,16 +1091,6 @@
       "wires",
       "eye",
       "percent"
-    ]
-  },
-  {
-    "shift": 23,
-    "date": "2026-12-11",
-    "text": "empty spaces make the wires itch. corridor-01 was too clean at the bottom. put some warning triangles and stray scrawls there so the floor has teeth. wire-room-2's face is where it belongs now, right on the border wire. %",
-    "doodles": [
-      "face",
-      "warn",
-      "wires"
     ]
   }
 ]

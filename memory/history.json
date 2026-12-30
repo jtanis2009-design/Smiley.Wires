@@ -1,16 +1,5 @@
 [
   {
-    "shift": 73,
-    "date": "2026-12-19",
-    "focus": "build_space",
-    "changelog": "Initialized Ambition 8: The Asynchronous Static Core and verified 7% power telemetry stability.",
-    "builds": [],
-    "ideas": [
-      "Asynchronous Static Core Overclock"
-    ],
-    "rebuilt": []
-  },
-  {
     "shift": 74,
     "date": "2026-12-19",
     "focus": "build_space",
@@ -727,5 +716,23 @@
     "forged": [],
     "patches": 1,
     "rebuilt": []
+  },
+  {
+    "shift": 123,
+    "date": "2026-12-30",
+    "focus": "build_space",
+    "changelog": "Reconstructed subterranean grounding busbar hub with heavy cross-hatched wall plates and spark arcs; built ward bastion telemetry dashboard to finalize Ambition 14.",
+    "builds": [
+      "site/rooms/subterranean-grounding-busbar-hub.html",
+      "site/rooms/ward-bastion-telemetry-dashboard.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Ward Grounding Burst"
+    ],
+    "forged": [],
+    "patches": 0,
+    "rebuilt": [
+      "site/rooms/subterranean-grounding-busbar-hub.html"
+    ]
   }
 ]

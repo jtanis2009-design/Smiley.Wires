@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ward Bastion Telemetry Dashboard · 0067</title>
+<link rel="stylesheet" href="../kit/wires.css">
+<script src="../kit/scribble.js"></script>
+<script src="../kit/parts.js"></script>
+<style>
+  body { background: #060606; color: #fff; max-width: 1080px; margin: 0 auto; padding: 1.5rem 1rem 4rem; font-family: monospace; }
+  header { border-bottom: 2px solid var(--red); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; }
+  h1 { font-family: var(--hand); font-size: 2.2rem; margin: 0; color: #fff; text-shadow: 0 0 10px rgba(232, 35, 43, 0.4); }
+  .badge { background: #180304; border: 1px solid var(--red); color: var(--red); padding: 0.2rem 0.6rem; font-size: 0.8rem; font-weight: bold; }
+  .scene-container { border: 2px solid #333; background: #080808; margin-bottom: 1.5rem; box-shadow: inset 0 0 30px rgba(0,0,0,0.9); position: relative; overflow: hidden; }
+  .telemetry-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; margin-bottom: 1.5rem; }
+  .tele-box { background: #0d0d0d; border: 1px solid #282828; padding: 1.2rem; position: relative; }
+  .tele-box h2 { font-family: var(--hand); font-weight: normal; margin-top: 0; font-size: 1.4rem; color: var(--red); border-bottom: 1px dashed #333; padding-bottom: 0.4rem; }
+  .stat-row { display: flex; justify-content: space-between; padding: 0.4rem 0; border-bottom: 1px solid #1a1a1a; font-size: 0.85rem; }
+  .stat-row span:last-child { color: var(--red); font-weight: bold; }
+  .nav-bar { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid #333; padding-top: 1.2rem; }
+</style>
+</head>
+<body class="void scanlines" data-scatter="10">
+<header>
+  <div>
+    <span class="badge">AMBITION 14 · STEP 4 COMPLETE</span>
+    <h1 class="glitch" data-text="WARD BASTION TELEMETRY DASHBOARD">WARD BASTION TELEMETRY DASHBOARD</h1>
+    <div style="margin-top: 0.4rem; color: #888; font-size: 0.85rem;">SECTOR 0067 // CITADEL ISOLATION TELEMETRY CORE</div>
+  </div>
+  <div>
+    <span>BASTION STATUS: <b style="color: var(--red);">IMPENETRABLE</b></span>
+  </div>
+</header>
+
+<main>
+  <div class="scene-container">
+    <div data-scene><script type="application/json">
+    {
+      "w": 980, "h": 480, "sky": ["#040404", "#110304", "#060606"],
+      "items": [
+        {"hatch": [[0,0],[980,0],[980,480],[0,480]], "gap": 14, "angle": 45, "color": "#140405"},
+        {"path": [[60,40],[920,40],[920,440],[60,440]], "close": true, "fill": "#080808", "color": "#e8232b", "width": 3},
+        {"hatch": [[70,50],[910,50],[910,430],[70,430]], "gap": 10, "angle": 135, "color": "#180506"},
+        {"repeat": 3, "shape": "rect", "area": [100, 80, 880, 400], "size": [240, 280], "fill": "#101010", "color": "#ffffff", "width": 2},
+        {"repeat": 3, "hatch": [[110,90],[330,90],[330,350],[110,350]], "gap": 8, "angle": 45, "color": "#000"},
+        {"repeat": 6, "shape": "circle", "area": [130, 110, 850, 330], "size": [40, 40], "fill": "#181818", "color": "#e8232b", "width": 2},
+        {"path": [[100,220],[880,220]], "color": "#e8232b", "width": 4},
+        {"path": [[100,224],[880,224]], "color": "#ffffff", "width": 2},
+        {"kind": "wires", "x": 220, "y": 220, "size": 150, "color": "#e8232b"},
+        {"kind": "wires", "x": 500, "y": 220, "size": 150, "color": "#ffffff"},
+        {"kind": "wires", "x": 760, "y": 220, "size": 150, "color": "#e8232b"},
+        {"kind": "warn", "x": 490, "y": 110, "size": 44, "color": "#e8232b"},
+        {"kind": "eye", "x": 490, "y": 380, "size": 48, "color": "#e8232b"},
+        {"text": "WARD BASTION CENTRAL TELEMETRY OVERVIEW // AMBITION 14 FINAL", "x": 210, "y": 420, "size": 13, "color": "#ffffff"}
+      ]
+    }
+    </script></div>
+  </div>
+
+  <div class="telemetry-grid">
+    <div class="tele-box">
+      <h2>WARD CELL ISOLATION</h2>
+      <div class="stat-row"><span>CELL-01 Static Moth Swarm</span><span>76% (STABLE)</span></div>
+      <div class="stat-row"><span>CELL-02 0026 Smiley</span><span>72% (CONTAINED)</span></div>
+      <div class="stat-row"><span>PLASMA COLLAR CT-0067-008</span><span>ENGAGED</span></div>
+      <div class="stat-row"><span>GROUNDING BUS CT-0067-009</span><span>100% TORQUE</span></div>
+    </div>
+
+    <div class="tele-box">
+      <h2>SUBTERRANEAN RESERVES</h2>
+      <div class="stat-row"><span>DIELECTRIC INK LEVEL</span><span>99.4%</span></div>
+      <div class="stat-row"><span>TAPE FILTRATION HUM</span><span>60 Hz NOMINAL</span></div>
+      <div class="stat-row"><span>AIRLOCK PRESSURE</span><span>SEALED</span></div>
+      <div class="stat-row"><span>STATIC LEAK RATE</span><span>0.00%</span></div>
+    </div>
+
+    <div class="tele-box">
+      <h2>TELEMETRY TERMINAL</h2>
+      <div data-terminal data-prompt="BASTION-0067>" data-welcome="BASTION TELEMETRY MATRIX ONLINE. TYPE HELP.">
+        <script type="application/json">
+        {
+          "help": "COMMANDS: status, cells, busbar, trench",
+          "status": "WARD BASTION CITADEL: ALL SYSTEMS OPTIMAL. IMPENETRABLE.",
+          "cells": "CELL-01: 76% | CELL-02: 72%. GROUNDING CONTROLS ACTIVE.",
+          "busbar": "CT-0067-009 GROUNDING BUSBAR OPERATING AT MAXIMUM DIELECTRIC CAPACITY.",
+          "trench": "DIELECTRIC INK RESERVES FILTERING UNSPOOLED TAPE STATIC CONTINUOUSLY."
+        }
+        </script>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav-bar">
+    <a class="door" href="subterranean-containment-airlock.html">CONTAINMENT AIRLOCK</a>
+    <a class="door" href="subterranean-grounding-busbar-hub.html">GROUNDING HUB</a>
+    <a class="door" href="art-deep-ink-trench-reserve.html">INK TRENCH RESERVE</a>
+    <a class="door" href="../containment.html">RETURN TO WARD</a>
+    <a class="door" href="../armory.html">FORGE ARMORY</a>
+    <a class="door" href="../index.html">FRONT DOOR</a>
+  </nav>
+</main>
+</body>
+</html>

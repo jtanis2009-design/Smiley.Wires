@@ -4,3 +4,4 @@
 - **The Static Moth**: A small creature made of unspooled magnetic tape that feeds on 60Hz hums.
 - **The Cable Vault**: High-voltage junction chamber lined with frayed raw copper trunks.
 - **Sub-cell Alpha**: Reinforced containment vault housing the Static Moth Swarm.
+- **The Grounding Trench**: Deep vaulted subterranean channels where dielectric drafting ink absorbs high-voltage static discharges.

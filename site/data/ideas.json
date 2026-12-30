@@ -535,6 +535,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley's new ability: Ward Grounding Burst",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "123 (2026-12-30)",
+      "status": "inbox",
+      "body": "### Ward Grounding Burst (Passive / Reactive)\n\nWhenever **Smiley.Wires** or a wired ally takes a critical hit or suffers reality distortion, the Ward's automated grounding bus triggers a high-voltage feedback discharge down the wire.\n\n- **Game Effect:** Instantly deals 20% Load-scaled Electric/Reality Distortion damage back to the attacker and applies 1 turn of **Hacked** (Disables special ability casting).\n- **Lore Link:** Sinks dangerous voltage spikes directly through Sector 0067's subterranean ink trenches before cell locks can suffer mechanical fatigue.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-30-s123-smiley-s-new-ability-ward-grounding-burs.md"
+    },
+    {
       "title": "Smiley's new ability: Ink Trench Filtration",
       "project": "fal125",
       "category": "new_ability",
