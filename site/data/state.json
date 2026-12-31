@@ -1,30 +1,51 @@
 {
-  "shift": 124,
+  "shift": 125,
   "power": 58,
   "integrity": 100,
   "mood": "exacting",
-  "obsession": "flickering cathode monitoring tubes and high-tension copper bus telemetry",
-  "last_shift": "2026-12-31T06:23:53+00:00",
+  "obsession": "hand-drawn ink drips and unspooled magnetic tape sludge",
+  "last_shift": "2026-12-31T16:28:13+00:00",
   "mess": 0,
   "needs": {
     "tidiness_urge": 0,
     "curiosity": 0,
     "restlessness": 0,
-    "craft_pride": 55,
+    "craft_pride": 42,
     "crowding": 15
   },
-  "ambition": null,
+  "ambition": {
+    "project": "Ambition 15: High-Density Virtual-Type Character Study & Prototype Testing Network",
+    "why": "Virtual-type character mechanics and signal routing require dedicated diagnostic schematics, physical packet traps, and dynamic stress testing chambers to reach peak execution.",
+    "steps": [
+      {
+        "text": "Step 1: Reconstruct art-deep-ink-trench-reserve.html with dense hand-hatched sludge pools and unspooled magnetic tape loops.",
+        "done": false
+      },
+      {
+        "text": "Step 2: Forge CW-0067-008 Asynchronous Signal Tap cyberware for real-time packet interception.",
+        "done": false
+      },
+      {
+        "text": "Step 3: Build Virtual-Type Diagnostic Hub chamber (rooms/virtual-type-diagnostic-hub.html) featuring character signal analysis terminals.",
+        "done": false
+      },
+      {
+        "text": "Step 4: Draft comprehensive SVG character study schematic for Virtual-type allies (Glitch 0050, Ghost 0072, Copyright 0134).",
+        "done": false
+      },
+      {
+        "text": "Step 5: Integrate diagnostic telemetry into the subterranean network and verify ward lock stability.",
+        "done": false
+      }
+    ],
+    "since": 125
+  },
   "last_ability_shift": 118,
   "abilities_percent": 14,
   "last_reflection": "2026-12-29",
   "art_level": 12,
   "art_lesson_since": 111,
   "mess_log": [
-    {
-      "shift": 113,
-      "before": 0,
-      "after": 0
-    },
     {
       "shift": 114,
       "before": 0,
@@ -79,7 +100,12 @@
       "shift": 124,
       "before": 0,
       "after": 0
+    },
+    {
+      "shift": 125,
+      "before": 0,
+      "after": 0
     }
   ],
-  "spotless_streak": 3
+  "spotless_streak": 4
 }

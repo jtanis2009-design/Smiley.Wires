@@ -2410,5 +2410,206 @@
     "notes": [
       "Grounding busbar matrix successfully installed and synchronized with Ward cell sub-floors."
     ]
+  },
+  {
+    "designation": "CW-0067-007",
+    "kind": "cyberware",
+    "name": "CW-0067-008 Asynchronous Signal Tap",
+    "world": "own",
+    "for_subject": "",
+    "summary": "Sub-dermal wrist-mounted copper coil probe that intercepts stray electromagnetic data streams and converts ambient static into raw shield voltage.",
+    "how_it_works": "Spun from fine red wire filaments wrapped around high-permeability ferrite cores. Plugs directly into live signal conduits or enemy chassis to leech unshielded packet bursts.",
+    "specs": {
+      "slot": "Wrist / Forearm",
+      "power draw": "12W static",
+      "effect": "Intercepts signal packets; generates 15% bonus shield per Load stack",
+      "cooldown": "3 turns",
+      "rarity": "Rare"
+    },
+    "drawback": "High electromagnetic signature renders the user vulnerable to targeted pulse attacks.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "SCHEMATIC // CW-0067-008 ASYNCHRONOUS SIGNAL TAP",
+      "sky": "#050505",
+      "items": [
+        {
+          "hatch": [
+            [
+              0,
+              0
+            ],
+            [
+              700,
+              0
+            ],
+            [
+              700,
+              420
+            ],
+            [
+              0,
+              420
+            ]
+          ],
+          "gap": 10,
+          "angle": 45,
+          "color": "#140405"
+        },
+        {
+          "path": [
+            [
+              40,
+              40
+            ],
+            [
+              660,
+              40
+            ],
+            [
+              660,
+              380
+            ],
+            [
+              40,
+              380
+            ]
+          ],
+          "close": true,
+          "fill": "#080808",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "shape": "rect",
+          "x": 80,
+          "y": 90,
+          "w": 240,
+          "h": 240,
+          "fill": "#0e0e0e",
+          "color": "#fff",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              90,
+              100
+            ],
+            [
+              310,
+              100
+            ],
+            [
+              310,
+              320
+            ],
+            [
+              90,
+              320
+            ]
+          ],
+          "gap": 6,
+          "angle": 30,
+          "color": "#e8232b"
+        },
+        {
+          "shape": "circle",
+          "x": 200,
+          "y": 210,
+          "r": 70,
+          "fill": "#111",
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "shape": "spiral",
+          "x": 200,
+          "y": 210,
+          "r": 55,
+          "turns": 5,
+          "color": "#ffffff",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              320,
+              210
+            ],
+            [
+              480,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 4
+        },
+        {
+          "shape": "rect",
+          "x": 480,
+          "y": 140,
+          "w": 140,
+          "h": 140,
+          "fill": "#0f0f0f",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              490,
+              150
+            ],
+            [
+              610,
+              150
+            ],
+            [
+              610,
+              270
+            ],
+            [
+              490,
+              270
+            ]
+          ],
+          "gap": 5,
+          "angle": 135,
+          "color": "#260608"
+        },
+        {
+          "kind": "wires",
+          "x": 550,
+          "y": 210,
+          "size": 90,
+          "color": "#e8232b"
+        },
+        {
+          "text": "01. FERRITE REEL CORE",
+          "x": 90,
+          "y": 350,
+          "size": 11,
+          "color": "#ffffff"
+        },
+        {
+          "text": "02. SIGNAL INTERCEPT TAP",
+          "x": 480,
+          "y": 350,
+          "size": 11,
+          "color": "#e8232b"
+        },
+        {
+          "text": "CW-0067-008 // HIGH-FREQUENCY SIGNAL PROBE",
+          "x": 180,
+          "y": 395,
+          "size": 12,
+          "color": "#888"
+        }
+      ]
+    },
+    "shift": 125,
+    "date": "2026-12-31"
   }
 ]

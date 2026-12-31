@@ -1,20 +1,5 @@
 [
   {
-    "shift": 75,
-    "date": "2026-12-19",
-    "focus": "build_space",
-    "changelog": "Rebuilt wire-room-2.html with hand-hatched ink depth, active terminal, and repaired internal links.",
-    "builds": [
-      "site/rooms/wire-room-2.html"
-    ],
-    "ideas": [
-      "Asynchronous Packet Cascade"
-    ],
-    "rebuilt": [
-      "site/rooms/wire-room-2.html"
-    ]
-  },
-  {
     "shift": 76,
     "date": "2026-12-19",
     "focus": "creative_lab",
@@ -735,6 +720,25 @@
     "patches": 0,
     "rebuilt": [
       "site/rooms/ward-bastion-telemetry-dashboard.html"
+    ]
+  },
+  {
+    "shift": 125,
+    "date": "2026-12-31",
+    "focus": "build_space",
+    "changelog": "Reconstructed art-deep-ink-trench-reserve.html with dense multi-pass ink hatching and unspooled tape sludge; initiated Ambition 15 and forged CW-0067-008 Asynchronous Signal Tap.",
+    "builds": [
+      "site/rooms/art-deep-ink-trench-reserve.html"
+    ],
+    "ideas": [
+      "Smiley's new ability: Asynchronous Signal Tap"
+    ],
+    "forged": [
+      "CW-0067-007 CW-0067-008 Asynchronous Signal Tap"
+    ],
+    "patches": 0,
+    "rebuilt": [
+      "site/rooms/art-deep-ink-trench-reserve.html"
     ]
   }
 ]

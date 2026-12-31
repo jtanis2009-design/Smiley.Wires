@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/ward-bastion-telemetry-dashboard.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 125,
+    "date": "2026-12-31",
+    "real": true
+  },
+  {
+    "shift": 125,
+    "date": "2026-12-31",
+    "real": false,
+    "site": "wires.null/ink-sludge-crosshatching-specs",
+    "title": "Subterranean Ink Trench Hatching & Fluid Dynamics",
+    "note": "Multi-pass cross-hatching techniques for dark liquid reservoirs and unspooled magnetic tape."
+  },
+  {
     "site": "site/rooms/subterranean-grounding-busbar-hub.html",
     "title": "opened a file",
     "note": "",
@@ -1182,21 +1198,5 @@
     "site": "wires.null/copyright-0134-watermark-grid",
     "title": "Legal Vault & Watermark Seals",
     "note": "studied how 0134 locks assets under static strike-throughs"
-  },
-  {
-    "site": "story_oc/universe.json#Glitch",
-    "title": "pulled the character file for Glitch",
-    "note": "",
-    "shift": 46,
-    "date": "2026-12-16",
-    "real": true
-  },
-  {
-    "site": "site/rooms/entity-glitch-sandbox.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 46,
-    "date": "2026-12-16",
-    "real": true
   }
 ]

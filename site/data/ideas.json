@@ -535,6 +535,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Smiley's new ability: Asynchronous Signal Tap",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "125 (2026-12-31)",
+      "status": "inbox",
+      "body": "Smiley.Wires taps into hostiles' live data wires. Passive: Whenever an enemy casts a spell or skill, Smiley gains +1 Load and taps 8% of the target's missing energy as temporary shield for all Virtual allies.",
+      "path": "ideas/inbox/fal125/new_ability/2026-12-31-s125-smiley-s-new-ability-asynchronous-signal.md"
+    },
+    {
       "title": "Smiley's new ability: Ward Grounding Burst",
       "project": "fal125",
       "category": "new_ability",

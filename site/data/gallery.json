@@ -1,8 +1,8 @@
 [
   {
     "page": "rooms/art-deep-ink-trench-reserve.html",
-    "title": "The Deep Ink-Trench Reserve &amp; Tape Filtration Chamber · 0067",
-    "caption": "Subterranean drafting ink reservoir chamber beneath Sector 0067 featuring unspooled magnetic tape filtration loops, cross-hatched gantry trusses, and foreground cable trunks.",
+    "title": "The Deep Ink Trench Reserve · Art Study · 0067",
+    "caption": "Subterranean ink trench reservoir with heavy ink cross-hatching, unspooled magnetic tape sludge, and dripping drafting reels.",
     "score": 5,
     "thumb": "data/thumbs/art-deep-ink-trench-reserve.jpg",
     "since": 122
@@ -51,7 +51,7 @@
     "page": "rooms/art-exploded-packet-core.html",
     "title": "Exploded View: Asynchronous Packet Core",
     "caption": "",
-    "score": 7,
+    "score": 8,
     "thumb": "data/thumbs/art-exploded-packet-core.jpg",
     "since": 102
   },

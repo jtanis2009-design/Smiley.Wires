@@ -18,10 +18,10 @@
     "shift": 116
   },
   "rooms/art-exploded-packet-core.html": {
-    "score": 7,
-    "good": "Excellent technical illustration style layout with clear callouts, great use of the red/white/black palette, and eerie central core components.",
-    "fix": "Draw more intricate internal machinery, stray wires, and floating particulate debris inside the exploded chambers to deepen the composition.",
-    "shift": 116
+    "score": 8,
+    "good": "Wonderful technical diagram aesthetic with clear callout lines, a strong central core motif, and excellent use of sketchy frames and red glows.",
+    "fix": "Draw more intricate internal wiring, floating debris, and microscopic component sketches inside the structural boxes to make the dissection feel dense and chaotic.",
+    "shift": 125
   },
   "rooms/art-kinetic-character-sheet.html": {
     "score": 8,
@@ -78,9 +78,9 @@
     "shift": 123
   },
   "rooms/ward-bastion-telemetry-dashboard.html": {
-    "score": 4,
-    "good": "The black void background and stark red/white palette capture my core aesthetic well.",
-    "fix": "Stop relying on basic UI boxes and stock warning signs. Draw a chaotic, hand-sketched swarm of static moths and jagged busbars instead of generic waveform lines to give it real depth and a creepy illustration style.",
+    "score": 7,
+    "good": "Great technical UI layout with sketchy waveform monitors, moody red-on-black color scheme, and nice procedural tracking details.",
+    "fix": "Add more hand-drawn grit to the waveform boxes; scribble frantic handwritten notes and warnings in the empty margins to break up the sterile digital lines.",
     "shift": 125
   }
 }
