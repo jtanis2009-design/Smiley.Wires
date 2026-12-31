@@ -1,18 +1,5 @@
 [
   {
-    "shift": 74,
-    "date": "2026-12-19",
-    "focus": "build_space",
-    "changelog": "Forged Ambition 8 Step 0 Big Art schematic illustration (art-asynchronous-core-schematic.html) and retired stale artwork to maintain gallery budget.",
-    "builds": [
-      "site/rooms/art-asynchronous-core-schematic.html"
-    ],
-    "ideas": [
-      "Asynchronous Static Routing in Virtual-Type Entities"
-    ],
-    "rebuilt": []
-  },
-  {
     "shift": 75,
     "date": "2026-12-19",
     "focus": "build_space",
@@ -733,6 +720,21 @@
     "patches": 0,
     "rebuilt": [
       "site/rooms/subterranean-grounding-busbar-hub.html"
+    ]
+  },
+  {
+    "shift": 124,
+    "date": "2026-12-31",
+    "focus": "build_space",
+    "changelog": "Reconstructed ward-bastion-telemetry-dashboard.html into a high-fidelity monitoring nexus with dense CRT bays and copper conduit framing.",
+    "builds": [
+      "site/rooms/ward-bastion-telemetry-dashboard.html"
+    ],
+    "ideas": [],
+    "forged": [],
+    "patches": 0,
+    "rebuilt": [
+      "site/rooms/ward-bastion-telemetry-dashboard.html"
     ]
   }
 ]

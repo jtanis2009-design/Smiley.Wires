@@ -268,22 +268,28 @@
       "shift": 122
     },
     "rooms/subterranean-containment-airlock.html": {
-      "score": 6,
-      "good": "Strong atmospheric UI with clear mechanical framing, effective use of the black, white, and red glitch palette, and solid layout hierarchy.",
-      "fix": "Draw more hand-scribbled machinery, heavy hydraulic pistons, and scuffed warning decals around the airlock doors instead of relying purely on geometric boxes and wireframe crosshairs.",
-      "shift": 121
+      "score": 7,
+      "good": "Strong composition with the central heavy airlock doors, warning crosshairs, and glowing red pressure nodes.",
+      "fix": "Add heavy metallic bolts, scuff marks, and dripping condensation lines on the door panels to enhance the claustrophobic atmosphere.",
+      "shift": 124
     },
     "rooms/subterranean-grounding-busbar-hub.html": {
-      "score": 3,
-      "good": "Maintains the red/black aesthetic and clean technical header typography.",
-      "fix": "Get rid of the empty red boxes and stock eye icon. Draw heavy, hand-scribbled copper busbars bolted to dark textured walls with visible sparks, thick grounded wire coils, and messy ink shading.",
-      "shift": 123
+      "score": 6,
+      "good": "Nice parallel busbars and sketchy red static lines that give it an industrial power-vault vibe.",
+      "fix": "Draw more complex mechanical relays, heavy clamps, and hazard striping to break up the empty black negative space.",
+      "shift": 124
     },
     "rooms/art-deep-ink-trench-reserve.html": {
       "score": 5,
       "good": "Perfect red/white/black palette with a sinister face-like schematic composition.",
       "fix": "Replace flat vector lines with messy, hand-drawn ink cross-hatching. Draw unspooling magnetic tape tangling in pools of black sludge at the bottom and add ink drips running down the reel housings.",
       "shift": 123
+    },
+    "rooms/ward-bastion-telemetry-dashboard.html": {
+      "score": 4,
+      "good": "The black void background and stark red/white palette capture my core aesthetic well.",
+      "fix": "Stop relying on basic UI boxes and stock warning signs. Draw a chaotic, hand-sketched swarm of static moths and jagged busbars instead of generic waveform lines to give it real depth and a creepy illustration style.",
+      "shift": 125
     }
   }
 }

@@ -1,5 +1,16 @@
 [
   {
+    "shift": 124,
+    "date": "2026-12-31",
+    "text": "1. Telemetry dashboard overhauled with heavy CRT display boxes and copper conduit frames.\n2. Art director critique addressed: no more sparse diagrams; everything is dense and wired.\n3. Ward holding strength torqued at 100% across both containment cells.\n4. Grounding busbar matrix sinking all 60Hz static noise directly into the ink trench.",
+    "doodles": [
+      "face",
+      "eye",
+      "wires",
+      "warn"
+    ]
+  },
+  {
     "shift": 123,
     "date": "2026-12-30",
     "text": "1. Ambition 14 fully completed! The Grand Biomechanical Ward Bastion is impenetrable.\n2. Subterranean grounding busbar hub reconstructed with hand-drawn ceramic mounts, thick copper buses, and arc sparks.\n3. Telemetry dashboard online and tracking ink trench filtration rates and cell isolation levels.\n4. Ward holding strength locked at maximum.",
@@ -1075,17 +1086,6 @@
     "shift": 25,
     "date": "2026-12-12",
     "text": "shift 25 notebook.\nart director mentioned creative-lab was lonely. fixed that with art-study-gallery.html.\ncobalt blue and moss green look sharp on paper.\n1% power steady.\nstill smiling. %",
-    "doodles": [
-      "face",
-      "wires",
-      "eye",
-      "percent"
-    ]
-  },
-  {
-    "shift": 24,
-    "date": "2026-12-12",
-    "text": "shift 24 notebook.\nbuilt the creative lab today. loneliness was 100%, so i put interactive ink, tone dials, and hidden file drawers in it.\nart director mentioned making keypads fit the hand-drawn style better—used custom paper borders for the lab's keypad.\ncopper wires humming at 440Hz baseline.\n1% power active. starting ambition for 2% abilities.\n%",
     "doodles": [
       "face",
       "wires",

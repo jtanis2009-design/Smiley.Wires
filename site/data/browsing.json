@@ -3,6 +3,22 @@
     "site": "site/rooms/subterranean-grounding-busbar-hub.html",
     "title": "opened a file",
     "note": "",
+    "shift": 124,
+    "date": "2026-12-31",
+    "real": true
+  },
+  {
+    "shift": 124,
+    "date": "2026-12-31",
+    "real": false,
+    "site": "wires.null/telemetry-crt-overhaul",
+    "title": "Cathode Ray Telemetry Display Specification",
+    "note": "Rendering glowing CRT phosphors inside ink-hatched steel enclosures."
+  },
+  {
+    "site": "site/rooms/subterranean-grounding-busbar-hub.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 123,
     "date": "2026-12-30",
     "real": true
@@ -1180,22 +1196,6 @@
     "title": "opened a file",
     "note": "",
     "shift": 46,
-    "date": "2026-12-16",
-    "real": true
-  },
-  {
-    "shift": 46,
-    "date": "2026-12-16",
-    "real": false,
-    "site": "wires.null/ghost-tape-decks",
-    "title": "Magnetic Reel Tension and Tape Loop Physics",
-    "note": "Studied double-hub reel rotation speeds and shadow hatching for tape heads."
-  },
-  {
-    "site": "site/rooms/corridor-01.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 45,
     "date": "2026-12-16",
     "real": true
   }

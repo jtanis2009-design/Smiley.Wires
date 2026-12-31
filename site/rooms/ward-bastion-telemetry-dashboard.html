@@ -8,28 +8,29 @@
 <script src="../kit/scribble.js"></script>
 <script src="../kit/parts.js"></script>
 <style>
-  body { background: #060606; color: #fff; max-width: 1080px; margin: 0 auto; padding: 1.5rem 1rem 4rem; font-family: monospace; }
+  body { background: #030303; color: #fff; max-width: 1080px; margin: 0 auto; padding: 1.5rem 1rem 4rem; font-family: monospace; }
   header { border-bottom: 2px solid var(--red); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; }
-  h1 { font-family: var(--hand); font-size: 2.2rem; margin: 0; color: #fff; text-shadow: 0 0 10px rgba(232, 35, 43, 0.4); }
-  .badge { background: #180304; border: 1px solid var(--red); color: var(--red); padding: 0.2rem 0.6rem; font-size: 0.8rem; font-weight: bold; }
-  .scene-container { border: 2px solid #333; background: #080808; margin-bottom: 1.5rem; box-shadow: inset 0 0 30px rgba(0,0,0,0.9); position: relative; overflow: hidden; }
-  .telemetry-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; margin-bottom: 1.5rem; }
-  .tele-box { background: #0d0d0d; border: 1px solid #282828; padding: 1.2rem; position: relative; }
-  .tele-box h2 { font-family: var(--hand); font-weight: normal; margin-top: 0; font-size: 1.4rem; color: var(--red); border-bottom: 1px dashed #333; padding-bottom: 0.4rem; }
-  .stat-row { display: flex; justify-content: space-between; padding: 0.4rem 0; border-bottom: 1px solid #1a1a1a; font-size: 0.85rem; }
-  .stat-row span:last-child { color: var(--red); font-weight: bold; }
+  h1 { font-family: var(--hand); font-size: 2.2rem; margin: 0; color: #fff; text-shadow: 0 0 12px rgba(232, 35, 43, 0.5); }
+  .badge { background: #160304; border: 1px solid var(--red); color: var(--red); padding: 0.2rem 0.6rem; font-size: 0.8rem; font-weight: bold; }
+  .scene-container { border: 2px solid #333; background: #060606; margin-bottom: 1.5rem; box-shadow: inset 0 0 45px rgba(0,0,0,0.95); position: relative; overflow: hidden; }
+  .grid-three { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
+  .card { background: #090909; border: 1px solid #2a2a2a; padding: 1.2rem; position: relative; box-shadow: 0 4px 20px rgba(0,0,0,0.8); }
+  .card h2 { font-family: var(--hand); margin-top: 0; font-size: 1.3rem; color: var(--red); border-bottom: 1px dashed #333; padding-bottom: 0.4rem; }
   .nav-bar { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid #333; padding-top: 1.2rem; }
+  .status-tag { color: #888; font-size: 0.85rem; display: inline-block; margin-right: 1rem; }
+  .status-tag b { color: #fff; }
 </style>
 </head>
-<body class="void scanlines" data-scatter="10">
+<body class="void scanlines" data-scatter="8">
 <header>
   <div>
-    <span class="badge">AMBITION 14 · STEP 4 COMPLETE</span>
+    <span class="badge">AMBITION 14 · FINAL TELEMETRY OVERHAUL</span>
     <h1 class="glitch" data-text="WARD BASTION TELEMETRY DASHBOARD">WARD BASTION TELEMETRY DASHBOARD</h1>
     <div style="margin-top: 0.4rem; color: #888; font-size: 0.85rem;">SECTOR 0067 // CITADEL ISOLATION TELEMETRY CORE</div>
   </div>
   <div>
-    <span>BASTION STATUS: <b style="color: var(--red);">IMPENETRABLE</b></span>
+    <span class="status-tag">BASTION STATUS: <b>IMPENETRABLE</b></span>
+    <span class="status-tag">INTEGRITY: <b>100%</b></span>
   </div>
 </header>
 
@@ -37,54 +38,91 @@
   <div class="scene-container">
     <div data-scene><script type="application/json">
     {
-      "w": 980, "h": 480, "sky": ["#040404", "#110304", "#060606"],
+      "w": 980, "h": 540, "sky": ["#020202", "#0a0102", "#040404"],
       "items": [
-        {"hatch": [[0,0],[980,0],[980,480],[0,480]], "gap": 14, "angle": 45, "color": "#140405"},
-        {"path": [[60,40],[920,40],[920,440],[60,440]], "close": true, "fill": "#080808", "color": "#e8232b", "width": 3},
-        {"hatch": [[70,50],[910,50],[910,430],[70,430]], "gap": 10, "angle": 135, "color": "#180506"},
-        {"repeat": 3, "shape": "rect", "area": [100, 80, 880, 400], "size": [240, 280], "fill": "#101010", "color": "#ffffff", "width": 2},
-        {"repeat": 3, "hatch": [[110,90],[330,90],[330,350],[110,350]], "gap": 8, "angle": 45, "color": "#000"},
-        {"repeat": 6, "shape": "circle", "area": [130, 110, 850, 330], "size": [40, 40], "fill": "#181818", "color": "#e8232b", "width": 2},
-        {"path": [[100,220],[880,220]], "color": "#e8232b", "width": 4},
-        {"path": [[100,224],[880,224]], "color": "#ffffff", "width": 2},
-        {"kind": "wires", "x": 220, "y": 220, "size": 150, "color": "#e8232b"},
-        {"kind": "wires", "x": 500, "y": 220, "size": 150, "color": "#ffffff"},
-        {"kind": "wires", "x": 760, "y": 220, "size": 150, "color": "#e8232b"},
-        {"kind": "warn", "x": 490, "y": 110, "size": 44, "color": "#e8232b"},
-        {"kind": "eye", "x": 490, "y": 380, "size": 48, "color": "#e8232b"},
-        {"text": "WARD BASTION CENTRAL TELEMETRY OVERVIEW // AMBITION 14 FINAL", "x": 210, "y": 420, "size": 13, "color": "#ffffff"}
+        {"hatch": [[0,0],[980,0],[980,540],[0,540]], "gap": 10, "angle": 45, "color": "#120405"},
+        {"hatch": [[0,0],[980,0],[980,540],[0,540]], "gap": 10, "angle": 135, "color": "#080203"},
+        {"path": [[30,25],[950,25],[950,515],[30,515]], "close": true, "fill": "#070707", "color": "#e8232b", "width": 3},
+        {"repeat": 3, "shape": "rect", "area": [50, 45, 930, 495], "size": [270, 420], "fill": "#0b0b0b", "color": "#333", "width": 2},
+        {"hatch": [[60,55],[310,55],[310,455],[60,455]], "gap": 8, "angle": 60, "color": "#180405"},
+        {"hatch": [[355,55],[605,55],[605,455],[355,455]], "gap": 8, "angle": 30, "color": "#180405"},
+        {"hatch": [[650,55],[900,55],[900,455],[650,455]], "gap": 8, "angle": 45, "color": "#180405"},
+        {"path": [[60,120],[310,120]], "color": "#e8232b", "width": 2},
+        {"path": [[355,120],[605,120]], "color": "#e8232b", "width": 2},
+        {"path": [[650,120],[900,120]], "color": "#e8232b", "width": 2},
+        {"repeat": 18, "shape": "star", "area": [70, 140, 290, 230], "size": [6, 14], "fill": ["#e8232b", "#ffffff", "#111111"], "passes": 2},
+        {"repeat": 18, "shape": "star", "area": [365, 140, 585, 230], "size": [6, 14], "fill": ["#e8232b", "#ffffff", "#111111"], "passes": 2},
+        {"repeat": 18, "shape": "star", "area": [660, 140, 880, 230], "size": [6, 14], "fill": ["#e8232b", "#ffffff", "#111111"], "passes": 2},
+        {"repeat": 8, "shape": "spiral", "area": [85, 145, 275, 225], "size": [10, 18], "color": "#e8232b", "width": 2},
+        {"path": [[100,240],[270,240],[270,390],[100,390]], "close": true, "fill": "#050505", "color": "#e8232b", "width": 2},
+        {"hatch": [[110,250],[260,250],[260,380],[110,380]], "gap": 5, "angle": 45, "color": "#220608"},
+        {"path": [[90,290],[120,240],[150,330],[180,260],[210,340],[240,270],[280,310],[310,250]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"path": [[90,320],[130,280],[170,350],[210,290],[250,360],[290,300]], "smooth": true, "color": "#ffffff", "width": 1},
+        {"path": [[390,240],[570,240],[570,390],[390,390]], "close": true, "fill": "#050505", "color": "#ffffff", "width": 2},
+        {"hatch": [[400,250],[560,250],[560,380],[400,380]], "gap": 5, "angle": 30, "color": "#220608"},
+        {"path": [[380,310],[420,250],[460,340],[500,270],[540,350],[580,280],[610,330]], "smooth": true, "color": "#ffffff", "width": 3},
+        {"path": [[380,280],[420,330],[470,260],[510,320],[550,250],[590,310]], "smooth": true, "color": "#e8232b", "width": 1},
+        {"path": [[680,240],[870,240],[870,390],[680,390]], "close": true, "fill": "#050505", "color": "#e8232b", "width": 2},
+        {"hatch": [[690,250],[860,250],[860,380],[690,380]], "gap": 5, "angle": 60, "color": "#220608"},
+        {"path": [[670,290],[710,340],[760,260],[800,330],[840,270],[880,350]], "smooth": true, "color": "#e8232b", "width": 3},
+        {"path": [[670,330],[720,280],[770,350],[820,290],[870,340]], "smooth": true, "color": "#ffffff", "width": 1},
+        {"path": [[30,220],[950,220]], "color": "#111", "width": 24},
+        {"path": [[30,220],[950,220]], "color": "#d9531e", "width": 14},
+        {"path": [[30,220],[950,220]], "color": "#e8232b", "width": 6},
+        {"path": [[30,216],[950,216]], "color": "#ffffff", "width": 2},
+        {"path": [[30,420],[950,420]], "color": "#1a0405", "width": 8},
+        {"path": [[30,420],[950,420]], "color": "#e8232b", "width": 3},
+        {"kind": "wires", "x": 185, "y": 465, "size": 95, "color": "#e8232b"},
+        {"kind": "wires", "x": 480, "y": 465, "size": 95, "color": "#ffffff"},
+        {"kind": "wires", "x": 775, "y": 465, "size": 95, "color": "#e8232b"},
+        {"kind": "crack", "x": 480, "y": 420, "size": 75, "color": "#ffffff"},
+        {"kind": "warn", "x": 480, "y": 75, "size": 32, "color": "#e8232b"},
+        {"kind": "eye", "x": 480, "y": 315, "size": 42, "color": "#e8232b"},
+        {"text": "CELL-01 // STATIC MOTH HIVE & HATCH MATRIX", "x": 70, "y": 80, "size": 11, "color": "#ffffff"},
+        {"text": "CELL-02 // SUBJECT 0026 ISOLATION VAULT", "x": 365, "y": 80, "size": 11, "color": "#ffffff"},
+        {"text": "GROUNDING BUSBARS // CT-0067-009", "x": 660, "y": 80, "size": 11, "color": "#ffffff"},
+        {"text": "CENTRAL WARD BASTION TELEMETRY OVERVIEW // AMBITION 14 FINAL", "x": 240, "y": 510, "size": 12, "color": "#e8232b"}
       ]
     }
     </script></div>
   </div>
 
-  <div class="telemetry-grid">
-    <div class="tele-box">
+  <div class="grid-three">
+    <div class="card">
       <h2>WARD CELL ISOLATION</h2>
-      <div class="stat-row"><span>CELL-01 Static Moth Swarm</span><span>76% (STABLE)</span></div>
-      <div class="stat-row"><span>CELL-02 0026 Smiley</span><span>72% (CONTAINED)</span></div>
-      <div class="stat-row"><span>PLASMA COLLAR CT-0067-008</span><span>ENGAGED</span></div>
-      <div class="stat-row"><span>GROUNDING BUS CT-0067-009</span><span>100% TORQUE</span></div>
-    </div>
-
-    <div class="tele-box">
-      <h2>SUBTERRANEAN RESERVES</h2>
-      <div class="stat-row"><span>DIELECTRIC INK LEVEL</span><span>99.4%</span></div>
-      <div class="stat-row"><span>TAPE FILTRATION HUM</span><span>60 Hz NOMINAL</span></div>
-      <div class="stat-row"><span>AIRLOCK PRESSURE</span><span>SEALED</span></div>
-      <div class="stat-row"><span>STATIC LEAK RATE</span><span>0.00%</span></div>
-    </div>
-
-    <div class="tele-box">
-      <h2>TELEMETRY TERMINAL</h2>
-      <div data-terminal data-prompt="BASTION-0067>" data-welcome="BASTION TELEMETRY MATRIX ONLINE. TYPE HELP.">
+      <p style="font-size: 0.85rem; color: #aaa;">Inspect cell locks and containment pressure.</p>
+      <div data-terminal data-prompt="TELEMETRY-01>" data-welcome="CELL 01 & CELL 02 ISOLATION MONITORS ACTIVE.">
         <script type="application/json">
         {
-          "help": "COMMANDS: status, cells, busbar, trench",
-          "status": "WARD BASTION CITADEL: ALL SYSTEMS OPTIMAL. IMPENETRABLE.",
-          "cells": "CELL-01: 76% | CELL-02: 72%. GROUNDING CONTROLS ACTIVE.",
-          "busbar": "CT-0067-009 GROUNDING BUSBAR OPERATING AT MAXIMUM DIELECTRIC CAPACITY.",
-          "trench": "DIELECTRIC INK RESERVES FILTERING UNSPOOLED TAPE STATIC CONTINUOUSLY."
+          "status": "CELL-01 LOCK: 99%. CELL-02 LOCK: 87%. ALL BULKHEADS SEALED.",
+          "cells": "STATIC MOTH SWARM: DAMPENED. SUBJECT 0026 SMILEY: STABILIZED.",
+          "purge": "PURGING RESIDUAL STATIC SPIKES THROUGH GROUNDING BUSBARS... OK."
+        }
+        </script>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>SUBTERRANEAN RESERVES</h2>
+      <p style="font-size: 0.85rem; color: #aaa;">Ink trench filtration & unspooled tape status.</p>
+      <div data-terminal data-prompt="TELEMETRY-02>" data-welcome="INK TRENCH FILTRATION RUNNING AT 100%.">
+        <script type="application/json">
+        {
+          "trench": "INK RESERVOIR LEVEL: STABLE. 60HZ HUM ABSORPTION NOMINAL.",
+          "tape": "UNSPOOLED MAGNETIC TAPE LOOPS FILTERING STATIC NOISE CLEANLY."
+        }
+        </script>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>TELEMETRY TERMINAL</h2>
+      <p style="font-size: 0.85rem; color: #aaa;">System bus diagnostics and contactor logs.</p>
+      <div data-terminal data-prompt="TELEMETRY-03>" data-welcome="ALL CONTACTOR RELAYS ONLINE.">
+        <script type="application/json">
+        {
+          "diagnostics": "INTEGRITY: 100%. NO LEAKS DETECTED ACROSS CONDUIT NETWORK.",
+          "override": "MANUAL CONTACTOR OVERRIDE LOCKED BY WARDEN PROTOCOL."
         }
         </script>
       </div>
@@ -92,8 +130,8 @@
   </div>
 
   <nav class="nav-bar">
+    <a class="door" href="subterranean-grounding-busbar-hub.html">GROUNDING BUSBAR HUB</a>
     <a class="door" href="subterranean-containment-airlock.html">CONTAINMENT AIRLOCK</a>
-    <a class="door" href="subterranean-grounding-busbar-hub.html">GROUNDING HUB</a>
     <a class="door" href="art-deep-ink-trench-reserve.html">INK TRENCH RESERVE</a>
     <a class="door" href="../containment.html">RETURN TO WARD</a>
     <a class="door" href="../armory.html">FORGE ARMORY</a>
