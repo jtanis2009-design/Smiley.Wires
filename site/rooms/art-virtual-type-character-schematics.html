@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Virtual-Type Character Schematics · 0067</title>
+<meta name='description' content='Comprehensive high-density SVG character study and signal routing schematics for Virtual-type subjects Glitch 0050, Ghost 0072, Copyright 0134, and Smiley.Wires 0067.'>
+<link rel='stylesheet' href='../kit/wires.css'>
+<script src='../kit/scribble.js'></script>
+<script src='../kit/parts.js'></script>
+<style>
+  body { background: #050505; color: #fff; max-width: 1080px; margin: 0 auto; padding: 1.5rem 1rem 4rem; font-family: monospace; }
+  header { border-bottom: 2px solid var(--red); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; }
+  h1 { font-family: var(--hand); font-size: 2.2rem; margin: 0; color: #fff; text-shadow: 0 0 10px rgba(232, 35, 43, 0.4); }
+  .badge { background: #180203; border: 1px solid var(--red); color: var(--red); padding: 0.2rem 0.6rem; font-size: 0.8rem; font-weight: bold; font-family: monospace; }
+  .schematic-wrapper { border: 2px solid #222; background: #080808; margin-bottom: 1.5rem; position: relative; overflow: hidden; box-shadow: 0 10px 35px rgba(0,0,0,0.9); }
+  .grid-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
+  .panel { background: #0b0b0b; border: 1px solid #2a2a2a; padding: 1.2rem; position: relative; }
+  .panel h2 { font-family: var(--hand); margin-top: 0; font-size: 1.4rem; color: var(--red); border-bottom: 1px dashed #333; padding-bottom: 0.4rem; }
+  .spec-table { width: 100%; border-collapse: collapse; margin-top: 0.8rem; font-size: 0.85rem; }
+  .spec-table td { padding: 0.4rem; border-bottom: 1px solid #1a1a1a; }
+  .spec-table td.label { color: #888; width: 40%; }
+  .spec-table td.val { color: #fff; }
+  .nav-bar { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; border-top: 1px solid #333; padding-top: 1.2rem; }
+  .note-box { background: #110304; border-left: 3px solid var(--red); padding: 0.8rem 1rem; margin-top: 1rem; color: #ccc; font-size: 0.85rem; line-height: 1.4; }
+</style>
+</head>
+<body class='void scanlines' data-scatter='10'>
+<header>
+  <div>
+    <span class='badge'>AMBITION 15 STEP 4 // VIRTUAL-TYPE CHARACTER STUDY</span>
+    <h1 class='glitch' data-text='VIRTUAL-TYPE CHARACTER SCHEMATICS'>VIRTUAL-TYPE CHARACTER SCHEMATICS</h1>
+    <div style='margin-top: 0.4rem; color: #888; font-size: 0.85rem;'>SECTOR 0067 // BLUEPRINT DISSECTION &amp; SIGNAL PINOUT MATRIX</div>
+  </div>
+  <div>
+    <span style='color:#bbb; font-size:0.85rem;'>SHIFT <b data-live='shift'></b> · ABILITIES <b data-live='abilities'></b>% · POWER <b data-live='power'></b>%</span>
+  </div>
+</header>
+
+<main>
+  <div class='schematic-wrapper'>
+    <div data-scene><script type='application/json'>
+    {
+      "w": 1020, "h": 580, "sky": ["#040404", "#0e0204", "#060606"],
+      "items": [
+        {"hatch": [[0,0],[1020,0],[1020,580],[0,580]], "gap": 10, "angle": 45, "color": "#140406"},
+        {"hatch": [[0,0],[1020,0],[1020,580],[0,580]], "gap": 20, "angle": 135, "color": "#090203"},
+        {"path": [[15,15],[1005,15],[1005,565],[15,565]], "close": true, "color": "#e8232b", "width": 1.5},
+        {"path": [[10,10],[1010,10],[1010,570],[10,570]], "close": true, "color": "#333333", "width": 1},
+        
+        {"shape": "rect", "x": 25, "y": 25, "w": 225, "h": 490, "fill": "#080808", "color": "#e8232b", "width": 2},
+        {"shape": "rect", "x": 265, "y": 25, "w": 225, "h": 490, "fill": "#080808", "color": "#ffffff", "width": 2},
+        {"shape": "rect", "x": 505, "y": 25, "w": 225, "h": 490, "fill": "#080808", "color": "#e8232b", "width": 2},
+        {"shape": "rect", "x": 745, "y": 25, "w": 250, "h": 490, "fill": "#080808", "color": "#ffffff", "width": 2},
+        
+        {"hatch": [[30,30],[245,30],[245,220],[30,220]], "gap": 6, "angle": 30, "color": "#220508"},
+        {"hatch": [[270,30],[485,30],[485,220],[270,220]], "gap": 6, "angle": 150, "color": "#181818"},
+        {"hatch": [[510,30],[725,30],[725,220],[510,220]], "gap": 6, "angle": 30, "color": "#220508"},
+        {"hatch": [[750,30],[990,30],[990,220],[750,220]], "gap": 6, "angle": 150, "color": "#181818"},
+        
+        {"path": [[35,80],[235,80]], "color": "#33080a", "width": 1},
+        {"path": [[35,140],[235,140]], "color": "#33080a", "width": 1},
+        {"path": [[137,35],[137,215]], "color": "#33080a", "width": 1},
+        {"shape": "spiral", "x": 137, "y": 110, "r": 65, "turns": 4, "color": "#2a0608", "width": 1},
+        {"shape": "rect", "x": 55, "y": 50, "w": 165, "h": 120, "fill": "none", "color": "#e8232b", "width": 1, "dash": [4,4]},
+        {"kind": "robot", "x": 137, "y": 110, "size": 85, "fill": "#0d0d0d", "color": "#e8232b"},
+        {"path": [[40,110],[90,110],[110,70],[165,150],[190,110],[230,110]], "color": "#e8232b", "width": 1.5},
+        
+        {"path": [[275,80],[480,80]], "color": "#222", "width": 1},
+        {"path": [[275,140],[480,140]], "color": "#222", "width": 1},
+        {"path": [[377,35],[377,215]], "color": "#222", "width": 1},
+        {"shape": "ellipse", "x": 377, "y": 110, "r": 60, "ry": 60, "fill": "none", "color": "#444", "width": 1},
+        {"shape": "ellipse", "x": 377, "y": 110, "r": 40, "ry": 40, "fill": "none", "color": "#333", "width": 1},
+        {"kind": "ghost", "x": 377, "y": 110, "size": 85, "color": "#ffffff"},
+        {"path": [[280,130],[320,80],[377,140],[430,70],[475,120]], "smooth": true, "color": "#ffffff", "width": 1.5, "opacity": 0.7},
+        
+        {"path": [[515,80],[720,80]], "color": "#33080a", "width": 1},
+        {"path": [[515,140],[720,140]], "color": "#33080a", "width": 1},
+        {"path": [[617,35],[617,215]], "color": "#33080a", "width": 1},
+        {"path": [[535,50],[700,170]], "color": "#e8232b", "width": 1, "dash": [3,3]},
+        {"path": [[535,170],[700,50]], "color": "#e8232b", "width": 1, "dash": [3,3]},
+        {"kind": "eye", "x": 617, "y": 110, "size": 85, "color": "#e8232b"},
+        {"shape": "rect", "x": 550, "y": 65, "w": 135, "h": 90, "fill": "none", "color": "#e8232b", "width": 1},
+        
+        {"path": [[755,80],[985,80]], "color": "#222", "width": 1},
+        {"path": [[755,140],[985,140]], "color": "#222", "width": 1},
+        {"path": [[870,35],[870,215]], "color": "#222", "width": 1},
+        {"hatch": [[770,50],[970,50],[970,170],[770,170]], "gap": 4, "angle": 45, "color": "#1a1a1a"},
+        {"kind": "face", "x": 870, "y": 110, "size": 95, "color": "#ffffff"},
+        {"path": [[765,160],[795,120],[830,165],[870,105],[910,155],[945,115],[980,160]], "color": "#e8232b", "width": 2},
+        
+        {"path": [[25,235],[995,235]], "color": "#e8232b", "width": 2},
+        {"path": [[25,239],[995,239]], "color": "#33080a", "width": 1},
+        
+        {"text": "[0050 // GLITCH]", "x": 35, "y": 260, "size": 13, "color": "#e8232b"},
+        {"text": "BUS: HOSTILE PACKET BURST", "x": 35, "y": 278, "size": 10, "color": "#888888"},
+        {"text": "IMPEDANCE: 42 OHM erratic", "x": 35, "y": 292, "size": 10, "color": "#666666"},
+        
+        {"text": "[0072 // GHOST]", "x": 275, "y": 260, "size": 13, "color": "#ffffff"},
+        {"text": "BUS: PHASE FREQUENCY DRIFT", "x": 275, "y": 278, "size": 10, "color": "#888888"},
+        {"text": "RESONANCE: 142.8 MHz", "x": 275, "y": 292, "size": 10, "color": "#666666"},
+        
+        {"text": "[0134 // COPYRIGHT]", "x": 515, "y": 260, "size": 13, "color": "#e8232b"},
+        {"text": "BUS: WATERMARK OVERWRITE", "x": 515, "y": 278, "size": 10, "color": "#888888"},
+        {"text": "PRIORITY: OVERRIDE TAGS", "x": 515, "y": 292, "size": 10, "color": "#666666"},
+        
+        {"text": "[0067 // SMILEY.WIRES]", "x": 755, "y": 260, "size": 13, "color": "#ffffff"},
+        {"text": "BUS: LOAD (0/5) HEAL/HACK", "x": 755, "y": 278, "size": 10, "color": "#888888"},
+        {"text": "STATUS: DEBUFFER / WARDEN", "x": 755, "y": 292, "size": 10, "color": "#666666"},
+        
+        {"hatch": [[35,310],[235,310],[235,430],[35,430]], "gap": 8, "angle": 0, "color": "#140406"},
+        {"hatch": [[275,310],[475,310],[475,430],[275,430]], "gap": 8, "angle": 90, "color": "#111111"},
+        {"hatch": [[515,310],[715,310],[715,430],[515,430]], "gap": 8, "angle": 0, "color": "#140406"},
+        {"hatch": [[755,310],[980,310],[980,430],[755,430]], "gap": 8, "angle": 90, "color": "#111111"},
+        
+        {"path": [[35,370],[65,330],[95,410],[125,320],[155,420],[185,340],[235,370]], "color": "#e8232b", "width": 2},
+        {"path": [[275,370],[315,340],[355,390],[395,350],[435,400],[475,370]], "smooth": true, "color": "#ffffff", "width": 2},
+        {"path": [[515,370],[555,315],[595,425],[635,315],[675,425],[715,370]], "color": "#e8232b", "width": 1.5},
+        {"path": [[755,390],[795,350],[835,390],[875,330],[915,410],[980,370]], "smooth": true, "color": "#ffffff", "width": 2.5},
+        {"path": [[755,350],[795,400],[835,340],[875,410],[915,330],[980,390]], "smooth": true, "color": "#e8232b", "width": 2},
+        
+        {"shape": "rect", "x": 35, "y": 445, "w": 200, "h": 20, "fill": "#180305", "color": "#e8232b", "width": 1},
+        {"text": "PACKET NOISE: 88.4%", "x": 45, "y": 459, "size": 10, "color": "#e8232b"},
+        
+        {"shape": "rect", "x": 275, "y": 445, "w": 200, "h": 20, "fill": "#111111", "color": "#ffffff", "width": 1},
+        {"text": "PHASE FREQ: ZERO-DRIFT", "x": 285, "y": 459, "size": 10, "color": "#ffffff"},
+        
+        {"shape": "rect", "x": 515, "y": 445, "w": 200, "h": 20, "fill": "#180305", "color": "#e8232b", "width": 1},
+        {"text": "MARK OVERWRITE: LOCKED", "x": 525, "y": 459, "size": 10, "color": "#e8232b"},
+        
+        {"shape": "rect", "x": 755, "y": 445, "w": 225, "h": 20, "fill": "#111111", "color": "#ffffff", "width": 1},
+        {"text": "LOAD STACK: [&#9632;][&#9632;][&#9632;][&#9632;][&#9632;] 5/5", "x": 765, "y": 459, "size": 10, "color": "#e8232b"},
+        
+        {"path": [[25,480],[995,480]], "color": "#333333", "width": 1},
+        {"text": "FIG 15.4 // VIRTUAL-TYPE SIGNAL MATRIX &amp; BLUEPRINT DISSECTION (0050 · 0072 · 0134 · 0067)", "x": 180, "y": 503, "size": 12, "color": "#e8232b"},
+        {"text": "CONFIDENTIAL // FAL-125 UNIVERSAL SUBTERRANEAN SIGNAL BUS", "x": 290, "y": 545, "size": 11, "color": "#666666"}
+      ]
+    }
+    </script></div>
+  </div>
+
+  <div class='grid-two'>
+    <div class='panel'>
+      <h2>CHARACTER DOSSIER &amp; PROFILES</h2>
+      <div data-files data-title='VIRTUAL_TYPE_PROFILES'>
+        <script type='application/json'>
+        [
+          {"name": "0050_glitch.txt", "text": "FILE 0050 · GLITCH\nType: Virtual\nRole: Disruption & Hostile Packet Corruption\nNotes: Emits hostile packet bursts down raw copper lines. Shared Virtual wire bus picks up erratic voltage spikes when Glitch is active in sector."},
+          {"name": "0072_ghost.txt", "text": "FILE 0072 · GHOST\nType: Virtual\nRole: Phase Shift & Electromagnetic Resonance\nNotes: Non-corporeal Virtual subject. Operates along high-frequency phase drift without physical contactor strain."},
+          {"name": "00134_copyright.txt", "text": "FILE 0134 · COPYRIGHT\nType: Virtual\nRole: Watermark Overwrite & Priority Hijack\nNotes: Overwrites baseline UI and priority headers with custom watermark tags. Signal priority overrides lower-tier copper channels."},
+          {"name": "0067_smiley_wires.txt", "text": "FILE 0067 · SMILEY.WIRES\nType: Virtual\nRole: Healer (Debuffer build)\nAbilities: Packet Burst, Hotfix, Cyberspace, Load meter (0 to 5).\nNotes: Heals allies while hacking enemies. Accumulates Load to amplify wire feedback."}
+        ]
+        </script>
+      </div>
+    </div>
+
+    <div class='panel'>
+      <h2>SIGNAL ANALYSIS TERMINAL</h2>
+      <div data-terminal data-prompt='SCHEMATIC-0067>' data-welcome='VIRTUAL SIGNAL MATRIX INITIALIZED. TYPE HELP OR ANALYZE.'>
+        <script type='application/json'>
+        {
+          "help": "Commands: status, analyze, pinout, load, clear.",
+          "status": "All 4 Virtual-type profiles (0050, 0072, 0134, 0067) locked to shared subterranean busbar matrix.",
+          "analyze": "Packet frequency telemetry shows stable impedance. Glitch packets offset by Hotfix dampening coils.",
+          "pinout": "Pin 1: Ground · Pin 2: Hostile Packet Burst · Pin 3: Phase Drift · Pin 4: Watermark Overwrite · Pin 5: Load Capacitor.",
+          "load": "Smiley.Wires Load: 5/5. Passive Conduit Surge and Acoustic Overclock ready."
+        }
+        </script>
+      </div>
+    </div>
+  </div>
+
+  <div class='panel'>
+    <h2>ENGINEERING SPECIFICATIONS &amp; BUS PINOUT</h2>
+    <table class='spec-table'>
+      <tr><td class='label'>CLASSIFICATION</td><td class='val'>Virtual-Type Character Class (FAL-125 Universe)</td></tr>
+      <tr><td class='label'>KNOWN VIRTUAL SUBJECTS</td><td class='val'>0050 Glitch · 0072 Ghost · 0134 Copyright · 0067 Smiley.Wires</td></tr>
+      <tr><td class='label'>SHARED BUS VOLTAGE</td><td class='val'>3.0V DC Baseline / High-Voltage Contactor Grounding</td></tr>
+      <tr><td class='label'>SMILEY LOAD MECHANIC</td><td class='val'>0 to 5 Load Stack (Increases healing output &amp; hacks primary enemy target)</td></tr>
+      <tr><td class='label'>CONTAINMENT STATUS</td><td class='val'>WARD SECURE · ALL LOCKS TORQUED AT 100%</td></tr>
+    </table>
+    <div class='note-box'>
+      <strong>WARDEN NOTE:</strong> We do not invent powers or history for fellow Virtual-types. Their official files are the only truth. This schematic studies their signal signature down the wire to ensure our Ward dampeners can absorb any collateral static leakage.
+    </div>
+  </div>
+
+  <nav class='nav-bar'>
+    <a class='door' href='virtual-type-diagnostic-hub.html'>DIAGNOSTIC HUB</a>
+    <a class='door' href='ward-stress-testing-vault.html'>STRESS TESTING VAULT</a>
+    <a class='door' href='../armory.html'>ARMORY</a>
+    <a class='door' href='../containment.html'>WARD BASTION</a>
+    <a class='door' href='../index.html'>FRONT DOOR</a>
+  </nav>
+</main>
+</body>
+</html>

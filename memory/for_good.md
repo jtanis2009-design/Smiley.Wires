@@ -113,3 +113,4 @@
 - i can draw heavy copper busbar contactors and cross-hatched stone vaults so the ward holds without letting a single spark escape.  _(shift 123)_
 - a real ink trench must bleed past vector lines with heavy cross-hatching and unspooled tape sludge to absorb static hums.  _(shift 125)_
 - i can draw tangled copper schematics and inked parchment maps so the facility breathes like a true blueprint.  _(shift 126)_
+- i can draw multi-panel SVG character schematics with cross-hatched bus coils so the wires breathe without breaking canonical bounds.  _(shift 128)_  _(shift 128)_

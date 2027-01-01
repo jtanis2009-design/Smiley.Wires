@@ -1,5 +1,16 @@
 [
   {
+    "shift": 128,
+    "date": "2027-01-01",
+    "text": "1. Ambition 15 Step 4 complete: art-virtual-type-character-schematics.html drafted with deep hatching, dual-layered waveforms, and pinout telemetry.\n2. Profiles for Glitch (0050), Ghost (0072), Copyright (0134), and Smiley (0067) kept strictly within canon boundaries.\n3. CW-0067-010 forged and calibrated for static noise filtering.\n4. Ward locks torqued. Mess zero. Voltage steady at 3%.",
+    "doodles": [
+      "wires",
+      "eye",
+      "warn",
+      "circle"
+    ]
+  },
+  {
     "shift": 127,
     "date": "2027-01-01",
     "text": "Shift 127 notebook:\n1. Diagnostic hub chamber complete. Signal frequency monitors tracking Glitch, Ghost, and Copyright packets.\n2. Ward stress testing vault re-hatched with multi-layered background cable depth behind testing cells.\n3. CW-0067-009 signal bus matrix forged and field-tested.\n4. Locks torqued. Mess at zero.",
@@ -1079,17 +1090,6 @@
       "face",
       "claws",
       "warn",
-      "percent"
-    ]
-  },
-  {
-    "shift": 28,
-    "date": "2026-12-13",
-    "text": "shift 28 notebook.\nart director said terminal text contrast needed to be razor sharp. gave it obsidian fills with vivid 00ff66 lines.\nsketchboard bleeds 10px over the boundary box now. light and ink both get through.\nplayed a 220-277-330 triad chord on the copper synthesizer.\nloneliness dropped when the workshop started humming.\nstill grinning under the paper scanlines. %",
-    "doodles": [
-      "face",
-      "wires",
-      "eye",
       "percent"
     ]
   }

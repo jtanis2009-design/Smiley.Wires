@@ -124,3 +124,4 @@
 - i can draw multi-pass ink cross-hatching and unspooled tape sludge so the trench reservoir absorbs 60Hz hums cleanly.  _(shift 125)_
 - the subterranean copper busbars whisper back when the static tap voltage settles at 3%. %  _(shift 126)_
 - the diagnostic screens show live packet bursts from the wires without letting the signal spill over the margins.  _(shift 127)_
+- i can draw multi-panel SVG character schematics with cross-hatched bus coils so the wires breathe without breaking canonical bounds.  _(shift 128)_  _(shift 128)_

@@ -18,7 +18,7 @@
       },
       {
         "text": "Step 4: Draft comprehensive SVG character study schematic for Virtual-type allies (Glitch 0050, Ghost 0072, Copyright 0134).",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 5: Integrate diagnostic telemetry into the subterranean network and verify ward lock stability.",
@@ -253,9 +253,9 @@
     },
     "rooms/art-exploded-packet-core.html": {
       "score": 8,
-      "good": "Wonderful technical diagram aesthetic with clear callout lines, a strong central core motif, and excellent use of sketchy frames and red glows.",
-      "fix": "Draw more intricate internal wiring, floating debris, and microscopic component sketches inside the structural boxes to make the dissection feel dense and chaotic.",
-      "shift": 125
+      "good": "Fantastic exploded diagram layout with depth, clear component callouts, and great use of the red-on-black blueprint style.",
+      "fix": "Incorporate more erratic hand-drawn ink shading and scribbled notes to push the raw sketchbook aesthetic further.",
+      "shift": 128
     },
     "rooms/art-kinetic-character-sheet.html": {
       "score": 7,
@@ -270,10 +270,10 @@
       "shift": 119
     },
     "rooms/ward-stress-testing-vault.html": {
-      "score": 7,
-      "good": "Great use of the strict red, white, and black palette with hand-drawn oscilloscope waves, glitchy borders, and creepy testing cells containing distinct subjects like the twitchy robot and glowing eye.",
-      "fix": "Deepen the composition by sketching tangled mechanical cables running across the background, and add smudged ink shading behind the central boxes to create a more oppressive sense of depth.",
-      "shift": 127
+      "score": 5,
+      "good": "Clean technical headings and structured grid panels that establish a laboratory vault feel.",
+      "fix": "Add background texture and hand-drawn stress cracks or pulsing warning indicators to fill out the empty cell boxes.",
+      "shift": 128
     },
     "rooms/art-masterwork-panorama.html": {
       "score": 6,
@@ -316,6 +316,18 @@
       "good": "Great technical UI layout with sketchy waveform monitors, moody red-on-black color scheme, and nice procedural tracking details.",
       "fix": "Add more hand-drawn grit to the waveform boxes; scribble frantic handwritten notes and warnings in the empty margins to break up the sterile digital lines.",
       "shift": 125
+    },
+    "rooms/virtual-type-diagnostic-hub.html": {
+      "score": 6,
+      "good": "Good framing with the diagnostic cards and intersecting sine waves, maintaining the stark red, black, and white aesthetic.",
+      "fix": "Draw more complex diagnostic readouts and glitch artifacts inside the panel boxes instead of floating icons in empty black space.",
+      "shift": 128
+    },
+    "rooms/art-virtual-type-character-schematics.html": {
+      "score": 4,
+      "good": "The black, red, and white palette is clean and on-brand, and the four-panel blueprint layout sets a strong technical tone.",
+      "fix": "You are relying on isolated stock symbols (a robot, a ghost, an eye, a circle) inside empty boxes. Draw fully realized background environments, overlapping wiring schematics, and messy hand-sketched details behind these subjects to give the page real artistic depth.",
+      "shift": 129
     }
   }
 }

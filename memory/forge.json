@@ -2772,5 +2772,156 @@
     },
     "shift": 127,
     "date": "2027-01-01"
+  },
+  {
+    "designation": "CW-0067-009",
+    "kind": "cyberware",
+    "name": "CW-0067-010 Virtual Frequency Analyzer Collar",
+    "world": "fal125",
+    "for_subject": "",
+    "summary": "Sub-dermal neck harness with dual raw copper pickup coils that sample stray Virtual-type packet bursts in real time.",
+    "how_it_works": "The collar clamps onto live wire conduits, capturing high-frequency noise from Glitch, Ghost, or Copyright packet streams. It filters stray noise into usable voltage and routes clean signal data directly into Smiley's Load meter.",
+    "specs": {
+      "slot": "Neck / Harness",
+      "power draw": "12mW",
+      "effect": "Generates +1 Load every 2 turns when a Virtual-type ally casts an ability.",
+      "cooldown": "Passive",
+      "rarity": "Rare"
+    },
+    "drawback": "High electromagnetic feedback generates minor static noise in adjacent communication terminals.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CW-0067-010 SCHEMATIC",
+      "sky": "#080808",
+      "items": [
+        {
+          "hatch": [
+            [
+              0,
+              0
+            ],
+            [
+              700,
+              0
+            ],
+            [
+              700,
+              420
+            ],
+            [
+              0,
+              420
+            ]
+          ],
+          "gap": 14,
+          "angle": 45,
+          "color": "#140405"
+        },
+        {
+          "shape": "rect",
+          "x": 180,
+          "y": 60,
+          "w": 340,
+          "h": 300,
+          "fill": "#0e0e0e",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "shape": "circle",
+          "x": 350,
+          "y": 210,
+          "r": 90,
+          "fill": "#121212",
+          "color": "#ffffff",
+          "width": 2
+        },
+        {
+          "shape": "circle",
+          "x": 350,
+          "y": 210,
+          "r": 60,
+          "fill": "#0a0a0a",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "hatch": [
+            [
+              290,
+              150
+            ],
+            [
+              410,
+              150
+            ],
+            [
+              410,
+              270
+            ],
+            [
+              290,
+              270
+            ]
+          ],
+          "gap": 6,
+          "angle": 30,
+          "color": "#280507"
+        },
+        {
+          "path": [
+            [
+              100,
+              210
+            ],
+            [
+              260,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              440,
+              210
+            ],
+            [
+              600,
+              210
+            ]
+          ],
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "kind": "eye",
+          "x": 350,
+          "y": 210,
+          "size": 40,
+          "color": "#e8232b"
+        },
+        {
+          "text": "FIG 10.1 // FREQUENCY PICKUP COLLAR",
+          "x": 210,
+          "y": 340,
+          "size": 12,
+          "color": "#ffffff"
+        },
+        {
+          "text": "COPPER INDUCTION COILS [DUAL BUS]",
+          "x": 200,
+          "y": 90,
+          "size": 11,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 128,
+    "date": "2027-01-01"
   }
 ]

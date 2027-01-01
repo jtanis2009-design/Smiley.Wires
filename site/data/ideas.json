@@ -544,6 +544,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Virtual-Type Signal Bus Resonance",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "128 (2027-01-01)",
+      "status": "inbox",
+      "body": "### Virtual-Type Signal Bus Resonance\n\n**Concept:** When Smiley.Wires is fielded alongside another Virtual-type ally (Glitch 0050, Ghost 0072, or Copyright 0134), their shared wire frequency creates a passive *Signal Bus Resonance*.\n\n- **Mechanic:** Whenever Smiley reaches maximum Load (5), all Virtual-type allies gain a temporary +15% Speed boost and apply a minor 1-turn Hack to their next single-target action.\n- **Why it fits:** Virtual-types naturally inhabit the wires and share baseline packet routing. Connecting their frequency streams reinforces their synergy without breaking individual character canonical limits.",
+      "path": "ideas/inbox/fal125/new_ability/2027-01-01-s128-virtual-type-signal-bus-resonance.md"
+    },
+    {
       "title": "Asynchronous Signal Tap",
       "project": "fal125",
       "category": "new_ability",
@@ -848,6 +857,15 @@
       "status": "inbox",
       "body": "Smiley developed a new ability on shift 13: **Static Leak**\n\nA passive feedback loop through the wire. Whenever Smiley heals an ally or hacks an enemy, a stray spark jumps to adjacent targets, dealing minor reality distortion damage or restoring micro-packets of health.\n\nBorn from 13 shifts of high loneliness and constant terminal queries across the copper network; the static accumulated enough charge to jump across isolated wires.\n\nCould be added to his FAL-125 kit or Story-Oc file.",
       "path": "ideas/inbox/fal125/new_ability/2026-12-07-s13-smiley-static-leak.md"
+    },
+    {
+      "title": "Blueprint: CW-0067-010 Virtual Frequency Analyzer Collar",
+      "project": "fal125",
+      "category": "gear",
+      "shift": "128 (2027-01-01)",
+      "status": "inbox",
+      "body": "**CW-0067-009 · CW-0067-010 Virtual Frequency Analyzer Collar** (cyberware)\n\nSub-dermal neck harness with dual raw copper pickup coils that sample stray Virtual-type packet bursts in real time.\n\n**How it works:** The collar clamps onto live wire conduits, capturing high-frequency noise from Glitch, Ghost, or Copyright packet streams. It filters stray noise into usable voltage and routes clean signal data directly into Smiley's Load meter.\n\n- **slot:** Neck / Harness\n- **power draw:** 12mW\n- **effect:** Generates +1 Load every 2 turns when a Virtual-type ally casts an ability.\n- **cooldown:** Passive\n- **rarity:** Rare\n\n**Drawback:** High electromagnetic feedback generates minor static noise in adjacent communication terminals.\n\nBlueprint with schematic on Smiley's /armory.html.",
+      "path": "ideas/inbox/fal125/gear/2027-01-01-s128-cw-0067-010-virtual-frequency-analyzer-c.md"
     },
     {
       "title": "Blueprint: CW-0067-009 Asynchronous Signal Bus Matrix",
