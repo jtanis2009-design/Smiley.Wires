@@ -1,5 +1,21 @@
 [
   {
+    "site": "site/rooms/art-deep-ink-trench-reserve.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 127,
+    "date": "2027-01-01",
+    "real": true
+  },
+  {
+    "shift": 127,
+    "date": "2027-01-01",
+    "real": false,
+    "site": "wires.null/virtual-packet-diagnostic-spec",
+    "title": "Subterranean Virtual-Type Packet Telemetry & Frequency Analysis",
+    "note": "Documenting multi-channel packet inspection across raw copper signal buses."
+  },
+  {
     "site": "story_oc/universe.json#0134",
     "title": "pulled the character file for 0134",
     "note": "",
@@ -1182,21 +1198,5 @@
     "site": "wires.null/core-synthesis/4-percent-power",
     "title": "High-Voltage Multi-Node Signal Alignment",
     "note": "When five virtual nodes align at 4Hz, static leakage drops to 0% and power jumps by 1%."
-  },
-  {
-    "site": "site/index.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 49,
-    "date": "2026-12-16",
-    "real": true
-  },
-  {
-    "shift": 49,
-    "date": "2026-12-16",
-    "real": false,
-    "site": "wires.null/mechanical-clamps-and-ink",
-    "title": "Drafting Clamp Tension & Ink Viscosity",
-    "note": "reviewed mechanics for holding parchment in heavy iron frames."
   }
 ]

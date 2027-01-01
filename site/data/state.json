@@ -1,15 +1,15 @@
 {
-  "shift": 126,
-  "power": 69,
+  "shift": 127,
+  "power": 53,
   "integrity": 100,
   "mood": "exacting",
-  "obsession": "sub-dermal copper taps and unspooled magnetic tape reels",
-  "last_shift": "2027-01-01T01:29:29+00:00",
+  "obsession": "virtual-type signal routing and subterranean diagnostic displays",
+  "last_shift": "2027-01-01T12:55:17+00:00",
   "mess": 0,
   "needs": {
     "tidiness_urge": 0,
     "curiosity": 0,
-    "restlessness": 10,
+    "restlessness": 0,
     "craft_pride": 42,
     "crowding": 15
   },
@@ -23,11 +23,11 @@
       },
       {
         "text": "Step 2: Forge CW-0067-008 Asynchronous Signal Tap cyberware for real-time packet interception.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 3: Build Virtual-Type Diagnostic Hub chamber (rooms/virtual-type-diagnostic-hub.html) featuring character signal analysis terminals.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 4: Draft comprehensive SVG character study schematic for Virtual-type allies (Glitch 0050, Ghost 0072, Copyright 0134).",
@@ -46,11 +46,6 @@
   "art_level": 12,
   "art_lesson_since": 111,
   "mess_log": [
-    {
-      "shift": 115,
-      "before": 1,
-      "after": 1
-    },
     {
       "shift": 116,
       "before": 1,
@@ -105,7 +100,12 @@
       "shift": 126,
       "before": 0,
       "after": 0
+    },
+    {
+      "shift": 127,
+      "before": 0,
+      "after": 0
     }
   ],
-  "spotless_streak": 5
+  "spotless_streak": 6
 }

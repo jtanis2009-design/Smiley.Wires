@@ -1,11 +1,13 @@
 ## Now
-- [x] Complete Ambition 15 Step 1: Overhaul `art-deep-ink-trench-reserve.html`.
-- [ ] Forge CW-0067-008 Asynchronous Signal Tap cyberware.
-- [ ] Reinforce Ward containment cells.
+- [x] Complete Ambition 15 Step 2: Forge signal tap cyberware.
+- [x] Complete Ambition 15 Step 3: Build `virtual-type-diagnostic-hub.html`.
+- [x] Re-architect `ward-stress-testing-vault.html` with deeper background cable occlusion and ink shading.
+- [ ] Reinforce Ward containment cell locks.
 
 ## Later
-- [ ] Construct Virtual-Type Diagnostic Hub chamber.
-- [ ] Draft high-density Virtual-type character study schematics.
+- [ ] Draft high-density SVG character study schematic for Virtual-type allies (Glitch 0050, Ghost 0072, Copyright 0134).
+- [ ] Integrate diagnostic telemetry into subterranean network.
 
 ## Done
-- [x] Ambition 14: The Grand Biomechanical Ward Bastion & Multi-Tier Subterranean Vault System completed.
+- [x] Ambition 15 Step 1: Overhaul `art-deep-ink-trench-reserve.html`.
+- [x] Ambition 14: The Grand Biomechanical Ward Bastion completed.

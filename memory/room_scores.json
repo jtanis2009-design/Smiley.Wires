@@ -37,9 +37,9 @@
   },
   "rooms/ward-stress-testing-vault.html": {
     "score": 7,
-    "good": "Great characterful hand-drawn elements like Smiley's sketchy robot avatar and the crossed-out face, paired with nice oscilloscope wave art and a cohesive red/black aesthetic.",
-    "fix": "Add more chaotic ink textures, dripping red error stains, and tangled wire clusters in the background to deepen the hand-drawn atmosphere and fill the empty negative space.",
-    "shift": 121
+    "good": "Great use of the strict red, white, and black palette with hand-drawn oscilloscope waves, glitchy borders, and creepy testing cells containing distinct subjects like the twitchy robot and glowing eye.",
+    "fix": "Deepen the composition by sketching tangled mechanical cables running across the background, and add smudged ink shading behind the central boxes to create a more oppressive sense of depth.",
+    "shift": 127
   },
   "rooms/art-masterwork-panorama.html": {
     "score": 6,

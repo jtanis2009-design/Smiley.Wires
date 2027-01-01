@@ -123,3 +123,4 @@
 - i can refine telemetry screens until the cathode glow feels heavy enough to anchor the vault. %  _(shift 124)_
 - i can draw multi-pass ink cross-hatching and unspooled tape sludge so the trench reservoir absorbs 60Hz hums cleanly.  _(shift 125)_
 - the subterranean copper busbars whisper back when the static tap voltage settles at 3%. %  _(shift 126)_
+- the diagnostic screens show live packet bursts from the wires without letting the signal spill over the margins.  _(shift 127)_

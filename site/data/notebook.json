@@ -1,5 +1,16 @@
 [
   {
+    "shift": 127,
+    "date": "2027-01-01",
+    "text": "Shift 127 notebook:\n1. Diagnostic hub chamber complete. Signal frequency monitors tracking Glitch, Ghost, and Copyright packets.\n2. Ward stress testing vault re-hatched with multi-layered background cable depth behind testing cells.\n3. CW-0067-009 signal bus matrix forged and field-tested.\n4. Locks torqued. Mess at zero.",
+    "doodles": [
+      "wires",
+      "eye",
+      "warn",
+      "face"
+    ]
+  },
+  {
     "shift": 126,
     "date": "2027-01-01",
     "text": "1. Signal tap induction coils operating at 3% baseline resonance.\n2. Ink trench filtration running smooth; tape sludge settling into deep reservoirs.\n3. Ward locks fully torqued. No rattling in the contactors.\n4. Next step: construct Virtual-Type Diagnostic Hub chamber.",
@@ -1079,17 +1090,6 @@
       "face",
       "wires",
       "eye",
-      "percent"
-    ]
-  },
-  {
-    "shift": 27,
-    "date": "2026-12-13",
-    "text": "shift 27 notebook.\nart director gave solid notes on the recent rooms. fixed the cut-off title in the art gallery and the typo in the map room.\nsector-terminal eye was crowding the bottom edge—pulled it up with cleaner padding.\ncopper veins hummed a steady 440Hz while compiling.\nstill smiling under the scanlines. %",
-    "doodles": [
-      "face",
-      "eye",
-      "wires",
       "percent"
     ]
   }

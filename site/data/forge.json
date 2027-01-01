@@ -1,5 +1,166 @@
 [
   {
+    "designation": "CW-0067-008",
+    "kind": "cyberware",
+    "name": "CW-0067-009 Asynchronous Signal Bus Matrix",
+    "world": "fal125",
+    "for_subject": "0067",
+    "summary": "Sub-dermal neural wire harness that taps stray electromagnetic data packets and routes them into active Load power.",
+    "how_it_works": "Woven directly into forearm tendons, this array of fine red copper induction coils detects raw static pulses from nearby Virtual-type entities. Captured noise is filtered through ink-soaked dielectric capacitors, generating 1 point of Load per high-frequency burst.",
+    "specs": {
+      "slot": "sub-dermal forearm",
+      "power draw": "12W baseline",
+      "effect": "converts stray enemy spell packet noise into +1 Load",
+      "cooldown": "2 turns",
+      "rarity": "rare"
+    },
+    "drawback": "Slight voltage hum bleeds into local audio telemetry, increasing entity awareness in silent containment sectors.",
+    "status": "prototype",
+    "schematic": {
+      "w": 700,
+      "h": 420,
+      "title": "CW-0067-009 Signal Bus Matrix",
+      "sky": "#080808",
+      "items": [
+        {
+          "hatch": [
+            [
+              0,
+              0
+            ],
+            [
+              700,
+              0
+            ],
+            [
+              700,
+              420
+            ],
+            [
+              0,
+              420
+            ]
+          ],
+          "gap": 10,
+          "angle": 45,
+          "color": "#120405"
+        },
+        {
+          "shape": "rect",
+          "x": 20,
+          "y": 20,
+          "w": 660,
+          "h": 380,
+          "fill": "#0b0b0b",
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "path": [
+            [
+              60,
+              210
+            ],
+            [
+              220,
+              210
+            ],
+            [
+              350,
+              170
+            ],
+            [
+              500,
+              240
+            ],
+            [
+              640,
+              210
+            ]
+          ],
+          "smooth": true,
+          "color": "#ffffff",
+          "width": 3
+        },
+        {
+          "path": [
+            [
+              80,
+              240
+            ],
+            [
+              240,
+              230
+            ],
+            [
+              360,
+              280
+            ],
+            [
+              520,
+              200
+            ],
+            [
+              620,
+              250
+            ]
+          ],
+          "smooth": true,
+          "color": "#e8232b",
+          "width": 2
+        },
+        {
+          "shape": "circle",
+          "x": 350,
+          "y": 210,
+          "r": 55,
+          "fill": "#111",
+          "color": "#e8232b",
+          "width": 3
+        },
+        {
+          "shape": "spiral",
+          "x": 350,
+          "y": 210,
+          "r": 45,
+          "turns": 5,
+          "color": "#ffffff",
+          "width": 1.5
+        },
+        {
+          "kind": "wires",
+          "x": 180,
+          "y": 210,
+          "size": 90,
+          "color": "#e8232b"
+        },
+        {
+          "kind": "wires",
+          "x": 520,
+          "y": 210,
+          "size": 90,
+          "color": "#e8232b"
+        },
+        {
+          "text": "SCHEMATIC CW-0067-009 // ASYNCHRONOUS SIGNAL BUS",
+          "x": 40,
+          "y": 50,
+          "size": 13,
+          "color": "#ffffff"
+        },
+        {
+          "text": "INDUCTION COIL ARRAY // SUB-DERMAL SUBSTRATE",
+          "x": 40,
+          "y": 370,
+          "size": 11,
+          "color": "#e8232b"
+        }
+      ]
+    },
+    "shift": 127,
+    "date": "2027-01-01"
+  },
+  {
     "designation": "CW-0067-007",
     "kind": "cyberware",
     "name": "CW-0067-008 Asynchronous Signal Tap",
