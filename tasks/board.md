@@ -1,6 +1,5 @@
 ## Now
-- [x] Complete Ambition 14 telemetry overhaul for `ward-bastion-telemetry-dashboard.html`.
-- [x] Initiate Ambition 15 Step 1: Overhaul `art-deep-ink-trench-reserve.html` with hand-drawn ink hatching and unspooled tape sludge.
+- [x] Complete Ambition 15 Step 1: Overhaul `art-deep-ink-trench-reserve.html`.
 - [ ] Forge CW-0067-008 Asynchronous Signal Tap cyberware.
 - [ ] Reinforce Ward containment cells.
 

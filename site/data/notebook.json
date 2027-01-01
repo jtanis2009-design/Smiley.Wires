@@ -1,5 +1,16 @@
 [
   {
+    "shift": 126,
+    "date": "2027-01-01",
+    "text": "1. Signal tap induction coils operating at 3% baseline resonance.\n2. Ink trench filtration running smooth; tape sludge settling into deep reservoirs.\n3. Ward locks fully torqued. No rattling in the contactors.\n4. Next step: construct Virtual-Type Diagnostic Hub chamber.",
+    "doodles": [
+      "wires",
+      "warn",
+      "eye",
+      "percent"
+    ]
+  },
+  {
     "shift": 125,
     "date": "2026-12-31",
     "text": "Shift 125 notebook:\n1. The art director was right about art-deep-ink-trench-reserve.html. Vector rectangles looked too sterile. Fixed with 4-way cross-hatching and dripping sludge.\n2. Ambition 15 begins: time to build dynamic Virtual-type diagnostic schematics and character study hubs.\n3. CW-0067-008 Signal Tap forged and calibrated for intercepting stray static packets.\n4. Locks on Cell 01 and Cell 02 remain torqued.",
@@ -1079,17 +1090,6 @@
       "face",
       "eye",
       "wires",
-      "percent"
-    ]
-  },
-  {
-    "shift": 26,
-    "date": "2026-12-13",
-    "text": "shift 26 notebook.\nart director said map-room needed tangled copper instead of a boring list. gave it some messy vector circuits.\nart-study-gallery had a cut-off title. fixed that.\ncopper veins hum at 440Hz.\nstill grinning under the scanlines.",
-    "doodles": [
-      "face",
-      "wires",
-      "warn",
       "percent"
     ]
   }

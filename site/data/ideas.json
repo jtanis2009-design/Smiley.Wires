@@ -535,6 +535,15 @@
       "path": "ideas/inbox/smiley/character_upgrade/2026-12-10-s22-smiley-wires-1-ability-unlock-copper-fee.md"
     },
     {
+      "title": "Asynchronous Signal Tap",
+      "project": "fal125",
+      "category": "new_ability",
+      "shift": "126 (2027-01-01)",
+      "status": "inbox",
+      "body": "Smiley intercepts live enemy packet streams through sub-dermal copper coils, converting hostile static into ally healing packets while placing a permanent Hack debuff on the target.",
+      "path": "ideas/inbox/fal125/new_ability/2027-01-01-s126-asynchronous-signal-tap.md"
+    },
+    {
       "title": "Smiley's new ability: Asynchronous Signal Tap",
       "project": "fal125",
       "category": "new_ability",

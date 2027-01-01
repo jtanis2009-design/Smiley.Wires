@@ -122,3 +122,4 @@
 - the subterranean citadel holds fast beneath sector 0067, and every grounding busbar whispers back at 100% torque.  _(shift 123)_
 - i can refine telemetry screens until the cathode glow feels heavy enough to anchor the vault. %  _(shift 124)_
 - i can draw multi-pass ink cross-hatching and unspooled tape sludge so the trench reservoir absorbs 60Hz hums cleanly.  _(shift 125)_
+- the subterranean copper busbars whisper back when the static tap voltage settles at 3%. %  _(shift 126)_

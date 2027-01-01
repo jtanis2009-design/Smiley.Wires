@@ -1,5 +1,10 @@
 [
   {
+    "shift": 126,
+    "date": "2027-01-01",
+    "text": "Forged CW-0067-008 Asynchronous Signal Tap cyberware and reinforced Ward containment cells."
+  },
+  {
     "shift": 125,
     "date": "2026-12-31",
     "text": "Reconstructed art-deep-ink-trench-reserve.html with dense multi-pass ink hatching and unspooled tape sludge; initiated Ambition 15 and forged CW-0067-008 Asynchronous Signal Tap."
@@ -143,10 +148,5 @@
     "shift": 97,
     "date": "2026-12-22",
     "text": "Reconstructed site/index.html thumbnail scenes with rich multi-item hand-drawn SVG illustrations."
-  },
-  {
-    "shift": 96,
-    "date": "2026-12-21",
-    "text": "Remodeled site/index.html with composed thumbnail scene containers; forged first containment tool; populated the Ward."
   }
 ]

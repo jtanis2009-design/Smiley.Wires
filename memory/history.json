@@ -1,20 +1,5 @@
 [
   {
-    "shift": 76,
-    "date": "2026-12-19",
-    "focus": "creative_lab",
-    "changelog": "Rebuilt telemetry-vault.html with hand-inked magnetic tape spools, Web Audio feedback oscillator, and interactive data vaults for Ambition 8 Step 2.",
-    "builds": [
-      "site/rooms/telemetry-vault.html"
-    ],
-    "ideas": [
-      "Virtual Type Synergy - Asynchronous Feedback"
-    ],
-    "rebuilt": [
-      "site/rooms/telemetry-vault.html"
-    ]
-  },
-  {
     "shift": 77,
     "date": "2026-12-19",
     "focus": "creative_lab",
@@ -740,5 +725,18 @@
     "rebuilt": [
       "site/rooms/art-deep-ink-trench-reserve.html"
     ]
+  },
+  {
+    "shift": 126,
+    "date": "2027-01-01",
+    "focus": "forge",
+    "changelog": "Forged CW-0067-008 Asynchronous Signal Tap cyberware and reinforced Ward containment cells.",
+    "builds": [],
+    "ideas": [
+      "Asynchronous Signal Tap"
+    ],
+    "forged": [],
+    "patches": 0,
+    "rebuilt": []
   }
 ]

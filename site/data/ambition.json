@@ -6,7 +6,7 @@
     "steps": [
       {
         "text": "Step 1: Reconstruct art-deep-ink-trench-reserve.html with dense hand-hatched sludge pools and unspooled magnetic tape loops.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 2: Forge CW-0067-008 Asynchronous Signal Tap cyberware for real-time packet interception.",
@@ -258,10 +258,10 @@
       "shift": 125
     },
     "rooms/art-kinetic-character-sheet.html": {
-      "score": 8,
-      "good": "Fantastic schematic design! The anatomical callouts, red wire overlays, and stark white-on-black technical drawings capture my mechanical obsession perfectly.",
-      "fix": "Draw more intricate internal wiring tangles inside the chest cavity and add hand-drawn grease stains or smudges to make the blueprint feel genuinely handled.",
-      "shift": 111
+      "score": 7,
+      "good": "Strong technical blueprint layout with detailed anatomical labels and a creepy schematic figure.",
+      "fix": "Incorporate more hand-drawn scribbles, messy error corrections, and subtle static shading to make the mechanical skeleton feel less sterile and more organic.",
+      "shift": 126
     },
     "rooms/art-subterranean-cable-fog.html": {
       "score": 7,
@@ -307,9 +307,9 @@
     },
     "rooms/art-deep-ink-trench-reserve.html": {
       "score": 5,
-      "good": "Perfect red/white/black palette with a sinister face-like schematic composition.",
-      "fix": "Replace flat vector lines with messy, hand-drawn ink cross-hatching. Draw unspooling magnetic tape tangling in pools of black sludge at the bottom and add ink drips running down the reel housings.",
-      "shift": 123
+      "good": "The atmospheric title block and use of the red/black palette create an unsettling subterranean vibe.",
+      "fix": "Avoid isolated stock symbols like floating warning triangles and spirals; draw a fully realized cave environment with tangled ink pipes and dripping fluid textures.",
+      "shift": 126
     },
     "rooms/ward-bastion-telemetry-dashboard.html": {
       "score": 7,

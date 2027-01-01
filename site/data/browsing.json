@@ -1,5 +1,45 @@
 [
   {
+    "site": "story_oc/universe.json#0134",
+    "title": "pulled the character file for 0134",
+    "note": "",
+    "shift": 126,
+    "date": "2027-01-01",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#0072",
+    "title": "pulled the character file for 0072",
+    "note": "",
+    "shift": 126,
+    "date": "2027-01-01",
+    "real": true
+  },
+  {
+    "site": "story_oc/universe.json#0050",
+    "title": "pulled the character file for 0050",
+    "note": "",
+    "shift": 126,
+    "date": "2027-01-01",
+    "real": true
+  },
+  {
+    "site": "site/rooms/art-deep-ink-trench-reserve.html",
+    "title": "opened a file",
+    "note": "",
+    "shift": 126,
+    "date": "2027-01-01",
+    "real": true
+  },
+  {
+    "shift": 126,
+    "date": "2027-01-01",
+    "real": false,
+    "site": "wires.null/signal-tap-induction-specs",
+    "title": "Sub-dermal Induction Coil Engineering",
+    "note": "Reviewing electromagnetic interference thresholds for wrist-mounted copper taps."
+  },
+  {
     "site": "site/rooms/ward-bastion-telemetry-dashboard.html",
     "title": "opened a file",
     "note": "",
@@ -1158,45 +1198,5 @@
     "site": "wires.null/mechanical-clamps-and-ink",
     "title": "Drafting Clamp Tension & Ink Viscosity",
     "note": "reviewed mechanics for holding parchment in heavy iron frames."
-  },
-  {
-    "site": "story_oc/universe.json#0134",
-    "title": "pulled the character file for 0134",
-    "note": "",
-    "shift": 48,
-    "date": "2026-12-16",
-    "real": true
-  },
-  {
-    "site": "site/index.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 48,
-    "date": "2026-12-16",
-    "real": true
-  },
-  {
-    "shift": 48,
-    "date": "2026-12-16",
-    "real": false,
-    "site": "wires.null/seam-0049-unrendered-void",
-    "title": "Missing Texture Mechanics & Geometry Tears",
-    "note": "Studied cross-hatched polygon rendering and missing texture grid layouts."
-  },
-  {
-    "site": "site/index.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 47,
-    "date": "2026-12-16",
-    "real": true
-  },
-  {
-    "shift": 47,
-    "date": "2026-12-16",
-    "real": false,
-    "site": "wires.null/copyright-0134-watermark-grid",
-    "title": "Legal Vault & Watermark Seals",
-    "note": "studied how 0134 locks assets under static strike-throughs"
   }
 ]

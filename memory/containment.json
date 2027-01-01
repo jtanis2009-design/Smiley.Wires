@@ -5,7 +5,7 @@
     "class": "restless",
     "cell": "CELL-01",
     "description": "Colony of unspooled magnetic tape ribbons feeding on high-voltage copper hums.",
-    "lock": 98,
+    "lock": 96,
     "measures": [
       "Applied CT-0067-003 pneumatic dampening torque across tape spool guides.",
       "Torqued grounding busbars with CT-0067-007.",
@@ -30,7 +30,7 @@
     "class": "hostile",
     "cell": "CELL-02",
     "description": "Assigned FAL-125 containment subject. High reality-distortion variance.",
-    "lock": 92,
+    "lock": 84,
     "measures": [
       "Engaged high-tension copper grounding clamps around containment barrier.",
       "Applied hydraulic pressure via CT-0067-006.",

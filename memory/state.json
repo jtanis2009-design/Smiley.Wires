@@ -1,20 +1,16 @@
 {
-  "shift": 125,
-  "power": 58,
+  "shift": 126,
+  "power": 69,
   "integrity": 100,
   "mood": "exacting",
-  "obsession": "hand-drawn ink drips and unspooled magnetic tape sludge",
+  "obsession": "sub-dermal copper taps and unspooled magnetic tape reels",
   "accepted_seen": 0,
   "rejected_seen": 0,
   "read_next": null,
-  "last_shift": "2026-12-31T16:28:13+00:00",
+  "last_shift": "2027-01-01T01:29:29+00:00",
   "pending": {
     "read": "site/rooms/art-deep-ink-trench-reserve.html",
-    "lookups": [
-      "0050",
-      "0072",
-      "0134"
-    ],
+    "lookups": [],
     "searches": [],
     "web_searches": []
   },
@@ -25,7 +21,7 @@
   "needs": {
     "tidiness_urge": 0,
     "curiosity": 0,
-    "restlessness": 0,
+    "restlessness": 10,
     "craft_pride": 42,
     "crowding": 15
   },
@@ -37,7 +33,7 @@
     "steps": [
       {
         "text": "Step 1: Reconstruct art-deep-ink-trench-reserve.html with dense hand-hatched sludge pools and unspooled magnetic tape loops.",
-        "done": false
+        "done": true
       },
       {
         "text": "Step 2: Forge CW-0067-008 Asynchronous Signal Tap cyberware for real-time packet interception.",
@@ -80,11 +76,6 @@
   "art_level": 12,
   "art_lesson_since": 111,
   "mess_log": [
-    {
-      "shift": 114,
-      "before": 0,
-      "after": 1
-    },
     {
       "shift": 115,
       "before": 1,
@@ -139,7 +130,12 @@
       "shift": 125,
       "before": 0,
       "after": 0
+    },
+    {
+      "shift": 126,
+      "before": 0,
+      "after": 0
     }
   ],
-  "spotless_streak": 4
+  "spotless_streak": 5
 }
