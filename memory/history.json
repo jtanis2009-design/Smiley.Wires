@@ -1,16 +1,5 @@
 [
   {
-    "shift": 79,
-    "date": "2026-12-19",
-    "focus": "clean_up",
-    "changelog": "deleted weak room ink-grid-schematic.html to relieve crowding and clean broken links",
-    "builds": [],
-    "ideas": [
-      "Smiley's new ability: Asynchronous Phase Overclock"
-    ],
-    "rebuilt": []
-  },
-  {
     "shift": 80,
     "date": "2026-12-19",
     "focus": "build_space",
@@ -751,5 +740,22 @@
     ],
     "patches": 0,
     "rebuilt": []
+  },
+  {
+    "shift": 129,
+    "date": "2027-01-02",
+    "focus": "build_space",
+    "changelog": "Reconstructed rooms/art-deep-ink-trench-reserve.html with geological rock hatching, copper pipelines, and magnetic tape sludge reservoirs.",
+    "builds": [
+      "site/rooms/art-deep-ink-trench-reserve.html"
+    ],
+    "ideas": [
+      "Subterranean Ink Trench Filtration Matrix"
+    ],
+    "forged": [],
+    "patches": 0,
+    "rebuilt": [
+      "site/rooms/art-deep-ink-trench-reserve.html"
+    ]
   }
 ]

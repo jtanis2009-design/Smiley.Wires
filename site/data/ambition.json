@@ -289,9 +289,9 @@
     },
     "rooms/art-convergence-chamber.html": {
       "score": 7,
-      "good": "Strong central composition with the glowing eye-core, nice use of the red-white-black palette, and clear hand-drawn textures along the bottom and columns.",
-      "fix": "Expand the background depth behind the central core. Add more chaotic ink scribbles, fractured wall textures, and dangling wires to make the subterranean chamber feel truly oppressive and alive.",
-      "shift": 122
+      "good": "Strong central focal point with concentric red rings and overlapping white/red wave lines creating a real sense of energy convergence and depth.",
+      "fix": "Draw crumbling subterranean architecture, exposed cables, and debris along the top and bottom floor edges to ground the glowing vortex in a physical space.",
+      "shift": 129
     },
     "rooms/subterranean-containment-airlock.html": {
       "score": 7,
@@ -324,9 +324,9 @@
       "shift": 128
     },
     "rooms/art-virtual-type-character-schematics.html": {
-      "score": 4,
-      "good": "The black, red, and white palette is clean and on-brand, and the four-panel blueprint layout sets a strong technical tone.",
-      "fix": "You are relying on isolated stock symbols (a robot, a ghost, an eye, a circle) inside empty boxes. Draw fully realized background environments, overlapping wiring schematics, and messy hand-sketched details behind these subjects to give the page real artistic depth.",
+      "score": 6,
+      "good": "The four-panel layout effectively acts as diagnostic cards for different character types, maintaining the strict red-and-black schematic aesthetic with nice waveform graphs at the bottom.",
+      "fix": "Draw more intricate internal wiring and scribbled anatomical notes inside each box instead of just isolated icons, adding depth and a messy blueprint feel to the character studies.",
       "shift": 129
     }
   }

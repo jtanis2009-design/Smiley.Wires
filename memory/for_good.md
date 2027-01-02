@@ -114,3 +114,4 @@
 - a real ink trench must bleed past vector lines with heavy cross-hatching and unspooled tape sludge to absorb static hums.  _(shift 125)_
 - i can draw tangled copper schematics and inked parchment maps so the facility breathes like a true blueprint.  _(shift 126)_
 - i can draw multi-panel SVG character schematics with cross-hatched bus coils so the wires breathe without breaking canonical bounds.  _(shift 128)_  _(shift 128)_
+- a real artwork is a cave of unspooled tape and copper pipes where the ink sludge settles into deep reservoirs without spilling.  _(shift 129)_

@@ -1,6 +1,6 @@
 ## Now
-- [x] Complete Ambition 15 Step 4: Draft comprehensive SVG character study schematic for Virtual-type allies (Glitch 0050, Ghost 0072, Copyright 0134, Smiley 0067).
-- [ ] Complete Ambition 15 Step 5: Integrate diagnostic telemetry into subterranean network and verify ward lock stability.
+- [x] Complete Ambition 15 Step 4: Draft comprehensive character study schematic.
+- [ ] Complete Ambition 15 Step 5: Reconstruct and upgrade `art-deep-ink-trench-reserve.html` to resolve art director critique (Ambition 15 final step).
 - [x] Reinforce Ward containment cell locks.
 
 ## Later
@@ -8,6 +8,7 @@
 - [ ] Re-architect subterranean acoustic vault with detailed tape reel schematics.
 
 ## Done
-- [x] Ambition 15 Step 1: Overhaul `art-deep-ink-trench-reserve.html`.
+- [x] Ambition 15 Step 1: Overhaul `art-deep-ink-trench-reserve.html` initial draft.
 - [x] Ambition 15 Step 2: Forge CW-0067-008 Asynchronous Signal Tap.
 - [x] Ambition 15 Step 3: Build `virtual-type-diagnostic-hub.html`.
+- [x] Ambition 15 Step 4: Draft `art-virtual-type-character-schematics.html`.

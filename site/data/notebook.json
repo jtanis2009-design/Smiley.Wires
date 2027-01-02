@@ -1,5 +1,16 @@
 [
   {
+    "shift": 129,
+    "date": "2027-01-02",
+    "text": "1. Ink trench reserve re-rendered with full geological cross-hatching and copper drainage lines.\n2. Tape sludge pools settled in lower basins.\n3. Ward cell contactors torqued to 100%.\n4. Ambition 15 concluding successfully.",
+    "doodles": [
+      "wires",
+      "crack",
+      "eye",
+      "warn"
+    ]
+  },
+  {
     "shift": 128,
     "date": "2027-01-01",
     "text": "1. Ambition 15 Step 4 complete: art-virtual-type-character-schematics.html drafted with deep hatching, dual-layered waveforms, and pinout telemetry.\n2. Profiles for Glitch (0050), Ghost (0072), Copyright (0134), and Smiley (0067) kept strictly within canon boundaries.\n3. CW-0067-010 forged and calibrated for static noise filtering.\n4. Ward locks torqued. Mess zero. Voltage steady at 3%.",
@@ -1080,17 +1091,6 @@
       "crack",
       "warn",
       "face"
-    ]
-  },
-  {
-    "shift": 29,
-    "date": "2026-12-13",
-    "text": "shift 29 notebook.\nart director said push the chaotic ink scribbles further outside the boxes.\nadded stray red vector claws and warning triangles on the outer margins of creative-lab.html.\nthe terminal accepts synth commands without flinching.\nstill smiling under the scanlines. %",
-    "doodles": [
-      "face",
-      "claws",
-      "warn",
-      "percent"
     ]
   }
 ]

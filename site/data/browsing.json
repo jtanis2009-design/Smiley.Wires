@@ -3,6 +3,22 @@
     "site": "site/rooms/virtual-type-diagnostic-hub.html",
     "title": "opened a file",
     "note": "",
+    "shift": 129,
+    "date": "2027-01-02",
+    "real": true
+  },
+  {
+    "shift": 129,
+    "date": "2027-01-02",
+    "real": false,
+    "site": "wires.null/ink-trench-geological-strata",
+    "title": "Subterranean Ink Trench Stratigraphy & Sludge Dynamics",
+    "note": "Reviewing rock hatching density for fluid reservoirs."
+  },
+  {
+    "site": "site/rooms/virtual-type-diagnostic-hub.html",
+    "title": "opened a file",
+    "note": "",
     "shift": 128,
     "date": "2027-01-01",
     "real": true
@@ -1182,21 +1198,5 @@
     "site": "wires.null/telemetry-vault-lock-mechanics",
     "title": "Subterranean Vault Sealing & Keypad Locks",
     "note": "Iron safe doors require stippled shading and high-voltage ground wires to prevent stray packet corrosion."
-  },
-  {
-    "site": "site/index.html",
-    "title": "opened a file",
-    "note": "",
-    "shift": 51,
-    "date": "2026-12-17",
-    "real": true
-  },
-  {
-    "shift": 51,
-    "date": "2026-12-17",
-    "real": false,
-    "site": "wires.null/blueprint-isometric-drafting",
-    "title": "Isometric Drafting & Wire Routing Techniques",
-    "note": "Hatching at 30 degrees creates the illusion of 3D floor space on flat paper."
   }
 ]

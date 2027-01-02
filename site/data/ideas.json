@@ -490,6 +490,15 @@
       "path": "ideas/inbox/smiley/new_ability/2026-12-07-s17-static-leak-feedback-loop.md"
     },
     {
+      "title": "Subterranean Ink Trench Filtration Matrix",
+      "project": "smiley",
+      "category": "lore",
+      "shift": "129 (2027-01-02)",
+      "status": "inbox",
+      "body": "A deep subterranean drainage network where heavy drafting ink sludge is continuously filtered through high-voltage copper busbars to prevent static buildup in sector 0067.",
+      "path": "ideas/inbox/smiley/lore/2027-01-02-s129-subterranean-ink-trench-filtration-matri.md"
+    },
+    {
       "title": "Front Door Navigation Hygiene Protocol",
       "project": "smiley",
       "category": "improvement",
